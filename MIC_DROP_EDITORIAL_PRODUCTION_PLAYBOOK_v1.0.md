@@ -1,6 +1,6 @@
 # MIC DROP — EDITORIAL & PRODUCTION PLAYBOOK v1.0
 
-**Data:** 28 de novembro de 2026
+**Data:** 28 de novembro de 2026 (revisão 1, depois das observações do utilizador)
 **Complementa:** MIC DROP MASTER BRIEF & OPERATING SYSTEM v2.0 (aprovado). **Não o substitui nem reescreve.** Se houver conflito, prevalece o Master Brief, até o utilizador aprovar a mudança aqui proposta.
 **Objetivo:** encontrar conteúdo melhor, escolher momentos melhores e produzir, de forma consistente, vídeos Mic Drop melhores.
 **Língua:** documento em português de Portugal. Hooks, legendas e capas em inglês.
@@ -39,10 +39,10 @@
 ### 1.2 O que é desnecessariamente complicado
 | Ponto | Problema | Proposta |
 |---|---|---|
-| **17 séries ao mesmo tempo** | Com 84 vídeos em 14 dias, 17 etiquetas dão ~5 vídeos por série. Não se aprende nada sobre nenhuma. Várias sobrepõem-se: NO WAY THAT HAPPENED e PODCAST STORIES THAT SOUND FAKE; BRITISH COMEDY e THE BEST OF BRITISH TV. | **[PROPOSTA]** Nos 14 dias, etiquetar todos os clips com o pilar, mas usar **só 4 séries ativas nos clips**: NO WAY THAT HAPPENED, BRITISH COMEDY, CELEBRITY STORIES e CROWD WORK CHAOS. As restantes ficam "em reserva", sem ser abandonadas. Os Originals ficam com TOP 5 apenas. |
+| **17 séries ao mesmo tempo** | Com 84 vídeos em 14 dias, 17 etiquetas dão ~5 vídeos por série. Não se aprende nada sobre nenhuma. Várias sobrepõem-se: NO WAY THAT HAPPENED e PODCAST STORIES THAT SOUND FAKE; BRITISH COMEDY e THE BEST OF BRITISH TV. | **[PROPOSTA]** As séries são **etiquetas editoriais** e **nunca limitam a seleção**: um momento excelente é escolhido seja qual for a série. **MIC DROP MOMENTS** é a série geral por defeito. Cada clip leva o pilar e **uma série principal** (a que encaixa melhor naturalmente; se nenhuma encaixa, MIC DROP MOMENTS). Para a análise dos 14 dias, 4 séries ficam como **prioridade de análise**: NO WAY THAT HAPPENED, BRITISH COMEDY, CELEBRITY STORIES e CROWD WORK CHAOS. Na pesquisa procura-se ativamente material para elas e na análise comparam-se primeiro. As outras séries continuam disponíveis e são registadas normalmente. Os Originals começam por TOP 5. |
 | **Percentagens dos pilares (35/35/20/10)** | São razoáveis como orientação, mas no dia a dia levam a escolher um clip fraco "para cumprir". | Usar as percentagens só **por semana**. Nunca escolher um clip para cumprir a percentagem. |
-| **Tabela de métricas com 22 colunas** | Em produção diária ninguém preenche 22 campos de forma consistente. | **[PROPOSTA]** Tabela mínima de 12 campos (secção 10.3). O resto é opcional. |
-| **Pipeline dos Originals (8 passos e aprovação)** | Correto, mas pesado antes de haver base de comparação. | Fazer o 1.º Original só **depois da 1.ª semana de clips**, para ter mediana de comparação (ver prioridades). |
+| **Tabela de métricas com 22 colunas** | Em produção diária ninguém preenche 22 campos de forma consistente. | **[PROPOSTA]** Tabela mínima de 13 campos (secção 10.3). O resto é opcional. |
+| **Pipeline dos Originals (8 passos e aprovação)** | Correto, mas pesado antes de haver base de comparação. | **Plano inicial, não obrigação:** lançar o 1.º Original **depois da 1.ª semana de clips**, para haver uma referência dos clips. A comparação é **indicativa**: 1 Original contra uma semana de clips não é uma comparação estatística. A data pode mudar se o utilizador decidir (ver prioridades). |
 
 ### 1.3 O que é suposição e não evidência
 - **"Outlier no YouTube = bom clip para nós."** Um vídeo com muitas views no canal original diz que o *tema* interessa, não que *o nosso corte* vai reter. O momento tem de ser avaliado na mesma. **[TESTE]**
@@ -61,11 +61,13 @@
 6. **Critérios de rejeição explícitos.** O 0–30 tem limiares, mas não tem "vetos". Um clip pode ter 22 pontos e ainda assim estar incompleto ou ser enganador. → secção 4.2.
 
 ### 1.5 O que pode prejudicar a qualidade ou o crescimento
-- **Encher os 6 slots com stock antigo fraco** (360p, cortes a meio). É melhor publicar 4 bons do que 6 com 2 fracos. **[PROPOSTA]** Regra: se não houver 6 clips com ≥ 22 pontos e sem vetos, publicam-se menos e regista-se que se publicaram menos.
+- **Encher os 6 slots com stock antigo fraco** (360p, cortes a meio). É melhor publicar 4 bons do que 6 com 2 fracos. **[PROPOSTA]** Regra: se não houver 6 clips com ≥ 22 pontos (limiar inicial de teste) e sem vetos, publicam-se menos e regista-se que se publicaram menos.
 - **Capa nos primeiros 0,1 s.** Resolve a escolha da capa, mas o 1.º fotograma que o espectador vê no feed é um gráfico estático com texto, e não o momento. O risco é pequeno (3 fotogramas), mas existe. **[TESTE]** Pedir ao utilizador para confirmar no telemóvel se se nota o "flash" ao fazer scroll. Alternativa: pôr a capa no último fotograma e escolhê-la aí.
 - **Hook no topo a repetir o título da capa.** Não é grave, mas o hook do vídeo e o título da capa têm funções diferentes (ver secção 7).
 - **WILD PODCAST TAKES e o pilar 4** puxam para polémica e mistério. Sem disciplina, a conta afasta-se da comédia. Manter os limites do Master Brief.
-- **Fontes 360p "porque o utilizador decide".** A decisão é dele, mas cada vídeo desfocado fica para sempre na grelha. **[PROPOSTA]** Os 360p não entram nos 6 slots normais: vão marcados como "opcional" no pacote.
+- **Fontes 360p.** **[CONFIRMADO]** Não se descarta conteúdo bom só por causa da resolução, e a decisão final é do utilizador.
+  - **Risco:** imagem desfocada no feed e na grelha, possível impacto na retenção e na perceção de qualidade da marca.
+  - **[PROPOSTA]** Não há proibição automática. Os vídeos abaixo de 720p vão no pacote marcados como **"qualidade inferior / opcional"**, com o risco explicado, e o utilizador decide se ocupam um dos 6 slots.
 
 ### 1.6 Direitos e autorizações (avaliados à parte da qualidade editorial)
 - **[CONFIRMADO]** Um upload oficial **não** dá autorização para republicar nem para monetizar. Crédito, legendas, edição e marca **não** tornam conteúdo de terceiros original nem legalmente reutilizável.
@@ -76,7 +78,7 @@
   - Música de fundo protegida dentro dos clips.
 - **[PROPOSTA]**
   1. Ter na tabela de candidatos uma coluna "direitos" com: *autorizado* / *licença de campanha* / *por verificar* / *risco alto*.
-  2. Se uma fonte gerar avisos ou remoções no TikTok, deixar de a usar.
+  2. Se um clip gerar um aviso ou uma remoção no TikTok, registar o caso (fonte, tipo de conteúdo, motivo). Isso **não condena automaticamente toda a fonte**: avaliar o histórico dessa fonte e o risco do conteúdo específico (ex.: música protegida, excerto longo, programa de grande emissora). Sinalizar a fonte como "risco elevado" e decidir com o utilizador se se continua, se se muda o tipo de excerto ou se se pausa a fonte.
   3. A prazo, pedir autorização a podcasts pequenos e médios. Esta é a via mais realista para conteúdo autorizado e para colaborações (Master Brief, secção 15).
 - O playbook não dá parecer jurídico. As exceções legais (citação, crítica, paródia) dependem do caso concreto.
 
@@ -84,7 +86,10 @@
 - **[PENDENTE]** A elegibilidade no **Luxemburgo** não está confirmada.
   - Pesquisei: as fontes públicas são, na maioria, blogs de terceiros com listas de países contraditórias ([ttcalculator](https://ttcalculator.net/learn/creator-fund-countries/), [Quasa](https://quasa.io/media/tiktok-creator-rewards-program-eligible-countries-in-2026), [Buffer](https://buffer.com/resources/tiktok-creativity-program/), [Metricool](https://metricool.com/tiktok-creator-next/)). Nenhuma menciona o Luxemburgo.
   - Não encontrei documentação oficial do TikTok com a lista de países.
-- **A verificação fiável é dentro da app:** TikTok Studio → Monetização (ou "Monetization") → Creator Rewards Program. Se o programa não aparecer, a conta não é elegível nesse país.
+- **A verificação mais direta é dentro da app:** TikTok Studio → Monetização (ou "Monetization") → Creator Rewards Program.
+  - Se o programa **aparecer**, a app mostra os requisitos e o estado da conta.
+  - Se **não aparecer**, isso **não prova sozinho** que o Luxemburgo está excluído. Pode significar que o programa não está disponível no país, que a conta ainda não cumpre os requisitos para o mostrar, ou apenas uma diferença de interface ou de versão da app.
+  - Para confirmar, consultar a central de ajuda oficial do TikTok ou o suporte da app. Até lá, a elegibilidade fica **[PENDENTE]**.
 - Uma audiência sobretudo britânica **não** muda o país de elegibilidade. **Nunca** contornar requisitos regionais: nada de VPN, morada ou conta noutro país.
 - Mesmo sendo elegível, o programa avalia a originalidade. **Não planear a estratégia a contar com ele.**
 
@@ -99,14 +104,14 @@
 
 | # | Ponto do Master Brief | Proposta | Porquê |
 |---|---|---|---|
-| D1 | 17 séries | 4 séries ativas nos clips durante 14 dias | Dá amostra suficiente para aprender (1.2) |
-| D2 | Grelha 0–30 com 6 critérios | Grelha 0–30 com 10 critérios (0–3) **e vetos** | Inclui os critérios pedidos e impede aprovar clips com falhas graves (secção 4) |
+| D1 | 17 séries | Todas disponíveis como etiquetas; MIC DROP MOMENTS por defeito; 4 séries com **prioridade de análise** durante 14 dias, sem limitar a seleção | Permite aprender com amostras maiores sem excluir bons momentos (1.2) |
+| D2 | Grelha 0–30 com 6 critérios (0–5) | Grelha com 10 critérios (0–3), separada em **potencial editorial (27)** e **qualidade técnica (3)**, **e vetos** | Inclui os critérios pedidos, separa o editorial do técnico e impede aprovar clips com falhas graves. Não é diretamente comparável com a grelha anterior (secção 4) |
 | D3 | Corte sempre ao centro | Enquadrar o orador ativo, ou plano geral | Hoje o orador pode ficar fora da imagem (1.4) |
 | D4 | Transcrição usada tal como sai | Revisão obrigatória de nomes e palavras-chave | Os erros de transcrição aparecem nas legendas (1.4) |
 | D5 | Hook sempre presente | Hook só quando o 1.º segundo não se explica sozinho; há casos em que é melhor sem texto | Ver secção 7 |
-| D6 | Fontes 360p "o utilizador decide" | 360p fora dos 6 slots, marcado como opcional | Protege a grelha e a retenção |
-| D7 | Primeiro Original na 1.ª semana | Depois da 1.ª semana de clips | Para ter uma mediana de comparação |
-| D8 | 22 colunas de métricas | 12 campos mínimos | Para ser possível preencher na prática |
+| D6 | Fontes 360p "o utilizador decide" | Sem proibição automática: marcados como "qualidade inferior / opcional", com o risco explicado; a decisão final é do utilizador | Transparência sobre o risco para a grelha e a retenção, sem descartar bons momentos |
+| D7 | Primeiro Original na 1.ª semana | Plano inicial: depois da 1.ª semana de clips (flexível) | Para ter uma referência indicativa, não uma comparação estatística definitiva |
+| D8 | 22 colunas de métricas | 13 campos mínimos | Para ser possível preencher na prática |
 
 **O que não mudo:** marca, capas, legendas palavra a palavra, palavra ativa amarela, chip, barra, ecrã final das partes, publicação manual, regra de ouro e formato de entrega. Não há evidência que justifique mexer.
 
@@ -135,11 +140,17 @@
 2. **Mapear 10–15 canais** dos 4 pilares e procurar:
    - outliers (muitas views para a idade do vídeo);
    - episódios frescos com mais de 6 h (por causa da qualidade);
-   - clássicos que encaixem nas séries ativas.
+   - clássicos, incluindo material para as séries com prioridade de análise (sem excluir outros).
 3. **Verificar a qualidade antes de investir tempo:** resolução e bitrate. Se não houver 720p bom ou melhor, a fonte só serve como "opcional".
 4. **Transcrever e encontrar 2–4 momentos candidatos por fonte.**
 5. **Pontuar cada candidato** (secção 4) e registar **também os rejeitados**, com o motivo.
-6. **Selecionar 6** (ou menos) com: pontuação ≥ 22, nenhum veto, mistura de pilares, e no máximo 2 da mesma fonte no dia.
+6. **Selecionar 6** (ou menos) com:
+   - pontuação ≥ 22 (limiar inicial de teste);
+   - nenhum veto;
+   - mistura de pilares;
+   - no máximo 2 da mesma fonte no dia.
+
+   Os clips de qualidade inferior vão marcados como opcionais (secção 4.1).
 7. **Ter 2–3 suplentes** pontuados, para substituir um clip que falhe a verificação final.
 
 **Meta realista:** ~15–20 candidatos pontuados por pacote de 6. Se a taxa de aprovação for muito alta, o critério está brando. Se for muito baixa, as fontes são fracas.
@@ -149,7 +160,11 @@
 ## 4. PONTUAÇÃO E CRITÉRIOS DE REJEIÇÃO
 
 ### 4.1 Grelha revista: 10 critérios × 0–3 = 30 pontos [PROPOSTA]
-O total continua a ser 30, para ser comparável com o sistema anterior. Agora inclui os 10 critérios pedidos.
+Inclui os 10 critérios pedidos, separados em dois blocos:
+- **Potencial editorial:** critérios 1–8 e 10, até **27 pontos**.
+- **Qualidade técnica:** critério 9, até **3 pontos**, avaliado e comunicado **à parte**.
+
+O total máximo continua a ser 30, mas **esta grelha não é diretamente comparável com a anterior** (6 critérios de 0–5), porque os critérios e as escalas mudaram. Pontuações antigas e novas não se comparam.
 
 | # | Critério | 0 | 1 | 2 | 3 |
 |---|---|---|---|---|---|
@@ -164,7 +179,7 @@ O total continua a ser 30, para ser comparável com o sistema anterior. Agora in
 | 9 | **Qualidade técnica (imagem e som)** | Inutilizável | 360p ou som mau | 720p bom | 1080p e som limpo |
 | 10 | **Encaixe no Mic Drop e no público** | Fora da marca | Marginal | Encaixa | Exemplar (comédia ou entretenimento, percebe-se no Reino Unido e Irlanda) |
 
-**Decisão:**
+**Decisão (pontuação total /30). Os limiares são INICIAIS, para testar [TESTE]:**
 | Pontos | Decisão |
 |---|---|
 | **24–30** | Prioridade |
@@ -172,7 +187,14 @@ O total continua a ser 30, para ser comparável com o sistema anterior. Agora in
 | **17–21** | Investigar: há um corte melhor no mesmo episódio? Fica como suplente. |
 | **≤ 16** | Rejeitar |
 
-**Mínimos obrigatórios:** critério 6 (payoff) ≥ 2 **e** critério 1 (abertura) ≥ 2 **e** critério 9 (técnica) ≥ 2. Abaixo disto, não entra nos 6 slots, mesmo com boa pontuação total. Um 360p, por exemplo, pode ficar como "opcional".
+- **Os 22 pontos são um limiar inicial de teste, não uma verdade comprovada.** No fim dos 14 dias, comparar as pontuações com as métricas reais (partilhas, % até ao fim, seguidores) e ajustar os limiares.
+- Registar sempre os **dois blocos em separado** (ex.: "Editorial 21/27 · Técnica 1/3"). Um momento editorialmente forte com técnica fraca não deve ser confundido com um momento fraco.
+
+**Mínimos editoriais:** critério 6 (payoff) ≥ 2 **e** critério 1 (abertura) ≥ 2. Abaixo disto o clip não entra nos 6 slots, mesmo com boa pontuação total.
+
+**Qualidade técnica (critério 9):** não tem um mínimo automático.
+- Com 1 ponto (ex.: 360p ou som mau), o clip vai marcado como **"qualidade inferior / opcional"**, com o risco explicado (secção 1.5). **A decisão final é do utilizador.**
+- Com 0 pontos (inutilizável) aplica-se o veto 7.
 
 ### 4.2 Vetos: rejeição imediata, seja qual for a pontuação [PROPOSTA]
 1. **História ou piada incompleta**, sem forma de a completar com um corte maior.
@@ -181,10 +203,12 @@ O total continua a ser 30, para ser comparável com o sistema anterior. Agora in
 4. **O núcleo da graça é ódio, ataque racial ou humilhação** de uma pessoa privada ou vulnerável.
 5. **Alegações graves sobre pessoas reais apresentadas como factos** (acusações, crimes) sem fonte.
 6. **Política partidária pesada, ou drama ou notícias sem humor** (fora da marca).
-7. **Qualidade inutilizável:** imagem com artefactos fortes, som que não se percebe.
+7. **Qualidade inutilizável:** imagem com artefactos fortes ou som que não se percebe. **Baixa resolução (ex.: 360p) não é, por si, inutilizável** (ver 4.1).
 8. **Já publicado,** ou o mesmo momento já usado.
-9. **Fonte com aviso ou remoção anterior por direitos no TikTok.**
-10. **Música protegida em destaque** que não se pode retirar.
+9. **Música protegida em destaque** que não se pode retirar.
+
+**Sinalização de risco (não é veto automático):**
+- **Fonte com aviso ou remoção anterior por direitos no TikTok.** Avaliar o histórico da fonte e o risco do conteúdo específico (secção 1.6). Sinalizar ao utilizador como "risco elevado" e decidir com ele.
 
 ### 4.3 Regras práticas
 - Pontuar **depois** de ver o momento inteiro, não pela transcrição apenas.
@@ -439,7 +463,7 @@ Usar este modelo por cada candidato. Distinguir sempre **[V] verificado** de **[
 - Data de publicação do original: 
 - Pessoa(s): 
 - Pilar: (1 Stand-up | 2 Podcast | 3 Talk show/Celebs | 4 Stories)
-- Série proposta: 
+- Série principal (por defeito MIC DROP MOMENTS): 
 - Descrição do momento (2–3 frases, factual): 
 - Porque vale a pena publicar: 
 - Hook proposto: 
@@ -453,7 +477,8 @@ Usar este modelo por cada candidato. Distinguir sempre **[V] verificado** de **[
 - Pontos fracos / riscos: 
 - Resolução e bitrate da fonte: [V] 
 - Direitos: autorizado | licença de campanha | por verificar | risco alto
-- Pontuação (1–10, 0–3 cada): A__ C__ H__ Cl__ N__ P__ S__ Co__ T__ F__ = __/30
+- Pontuação (1–10, 0–3 cada): A__ C__ H__ Cl__ N__ P__ S__ Co__ F__ = Editorial __/27 · T__ = Técnica __/3 · Total __/30
+- Qualidade inferior / opcional? sim | não (se sim, risco explicado ao utilizador)
 - Vetos: nenhum | <qual>
 - Recomendação final: PUBLICAR | INVESTIGAR (o quê) | REJEITAR (motivo)
 ```
@@ -481,7 +506,7 @@ Usar este modelo por cada candidato. Distinguir sempre **[V] verificado** de **[
 
 **Imagem e marca:**
 - [ ] Enquadramento correto, sem caras nem participantes importantes cortados.
-- [ ] Resolução aceitável (≥ 720p bom). Os 360p estão marcados como opcionais.
+- [ ] Resolução verificada. Abaixo de 720p, o vídeo está marcado como "qualidade inferior / opcional", com o risco explicado, para o utilizador decidir.
 - [ ] Chip `PESSOA × PROGRAMA` certo, barra a funcionar, ecrã "FOLLOW FOR PART N" só se existe a parte seguinte.
 - [ ] Capa A atraente, legível em pequeno, plano médio, pessoa de frente, título com 2–6 palavras. Partes com fotogramas diferentes.
 - [ ] Capa no início (0,1 s) e o vídeo começa logo a seguir.
@@ -521,14 +546,14 @@ Usar este modelo por cada candidato. Distinguir sempre **[V] verificado** de **[
 - **Views às 24 h e aos 7 dias:** comparar sempre na mesma janela.
 - **Diferenças pequenas (< ~20–30%) com amostras pequenas** tratam-se como "sem diferença".
 
-### 10.3 Tabela mínima (12 campos) [PROPOSTA]
-`data | hora | ficheiro | pilar | série | fonte | duração | estilo | pontuação | views 24h | % até ao fim | partilhas | seguidores ganhos`
+### 10.3 Tabela mínima (13 campos) [PROPOSTA]
+`data | hora | ficheiro | pilar | série | fonte | duração | estilo | pontuação (editorial/técnica) | views 24h | % até ao fim | partilhas | seguidores ganhos`
 
 Campos opcionais: tempo médio, comentários, gostos, visitas ao perfil, resolução, direitos.
 
 ### 10.4 O que o teste de 14 dias deve responder
-1. **Seleção:** a nossa pontuação prevê alguma coisa? Comparar a pontuação com as partilhas e com a % até ao fim. Se não houver relação, ajustar os critérios.
-2. **Pilares:** quais dão mais seguidores por mil views (medianas)?
+1. **Seleção:** a nossa pontuação prevê alguma coisa? Comparar a pontuação editorial e a técnica, **em separado**, com as partilhas e com a % até ao fim. Se não houver relação, ajustar os critérios e o limiar inicial de 22.
+2. **Pilares e séries prioritárias:** quais dão mais seguidores por mil views (medianas)?
 3. **Hooks:** fórmulas (situação, pergunta implícita, contraste, escalada) contra a queda nos primeiros 3 s.
 4. **Duração:** 20–60 s contra 60–120 s, na % até ao fim e nas partilhas.
 5. **Estilo:** Clean contra Dynamic contido (só nos podcasts).
@@ -537,7 +562,7 @@ Campos opcionais: tempo médio, comentários, gostos, visitas ao perfil, resolu�
 ### 10.5 Ritmo de revisão
 - **Diário (5 min):** registar as views às 24 h dos vídeos do dia anterior. Sem conclusões.
 - **Semanal:** relatório (Master Brief, secção 14.6) com medianas por pilar e hook, 1 decisão e 1 teste novo.
-- **Dia 14:** decisão sobre o volume, os pilares, as séries ativas e o 1.º Original.
+- **Dia 14:** decisão sobre o volume, os pilares, as séries com prioridade de análise, os limiares de pontuação e o 1.º Original.
 
 ---
 
@@ -547,14 +572,14 @@ Campos opcionais: tempo médio, comentários, gostos, visitas ao perfil, resolu�
 1. **Aprovar este playbook** (ou indicar o que mudar).
 2. **Revisão obrigatória das transcrições** antes de cada render (D4).
 3. **Regra do orador ativo:** verificar o enquadramento de quem fala; letterbox quando há dúvida (D3).
-4. **Grelha 10×0–3 com vetos e mínimos** (D2) e registo de rejeições.
-5. **360p fora dos 6 slots** (D6). Se não houver 6 bons, publicar menos.
+4. **Grelha 10×0–3 (editorial /27 e técnica /3), com vetos e mínimos editoriais** (D2), limiar inicial de 22 a testar, e registo de rejeições.
+5. **Qualidade inferior (ex.: 360p) marcada como opcional, com o risco explicado; a decisão é do utilizador** (D6). Se não houver 6 bons, publicar menos.
 6. **Utilizador:**
    - ver a Monetização no TikTok Studio e dizer se aparece o Creator Rewards (secção 1.7);
    - dizer que métricas por vídeo consegue ver.
 
 ### 11.2 A testar nos próximos 14 dias
-- As 4 séries ativas (D1) contra a mistura de pilares.
+- As 4 séries com prioridade de análise (D1), comparadas entre si e com MIC DROP MOMENTS, sem limitar a seleção.
 - Fórmulas de hook (secção 7.3), medidas pela queda nos primeiros 3 s.
 - Duração por tipo de conteúdo.
 - Clean contra Dynamic contido nos podcasts.
@@ -563,8 +588,8 @@ Campos opcionais: tempo médio, comentários, gostos, visitas ao perfil, resolu�
 - Um único punch-in na punchline do stand-up.
 
 ### 11.3 A considerar nos próximos 30 dias
-- O 1.º Original (TOP 5) depois da 1.ª semana de clips, com a voz inglesa escolhida.
-- Reativar algumas das séries em reserva conforme os dados.
+- O 1.º Original (TOP 5), como plano inicial depois da 1.ª semana de clips (flexível, sem obrigação), com a voz inglesa escolhida. A comparação com os clips é indicativa.
+- Rever que séries ficam com prioridade de análise, conforme os dados.
 - Um 2.º bloco de volume (4 por dia) se se quiser comparar com 6.
 - Começar a contactar 3–5 podcasts ou comediantes pequenos e médios para pedir autorização ou colaboração.
 
