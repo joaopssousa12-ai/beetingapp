@@ -318,3 +318,43 @@ Se um pilar não tiver material forte, não o preencho com conteúdo fraco e exp
 - **Nenhuma automação foi ativada.**
 - Os 10 vídeos que não são o Lorre P1 não foram alterados.
 - **Direitos:** todos por verificar.
+
+---
+
+## 7. Ajuste do plano de domingo à atualização de estratégia de 28/11
+
+Documento de referência: `MIC_DROP_DISCOVERY_STRATEGY_UPDATE_2026-11-28.md`. Os pontos abaixo **substituem** as partes da secção 5 que entram em conflito com ele. O Master Brief e o Playbook continuam a prevalecer.
+
+1. **Geografia** (por cada 10 avaliados):
+   - 4–5 dos EUA, Canadá ou Austrália;
+   - 3–4 do Reino Unido ou Irlanda;
+   - 1–2 universais.
+
+   Na secção 5.3, o stand-up britânico deixa de ter peso dominante.
+   - **Stand-up dos EUA, Canadá e Austrália:** Netflix Is A Joke, Comedy Central Stand-Up, Dry Bar, Comedy Cellar, Mark Normand, Sam Morril, Matt Rife, Nate Bargatze, Taylor Tomlinson, e comediantes australianos (ex.: Rove/Aussie live shows) [PENDENTE: confirmar canais].
+   - **Podcasts dos EUA:** Bad Friends, 2 Bears 1 Cave, SmartLess, Kill Tony.
+   - **Podcasts do Reino Unido:** Rob Beckett & Josh Widdicombe, Parenting Hell.
+   - **Talk shows:** The Tonight Show, The Late Show, The Jennifer Hudson Show, Hot Ones e Graham Norton.
+2. **Fontes já usadas:** não ficam proibidas.
+   - Aplica-se apenas a regra do Master Brief (7.2): nunca 2 seguidas da mesma fonte e, de preferência, deixar para a semana seguinte as que foram usadas muito recentemente.
+   - Um momento excelente de uma fonte já usada pode ser proposto, com esse facto assinalado.
+3. **Duração:**
+   - Cada candidato traz a duração original e a duração final recomendada.
+   - Referências: stand-up 20–60 s, crowd work 30–90 s, podcasts 35–90 s, talk shows 30–90 s e histórias 60–120 s.
+   - Acima de 150 s só com justificação.
+4. **Ficha:** acrescentam-se o país de origem e "porque é interessante" (ficha de 16 campos da secção 9 da atualização).
+5. **Fim do relatório:** análise de variedade por pilar, país, fonte e tipo de conteúdo.
+6. **Pilar 1:** excluir crowd work cujo único elemento é humilhar um espectador.
+7. **Pilar 4:** não explorar tragédias.
+
+**Nota sobre os 11 vídeos já aprovados:** 5 deles ficam acima das novas referências de duração:
+
+| Vídeo | Duração |
+|---|---|
+| McIntyre P2 | 179 s |
+| Fielder P1 | 177 s |
+| Fielder P2 | 201 s |
+| Lorre P1 | 127 s |
+| Gary Simons | 123 s |
+
+**Não os altero:** são decisões aprovadas e a nova orientação aplica-se às próximas rondas. Ficam registados para a análise por grupos de duração (secção 8 da atualização). Com 3–4 vídeos no grupo > 150 s, não se tiram conclusões.
