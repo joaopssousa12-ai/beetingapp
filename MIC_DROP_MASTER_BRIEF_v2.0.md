@@ -127,10 +127,12 @@ A comédia é a identidade principal. O entretenimento e as histórias extraordi
 # 2. OS QUATRO PILARES EDITORIAIS
 
 > **[CONFIRMADO]** São quatro categorias editoriais definidas.
+> **[ATUALIZADO 28/11]** Novo alvo de longo prazo: **30 / 30 / 20 / 20** (antes 35/35/20/10), por decisão do utilizador. O Pilar 4 foi alargado (ver abaixo). Detalhe e regras completas: `MIC_DROP_EDITORIAL_STRATEGY_UPDATE_2026-11-28.md`.
+> **[ATUALIZADO 28/11]** **Conteúdo britânico em todos os pilares** (ao longo das rondas, não obrigatório em cada lote diário), a par dos EUA, do Canadá, da Austrália e de fontes internacionais.
 > **[HIPÓTESE / TESTE]** As percentagens são uma distribuição inicial **para o conjunto das publicações**, não quotas diárias. São revistas aos 14 e aos 30 dias com dados de retenção, partilhas, comentários, visitas ao perfil e seguidores por mil views.
 > Não manter um pilar só para cumprir a percentagem se o material disponível for fraco. Nenhuma fonte ou personalidade deve dominar o feed.
 
-## PILAR 1 — STAND-UP & CROWD WORK (35%)
+## PILAR 1 — STAND-UP & CROWD WORK (30%) **[ATUALIZADO 28/11]**
 
 **O que inclui:**
 - Stand-up ao vivo: piadas com setup e punchline.
@@ -150,6 +152,8 @@ A comédia é a identidade principal. O entretenimento e as histórias extraordi
 - Piadas cuja graça depende de uma referência que o público não conhece.
 - Cortar antes da reação do público.
 - Piadas cujo núcleo é ataque racial, discurso de ódio ou humilhação de alguém vulnerável.
+  - **[ATUALIZADO 28/11]** **Não** se aplica ao crowd work normal: provocar, fazer roast ou embaraçar alguém do público que participa no espetáculo é comédia legítima e **não é rejeitado automaticamente**. A exceção é só o assédio genuinamente malicioso, as ameaças ou a exploração de alguém claramente vulnerável ou incapaz de participar.
+  - **[ATUALIZADO 28/11]** Humor negro, piadas sexuais, duplos sentidos, sarcasmo, roast e comédia adulta ou provocadora **são permitidos** e não são rejeitados automaticamente. Avalia-se o contexto, a qualidade cómica, a reação do público e o risco real da plataforma.
 - Sets demasiado longos sem um payoff claro.
 - Qualidade de imagem fraca quando existe uma versão melhor.
 
@@ -161,7 +165,7 @@ A comédia é a identidade principal. O entretenimento e as histórias extraordi
 
 **Séries ligadas:** MIC DROP MOMENTS, CROWD WORK CHAOS, ONE STORY ONE PUNCHLINE, BRITISH COMEDY.
 
-## PILAR 2 — COMEDY PODCASTS (35%)
+## PILAR 2 — COMEDY PODCASTS (30%) **[ATUALIZADO 28/11]**
 
 **O que inclui:**
 - Histórias absurdas contadas por convidados.
@@ -224,9 +228,18 @@ A comédia é a identidade principal. O entretenimento e as histórias extraordi
 - Aproveita o reconhecimento que estas pessoas e programas já têm.
 - Os programas britânicos são ideais para o nosso público do Reino Unido e Irlanda.
 
+- **[ATUALIZADO 28/11]** **Sketch comedy é uma categoria explícita de pesquisa deste pilar.**
+  - **EUA e internacional:** Key & Peele, SNL, Chappelle's Show, MADtv, I Think You Should Leave, entre outros.
+  - **Reino Unido:** Little Britain, That Mitchell and Webb Look, The Fast Show, The Armstrong & Miller Show, A Bit of Fry & Laurie, entre outros.
+  - São exemplos de descoberta, não uma lista fechada.
+  - Só sketches que funcionam sozinhos: premissa clara, contexto suficiente, escalada e punchline ou payoff. Nunca cortar o setup.
+- **[ATUALIZADO 28/11]** **Talk shows a explorar além dos britânicos:** Jimmy Kimmel Live!, The Tonight Show, The Late Show, The Jennifer Hudson Show e Hot Ones.
+
 **Séries ligadas:** CELEBRITY STORIES, THE AWKWARD MOMENT, THE BEST OF BRITISH TV, BRITISH COMEDY.
 
-## PILAR 4 — UNBELIEVABLE STORIES & INTERESTING CONVERSATIONS (10%)
+## PILAR 4 — STORIES & INTERESTING CONVERSATIONS (20%) **[ATUALIZADO 28/11]**
+
+> **[ATUALIZADO 28/11]** O pilar é mais amplo do que "unbelievable stories". Inclui também **podcasts e conversas sérias** com verdadeiro valor de entretenimento: experiências extraordinárias, histórias pessoais fascinantes, revelações inesperadas, perspetivas invulgares, testemunhos marcantes e conversas com um payoff narrativo ou intelectual forte. **Não** é uma página de motivação genérica, notícias, política nem frases inspiracionais. Não explorar tragédias. Os relatos e alegações continuam separados dos factos confirmados.
 
 **O que inclui:**
 - Histórias humanas extraordinárias.
@@ -348,7 +361,7 @@ A comédia é a identidade principal. O entretenimento e as histórias extraordi
 - **Exemplos:** entrevistas de talk shows, momentos de Hot Ones, painéis britânicos.
 - **Execução:**
   - Incluir o "antes" (o que levou ao momento) e manter a pausa constrangedora (não cortar o silêncio: faz parte da piada).
-  - Não humilhar pessoas privadas nem vulneráveis.
+  - Não humilhar pessoas vulneráveis. **[ATUALIZADO 28/11]** Um momento constrangedor ou um roast a alguém que participa num espetáculo de comédia não é, por si só, humilhação (ver Pilar 1).
   - Hook: "the most awkward 10 seconds on TV".
 
 ### 9. ONE STORY, ONE PUNCHLINE
@@ -1269,6 +1282,16 @@ Quando o utilizador pedir um pacote:
 ---
 
 # 20. CONTRADIÇÕES E QUESTÕES PENDENTES
+
+> **[ATUALIZADO 28/11]** **Resolvidas por decisão do utilizador:**
+> - Percentagens dos pilares: passam a 30/30/20/20.
+> - Âmbito do Pilar 4: alargado.
+> - O crowd work com roast ou embaraço de alguém do público não é rejeitado automaticamente.
+> - Humor negro, piadas sexuais e duplos sentidos são permitidos.
+> - Sketch comedy é categoria explícita do Pilar 3.
+> - Conteúdo britânico em todos os pilares.
+>
+> Ver `MIC_DROP_EDITORIAL_STRATEGY_UPDATE_2026-11-28.md`.
 
 ## 20.1 Contradições encontradas
 - **C1 — Volume diário.**

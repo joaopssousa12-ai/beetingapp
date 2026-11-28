@@ -358,3 +358,37 @@ Documento de referência: `MIC_DROP_DISCOVERY_STRATEGY_UPDATE_2026-11-28.md`. Os
 | Gary Simons | 123 s |
 
 **Não os altero:** são decisões aprovadas e a nova orientação aplica-se às próximas rondas. Ficam registados para a análise por grupos de duração (secção 8 da atualização). Com 3–4 vídeos no grupo > 150 s, não se tiram conclusões.
+
+---
+
+## 8. Plano de domingo: 2.ª atualização (28/11, "British Content, Sketch Comedy, Crowd Work & Comedy Boundaries")
+
+Referência: `MIC_DROP_EDITORIAL_STRATEGY_UPDATE_2026-11-28.md`. Os pontos abaixo **substituem** as partes das secções 5 e 7 que entram em conflito com ele.
+
+1. **Pesos:** 30/30/20/20 como alvo de longo prazo, em vez de 35/35/20/10. Para os 15–20 a avaliar no domingo (guia, não quota):
+
+   | Pilar | A avaliar | Inclui |
+   |---|---|---|
+   | 1 — Stand-up e crowd work | 5–6 | — |
+   | 2 — Podcasts | 4–5 | — |
+   | 3 — Talk shows e celebridades | 4–5 | **pelo menos 2 sketches**: 1 dos EUA e 1 britânico |
+   | 4 — Histórias e conversas | 3–4 | pode incluir conversas sérias com valor de entretenimento |
+
+2. **Britânicos em todos os pilares** ao longo das rondas. Fontes a cobrir no domingo:
+
+   | Pilar | Fontes britânicas |
+   |---|---|
+   | 1 | Live at the Apollo, Romesh Ranganathan, Rob Beckett, Jason Manford |
+   | 2 | Rob Beckett & Josh Widdicombe, Parenting Hell, Off Menu (já usado, só momento excecional) |
+   | 3 | That Mitchell and Webb Look, The Fast Show, Armstrong & Miller, A Bit of Fry & Laurie, Little Britain, Graham Norton, Would I Lie To You? |
+   | 4 | Entrevistas e conversas britânicas, por exemplo Diary of a CEO (apresentador britânico) |
+
+3. **Sketch dos EUA e internacional:** Key & Peele, SNL, Chappelle's Show, MADtv, I Think You Should Leave. Preferir canais oficiais e clips completos.
+   - Os sketches das plataformas de streaming podem não ter versão oficial no YouTube.
+   - Não contornar restrições. Se não houver fonte acessível, registar.
+4. **Crowd work:** **anulado o ponto 6 da secção 7.**
+   - O roast e o embaraço normal de quem participa no espetáculo são avaliados pelo contexto, não excluídos.
+   - Exceções: assédio malicioso, ameaças, exploração de alguém claramente vulnerável.
+5. **Tom:** o humor negro, sexual e provocador não é motivo de rejeição. Bips e legendas seguem o Master Brief 10.8, sem disfarçar a piada sem necessidade.
+6. **Backlog:** além dos 15–20 novos, reavalio individualmente os candidatos já existentes que encaixem (Ronda 1: C04, C07–C09, C12–C14, C18; e os não aprovados da Ronda 2). Fica registado se algum sobe.
+7. **Variedade do lote de segunda:** em sequência, evitar o mesmo pilar ou fonte, e alternar países e durações.

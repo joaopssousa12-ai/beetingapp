@@ -40,7 +40,7 @@
 | Ponto | Problema | Proposta |
 |---|---|---|
 | **17 séries ao mesmo tempo** | Com 84 vídeos em 14 dias, 17 etiquetas dão ~5 vídeos por série. Não se aprende nada sobre nenhuma. Várias sobrepõem-se: NO WAY THAT HAPPENED e PODCAST STORIES THAT SOUND FAKE; BRITISH COMEDY e THE BEST OF BRITISH TV. | **[PROPOSTA]** As séries são **etiquetas editoriais** e **nunca limitam a seleção**: um momento excelente é escolhido seja qual for a série. **MIC DROP MOMENTS** é a série geral por defeito. Cada clip leva o pilar e **uma série principal** (a que encaixa melhor naturalmente; se nenhuma encaixa, MIC DROP MOMENTS). Para a análise dos 14 dias, 4 séries ficam como **prioridade de análise**: NO WAY THAT HAPPENED, BRITISH COMEDY, CELEBRITY STORIES e CROWD WORK CHAOS. Na pesquisa procura-se ativamente material para elas e na análise comparam-se primeiro. As outras séries continuam disponíveis e são registadas normalmente. Os Originals começam por TOP 5. |
-| **Percentagens dos pilares (35/35/20/10)** | São razoáveis como orientação, mas no dia a dia levam a escolher um clip fraco "para cumprir". | Usar as percentagens só **por semana**. Nunca escolher um clip para cumprir a percentagem. |
+| **Percentagens dos pilares (35/35/20/10; **[ATUALIZADO 28/11]** agora 30/30/20/20)** | São razoáveis como orientação, mas no dia a dia levam a escolher um clip fraco "para cumprir". | Usar as percentagens só **por semana**. Nunca escolher um clip para cumprir a percentagem. |
 | **Tabela de métricas com 22 colunas** | Em produção diária ninguém preenche 22 campos de forma consistente. | **[PROPOSTA]** Tabela mínima de 13 campos (secção 10.3). O resto é opcional. |
 | **Pipeline dos Originals (8 passos e aprovação)** | Correto, mas pesado antes de haver base de comparação. | **Plano inicial, não obrigação:** lançar o 1.º Original **depois da 1.ª semana de clips**, para haver uma referência dos clips. A comparação é **indicativa**: 1 Original contra uma semana de clips não é uma comparação estatística. A data pode mudar se o utilizador decidir (ver prioridades). |
 
@@ -204,6 +204,18 @@ O total máximo continua a ser 30, mas **esta grelha não é diretamente compar�
 2. **O sentido depende de contexto que não se consegue incluir** sem tornar o clip ilegível.
 3. **O corte muda o sentido** do que a pessoa disse, ou o hook promete algo que não acontece.
 4. **O núcleo da graça é ódio, ataque racial ou humilhação** de uma pessoa privada ou vulnerável.
+   - **[ATUALIZADO 28/11]** **Âmbito do veto 4 esclarecido.** Não se aplica ao crowd work normal. Provocar, fazer roast ou embaraçar alguém do público que participa num espetáculo de comédia **não** é veto: avalia-se o contexto.
+     - É um espetáculo de comédia?
+     - A interação faz parte da participação normal?
+     - A pessoa está a participar?
+     - A piada é mesmo boa?
+     - Há resposta, escalada ou payoff?
+   - O veto mantém-se só para:
+     - ódio e ataques raciais;
+     - assédio genuinamente malicioso;
+     - ameaças;
+     - exploração de alguém claramente vulnerável ou incapaz de participar.
+   - **[ATUALIZADO 28/11]** **Humor negro, piadas sexuais, duplos sentidos, palavrões e comédia provocadora não são veto nem motivo de rejeição automática.** Avalia-se a qualidade cómica, a reação e o risco real da plataforma. As decisões de edição e legendas atentas à plataforma (ex.: regras de bip) mantêm-se, mas sem retirar nem disfarçar a piada sem necessidade.
 5. **Alegações graves sobre pessoas reais apresentadas como factos** (acusações, crimes) sem fonte.
 6. **Política partidária pesada, ou drama ou notícias sem humor** (fora da marca).
 7. **Qualidade inutilizável:** imagem com artefactos fortes ou som que não se percebe. **Baixa resolução (ex.: 360p) não é, por si, inutilizável** (ver 4.1).
