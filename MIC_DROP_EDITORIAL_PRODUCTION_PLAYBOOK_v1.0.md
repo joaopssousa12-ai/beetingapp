@@ -29,7 +29,7 @@
 ### 1.1 O que funciona e deve ficar igual
 1. **Regra de ouro (nunca cortar a meio).** É o critério editorial mais valioso que temos. Os erros reais do passado foram todos violações desta regra: stock que começava ou acabava a meio de frases.
 2. **Identidade visual.** Capa A, chip, barra e a paleta preto, branco e amarelo. É consistente, reconhecível e discreta. Não mexer.
-3. **Publicação manual no TikTok.** Baseada num teste real: por API teve 0 views, à mão teve 150–590.
+3. **Publicação manual no TikTok.** Resultados observados: os vídeos publicados por API tiveram 0 views e os publicados à mão tiveram 150–590. A publicação manual é, por enquanto, o método operacional escolhido. Estes dados são limitados e **não chegam para afirmar que a API causou o pior resultado**.
 4. **Verificação de resolução e a lição do vidIQ** (qualidade conforme o tamanho, cache por ID, regra das 6 h). Também é baseada em factos observados.
 5. **Edição sóbria por defeito.** A ideia de que "a edição serve a história" está certa.
 6. **Duração conforme o momento**, sem quotas.
@@ -61,7 +61,7 @@
 6. **Critérios de rejeição explícitos.** O 0–30 tem limiares, mas não tem "vetos". Um clip pode ter 22 pontos e ainda assim estar incompleto ou ser enganador. → secção 4.2.
 
 ### 1.5 O que pode prejudicar a qualidade ou o crescimento
-- **Encher os 6 slots com stock antigo fraco** (360p, cortes a meio). É melhor publicar 4 bons do que 6 com 2 fracos. **[PROPOSTA]** Regra: se não houver 6 clips com ≥ 22 pontos (limiar inicial de teste) e sem vetos, publicam-se menos e regista-se que se publicaram menos.
+- **Encher os 6 slots com stock antigo fraco** (360p, cortes a meio). É melhor publicar 4 bons do que 6 com 2 fracos. **[PROPOSTA]** Regra: se não houver 6 clips com ≥ 22 pontos **na avaliação editorial (máximo 27)** (limiar inicial de teste; a pontuação técnica, separada, não entra nesta classificação) e sem vetos, publicam-se menos e regista-se que se publicaram menos.
 - **Capa nos primeiros 0,1 s.** Resolve a escolha da capa, mas o 1.º fotograma que o espectador vê no feed é um gráfico estático com texto, e não o momento. O risco é pequeno (3 fotogramas), mas existe. **[TESTE]** Pedir ao utilizador para confirmar no telemóvel se se nota o "flash" ao fazer scroll. Alternativa: pôr a capa no último fotograma e escolhê-la aí.
 - **Hook no topo a repetir o título da capa.** Não é grave, mas o hook do vídeo e o título da capa têm funções diferentes (ver secção 7).
 - **WILD PODCAST TAKES e o pilar 4** puxam para polémica e mistério. Sem disciplina, a conta afasta-se da comédia. Manter os limites do Master Brief.
@@ -71,7 +71,7 @@
 
 ### 1.6 Direitos e autorizações (avaliados à parte da qualidade editorial)
 - **[CONFIRMADO]** Um upload oficial **não** dá autorização para republicar nem para monetizar. Crédito, legendas, edição e marca **não** tornam conteúdo de terceiros original nem legalmente reutilizável.
-- **Estado atual, honesto:** nenhuma das fontes usadas tem autorização ou licença confirmada. Todas estão **"por verificar"** (Graham Norton/BBC, Hot Ones, JRE, Flagrant, Theo Von, Don't Tell Comedy, Dry Bar, Club Shay Shay, Foul Play/Bleacher Report, Jimmy Carr, Michael McIntyre, Diary of a CEO). O utilizador assume esse risco ao publicar. O playbook não o trata como resolvido.
+- **Estado atual, honesto:** nenhuma das fontes usadas tem autorização ou licença confirmada. Todas estão **"por verificar"** (Graham Norton/BBC, Hot Ones, JRE, Flagrant, Theo Von, Don't Tell Comedy, Dry Bar, Club Shay Shay, Foul Play/Bleacher Report, Jimmy Carr, Michael McIntyre, Diary of a CEO). Publicar conteúdo sem autorização pode envolver riscos (remoção, avisos, problemas de direitos). **Cada publicação é uma decisão consciente do utilizador, tomada depois de conhecer o estado de direitos e os riscos identificados desse clip.** Não se considera que o utilizador tenha aceitado esses riscos antecipadamente. O playbook não trata a questão como resolvida.
 - **Fontes com risco mais alto [HIPÓTESE, baseada na prática conhecida]:**
   - Programas de TV de grandes emissoras (BBC, Graham Norton): os sistemas de deteção de conteúdo protegido costumam ser mais agressivos.
   - Especiais pagos (Netflix).
