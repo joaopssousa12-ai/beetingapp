@@ -175,22 +175,25 @@ O total máximo continua a ser 30, mas **esta grelha não é diretamente compar�
 | 5 | **Qualidade da narrativa** | Desordenado | Partes soltas | Coerente | Arco limpo, do início ao fim |
 | 6 | **Força do payoff** | Não há | Fraco | Bom | Memorável |
 | 7 | **Partilha** | Ninguém envia | Pouco | "Manda ao amigo X" | Muito partilhável |
-| 8 | **Potencial de comentários** | Nada a dizer | Pouco | Pergunta natural | Debate ou opinião garantida |
+| 8 | **Potencial de comentários** | Nada a dizer | Pouco | Pergunta natural | Forte potencial para gerar discussão |
 | 9 | **Qualidade técnica (imagem e som)** | Inutilizável | 360p ou som mau | 720p bom | 1080p e som limpo |
 | 10 | **Encaixe no Mic Drop e no público** | Fora da marca | Marginal | Encaixa | Exemplar (comédia ou entretenimento, percebe-se no Reino Unido e Irlanda) |
 
-**Decisão (pontuação total /30). Os limiares são INICIAIS, para testar [TESTE]:**
-| Pontos | Decisão |
+**Decisão (pela pontuação EDITORIAL /27, seja qual for a qualidade técnica). Os limiares são INICIAIS, para testar [TESTE]:**
+| Pontuação editorial | Decisão |
 |---|---|
-| **24–30** | Prioridade |
+| **24–27** | Prioridade |
 | **22–23** | Publicar, se houver vaga |
-| **17–21** | Investigar: há um corte melhor no mesmo episódio? Fica como suplente. |
-| **≤ 16** | Rejeitar |
+| **17–21** | Investigar (há um corte melhor no mesmo episódio?) ou manter como suplente |
+| **0–16** | Rejeitar |
 
-- **Os 22 pontos são um limiar inicial de teste, não uma verdade comprovada.** No fim dos 14 dias, comparar as pontuações com as métricas reais (partilhas, % até ao fim, seguidores) e ajustar os limiares.
+- A **qualidade técnica** (critério 9, /3) é apresentada **à parte**, com a classificação e os riscos explicados. Não entra na decisão editorial.
+- O **total /30** pode aparecer como informação complementar, mas **não compensa uma pontuação editorial insuficiente**.
+
+- **Os 22 pontos editoriais são um limiar inicial de teste, não uma verdade comprovada.** No fim dos 14 dias, comparar as pontuações com as métricas reais (partilhas, % até ao fim, seguidores) e ajustar os limiares.
 - Registar sempre os **dois blocos em separado** (ex.: "Editorial 21/27 · Técnica 1/3"). Um momento editorialmente forte com técnica fraca não deve ser confundido com um momento fraco.
 
-**Mínimos editoriais:** critério 6 (payoff) ≥ 2 **e** critério 1 (abertura) ≥ 2. Abaixo disto o clip não entra nos 6 slots, mesmo com boa pontuação total.
+**Mínimos editoriais:** critério 6 (payoff) ≥ 2 **e** critério 1 (abertura) ≥ 2. Abaixo disto o clip não entra nos 6 slots, mesmo com boa pontuação editorial ou total.
 
 **Qualidade técnica (critério 9):** não tem um mínimo automático.
 - Com 1 ponto (ex.: 360p ou som mau), o clip vai marcado como **"qualidade inferior / opcional"**, com o risco explicado (secção 1.5). **A decisão final é do utilizador.**
