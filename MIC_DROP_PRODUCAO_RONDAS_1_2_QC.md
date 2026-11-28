@@ -256,3 +256,82 @@ Pasta: `scratchpad/prod/final/` (enviados no chat). Os vídeos não estão no re
 
    Se quiseres uniformizar, refaço só as capas.
 4. **Direitos:** continuam todos por verificar.
+
+---
+
+## 5. Atualização pós-revisão (28/11/2026)
+
+### 5.1 Ficheiros efetivamente alterados (4 de 11)
+
+| Ficheiro | Alteração | Verificação contra a versão anterior |
+|---|---|---|
+| `R2_05_OffMenu_BornInABubble.mp4` | Chip passa a **"OFF MENU"**. Sem nomes de apresentadores nem da convidada. | Áudio **idêntico ao bit** (PCM descodificado igual). Duração igual (47,5 s). A imagem só muda na faixa do chip. Resto: diferença média ≤ 0,7/255 (ruído de re-encode, invisível). |
+| `R2_04_ChuckLorre_RandyNewman_P1.mp4` | Capa: "HE CALLED / RANDY NEWMAN · PART 1" | Áudio idêntico ao bit. Duração igual (127,3 s). Só a capa (0,1 s) muda. |
+| `R2_03_NathanFielder_P1.mp4` | Capa: "THE WRONG / SUITCASE · PART 1" | Áudio idêntico ao bit. Duração igual (176,9 s). Só a capa muda. |
+| `R2_03_NathanFielder_P2.mp4` | Capa: "THE WRONG / SUITCASE · PART 2" | Áudio idêntico ao bit. Duração igual (201,2 s). Só a capa muda. |
+
+**Não alterados** (são os mesmos ficheiros da entrega anterior):
+- C01;
+- C02 P1 e P2;
+- C03;
+- C06;
+- R2-01;
+- R2-04 P2.
+
+**Confirmação:** nenhum outro corte, tempo, áudio, legenda ou elemento visual foi modificado. As capas mantêm o estilo A e o template não mudou.
+
+**Nota sobre a capa do Lorre P1:** para caber "RANDY NEWMAN · PART 1" na largura, a 2.ª linha fica com letra mais pequena do que nas outras capas (regra automática de ajuste do estilo A). Se preferires, posso pôr "PART 1" numa 3.ª linha.
+
+### 5.2 Passagens [NC]: verificação auditiva
+
+**Não consigo ouvir áudio.** Nenhuma passagem pôde ser confirmada de ouvido.
+- Como pediste, a concordância entre modelos de transcrição não conta como confirmação.
+- Por isso **nenhuma legenda [NC] foi alterada**: continuam todas sem legenda.
+- Para a revisão humana ser rápida, preparei `nc_review.zip`: um MP3 por passagem, do áudio **original**, com ~2 s de contexto antes e depois.
+
+**Lista das 29 passagens sem legenda que exigem revisão auditiva humana**:
+
+| # | Vídeo | Tempo (original) | Texto da transcrição (não confirmado) | Hipótese (não usada) |
+|---|---|---|---|---|
+| 1 | C01 | 5:48.1 | "I uh" (antes de "I was a big nerd") | Pode ser só "I was" |
+| 2 | C02 P1 | 0:16.5 | "How?" | — |
+| 3 | C02 P1 | 1:27.1 | "You'd" ("why would a K ___ be silent") | Pode não existir |
+| 4 | C02 P2 | 1:59.4 | "I haven't heard this all day." | Outro modelo: "I haven't put in yet" |
+| 5 | C02 P2 | 2:10.5 | "we'll go for wireless." | Outro modelo: "a ride, yes" (talvez "walks" com o L pronunciado) |
+| 6 | C02 P2 | 2:39.6–2:45.3 | "and your heart. Your heart. Your heart." | Provavelmente "yoghurt" com o H pronunciado |
+| 7 | C02 P2 | 2:58.5 | "And Father" (antes de "Christmas") | Outro modelo: "At" |
+| 8 | C02 P2 | 3:21.0 | "Is there use scissors to grab the wrapping paper?" | Outro modelo: "I used scissors to cut the wrapping paper" |
+| 9 | C02 P2 | 3:28.0 | "signed out" ("Is it really ___ necessary?") | Outro modelo: "silent" |
+| 10 | C02 P2 | 3:29.8 | "signed out" (repetição) | Idem |
+| 11 | C02 P2 | 3:34.1 | "You should have gnome." | Provavelmente "known" com o K pronunciado |
+| 12 | C02 P2 | 4:01.1 | "have you" ("we'll ___ some champagne") | Outro modelo: "offer" |
+| 13 | C02 P2 | 4:21.3 | "This is Lazagda." | Só um modelo ouviu |
+| 14 | C06 | 0:52.6 | "I don't know what I'm trying to do." | Outro modelo: "I don't understand" |
+| 15 | C06 | 1:21.5 | "I'd ever" ("I don't know if ___ survive") | Outros: "I would" / "I'd have" |
+| 16 | C06 | 1:41.8 | "They're mixing in the back of the bus." | Outro: "They make sense in…" (provavelmente "They make us sit in the back of the bus") |
+| 17 | C06 | 1:56.9 | **"Someone in"** (antes de "Montgomery?") | Outro modelo: "Someone to". **Provavelmente "Selma to Montgomery"**, mas nenhum modelo transcreveu "Selma". Não escrevi "Selma". |
+| 18 | R2-05 | 4:39.9 | "Okay, nice." | Só um modelo ouviu |
+| 19 | R2-05 | 4:57.8 | "That's" (antes de "genius") | Outro: "Well, he's a" |
+| 20 | R2-05 | 5:00.0 | "It's" (antes de "absolute genius") | Só um modelo |
+| 21 | R2-04 P1 | 0:38.2 | "Oh, my God. And I" | Outro: "Oh, my gosh. He" |
+| 22 | R2-04 P1 | 1:45.9 | "relay" ("can I ___ a message?") | Outro: "take" |
+| 23 | R2-04 P1 | 1:53.6 | "you're wow." | Outros: "you really mean it" / "you're really mean" |
+| 24 | R2-01 | 1:18.1 | "let me eat" (halfway) | Provavelmente "let's meet" / "I'll meet you" |
+| 25 | R2-01 | 1:35.1 | "and" (antes de "Christmas morning") | Outros: "in" / "on" |
+| 26 | R2-01 | 1:54.6 | "it's all cold" | — |
+| 27 | R2-03 P1 | 3:39.5 | "I singer for your produces the photo" | Provavelmente "I sent your producer the photo" |
+| 28 | R2-03 P2 | 5:15.8 | "saying" ("I'm just ___ off the top of my head") | Outro: "thinking" |
+| 29 | R2-03 P2 | 7:56.1 | "Firstly," | Outro: "seriously" |
+
+**Atenção especial:**
+- **McIntyre P2:** são 10 passagens (#4–13). Quase todas são letras mudas pronunciadas de propósito, que os modelos não reconhecem. Quando ouvires, podes ditar-me o texto certo e eu atualizo as legendas.
+- **Gary Simons, "Selma / Montgomery" (#17):** a legenda mostra só "MONTGOMERY?". Se confirmares "Selma to" de ouvido, acrescento.
+- **Fielder P2, frase final:** a legenda mostra **"I'VE NEVER BEEN SO RELIEVED TO FIND OUT I WAS HOLDING A HUMAN REMAINS"**, **com "a"**.
+  - Os 3 modelos e a transcrição do ficheiro final ouvem "a human remains".
+  - **Não há confirmação auditiva.** Excerto: `nc_review/r203p2_FINAL_PHRASE_8m00s.mp3`.
+  - Nos documentos anteriores escrevi a frase sem "a". Esses documentos devem ser lidos com esta ressalva.
+  - Se ouvires sem "a", tiro a palavra da legenda (só esse render).
+
+### 5.3 Estado
+- 11 vídeos entregues. Nada publicado ou agendado, e nenhuma automação ativa.
+- **Direitos:** todos por verificar.
