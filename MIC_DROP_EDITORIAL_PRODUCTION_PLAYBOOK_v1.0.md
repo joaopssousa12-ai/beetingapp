@@ -145,7 +145,7 @@
 4. **Transcrever e encontrar 2–4 momentos candidatos por fonte.**
 5. **Pontuar cada candidato** (secção 4) e registar **também os rejeitados**, com o motivo.
 6. **Selecionar 6** (ou menos) com:
-   - pontuação ≥ 22 (limiar inicial de teste);
+   - pontuação ≥ 22 **na avaliação editorial (máximo 27)** (limiar inicial de teste; a pontuação técnica é separada e não entra nesta classificação);
    - nenhum veto;
    - mistura de pilares;
    - no máximo 2 da mesma fonte no dia.
@@ -575,7 +575,7 @@ Campos opcionais: tempo médio, comentários, gostos, visitas ao perfil, resolu�
 1. **Aprovar este playbook** (ou indicar o que mudar).
 2. **Revisão obrigatória das transcrições** antes de cada render (D4).
 3. **Regra do orador ativo:** verificar o enquadramento de quem fala; letterbox quando há dúvida (D3).
-4. **Grelha 10×0–3 (editorial /27 e técnica /3), com vetos e mínimos editoriais** (D2), limiar inicial de 22 a testar, e registo de rejeições.
+4. **Grelha 10×0–3 (editorial /27 e técnica /3), com vetos e mínimos editoriais** (D2), limiar inicial de ≥ 22 pontos **na avaliação editorial (máximo 27)** a testar (a pontuação técnica é separada e não entra nesta classificação), e registo de rejeições.
 5. **Qualidade inferior (ex.: 360p) marcada como opcional, com o risco explicado; a decisão é do utilizador** (D6). Se não houver 6 bons, publicar menos.
 6. **Utilizador:**
    - ver a Monetização no TikTok Studio e dizer se aparece o Creator Rewards (secção 1.7);
