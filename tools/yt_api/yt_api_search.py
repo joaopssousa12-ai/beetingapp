@@ -36,7 +36,7 @@ API = "https://www.googleapis.com/youtube/v3/"
 HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.environ.get("YT_API_STATE", os.path.join(HERE, "state"))
 COST = {"search": ("search", 1), "videos": ("general", 1), "channels": ("general", 1),
-        "playlistItems": ("general", 1)}
+        "playlistItems": ("general", 1), "commentThreads": ("general", 1)}
 # Safety caps below the official limits (configurable).
 CAPS = {"search": int(os.environ.get("YT_CAP_SEARCH", 90)),
         "general": int(os.environ.get("YT_CAP_GENERAL", 9000))}
@@ -90,6 +90,9 @@ class Client:
             raise QuotaGuard(f"{bucket} cap reached ({used[bucket]}/{CAPS[bucket]}) — stopping before {method}.list")
         if self.dry:
             self.plan.append((method, params)); return {"items": [], "_dry": True}
+        if self.t is http_get and not os.environ.get("YT_API_STATE"):
+            # Without an explicit ledger the guard would count against an empty default file and could overrun the quota.
+            raise QuotaGuard("YT_API_STATE not set — refusing real API calls without the shared quota ledger")
         status, body = self.t(method, params)
         log_call(method, params, status, len(body.get("items", [])))
         if status != 200:

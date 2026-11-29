@@ -76,6 +76,8 @@ def timestamp_comments(video_id, pages=1):
         b = cl.call('commentThreads', p)
         for t in b.get('items', []):
             s = t['snippet']['topLevelComment']['snippet']; txt = s.get('textDisplay', '')
+            # the channel's own (usually pinned) comment lists its chapters/promo -> not an audience signal
+            if (s.get('authorChannelId') or {}).get('value') and s['authorChannelId']['value'] == t['snippet'].get('channelId'): continue
             for m in TS.finditer(txt):
                 out.append({'t': _hms(m.group(0)), 'likes': s.get('likeCount', 0), 'text': txt[:200]})
         tok = b.get('nextPageToken')
