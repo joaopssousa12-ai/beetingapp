@@ -118,7 +118,7 @@ O registo (`tools/yt_api/state/quota_log.jsonl`) e os limites (90 pesquisas e 9 
 
 > Os tempos referem-se ao **áudio RSS** e podem ter um desvio em relação ao vídeo (anúncios). **Os direitos estão todos por verificar.** Nenhum tem ficheiro acessível.
 
-### P2-F1 · 🟢 FORTE: Bill Bailey, "the owl" (Dish, Waitrose/Global)
+### P2-F1 · 🟢 FORTE: Bill Bailey, "the owl" (podcast Dish)
 - 🇬🇧 · podcast de **culinária** (não é comédia) · **Pilar 3** · 10:47 → 12:50 (~125 s)
 - **Hook:** num restaurante na China havia um mocho numa gaiola, "seemingly on the menu".
 - **Desenvolvimento:** compram o mocho e metem-no num táxi. *"Can you take me to a rural area where I can release an owl? It's not in the phrase book."* O mocho olha para ele *"with evil intent… you're just in with them lot"*.
