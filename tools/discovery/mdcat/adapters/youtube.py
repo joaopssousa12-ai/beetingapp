@@ -1,0 +1,143 @@
+"""YouTube: metadata ONLY (the API never provides video files).
+
+Two backends, chosen automatically:
+  api      — YouTube Data API v3 (official). Used only when YT_API_ENABLED=1, i.e. once a valid key exists
+             (env YT_API_KEY, or a network secret injected by the proxy into the X-Goog-Api-Key header).
+             Reuses tools/yt_api/yt_api_search.py (quota ledger + caps).
+  fallback — the CURRENT system (public results page, same logic as ytsearch_rel.py). Kept as fallback until
+             the API is validated with a real key. If YouTube shows a verification page, it fails: we never get around it.
+
+Functions: search(q) · details(ids) (duration, description, metrics) · chapters(description) ·
+           timestamp_comments(video_id) (API only) · find_twin(c, episode_id) (video version of an RSS episode).
+"""
+import difflib, json, os, re, subprocess, sys, time, urllib.parse
+from .. import db, net
+
+NAME = 'youtube'
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.normpath(os.path.join(HERE, '..', '..', '..', 'yt_api')))
+API_ON = os.environ.get('YT_API_ENABLED') == '1'
+
+# ---------------- backends ----------------
+def _api():
+    import yt_api_search as y
+    return y, y.Client()
+
+def _fallback_search(q, sp=''):
+    """Current system: public results page. Returns [{id,title,channel,views_text,age_text,duration_s}]."""
+    h = net.get('https://www.youtube.com/results?' + urllib.parse.urlencode({'search_query': q}) + sp,
+                headers={'Accept-Language': 'en-US'}).decode('utf8', 'ignore')
+    m = re.search(r'var ytInitialData = (\{.*?\});</script>', h)
+    if not m: raise net.Blocked('results page without data (possible verification) — not bypassed')
+    out = []
+    def walk(o):
+        if isinstance(o, dict):
+            if 'videoRenderer' in o:
+                v = o['videoRenderer']; g = lambda k: (v.get(k, {}).get('simpleText') or ''.join(r.get('text', '') for r in v.get(k, {}).get('runs', [])))
+                out.append({'id': v['videoId'], 'title': g('title'), 'channel': g('ownerText'), 'views_text': g('viewCountText'),
+                            'age_text': g('publishedTimeText'), 'duration_s': _hms(g('lengthText'))})
+            for x in o.values(): walk(x)
+        elif isinstance(o, list):
+            for x in o: walk(x)
+    walk(json.loads(m.group(1))); return out
+
+def _hms(s):
+    try: return sum(int(x) * 60 ** i for i, x in enumerate(reversed(s.split(':')))) if s else None
+    except ValueError: return None
+
+def search(q, channel_id=None, max_results=15):
+    if API_ON:
+        y, cl = _api()
+        ids = y.search_ids(cl, q, channel_id=channel_id)[:max_results]
+        return [{'id': v['id'], 'title': v['snippet']['title'], 'channel': v['snippet']['channelTitle'],
+                 'channel_id': v['snippet']['channelId'], 'duration_s': y.iso_dur(v['contentDetails']['duration']),
+                 'views': int(v.get('statistics', {}).get('viewCount', 0)), 'published': v['snippet']['publishedAt'],
+                 'description': v['snippet'].get('description', ''), 'backend': 'api'} for v in y.video_details(cl, ids)]
+    return [dict(r, backend='fallback') for r in _fallback_search(q)[:max_results]]
+
+# ---------------- chapters and comments ----------------
+TS = re.compile(r'(?<![\d:])(\d{1,2}:)?\d{1,2}:\d{2}(?![\d:])')
+
+def chapters(description):
+    """'00:00 Intro' lines in the description -> [(seconds, label)] (needs ≥3 lines starting at 0:00)."""
+    out = []
+    for line in (description or '').splitlines():
+        m = re.match(r'\s*((?:\d{1,2}:)?\d{1,2}:\d{2})\s*[-–—:|]?\s*(.+)', line)
+        if m: out.append((_hms(m.group(1)), m.group(2).strip()[:120]))
+    return out if len(out) >= 3 and out[0][0] == 0 else []
+
+def timestamp_comments(video_id, pages=1):
+    """API only (commentThreads.list, 1 unit/page): comments with timestamps = moments the audience liked."""
+    if not API_ON: return {'status': 'requires API key', 'items': []}
+    y, cl = _api(); y.COST.setdefault('commentThreads', ('general', 1)); out, tok = [], None
+    for _ in range(pages):
+        p = {'part': 'snippet', 'videoId': video_id, 'maxResults': 100, 'order': 'relevance', 'textFormat': 'plainText'}
+        if tok: p['pageToken'] = tok
+        b = cl.call('commentThreads', p)
+        for t in b.get('items', []):
+            s = t['snippet']['topLevelComment']['snippet']; txt = s.get('textDisplay', '')
+            for m in TS.finditer(txt):
+                out.append({'t': _hms(m.group(0)), 'likes': s.get('likeCount', 0), 'text': txt[:200]})
+        tok = b.get('nextPageToken')
+        if not tok: break
+    return {'status': 'ok', 'items': sorted(out, key=lambda x: -x['likes'])}
+
+# ---------------- video twin of an episode ----------------
+def _sim(a, b):
+    A, B = set(db.norm(a).split()), set(db.norm(b).split())
+    if not A or not B: return 0.0
+    return max(len(A & B) / min(len(A), len(B)) * 0.6 + difflib.SequenceMatcher(None, db.norm(a), db.norm(b)).ratio() * 0.4, 0)
+
+def find_twin(c, episode_id, min_score=0.62):
+    e = c.execute("SELECT i.*, s.title AS show_title, s.creator AS show_creator FROM items i LEFT JOIN items s ON s.id=i.show_id WHERE i.id=?",
+                  (episode_id,)).fetchone()
+    title = re.sub(r'\s*[|\-–]\s*(episode|ep)\s*\d+.*$', '', e['title'] or '', flags=re.I)
+    q = f"{e['show_title'] or e['creator'] or ''} {title}"[:150]
+    t0 = time.time()
+    try: res = search(q)
+    except Exception as ex:
+        db.log_run(c, 'youtube_twin', q, 0, 0, time.time() - t0, False, str(ex)[:200]); return None
+    best = None
+    for r in res:
+        s = _sim(title, r['title'])
+        ch = max(_sim(e['show_title'] or '', r['channel']), _sim(e['show_creator'] or '', r['channel']))
+        d = (r['duration_s'] - e['duration_s']) if (r.get('duration_s') and e['duration_s']) else None
+        dur_ok = d is None or abs(d) <= max(90, 0.12 * (e['duration_s'] or 0))
+        score = s * 0.7 + ch * 0.3 - (0 if dur_ok else 0.25)
+        if not best or score > best[0]: best = (score, r, d, ch)
+    db.log_run(c, 'youtube_twin', q, len(res), 0, time.time() - t0)
+    if not best or best[0] < min_score: return {'match': None, 'best_score': round(best[0], 2) if best else 0, 'query': q}
+    score, r, d, ch = best
+    avail = 'desconhecido'
+    try:
+        net.get('https://www.youtube.com/oembed?' + urllib.parse.urlencode({'url': 'https://www.youtube.com/watch?v=' + r['id'], 'format': 'json'}), tries=1)
+        avail = 'publico'
+    except Exception: avail = 'indisponivel ou restrito'
+    c.execute("""INSERT OR REPLACE INTO video_links(item_id, platform, video_id, url, channel, channel_official, title, duration_s,
+                 delta_s, match_score, method, availability, access_method, file_status, checked_at)
+                 VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+              (episode_id, 'youtube', r['id'], 'https://www.youtube.com/watch?v=' + r['id'], r['channel'], int(ch >= 0.6), r['title'],
+               r.get('duration_s'), d, round(score, 3), r['backend'], avail,
+               'nenhum automático: metadados apenas. Possível: import vidIQ (técnico, direitos por verificar), ficheiro do titular (Drive) ou campanha',
+               'sem ficheiro', db.now()))
+    c.commit()
+    return {'match': r['id'], 'score': round(score, 2), 'delta_s': d, 'official_guess': ch >= 0.6, 'availability': avail}
+
+def run(c, terms=(), **_):
+    """Video search -> catalogue (kind=video). Metadata only."""
+    tot = {'found': 0, 'new': 0, 'errors': []}
+    for t in terms:
+        t0 = time.time()
+        try:
+            rows = search(t); new = 0
+            for r in rows:
+                _, n = db.upsert(c, {'kind': 'video', 'title': r['title'], 'creator': r['channel'], 'duration_s': r.get('duration_s'),
+                                     'page_url': 'https://www.youtube.com/watch?v=' + r['id'], 'content_type': 'video',
+                                     'description': r.get('description'), 'metrics': {k: r.get(k) for k in ('views', 'views_text', 'age_text') if r.get(k)}},
+                                 'youtube', r['id'], 'youtube:' + r['id'])
+                new += n
+            db.log_run(c, NAME + ':' + rows[0]['backend'] if rows else NAME, t, len(rows), new, time.time() - t0)
+            tot['found'] += len(rows); tot['new'] += new
+        except Exception as e:
+            db.log_run(c, NAME, t, 0, 0, time.time() - t0, False, str(e)[:200]); tot['errors'].append(str(e))
+    return tot
