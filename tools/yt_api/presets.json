@@ -1,0 +1,33 @@
+{
+  "_note": "Mic Drop discovery presets. Every query = 1 search.list call per page (bucket 100/day). Channels use channels.list + playlistItems.list (general quota) and do not spend the search bucket.",
+  "filters": {
+    "min_dur_s": 60,
+    "min_views": 50000,
+    "min_views_per_day": 0,
+    "exclude_terms": ["#shorts", "reaction", "reacts", "full episode compilation", "1 hour", "sleep"],
+    "hd_only": false
+  },
+  "presets": {
+    "standup_us": {"pillar": 1, "country": "US", "region": "US", "duration": "medium", "order": "relevance",
+      "queries": ["stand up comedy best story", "comedian crowd work"]},
+    "standup_uk": {"pillar": 1, "country": "UK", "region": "GB", "duration": "medium",
+      "queries": ["british stand up comedy"]},
+    "standup_ie": {"pillar": 1, "country": "IE", "region": "IE", "duration": "medium",
+      "queries": ["irish comedian stand up"]},
+    "standup_au": {"pillar": 1, "country": "AU", "region": "AU", "duration": "medium",
+      "queries": ["australian comedian stand up"]},
+    "standup_ca": {"pillar": 1, "country": "CA", "region": "CA", "duration": "medium",
+      "queries": ["canadian comedian stand up"]},
+    "crowdwork": {"pillar": 1, "country": "INT", "duration": "medium",
+      "queries": ["crowd work comedy", "comedian roasts front row"]},
+    "talkshow_stories": {"pillar": 3, "country": "US/UK", "duration": "medium",
+      "queries": ["talk show funniest story", "graham norton best story", "late night guest hilarious story"]},
+    "sketch": {"pillar": 3, "country": "US/UK", "duration": "short",
+      "queries": ["sketch comedy", "british sketch comedy classic"]},
+    "podcast_stories": {"pillar": 4, "country": "INT", "duration": "medium",
+      "queries": ["podcast funniest story", "podcast clip crazy story"]},
+    "channels_watchlist": {"pillar": null, "country": "INT", "channel_max": 25,
+      "channels": ["@ModernWisdomPodcast", "@donttellcomedy", "@justforlaughs", "@theovon", "@OffMenuPodcast", "@HamishandAndy"],
+      "filters": {"min_views": 20000}}
+  }
+}

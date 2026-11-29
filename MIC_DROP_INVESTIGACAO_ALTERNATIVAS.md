@@ -61,7 +61,7 @@
 | Ferramenta | Função principal | Integração Claude | Descoberta | Transcrição | Ficheiros originais | Direitos | Qualidade | Custos | Limitações | Adequação |
 |---|---|---|---|---|---|---|---|---|---|---|
 | **Pipeline atual** (ytsearch_rel.py + Whisper + prod.py) | Pesquisa, transcrição, produção e QC | Direta: corre neste ambiente | Média: raspagem da página de resultados, frágil | Alta: turbo e large-v3, tempos por palavra, verificados com rms.py | Não resolve | Não resolve | 1080×1920, −18 LUFS, já validado | 0 € | A raspagem pode partir. A transcrição local é lenta (CPU). | **Manter: é o núcleo** |
-| **YouTube Data API v3** | Metadados oficiais: pesquisa, vídeos, canais | API que o Claude chama com curl. Falta uma chave guardada como segredo do ambiente. | Alta e estável. search.list = 100 unidades, quota de 10 000/dia [V] | Não: as legendas de vídeos de terceiros não estão abertas [?] | Não | Não | — | 0 € (quota grátis) | ~100 pesquisas por dia. Precisa de um projeto Google Cloud. | **Adotar** |
+| **YouTube Data API v3** | Metadados oficiais: pesquisa, vídeos, canais | API que o Claude chama com curl. Falta uma chave guardada como segredo do ambiente. | Alta e estável. search.list tem um limite próprio de 100 chamadas/dia, a 1 unidade cada; o resto usa 10 000 unidades/dia [V, corrigido a 29/11] | Não: as legendas de vídeos de terceiros não estão abertas [?] | Não | Não | — | 0 € (quota grátis) | ~100 pesquisas por dia. Precisa de um projeto Google Cloud. | **Adotar** |
 | **Content Rewards** | Marketplace de campanhas de clipping | Nenhuma: não há MCP nem API pública conhecida. O Claude só lê páginas públicas. | Lista pública de campanhas, legível sem login [V] | Não | **Sim: a marca fornece o material** | **Licença limitada à campanha, revogável** (§17.1) [V] | Depende do material (Drive, Dropbox) | Entrada grátis. 10 % sobre os pagamentos CPM [V] | Briefs ditam tags e sons. Quotas de submissão. Sem comédia hoje (ver §3). | **Usar com seleção** |
 | **Autorização direta** (Gmail + Drive) | Pedir e receber autorização e ficheiros | **Conectores Gmail e Google Drive já ligados.** O Drive já foi usado (Jo Koy). | — | — | **Sim: o titular envia** | **A melhor: licença escrita própria** | Original | 0 € | Lenta e incerta. Precisa de um modelo de pedido e da tua aprovação antes de enviar. | **Adotar como via principal de direitos** |
 | **Podscan** | Pesquisa e alertas em 4 M de podcasts e transcrições | **MCP oficial** (https://podscan.fm/mcp), OAuth [V] | Alta para podcasts em áudio | Sim (transcrições próprias; o formato dos tempos está por confirmar [?]) | **Não: só áudio e texto** | Não | — | Premium 100 $/mês, 2000 pedidos/dia; Professional 200 $; teste de 10 dias sem cartão [V] | Não dá vídeo. Precisa de conta. | **Opcional (cenário C)** |
@@ -133,7 +133,8 @@
 
 - **YouTube Data API v3 (gratuita)** em vez da raspagem.
   - Dá pesquisa por canal ou termo, estatísticas (views, likes, duração) e listagens de canais oficiais.
-  - search.list custa 100 unidades, numa quota de 10 000/dia, o que dá ~100 pesquisas por dia. As estatísticas de vídeos custam 1 unidade [V].
+  - **[Corrigido a 29/11]** search.list tem um **limite próprio de 100 chamadas/dia**, a 1 unidade cada, e cada página adicional conta como chamada. Os outros endpoints partilham **10 000 unidades/dia**; videos.list custa 1 [V].
+  - Na versão anterior estava "100 unidades por pesquisa". Estava errado.
 - **O que é preciso para ligar:**
   1. Crias um projeto no Google Cloud e ativas a API. Gera uma chave.
   2. Guardas a chave no **formulário seguro do ambiente**, nunca no chat. Eu peço-a com a ferramenta de credenciais, só com a tua aprovação.
