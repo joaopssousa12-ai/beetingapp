@@ -271,3 +271,39 @@ Onde divergem, **prevalece (B)**, que é a mais recente e explícita.
 - direitos sempre por verificar;
 - identidade visual;
 - regra de ouro (setup e payoff completos).
+
+---
+
+## 13. Atualização de 29/11: histórias e anedotas (decisão do utilizador)
+
+Aplica-se ao R3-06 e às rondas futuras. Complementa o Pilar 4 e o critério 5 do Playbook ("Separar factos de alegações").
+
+- O Mic Drop é uma página de comédia e entretenimento, **não um canal de investigação jornalística**.
+- **Nas histórias pessoais, anedotas e relatos de podcasts, entrevistas e talk shows**, dar prioridade a:
+  - narrativa;
+  - curiosidade;
+  - escalada;
+  - surpresa;
+  - humor;
+  - payoff.
+- **Não exigir** confirmação independente de cada pormenor de uma história oral.
+- **Não rejeitar** uma história por exageros, simplificações ou dramatizações normais.
+- **Não acrescentar ressalvas desnecessárias** que enfraqueçam a história ou a legenda de publicação. Basta, quando é natural, apresentá-la como contada pela pessoa.
+- **Nunca** inventar detalhes nem alterar o sentido do que foi contado.
+- **A verificação é proporcional ao risco.** Há mais cuidado com:
+  - acusações graves contra pessoas identificáveis;
+  - alegações potencialmente prejudiciais;
+  - risco concreto de desinformação;
+  - situações que possam causar dano.
+- **Princípio:** uma história pode ser excelente entretenimento mesmo sem confirmação independente de todos os detalhes. Isto não autoriza fabricar factos nem enganar deliberadamente.
+
+## 14. Prioridade para a próxima ronda: pesquisa dedicada ao Pilar 4 (29/11)
+
+- **Procurar:**
+  - experiências pessoais extraordinárias;
+  - coincidências e encontros improváveis;
+  - histórias profissionais ou de vida com desenvolvimento e revelação;
+  - conversas surpreendentes;
+  - clips curtos e autónomos de podcasts e entrevistas.
+- **Fontes:** Louis Theroux e Diary of a CEO Clips, entre outras (sem limitar a estas).
+- **Evitar:** motivação genérica, política e notícias banais.
