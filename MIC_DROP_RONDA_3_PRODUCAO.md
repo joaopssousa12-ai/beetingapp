@@ -1,19 +1,59 @@
 # MIC DROP — Ronda 3: produção, C05, calendário e legendas (29/11/2026)
 
-**Estado:** em produção (6 vídeos autorizados).
+**Estado:** os 6 vídeos autorizados estão concluídos e passaram o QC.
 - Nada publicado nem agendado.
 - Nenhuma automação ativada.
 - Os 11 vídeos anteriores não foram tocados.
 
 **Direitos:** todos por verificar.
 
-> A secção 1 (estado da produção e controlo de qualidade) é preenchida quando os renders terminarem.
-
 ---
 
-## 1. Estado da produção
+## 1. Estado da produção e controlo de qualidade (29/11)
 
-*(em curso; preenchido no fim)*
+**Onde estão os ficheiros:** `scratchpad/prod/final/` (enviados no chat). Não vão para o repositório porque são demasiado grandes.
+
+**Especificações comuns aos 6:**
+- 1080×1920, 30 fps, H.264 High;
+- AAC a 48 kHz, ~195 kbps;
+- capa Style-A nos primeiros 0,1 s;
+- legendas palavra a palavra e cartão final.
+
+| ID | Ficheiro | Duração | Loudness | True peak | LRA | Coincidência legendas/áudio* | Bips |
+|---|---|---|---|---|---|---|---|
+| R3-01 | R3_01_GregDavies_WorstSchoolDay.mp4 | 119,1 s | −18,1 | −2,0 | 4,3 | 0,95 | 1 |
+| R3-02 | R3_02_RobBeckett_FourFingers.mp4 | 137,2 s | −18,1 | −2,0 | 6,3 | 0,88 | 1 |
+| R3-03 | R3_03_HamishAndy_FakeReference.mp4 | 196,6 s | −18,0 | −2,3 | 6,0 | 0,91 | 0 |
+| R3-04 | R3_04_NateBargatze_WorstTimeTraveler.mp4 | 68,7 s | −18,1 | −4,7 | 4,5 | 0,97 | 0 |
+| R3-05 | R3_05_ITYSL_HotDogCar.mp4 | 90,1 s | −18,0 | −4,3 | 5,3 | 0,99 | 0 |
+| R3-06 | R3_06_ModernWisdom_PhilCollins.mp4 | 186,9 s | −18,0 | −1,9 | 2,2 | 0,89 | 0 |
+
+\* *Coincidência:* o vídeo final foi transcrito de novo de forma automática e comparado com a lista de palavras das legendas.
+- Essa lista inclui as partes cortadas, por isso o valor fica abaixo de 1 em R3-03 e R3-06.
+- Conferi as legendas **que aparecem no ecrã** com o áudio final nos pontos de corte: estão certas.
+
+**Capas:** verificadas numa folha de contacto. A capa do R3-01 foi refeita, com um frame melhor do Greg.
+
+### R3-06: a história mantém-se e a música protegida saiu
+- **Cortes feitos:** a viagem ao Canadá, o ravioli, a canção tocada no telemóvel (218,1–229,7 s da fonte) e o "should I play".
+- **A história continua completa:** casamento → ultimato → casa vazia → tinta ainda fresca → fatura do pintor → *"that's how Phil Collins wrote In the Air Tonight… on the invoice of the painter that slept with his wife"*.
+- **Fica uma referência** a *"I'm leaving to Canada"*, dita pela mulher. Faz parte do setup e não depende do trecho cortado.
+- **Classificador de música (AudioSet AST)** sobre o vídeo final completo: probabilidade máxima de música de 0,07, nenhuma janela acima de 0,3. **Não há música detetável.**
+- **2 cortes no mesmo plano** (jump cuts, a 126,5 s e a 180,3 s) com fades de 30 ms. É normal num podcast com câmara fixa.
+
+### R3-03: pontos de corte
+- 2 cortes com mudança de plano (61,1 s e 109,7 s), limpos.
+
+### Pendentes de legendas (não inventei texto)
+- **R3-02, início:**
+  - as legendas dizem *"You know, I had a KitKat…"*;
+  - a transcrição do vídeo final ouve *"He had a KitKat…"*;
+  - deixei como está; precisa de revisão auditiva.
+  - O trecho *"on side of KitKat. He's into"* continua oculto [NC], como antes.
+- **R3-03, ~131 s:**
+  - fala sobreposta: *"That's all I know of, though."*, ouvida só na transcrição do vídeo final, não está legendada;
+  - *"opposed"* em *"other one opposed in addition to"* é duvidoso;
+  - os dois casos estão por revisão auditiva.
 
 ---
 
