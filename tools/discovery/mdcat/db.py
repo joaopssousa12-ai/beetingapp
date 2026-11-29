@@ -46,6 +46,14 @@ CREATE TABLE IF NOT EXISTS video_links(
   access_method TEXT,                          -- how a FILE could be obtained (never implied by URL)
   file_status TEXT DEFAULT 'sem ficheiro',     -- sem ficheiro | audio | video
   checked_at TEXT, PRIMARY KEY(item_id, platform, video_id));
+CREATE TABLE IF NOT EXISTS audio_curves(      -- [t, laugh, applause, music, speech] per 10 s window (5 s hop)
+  item_id INTEGER PRIMARY KEY, win REAL, hop REAL, curve TEXT, created TEXT);
+CREATE TABLE IF NOT EXISTS evaluations(       -- Claude's editorial evaluation (separate from rights)
+  id INTEGER PRIMARY KEY, item_id INTEGER, moment_id INTEGER, verdict TEXT, pillar TEXT, start REAL, end REAL,
+  hook TEXT, payoff TEXT, rationale TEXT, retention TEXT, est_duration_s REAL, issues TEXT, scores TEXT, created TEXT);
+CREATE TABLE IF NOT EXISTS acquisition(       -- discovery / video access / file / rights: 4 separate fields
+  item_id INTEGER PRIMARY KEY, video_found INTEGER, video_official INTEGER, video_url TEXT,
+  file_accessible INTEGER, file_route TEXT, licence TEXT, rights_status TEXT, next_action TEXT, reason TEXT, updated TEXT);
 CREATE TABLE IF NOT EXISTS runs(
   ts TEXT, adapter TEXT, query TEXT, n_found INTEGER, n_new INTEGER, n_dup INTEGER, secs REAL, ok INTEGER, error TEXT);
 CREATE VIRTUAL TABLE IF NOT EXISTS items_fts USING fts5(title, creator, description, content='items', content_rowid='id');

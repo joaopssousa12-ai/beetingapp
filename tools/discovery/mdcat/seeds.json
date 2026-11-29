@@ -1,105 +1,833 @@
 {
-  "_doc": "Seed sources for Mic Drop. Pillars: 1 Stand-up & Crowd Work · 2 Comedy Podcasts · 3 Talk Shows, Celebrities & Entertainment (incl. sketch) · 4 Stories & Interesting Conversations. platform=podcast is resolved through iTunes (a feed URL is never invented; status=nao_resolvido if no reliable match). platform=youtube = official channel to validate with the YouTube API (handle not yet confirmed). Expandable: add lines; 'discover-guests' proposes new sources automatically.",
-  "podcast": [
-    {"name": "Jimmy Carr: Crowd Work", "country": "GB", "pillar": "1", "type": "crowd_work"},
-    {"name": "Comedy Central Stand-Up", "country": "US", "pillar": "1", "type": "stand_up"},
-    {"name": "Kill Tony", "country": "US", "pillar": "1", "type": "stand_up_live"},
-    {"name": "Netflix Is A Joke Radio", "artist": "Netflix", "country": "US", "pillar": "1", "type": "stand_up"},
-    {"name": "CBC Laugh Out Loud", "country": "CA", "pillar": "1", "type": "stand_up"},
-    {"name": "The Debaters", "country": "CA", "pillar": "1", "type": "stand_up_panel"},
-    {"name": "Friday Night Comedy from BBC Radio 4", "country": "GB", "pillar": "1", "type": "topical_comedy"},
-    {"name": "The Comedy Store Live", "country": "US", "pillar": "1", "type": "stand_up"},
-    {"name": "Parenting Hell with Rob Beckett and Josh Widdicombe", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Off Menu with Ed Gamble and James Acaster", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Elis James and John Robins", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Wolf & Owl with Romesh Ranganathan and Tom Davis", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "The Romesh Ranganathan Show", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "No Such Thing As A Fish", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Taskmaster The Podcast", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Have A Word Podcast", "artist": "Adam Rowe", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Sh**ged Married Annoyed", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Help I Sexted My Boss", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Rule of Three", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Three Bean Salad", "country": "GB", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Conan O'Brien Needs A Friend", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "SmartLess", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Good Hang with Amy Poehler", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Bad Friends", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "TigerBelly", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "2 Bears, 1 Cave", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Your Mom's House with Christina P. and Tom Segura", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "This Past Weekend w/ Theo Von", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "The Tim Dillon Show", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Nateland", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Stavvy's World", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Flagrant with Andrew Schulz and Akaash Singh", "country": "US", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Fly on the Wall with Dana Carvey and David Spade", "country": "US", "pillar": "3", "type": "sketch_talk"},
-    {"name": "Hamish & Andy", "country": "AU", "pillar": "2", "type": "radio_comedy"},
-    {"name": "Wilosophy with Wil Anderson", "country": "AU", "pillar": "4", "type": "conversation"},
-    {"name": "Fitzy & Wippa", "country": "AU", "pillar": "2", "type": "radio_comedy"},
-    {"name": "Will & Woody", "country": "AU", "pillar": "2", "type": "radio_comedy"},
-    {"name": "Kyle & Jackie O", "country": "AU", "pillar": "3", "type": "radio_celebrity"},
-    {"name": "Chat 10 Looks 3", "country": "AU", "pillar": "3", "type": "entertainment"},
-    {"name": "The Blindboy Podcast", "country": "IE", "pillar": "4", "type": "stories"},
-    {"name": "Callan's Kicks", "country": "IE", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "The Tommy, Hector & Laurita Podcast", "country": "IE", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "The 2 Johnnies Podcast", "country": "IE", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "What Did You Do Yesterday? with Max Rushden & David O'Doherty", "country": "IE", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "My Therapist Ghosted Me", "country": "IE", "pillar": "2", "type": "comedy_podcast"},
-    {"name": "Armchair Expert with Dax Shepard", "country": "US", "pillar": "3", "type": "celebrity_interview"},
-    {"name": "Fin vs History", "country": "GB", "pillar": "3", "type": "comedy_history"},
-    {"name": "The Rest Is Entertainment", "country": "GB", "pillar": "3", "type": "entertainment"},
-    {"name": "Dish", "country": "GB", "pillar": "3", "type": "celebrity_interview"},
-    {"name": "Desert Island Discs", "country": "GB", "pillar": "4", "type": "celebrity_stories"},
-    {"name": "Wait Wait... Don't Tell Me!", "country": "US", "pillar": "3", "type": "comedy_panel"},
-    {"name": "Office Ladies", "country": "US", "pillar": "3", "type": "tv_behind_scenes"},
-    {"name": "Q with Tom Power", "country": "CA", "pillar": "3", "type": "celebrity_interview"},
-    {"name": "The Moth", "country": "US", "pillar": "4", "type": "stories"},
-    {"name": "Snap Judgment", "country": "US", "pillar": "4", "type": "stories"},
-    {"name": "RISK!", "country": "US", "pillar": "4", "type": "stories"},
-    {"name": "This American Life", "country": "US", "pillar": "4", "type": "stories"},
-    {"name": "The Louis Theroux Podcast", "country": "GB", "pillar": "4", "type": "conversation"},
-    {"name": "Modern Wisdom", "country": "GB", "pillar": "4", "type": "conversation"},
-    {"name": "The Diary Of A CEO with Steven Bartlett", "country": "GB", "pillar": "4", "type": "conversation"},
-    {"name": "How To Fail With Elizabeth Day", "country": "GB", "pillar": "4", "type": "conversation"},
-    {"name": "Grounded with Louis Theroux", "country": "GB", "pillar": "4", "type": "conversation"},
-    {"name": "Behind the Bastards", "country": "US", "pillar": "4", "type": "stories"},
-    {"name": "Casefile True Crime", "country": "AU", "pillar": "4", "type": "stories"},
-    {"name": "Under the Influence with Terry O'Reilly", "country": "CA", "pillar": "4", "type": "stories"},
-    {"name": "Stuff You Should Know", "country": "US", "pillar": "4", "type": "conversation"},
-    {"name": "Unexplained", "country": "GB", "pillar": "4", "type": "stories"},
-    {"name": "The Joe Rogan Experience", "country": "US", "pillar": "4", "type": "conversation"}
-  ],
-  "youtube": [
-    {"name": "Live at the Apollo / BBC Comedy", "country": "GB", "pillar": "1", "type": "stand_up", "handle": "@BBCComedyGreats"},
-    {"name": "Michael McIntyre", "country": "GB", "pillar": "1", "type": "stand_up", "handle": "@MichaelMcIntyre"},
-    {"name": "Jimmy Carr", "country": "GB", "pillar": "1", "type": "crowd_work", "handle": "@jimmycarr"},
-    {"name": "Don't Tell Comedy", "country": "US", "pillar": "1", "type": "stand_up", "handle": "@donttellcomedy"},
-    {"name": "Dry Bar Comedy", "country": "US", "pillar": "1", "type": "stand_up", "handle": "@DryBarComedy"},
-    {"name": "Just For Laughs", "country": "CA", "pillar": "1", "type": "stand_up", "handle": "@justforlaughs"},
-    {"name": "Gianmarco Soresi", "country": "US", "pillar": "1", "type": "crowd_work", "handle": "@GianmarcoSoresi"},
-    {"name": "Matt Rife", "country": "US", "pillar": "1", "type": "crowd_work", "handle": "@MattRife"},
-    {"name": "Dylan Moran", "country": "IE", "pillar": "1", "type": "stand_up", "handle": null},
-    {"name": "Foil Arms and Hog", "country": "IE", "pillar": "3", "type": "sketch", "handle": "@FoilArmsandHog"},
-    {"name": "Aunty Donna", "country": "AU", "pillar": "3", "type": "sketch", "handle": "@AuntyDonna"},
-    {"name": "Have You Been Paying Attention?", "country": "AU", "pillar": "3", "type": "tv_comedy", "handle": null},
-    {"name": "Baroness von Sketch Show", "country": "CA", "pillar": "3", "type": "sketch", "handle": null},
-    {"name": "This Hour Has 22 Minutes", "country": "CA", "pillar": "3", "type": "sketch_satire", "handle": null},
-    {"name": "The Graham Norton Show", "country": "GB", "pillar": "3", "type": "talk_show", "handle": "@OfficialGrahamNorton"},
-    {"name": "Would I Lie To You?", "country": "GB", "pillar": "3", "type": "tv_comedy", "handle": null},
-    {"name": "Taskmaster", "country": "GB", "pillar": "3", "type": "tv_comedy", "handle": "@Taskmaster"},
-    {"name": "The Late Late Show (RTÉ)", "country": "IE", "pillar": "3", "type": "talk_show", "handle": null},
-    {"name": "Jimmy Kimmel Live", "country": "US", "pillar": "3", "type": "talk_show", "handle": "@JimmyKimmelLive"},
-    {"name": "Late Night with Seth Meyers", "country": "US", "pillar": "3", "type": "talk_show", "handle": "@LateNightSeth"},
-    {"name": "Hot Ones / First We Feast", "country": "US", "pillar": "3", "type": "celebrity_interview", "handle": "@FirstWeFeast"},
-    {"name": "Key & Peele", "country": "US", "pillar": "3", "type": "sketch", "handle": "@KeyAndPeele"},
-    {"name": "Saturday Night Live", "country": "US", "pillar": "3", "type": "sketch", "handle": "@SaturdayNightLive"},
-    {"name": "Netflix Is A Joke", "country": "US", "pillar": "3", "type": "sketch_standup", "handle": "@netflixisajoke"},
-    {"name": "Club Shay Shay", "country": "US", "pillar": "3", "type": "celebrity_interview", "handle": "@ClubShayShay"},
-    {"name": "Modern Wisdom", "country": "GB", "pillar": "4", "type": "conversation", "handle": "@ChrisWillx"},
-    {"name": "The Diary Of A CEO", "country": "GB", "pillar": "4", "type": "conversation", "handle": "@TheDiaryOfACEO"},
-    {"name": "Theo Von Clips", "country": "US", "pillar": "2", "type": "podcast_clips", "handle": null},
-    {"name": "Hamish & Andy", "country": "AU", "pillar": "2", "type": "radio_comedy", "handle": null},
-    {"name": "Off Menu", "country": "GB", "pillar": "2", "type": "podcast_video", "handle": null}
-  ]
+ "_doc": "Seed sources for Mic Drop. Pillars: 1 Stand-up & Crowd Work · 2 Comedy Podcasts · 3 Talk Shows, Celebrities & Entertainment (incl. sketch) · 4 Stories & Interesting Conversations. platform=podcast is resolved through iTunes (a feed URL is never invented; status=nao_resolvido if no reliable match). platform=youtube = official channel to validate with the YouTube API (handle not yet confirmed). Expandable: add lines; 'discover-guests' proposes new sources automatically. · 29/11 (Phase 2): seeds outside comedy added (interviews, sport, business, culture, food, stories) — the show's genre does NOT define the pillar; the pillar is given by the MOMENT (field 'pillar' = probable pillar of the show).",
+ "podcast": [
+  {
+   "name": "Jimmy Carr: Crowd Work",
+   "country": "GB",
+   "pillar": "1",
+   "type": "crowd_work"
+  },
+  {
+   "name": "Comedy Central Stand-Up",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up"
+  },
+  {
+   "name": "Kill Tony",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up_live"
+  },
+  {
+   "name": "Netflix Is A Joke Radio",
+   "artist": "Netflix",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up"
+  },
+  {
+   "name": "CBC Laugh Out Loud",
+   "country": "CA",
+   "pillar": "1",
+   "type": "stand_up"
+  },
+  {
+   "name": "The Debaters",
+   "country": "CA",
+   "pillar": "1",
+   "type": "stand_up_panel"
+  },
+  {
+   "name": "Friday Night Comedy from BBC Radio 4",
+   "country": "GB",
+   "pillar": "1",
+   "type": "topical_comedy"
+  },
+  {
+   "name": "The Comedy Store Live",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up"
+  },
+  {
+   "name": "Parenting Hell with Rob Beckett and Josh Widdicombe",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Off Menu with Ed Gamble and James Acaster",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Elis James and John Robins",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Wolf & Owl with Romesh Ranganathan and Tom Davis",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "The Romesh Ranganathan Show",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "No Such Thing As A Fish",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Taskmaster The Podcast",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Have A Word Podcast",
+   "artist": "Adam Rowe",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Sh**ged Married Annoyed",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Help I Sexted My Boss",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Rule of Three",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Three Bean Salad",
+   "country": "GB",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Conan O'Brien Needs A Friend",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "SmartLess",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Good Hang with Amy Poehler",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Bad Friends",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "TigerBelly",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "2 Bears, 1 Cave",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Your Mom's House with Christina P. and Tom Segura",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "This Past Weekend w/ Theo Von",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "The Tim Dillon Show",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Nateland",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Stavvy's World",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Flagrant with Andrew Schulz and Akaash Singh",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Fly on the Wall with Dana Carvey and David Spade",
+   "country": "US",
+   "pillar": "3",
+   "type": "sketch_talk"
+  },
+  {
+   "name": "Hamish & Andy",
+   "country": "AU",
+   "pillar": "2",
+   "type": "radio_comedy"
+  },
+  {
+   "name": "Wilosophy with Wil Anderson",
+   "country": "AU",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Fitzy & Wippa",
+   "country": "AU",
+   "pillar": "2",
+   "type": "radio_comedy"
+  },
+  {
+   "name": "Will & Woody",
+   "country": "AU",
+   "pillar": "2",
+   "type": "radio_comedy"
+  },
+  {
+   "name": "Kyle & Jackie O",
+   "country": "AU",
+   "pillar": "3",
+   "type": "radio_celebrity"
+  },
+  {
+   "name": "Chat 10 Looks 3",
+   "country": "AU",
+   "pillar": "3",
+   "type": "entertainment"
+  },
+  {
+   "name": "The Blindboy Podcast",
+   "country": "IE",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Callan's Kicks",
+   "country": "IE",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "The Tommy, Hector & Laurita Podcast",
+   "country": "IE",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "The 2 Johnnies Podcast",
+   "country": "IE",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "What Did You Do Yesterday? with Max Rushden & David O'Doherty",
+   "country": "IE",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "My Therapist Ghosted Me",
+   "country": "IE",
+   "pillar": "2",
+   "type": "comedy_podcast"
+  },
+  {
+   "name": "Armchair Expert with Dax Shepard",
+   "country": "US",
+   "pillar": "3",
+   "type": "celebrity_interview"
+  },
+  {
+   "name": "Fin vs History",
+   "country": "GB",
+   "pillar": "3",
+   "type": "comedy_history"
+  },
+  {
+   "name": "The Rest Is Entertainment",
+   "country": "GB",
+   "pillar": "3",
+   "type": "entertainment"
+  },
+  {
+   "name": "Dish",
+   "country": "GB",
+   "pillar": "3",
+   "type": "celebrity_interview"
+  },
+  {
+   "name": "Desert Island Discs",
+   "country": "GB",
+   "pillar": "4",
+   "type": "celebrity_stories"
+  },
+  {
+   "name": "Wait Wait... Don't Tell Me!",
+   "country": "US",
+   "pillar": "3",
+   "type": "comedy_panel"
+  },
+  {
+   "name": "Office Ladies",
+   "country": "US",
+   "pillar": "3",
+   "type": "tv_behind_scenes"
+  },
+  {
+   "name": "Q with Tom Power",
+   "country": "CA",
+   "pillar": "3",
+   "type": "celebrity_interview"
+  },
+  {
+   "name": "The Moth",
+   "country": "US",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Snap Judgment",
+   "country": "US",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "RISK!",
+   "country": "US",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "This American Life",
+   "country": "US",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "The Louis Theroux Podcast",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Modern Wisdom",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "The Diary Of A CEO with Steven Bartlett",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "How To Fail With Elizabeth Day",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Grounded with Louis Theroux",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Behind the Bastards",
+   "country": "US",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Casefile True Crime",
+   "country": "AU",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Under the Influence with Terry O'Reilly",
+   "country": "CA",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Stuff You Should Know",
+   "country": "US",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Unexplained",
+   "country": "GB",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "The Joe Rogan Experience",
+   "country": "US",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Hot Ones",
+   "country": "US",
+   "pillar": "3",
+   "type": "celebrity_interview",
+   "artist": "First We Feast"
+  },
+  {
+   "name": "Call Her Daddy",
+   "country": "US",
+   "pillar": "3",
+   "type": "celebrity_interview"
+  },
+  {
+   "name": "WTF with Marc Maron",
+   "country": "US",
+   "pillar": "2",
+   "type": "comedy_interview"
+  },
+  {
+   "name": "Fresh Air",
+   "country": "US",
+   "pillar": "4",
+   "type": "interview"
+  },
+  {
+   "name": "Club Shay Shay",
+   "country": "US",
+   "pillar": "3",
+   "type": "sport_interview"
+  },
+  {
+   "name": "New Heights with Jason and Travis Kelce",
+   "country": "US",
+   "pillar": "3",
+   "type": "sport_entertainment"
+  },
+  {
+   "name": "Pardon My Take",
+   "country": "US",
+   "pillar": "2",
+   "type": "sport_comedy"
+  },
+  {
+   "name": "The Bill Simmons Podcast",
+   "country": "US",
+   "pillar": "3",
+   "type": "sport"
+  },
+  {
+   "name": "Spittin' Chiclets",
+   "country": "CA",
+   "pillar": "3",
+   "type": "sport_comedy"
+  },
+  {
+   "name": "How I Built This with Guy Raz",
+   "country": "US",
+   "pillar": "4",
+   "type": "business_stories"
+  },
+  {
+   "name": "Freakonomics Radio",
+   "country": "US",
+   "pillar": "4",
+   "type": "culture"
+  },
+  {
+   "name": "The Rest Is History",
+   "country": "GB",
+   "pillar": "4",
+   "type": "history"
+  },
+  {
+   "name": "The Rest Is Football",
+   "country": "GB",
+   "pillar": "3",
+   "type": "sport"
+  },
+  {
+   "name": "The Overlap",
+   "country": "GB",
+   "pillar": "3",
+   "type": "sport"
+  },
+  {
+   "name": "High Performance",
+   "country": "GB",
+   "pillar": "4",
+   "type": "interview"
+  },
+  {
+   "name": "Table Manners with Jessie and Lennie Ware",
+   "country": "GB",
+   "pillar": "3",
+   "type": "food_celebrity"
+  },
+  {
+   "name": "Loose Women",
+   "country": "GB",
+   "pillar": "3",
+   "type": "tv_chat"
+  },
+  {
+   "name": "The Jonathan Ross Show",
+   "country": "GB",
+   "pillar": "3",
+   "type": "talk_show"
+  },
+  {
+   "name": "Kermode & Mayo's Take",
+   "country": "GB",
+   "pillar": "3",
+   "type": "film_entertainment"
+  },
+  {
+   "name": "Off The Ball",
+   "country": "IE",
+   "pillar": "3",
+   "type": "sport"
+  },
+  {
+   "name": "Second Captains",
+   "country": "IE",
+   "pillar": "3",
+   "type": "sport"
+  },
+  {
+   "name": "The Late Debate",
+   "country": "IE",
+   "pillar": "4",
+   "type": "talk_radio"
+  },
+  {
+   "name": "The Ray D'Arcy Show",
+   "country": "IE",
+   "pillar": "3",
+   "type": "radio_chat"
+  },
+  {
+   "name": "Ireland's Own",
+   "country": "IE",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Mamamia Out Loud",
+   "country": "AU",
+   "pillar": "3",
+   "type": "culture"
+  },
+  {
+   "name": "The Imperfects",
+   "country": "AU",
+   "pillar": "4",
+   "type": "conversation"
+  },
+  {
+   "name": "Hello Sport",
+   "country": "AU",
+   "pillar": "3",
+   "type": "sport_comedy"
+  },
+  {
+   "name": "The Front Bar",
+   "country": "AU",
+   "pillar": "3",
+   "type": "sport_comedy"
+  },
+  {
+   "name": "Conversations",
+   "country": "AU",
+   "pillar": "4",
+   "type": "stories",
+   "artist": "ABC"
+  },
+  {
+   "name": "The Current",
+   "country": "CA",
+   "pillar": "4",
+   "type": "current_affairs"
+  },
+  {
+   "name": "Sunday Edition",
+   "country": "CA",
+   "pillar": "4",
+   "type": "stories"
+  },
+  {
+   "name": "Uncommon Knowledge",
+   "country": "US",
+   "pillar": "4",
+   "type": "interview"
+  },
+  {
+   "name": "Lex Fridman Podcast",
+   "country": "US",
+   "pillar": "4",
+   "type": "interview"
+  },
+  {
+   "name": "StarTalk Radio",
+   "country": "US",
+   "pillar": "4",
+   "type": "science_comedy"
+  }
+ ],
+ "youtube": [
+  {
+   "name": "Live at the Apollo / BBC Comedy",
+   "country": "GB",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": "@BBCComedyGreats"
+  },
+  {
+   "name": "Michael McIntyre",
+   "country": "GB",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": "@MichaelMcIntyre"
+  },
+  {
+   "name": "Jimmy Carr",
+   "country": "GB",
+   "pillar": "1",
+   "type": "crowd_work",
+   "handle": "@jimmycarr"
+  },
+  {
+   "name": "Don't Tell Comedy",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": "@donttellcomedy"
+  },
+  {
+   "name": "Dry Bar Comedy",
+   "country": "US",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": "@DryBarComedy"
+  },
+  {
+   "name": "Just For Laughs",
+   "country": "CA",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": "@justforlaughs"
+  },
+  {
+   "name": "Gianmarco Soresi",
+   "country": "US",
+   "pillar": "1",
+   "type": "crowd_work",
+   "handle": "@GianmarcoSoresi"
+  },
+  {
+   "name": "Matt Rife",
+   "country": "US",
+   "pillar": "1",
+   "type": "crowd_work",
+   "handle": "@MattRife"
+  },
+  {
+   "name": "Dylan Moran",
+   "country": "IE",
+   "pillar": "1",
+   "type": "stand_up",
+   "handle": null
+  },
+  {
+   "name": "Foil Arms and Hog",
+   "country": "IE",
+   "pillar": "3",
+   "type": "sketch",
+   "handle": "@FoilArmsandHog"
+  },
+  {
+   "name": "Aunty Donna",
+   "country": "AU",
+   "pillar": "3",
+   "type": "sketch",
+   "handle": "@AuntyDonna"
+  },
+  {
+   "name": "Have You Been Paying Attention?",
+   "country": "AU",
+   "pillar": "3",
+   "type": "tv_comedy",
+   "handle": null
+  },
+  {
+   "name": "Baroness von Sketch Show",
+   "country": "CA",
+   "pillar": "3",
+   "type": "sketch",
+   "handle": null
+  },
+  {
+   "name": "This Hour Has 22 Minutes",
+   "country": "CA",
+   "pillar": "3",
+   "type": "sketch_satire",
+   "handle": null
+  },
+  {
+   "name": "The Graham Norton Show",
+   "country": "GB",
+   "pillar": "3",
+   "type": "talk_show",
+   "handle": "@OfficialGrahamNorton"
+  },
+  {
+   "name": "Would I Lie To You?",
+   "country": "GB",
+   "pillar": "3",
+   "type": "tv_comedy",
+   "handle": null
+  },
+  {
+   "name": "Taskmaster",
+   "country": "GB",
+   "pillar": "3",
+   "type": "tv_comedy",
+   "handle": "@Taskmaster"
+  },
+  {
+   "name": "The Late Late Show (RTÉ)",
+   "country": "IE",
+   "pillar": "3",
+   "type": "talk_show",
+   "handle": null
+  },
+  {
+   "name": "Jimmy Kimmel Live",
+   "country": "US",
+   "pillar": "3",
+   "type": "talk_show",
+   "handle": "@JimmyKimmelLive"
+  },
+  {
+   "name": "Late Night with Seth Meyers",
+   "country": "US",
+   "pillar": "3",
+   "type": "talk_show",
+   "handle": "@LateNightSeth"
+  },
+  {
+   "name": "Hot Ones / First We Feast",
+   "country": "US",
+   "pillar": "3",
+   "type": "celebrity_interview",
+   "handle": "@FirstWeFeast"
+  },
+  {
+   "name": "Key & Peele",
+   "country": "US",
+   "pillar": "3",
+   "type": "sketch",
+   "handle": "@KeyAndPeele"
+  },
+  {
+   "name": "Saturday Night Live",
+   "country": "US",
+   "pillar": "3",
+   "type": "sketch",
+   "handle": "@SaturdayNightLive"
+  },
+  {
+   "name": "Netflix Is A Joke",
+   "country": "US",
+   "pillar": "3",
+   "type": "sketch_standup",
+   "handle": "@netflixisajoke"
+  },
+  {
+   "name": "Club Shay Shay",
+   "country": "US",
+   "pillar": "3",
+   "type": "celebrity_interview",
+   "handle": "@ClubShayShay"
+  },
+  {
+   "name": "Modern Wisdom",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation",
+   "handle": "@ChrisWillx"
+  },
+  {
+   "name": "The Diary Of A CEO",
+   "country": "GB",
+   "pillar": "4",
+   "type": "conversation",
+   "handle": "@TheDiaryOfACEO"
+  },
+  {
+   "name": "Theo Von Clips",
+   "country": "US",
+   "pillar": "2",
+   "type": "podcast_clips",
+   "handle": null
+  },
+  {
+   "name": "Hamish & Andy",
+   "country": "AU",
+   "pillar": "2",
+   "type": "radio_comedy",
+   "handle": null
+  },
+  {
+   "name": "Off Menu",
+   "country": "GB",
+   "pillar": "2",
+   "type": "podcast_video",
+   "handle": null
+  }
+ ]
 }

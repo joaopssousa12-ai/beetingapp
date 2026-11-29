@@ -141,3 +141,89 @@ def run(c, terms=(), **_):
         except Exception as e:
             db.log_run(c, NAME, t, 0, 0, time.time() - t0, False, str(e)[:200]); tot['errors'].append(str(e))
     return tot
+
+# ======================= Phase 3 (prepared 29/11): twin v2 + official channel =======================
+def _age_to_days(s):
+    """'3 weeks ago' -> ~21 (fallback, approximate)."""
+    m = re.search(r'(\d+)\s+(second|minute|hour|day|week|month|year)', s or '')
+    if not m: return None
+    k = {'second': 0, 'minute': 0, 'hour': 0, 'day': 1, 'week': 7, 'month': 30, 'year': 365}[m.group(2)]
+    return int(m.group(1)) * k
+
+def channel_uploads(handle, max_items=200):
+    """API only: official channel uploads (channels.list forHandle + playlistItems.list). 1 unit per call."""
+    if not API_ON: return {'status': 'requires API key', 'items': []}
+    y, cl = _api(); ids = y.channel_uploads(cl, handle, max_items)
+    vids = y.video_details(cl, ids)
+    return {'status': 'ok', 'items': [{'id': v['id'], 'title': v['snippet']['title'], 'channel': v['snippet']['channelTitle'],
+            'published': v['snippet']['publishedAt'][:10], 'duration_s': y.iso_dur(v['contentDetails']['duration']),
+            'description': v['snippet'].get('description', ''), 'backend': 'api'} for v in vids]}
+
+GUEST_RX = re.compile(r"(?:^|[|:–-]\s*|with |w/ |feat\.? )([A-Z][a-z'.-]+(?: [A-Z][a-z'.-]+){1,2})")
+
+def find_twin_v2(c, episode_id, official_handle=None, min_score=0.62):
+    """Video version of an RSS episode. Signals: title, GUEST, show/official channel, DATE, DURATION (tolerates
+    edited versions). Several queries (show+title, show+guest, official channel). Records the score breakdown."""
+    e = c.execute("SELECT i.*, s.title AS show_title, s.creator AS show_creator FROM items i LEFT JOIN items s ON s.id=i.show_id WHERE i.id=?",
+                  (episode_id,)).fetchone()
+    title = re.sub(r'^\s*(#?\d+\s*[-:|]\s*|S\d+\s*E?P?\d+\s*[:|-]\s*|Ep(isode)?\.?\s*\d+\s*[:|-]\s*)', '', e['title'] or '', flags=re.I)
+    title = re.sub(r'\s*[|\-–]\s*(episode|ep)\s*\d+.*$', '', title, flags=re.I).strip()
+    m_pre = re.match(r'^([^:|]{3,40})[:|]\s*(.+)$', title)
+    if m_pre and e['show_id'] and c.execute("SELECT count(*) FROM items WHERE show_id=? AND title LIKE ?",
+                                            (e['show_id'], m_pre.group(1).strip() + '%')).fetchone()[0] >= 4:
+        series_label, title = m_pre.group(1).strip(), m_pre.group(2).strip()   # recurring series: compare only the specific part
+    g = GUEST_RX.search(e['title'] or ''); guest = g.group(1) if g else None
+    if guest and guest.split()[0] in ('The', 'A', 'An', 'My', 'Our', 'Your', 'This', 'That', 'Grand', 'Most'): guest = None
+    if guest and e['show_id']:   # recurring series label ("Armchair Anonymous") is not a guest
+        n_rep = c.execute("SELECT count(*) FROM items WHERE show_id=? AND title LIKE ?", (e['show_id'], f'%{guest}%')).fetchone()[0]
+        if n_rep >= 4 or db.norm(guest) in db.norm(e['show_title'] or ''): guest = None
+    show = e['show_title'] or e['creator'] or ''
+    queries = [f'{show} {title}'[:150]] + ([f'{show} {guest}'] if guest else []) + [title[:120]]
+    cands = {}
+    t0 = time.time()
+    if official_handle and API_ON:
+        for r in channel_uploads(official_handle).get('items', []): cands[r['id']] = dict(r, via='official_channel')
+    for q in queries:
+        try:
+            for r in search(q): cands.setdefault(r['id'], dict(r, via=q))
+        except Exception as ex:
+            db.log_run(c, 'youtube_twin_v2', q, 0, 0, time.time() - t0, False, str(ex)[:200])
+    ep_date = e['published']; scored = []
+    for r in cands.values():
+        st = max(_sim(title, r['title']), difflib.SequenceMatcher(None, db.norm(title).replace(' ', ''),
+                 db.norm(r['title']).replace(' ', '')[:len(db.norm(title).replace(' ', '')) + 10]).ratio()); sc_show = max(_sim(show, r.get('channel', '')), _sim(e['show_creator'] or '', r.get('channel', '')))
+        sg = 1.0 if guest and db.norm(guest) in db.norm(r['title']) else 0.0
+        d = (r['duration_s'] - e['duration_s']) if (r.get('duration_s') and e['duration_s']) else None
+        ratio = (r['duration_s'] / e['duration_s']) if d is not None and e['duration_s'] else None
+        dur = 1.0 if d is not None and abs(d) <= max(120, 0.08 * e['duration_s']) else (0.5 if ratio and 0.6 <= ratio <= 1.3 else 0.0)
+        days = None
+        if ep_date and r.get('published'): days = abs((time.mktime(time.strptime(r['published'][:10], '%Y-%m-%d')) - time.mktime(time.strptime(ep_date, '%Y-%m-%d'))) / 86400)
+        elif ep_date and r.get('age_text'):
+            ad = _age_to_days(r['age_text']); ep_age = (time.time() - time.mktime(time.strptime(ep_date, '%Y-%m-%d'))) / 86400
+            days = abs(ad - ep_age) if ad is not None else None
+        sd = 1.0 if days is not None and days <= 3 else (0.5 if days is not None and days <= 21 else 0.0)
+        score = 0.40 * max(st, sg) + 0.20 * sc_show + 0.15 * sg + 0.15 * dur + 0.10 * sd
+        na = re.findall(r'\b(?:episode|ep|part|pt)\.?\s*(\d+)', e['title'] or '', re.I)
+        nb = re.findall(r'\b(?:episode|ep|part|pt)\.?\s*(\d+)', r['title'] or '', re.I)
+        if na and nb and na[-1] != nb[-1]: score = min(score, 0.5)   # "Episode 1" != "Episode 4"
+        if sc_show < 0.4 and r.get('via') != 'official_channel':
+            score = min(score, 0.55)      # channel unrelated to the show -> not trusted (even with a "guest")
+        kind = 'episodio_completo' if dur == 1.0 else ('versao_editada' if dur == 0.5 else ('clip' if (r.get('duration_s') or 0) < 0.5 * (e['duration_s'] or 1) else 'desconhecido'))
+        scored.append((score, r, d, sc_show, {'title': round(st, 2), 'guest': sg, 'channel': round(sc_show, 2), 'duration': dur, 'date': sd, 'days': days, 'type': kind}))
+    scored.sort(key=lambda x: -x[0])
+    db.log_run(c, 'youtube_twin_v2', queries[0], len(cands), 0, time.time() - t0)
+    if not scored or scored[0][0] < min_score:
+        return {'match': None, 'best': round(scored[0][0], 2) if scored else 0, 'n_candidates': len(cands), 'guest': guest}
+    score, r, d, ch, br = scored[0]
+    avail = 'desconhecido'
+    try:
+        net.get('https://www.youtube.com/oembed?' + urllib.parse.urlencode({'url': 'https://www.youtube.com/watch?v=' + r['id'], 'format': 'json'}), tries=1); avail = 'publico'
+    except Exception: avail = 'indisponivel ou restrito'
+    c.execute("""INSERT OR REPLACE INTO video_links(item_id, platform, video_id, url, channel, channel_official, title, duration_s,
+                 delta_s, match_score, method, availability, access_method, file_status, checked_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+              (episode_id, 'youtube', r['id'], 'https://www.youtube.com/watch?v=' + r['id'], r.get('channel'), int(ch >= 0.6 or r.get('via') == 'official_channel'),
+               r['title'], r.get('duration_s'), d, round(score, 3), f"v2:{r.get('backend')}:{br['type']}", avail,
+               'metadados apenas — ficheiro por via autorizada (ver acquisition)', 'sem ficheiro', db.now()))
+    c.commit()
+    return {'match': r['id'], 'title': r['title'][:80], 'channel': r.get('channel'), 'score': round(score, 2), 'delta_s': d, 'breakdown': br,
+            'availability': avail, 'n_candidates': len(cands), 'guest': guest}

@@ -35,6 +35,8 @@ def fake(method, p):
         'contentDetails': {'duration': 'PT1M5S'}, 'statistics': {'viewCount': '10'}}]}
     if method == 'commentThreads': return 200, {'items': [{'snippet': {'topLevelComment': {'snippet': {
         'textDisplay': '12:34 had me dying', 'likeCount': 50}}}}]}
+    if method == 'channels': return 200, {'items': [{'contentDetails': {'relatedPlaylists': {'uploads': 'UU1'}}}]}
+    if method == 'playlistItems': return 200, {'items': [{'contentDetails': {'videoId': 'v1'}}]}
     return 404, {}
 Y.http_get = fake
 _orig = Y.Client.__init__
@@ -43,5 +45,7 @@ Y.Client.__init__ = _init
 r = YT.search('Show Hello'); assert r[0]['id'] == 'v1' and r[0]['duration_s'] == 65 and r[0]['backend'] == 'api', r
 cm = YT.timestamp_comments('v1'); assert cm['items'][0]['t'] == 754 and cm['items'][0]['likes'] == 50, cm
 assert calls == ['search', 'videos', 'commentThreads'], calls
+up = YT.channel_uploads('@Show'); assert up['status'] == 'ok' and up['items'][0]['id'] == 'v1', up   # official channel via API
+assert calls[-3:] == ['channels', 'playlistItems', 'videos'], calls
 assert YT._sim('Katt Williams', 'Katt Williams | This Past Weekend w/ Theo Von #696') > 0.6
 print('OK — mdcat offline tests passed (dedup, SRT/VTT/JSON, chapters, YouTube API simulated, comments, matching)')

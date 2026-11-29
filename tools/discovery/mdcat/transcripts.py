@@ -58,12 +58,12 @@ def fetch_publisher(c, limit=None):
     db.log_run(c, 'publisher_transcripts', f'{len(rows)} urls', len(rows), ok, time.time() - t0, fail == 0, f'{fail} failed' if fail else None)
     return {'tried': len(rows), 'ok': ok, 'failed': fail, 'secs': round(time.time() - t0, 1)}
 
-def load_audio(url, max_min=None):
+def load_audio(url, max_min=None, start_min=0):
     """Downloads the RSS enclosure (official public distribution) to a temp folder, decodes to 16 kHz mono, deletes."""
     d = tempfile.mkdtemp(); src = os.path.join(d, 'a'); wav = os.path.join(d, 'a.wav')
     try:
         open(src, 'wb').write(net.get(url, timeout=300))
-        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', src, '-vn', '-ac', '1', '-ar', '16000'] + (['-t', str(max_min * 60)] if max_min else []) + [wav]
+        cmd = ['ffmpeg', '-v', 'error', '-y'] + (['-ss', str(start_min * 60)] if start_min else []) + ['-i', src, '-vn', '-ac', '1', '-ar', '16000'] + (['-t', str(max_min * 60)] if max_min else []) + [wav]
         subprocess.run(cmd, check=True)
         a = np.frombuffer(wave.open(wav).readframes(10 ** 10), np.int16).astype(np.float32) / 32768
         return a, os.path.getsize(src)
@@ -80,12 +80,14 @@ def whisper(audio, lang='en'):
     segs, _ = _W.transcribe(audio, language=lang, word_timestamps=False, beam_size=1, vad_filter=True, condition_on_previous_text=False)
     return [[round(s.start, 2), round(s.end, 2), None, s.text.strip()] for s in segs]
 
-def whisper_item(c, item_id, max_min=None, audio=None):
+def whisper_item(c, item_id, max_min=None, audio=None, start_min=0):
     r = c.execute("SELECT media_url, language FROM items WHERE id=?", (item_id,)).fetchone()
     t0 = time.time(); size = None
-    if audio is None: audio, size = load_audio(r['media_url'], max_min)
+    if audio is None: audio, size = load_audio(r['media_url'], max_min, start_min)
     t_dl = time.time() - t0; t1 = time.time()
     lang = (r['language'] or 'en')[:2] if (r['language'] or 'en')[:2] in ('en',) else 'en'
-    segs = whisper(audio, lang); n = store(c, item_id, 'whisper', 'segments', segs, lang)
+    segs = whisper(audio, lang)
+    if start_min: segs = [[a + start_min * 60, b + start_min * 60, sp, t] for a, b, sp, t in segs]   # times relative to the full episode
+    n = store(c, item_id, 'whisper', 'segments', segs, lang)
     return {'item': item_id, 'audio_min': round(len(audio) / 16000 / 60, 1), 'download_decode_s': round(t_dl, 1),
             'asr_s': round(time.time() - t1, 1), 'chars': n, 'bytes': size}, audio

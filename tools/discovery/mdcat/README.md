@@ -85,3 +85,23 @@ Até lá, sem `YT_API_ENABLED=1`, o adaptador usa a **reserva** (sistema atual).
 - `editorial_status`: POR AVALIAR, ou FONTE POR VALIDAR (fontes descobertas automaticamente). A avaliação é do Claude, segundo o Master Brief e o Playbook.
 - `rights_status`: **sempre** "DIREITOS POR VERIFICAR" à entrada, incluindo a Commons (a licença fica guardada, mas confirma-se à mão).
 - `video_links.file_status`: "sem ficheiro" por defeito. Um URL de vídeo **não** é um ficheiro acessível.
+
+## Fase 2 (piloto) e Fase 3 (preparação), 29/11
+
+- `pilot.py`: seleção da amostra (40 episódios), fila de transcrições (editor → Whisper, janela `--start-min/--max-min`) e momentos.
+- `moments.py`:
+  - gargalhada do público / gargalhada baixa (limiar adaptativo por episódio, para os anfitriões) / aplauso;
+  - emocional estrito / história com payoff / reação / revelação / `[laughter]` nas transcrições;
+  - filtro de alucinações do Whisper;
+  - curva de áudio guardada em `audio_curves` (reanálise sem descarregar de novo).
+- `adapters/youtube.py`:
+  - `find_twin_v2` (título, convidado, canal, data, duração, série, número do episódio);
+  - `channel_uploads` (canal oficial, **só com a API**);
+  - `chapters`;
+  - `timestamp_comments` (**só com a API**).
+- `align.py`: mapeamento de tempos áudio→vídeo por âncoras de 6 palavras (precisa da transcrição do vídeo).
+- `acquisition.py`: fila com 4 estados separados (vídeo encontrado / oficial / ficheiro acessível / direitos) e próxima ação.
+- `net.py`: em `http://` tenta primeiro `https://`, e os redirecionamentos também passam a HTTPS (neste ambiente só o HTTPS passa pelo proxy).
+- Testes:
+  - `python3 -E -s -m tools.discovery.mdcat.test_offline`
+  - `python3 -E -s -m tools.discovery.mdcat.test_align DB`

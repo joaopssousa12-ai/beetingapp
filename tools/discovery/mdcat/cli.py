@@ -32,14 +32,18 @@ def _arg(a, k, d=None, cast=str):
 
 def seeds(c):
     S = json.load(open(os.path.join(HERE, 'seeds.json'))); res = {'resolved': 0, 'not_resolved': [], 'youtube_pending': 0}
+    done = {r[0] for r in c.execute("SELECT name FROM seeds WHERE status='resolvido'")}
     for s in S['podcast']:
+        if s['name'] in done: continue                       # incremental: never repeats seeds already resolved
+        time.sleep(float(os.environ.get("ITUNES_PACE", 3)))    # iTunes returns 403 on bursts (seen 29/11)
         t0 = time.time(); status = 'nao_resolvido'; iid = None; note = None
         try:
             rows = itunes.search(s['name'], STORES.get(s['country'], 'us'), 10)
             if s.get('artist'):   # ambiguous names: the author must match as well
                 rows = [r for r in rows if youtube._sim(s['artist'], r.get('artistName', '') + ' ' + r.get('collectionName', '')) >= 0.6]
             best = max(rows, key=lambda r: youtube._sim(s['name'], r.get('collectionName', '')), default=None)
-            if best and youtube._sim(s['name'], best.get('collectionName', '')) >= 0.75 and best.get('feedUrl'):
+            thr = 0.5 if s.get('artist') else 0.75             # author confirmed -> accept a variant name
+            if best and youtube._sim(s['name'], best.get('collectionName', '')) >= thr and best.get('feedUrl'):
                 iid, _ = itunes.store(c, best, s['country'], s['pillar'], s['type'])
                 c.execute("UPDATE items SET pillar=?, content_type=?, country=? WHERE id=?", (s['pillar'], s['type'], s['country'], iid))
                 status, note = 'resolvido', best.get('collectionName'); res['resolved'] += 1
