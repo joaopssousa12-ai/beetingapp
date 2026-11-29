@@ -282,3 +282,43 @@ O registo (`tools/yt_api/state/quota_log.jsonl`) e os limites (90 pesquisas e 9 
 4. **Decidir a via do ficheiro** para os fortes: JFL Distribution e o management do Soresi primeiro.
 
 Paro aqui e aguardo a tua aprovação.
+
+---
+
+## Adenda (29/11, depois da chave): testes REAIS da YouTube Data API
+
+**Configuração:**
+- A chave foi fornecida por ti no chat e usada **só nesta sessão**, por variável de ambiente em cada comando.
+- **Não foi gravada** em ficheiros, no repositório nem nos registos de quota.
+- ⚠️ **Recomendação:** como ficou visível no chat, **regenera ou apaga esta chave** no Google Cloud. Depois guarda a nova em *Network secrets* (`www.googleapis.com`, `X-Goog-Api-Key`).
+
+**Quota usada (dia em hora do Pacífico):**
+- **68 de 100** chamadas `search.list`;
+- **86 de 10 000** unidades nos restantes métodos.
+- Registo local em `scratchpad/yt_api_state/quota_log.jsonl`, sem a chave.
+
+| Teste (real) | Resultado |
+|---|---|
+| Validação (`videos.list`) | ✅ 1 unidade; título, canal, duração e views reais |
+| `search.list` por **título** ("Bill Bailey owl Dish podcast") | ✅ O 1.º resultado é o episódio oficial do Dish (3077 s) |
+| `search.list` por **programa e episódio** ("Kill Tony 360 Des Moines") | ✅ O 1.º resultado é o episódio exato |
+| `search.list` por **convidado** ("Katt Williams This Past Weekend") | ✅ Os 2 episódios com o Katt Williams + clips de terceiros |
+| Pesquisa **dentro do canal oficial** (`channels.list` forHandle → `search` channelId) | ✅ JFL: 5 vídeos da Maria Bamford, incluindo o do nosso candidato |
+| `channels.list` + `playlistItems.list` (uploads do Jimmy Carr) | ✅ 50 vídeos (mistura de Shorts e longos) |
+| `videos.list` + **capítulos** | 🟡 Funciona, mas o vídeo testado (Jimmy Carr) não tem capítulos |
+| `commentThreads.list`: **comentários com tempos** (14 vídeos dos candidatos) | ✅ **É um sinal útil em episódios longos de canais grandes; quase nulo em clips curtos** (ver abaixo) |
+| **Gémeo com a API**, 16 casos em que a reserva falhou | 2 certos novos (Diary of a CEO "The Hacker"; Conan **Episode 1**, o episódio certo), 1 erro (canal de jogos "Moth"), 13 sem vídeo (programas só em áudio ou rubricas extra) |
+| **Gémeo: API vs reserva**, 12 casos já certos | **11/12 iguais**; 1 diferente (Chuck Lorre: a API escolheu uma compilação) |
+
+**Comentários com tempos (o sinal que faltava):**
+- **2 Bears:** *"@49:15 Dr. Drew said coke vs meth, not PCP"* (36 gostos). Confirma o nosso momento **e corrige** a transcrição: era metanfetamina, não PCP.
+- **Romesh:** *"12:37 Clip!"* assinala um momento **fora** da janela analisada.
+- **Kill Tony #360:** *"HUGE HIGHLIGHT… Rollerblading Pilot Gorilla @48:08"* e *"Aloe Mean at 1:19:35"* apontam destaques que não analisámos.
+- **Clips curtos** (JFL, Jimmy Carr Crowd Work, Snap Judgment, SYSK, Diary of a CEO): **0** comentários com tempos.
+
+**Conclusões:**
+1. A API **melhora a pesquisa** (por episódio, convidado, canal oficial e uploads), com metadados exatos e sem depender da página pública.
+2. A API **melhora pouco o gémeo**: a reserva já acertava em 95% dos casos que encontrava. Ganha nos casos difíceis (o número do episódio certo).
+3. Os **comentários com tempos** são o melhor sinal novo para a **estratégia B** (episódios longos) e quase inúteis para clips curtos.
+4. **Correção aplicada:** um clip só conta como gémeo se o convidado bater certo. Isto elimina o caso "Moth".
+5. **O que continua por resolver:** ficheiros de vídeo (0 acessíveis) e transcrições de vídeos de terceiros (a API não as dá).

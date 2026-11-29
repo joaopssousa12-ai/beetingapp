@@ -209,6 +209,7 @@ def find_twin_v2(c, episode_id, official_handle=None, min_score=0.62):
         if sc_show < 0.4 and r.get('via') != 'official_channel':
             score = min(score, 0.55)      # channel unrelated to the show -> not trusted (even with a "guest")
         kind = 'episodio_completo' if dur == 1.0 else ('versao_editada' if dur == 0.5 else ('clip' if (r.get('duration_s') or 0) < 0.5 * (e['duration_s'] or 1) else 'desconhecido'))
+        if kind == 'clip' and not sg: score = min(score, 0.55)   # a short clip only counts with the guest's name (e.g. gaming channel 'Moth' != The Moth)
         scored.append((score, r, d, sc_show, {'title': round(st, 2), 'guest': sg, 'channel': round(sc_show, 2), 'duration': dur, 'date': sd, 'days': days, 'type': kind}))
     scored.sort(key=lambda x: -x[0])
     db.log_run(c, 'youtube_twin_v2', queries[0], len(cands), 0, time.time() - t0)
