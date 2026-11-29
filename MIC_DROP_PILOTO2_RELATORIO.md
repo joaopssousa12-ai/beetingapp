@@ -311,7 +311,7 @@ Paro aqui e aguardo a tua aprovação.
 | **Gémeo: API vs reserva**, 12 casos já certos | **11/12 iguais**; 1 diferente (Chuck Lorre: a API escolheu uma compilação) |
 
 **Comentários com tempos (o sinal que faltava):**
-- **2 Bears:** *"@49:15 Dr. Drew said coke vs meth, not PCP"* (36 gostos). Confirma o nosso momento **e corrige** a transcrição: era metanfetamina, não PCP.
+- **2 Bears:** *"@49:15 Dr. Drew said coke vs meth, not PCP"* (36 gostos). Confirma o nosso momento. **[CORRIGIDO na fase seguinte]** Não corrige a transcrição: o áudio diz mesmo "PCP" (confirmado com o large-v3). O comentário corrige a *memória do apresentador* sobre o que o Dr. Drew disse.
 - **Romesh:** *"12:37 Clip!"* assinala um momento **fora** da janela analisada.
 - **Kill Tony #360:** *"HUGE HIGHLIGHT… Rollerblading Pilot Gorilla @48:08"* e *"Aloe Mean at 1:19:35"* apontam destaques que não analisámos.
 - **Clips curtos** (JFL, Jimmy Carr Crowd Work, Snap Judgment, SYSK, Diary of a CEO): **0** comentários com tempos.

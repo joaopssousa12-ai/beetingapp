@@ -1,0 +1,49 @@
+104856 | The Moth | The Moth Podcast: Confessions and Mt Olympus | FORTE P4 | 796.0-949.0 s | editorial 25
+  hook: Confissão aos 23 anos, a primeira em anos
+  payoff: Confessa tudo (incl. aborto e relação com homem casado) → a portinhola abre: 'Oh, I'm sorry for being late. You may begin.' — o padre acabava de chegar; 'I've never been back to confession'
+  notas: Menciona aborto (confissão da própria, 1 palavra) -> comentários polarizados possíveis
+
+104825 | The Moth | Crowd Control: The Moth Podcast | FORTE P4 | 614.0-863.0 s | editorial 24
+  hook: Desempregado e no fundo do poço, só quer uma sandes de rosbife
+  payoff: Senhoras italianas passam à frente -> explode com o empregado -> 'shame on you, John's mother is sick' -> liga a pedir desculpa, 'best 15 minutes of my life' -> 'I'd love to keep talking… but there's a lot of people here' (agora é ele a segurar a fila)
+  notas: Longo (~4 min): cortar 10:53-14:23 (~3:30) ou em 2 partes; anúncio a meio do episódio (fora do corte)
+
+31186 | The Diary Of A CEO with Steven Bartlett | Corrupt Police Officer: I Arrested Drug Dealers, Then Sold Their Drugs! There’s Massive Corruption Going On Today! - Mike Dowd | APROVAVEL P4 | 4101.0-4267.0 s | editorial 22
+  hook: Em liberdade sob fiança, plano: fugir para a Nicarágua 'to become a shrimp fisherman'
+  payoff: Para pagar a fiança à família, um roubo planeado -> o amigo de 7 anos, Kenny, 'was working for the federal government… wearing a wire' -> 'takes me from a low-life drug dealer to a low-life kidnapping murderer guy'
+  notas: História de crime contada pelo próprio (caso público); confirmar os tempos no vídeo (anúncios)
+
+16988 | RISK! | The Magus (CRS123) | APROVAVEL P4 | 568.0-741.0 s | editorial 22
+  hook: Cético e mágico profissional; a avó praticava santería
+  payoff: Ataque de asma aos 10 anos -> 'quarto dos santos' -> ritual com galinha sacrificada -> volta a respirar -> 'It's also entirely possible that I was just too fucking terrified to have an asthma attack' + fecho caloroso
+  notas: Sacrifício de animal descrito numa frase, em contexto religioso (não é exploração gratuita), mas a imagem do sangue é risco de plataforma; só áudio
+
+104856 | The Moth | The Moth Podcast: Confessions and Mt Olympus | APROVAVEL P4 | 231.0-430.0 s | editorial 22
+  hook: Aos 29, de volta a casa dos pais, sobe o Olimpo pela foto do Instagram
+  payoff: Perde-se com a irmã, que chora; oferece-lhe passas -> dois australianos 'like Greek gods' -> 'one of these men might want to date me, and they might have health insurance. Mom will be thrilled.'
+  notas: NOVO (encontrado na reavaliação, mesmo episódio); payoff final mais suave
+
+30291 | Snap Judgment | Tonya For Hire - Snap Classic | INVESTIGAR P4 | 300.0-547.0 s | editorial 20
+  hook: 'Hey Tanya, go home' — por ser igual à Tonya Harding
+  payoff: Boston Globe -> concurso de sósias do Geraldo ('Do you mind looking like a dude who had an affair with a 16-year-old?') -> julgamento encenado de patins calçados
+  notas: Suplente 20/27: o caso é de 1994 (contexto para público jovem); payoff no episódio seguinte; só áudio
+
+48394 | Will and Woody | ⚡️📞 MINI: Your best ghost stories 👻 | INVESTIGAR P4 | 173.0-308.0 s | editorial 19
+  hook: Apresentador cético contra os fantasmas dos ouvintes
+  payoff: 'wasn't even his favourite pot plant' / 'you look like a dead girl and hear clip-clopping… where's the horse?'
+  notas: Suplente 19/27; só cortar 2:53-5:08 (excluir a 1.ª chamada sobre pessoa desaparecida)
+
+37197 | Fitzy, Wippa & Kate | Australia’s Worst Ever Catfishing Story Involving Lincoln Lewis | REJEITAR P4 | None-None s | editorial None
+  hook: Catfish de Lincoln Lewis
+  payoff: —
+  notas: Resumo de segunda mão de uma reportagem (60 Minutes) com pessoas privadas identificáveis e outra pessoa citada de passagem; payoff fraco
+
+30420 | How To Fail With Elizabeth Day | ON GRIEF… With Mo Gawdat and Bonnie Tyler  | REJEITAR P4 | None-None s | editorial None
+  hook: Bonnie Tyler e o luto
+  payoff: —
+  notas: Luto sincero (irmã nado-morta, irmão, mãe com Alzheimer): sem entretenimento; seria explorar um momento de dor
+
+14393 | 2 Bears, 1 Cave with Tom Segura & Bert Kreischer | The Bears Go Up In Smoke | 2 Bears, 1 Cave | APROVAVEL P2 | 2912.0-2985.0 s | editorial 22
+  hook: 'Nobody has better what-do-drugs-do-to-people stories than Dr. Drew'
+  payoff: 'people on coke run from men in uniform… people on PCP: I'm gonna take your gun' -> 'how do we not give that to our soldiers' / 'Tiger on PCP, can you imagine how great he'd golf'
+  notas: CORREÇÃO: o áudio diz PCP (turbo + large-v3); o comentário 'Dr. Drew said coke vs meth' corrige a memória do apresentador, não a transcrição -> não apresentar a frase como citação verificada do Dr. Drew; excerto da cetamina continua NÃO aprovado (decisão separada)
