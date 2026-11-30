@@ -16,7 +16,10 @@ SKIP = re.compile(r"\b(full episode|trailer|teaser|promo|official video|music vi
                   r"song|sings?|compilation|best of|top \d+|every .* from series|livestream|podcast trailer|#shorts)\b", re.I)
 
 def load_sources(path=os.path.join(HERE, 'sources.json')):
-    return json.load(open(path))
+    src = json.load(open(path)); auto = os.path.join(HERE, 'sources_auto.json')
+    if os.path.exists(auto):                   # probation sources found by expand_sources.py (dropped ones excluded)
+        src['channels'] += [dict(s, series=None) for s in json.load(open(auto))['channels'] if s.get('status') != 'dropped']
+    return src
 
 def used_ids(history_paths):
     ids = set()
@@ -29,7 +32,8 @@ def discover(top=30, per_channel=2, history=(), min_s=45, max_s=480, max_age_day
     pool, log = [], []
     for s in src['channels']:
         try: ids = y.channel_uploads(cl, s['handle'], max_items=50)
-        except Exception as e: log.append((s['handle'], 'ERR ' + str(e)[:60])); continue
+        except y.QuotaGuard as e: log.append((s['handle'], 'QUOTA ' + str(e)[:60])); break      # stop cleanly, keep what we have
+        except Exception as e: log.append((s['handle'], 'ERR ' + str(e)[:60])); continue        # one failing source never stops the rest
         if not ids: log.append((s['handle'], 'handle not found')); continue
         vids = y.video_details(cl, ids)
         asp = {}

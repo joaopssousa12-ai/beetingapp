@@ -1,0 +1,651 @@
+{
+ "channels": [
+  {
+   "handle": "UCeP5_FL11TnvXuvrFvALJyA",
+   "title": "Gaurav Kapoor",
+   "country": "GB",
+   "pillar": "1",
+   "subs": 1730000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCBpYhz2nYLWulLJTTJ9cqsA",
+   "title": "Pranit More Official",
+   "country": "GB",
+   "pillar": "1",
+   "subs": 2590000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCKtIwLrvq-pTJEaWbA7Wisw",
+   "title": "Lucas Zelnick",
+   "country": "US",
+   "pillar": "1",
+   "subs": 485000,
+   "status": "probation",
+   "found_by": "stand up comedy crowd work"
+  },
+  {
+   "handle": "UCai38RWi7uTuT3oJuSMFufw",
+   "title": "Vidit Sharma",
+   "country": "GB",
+   "pillar": "1",
+   "subs": 585000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UC5CzL1x6Jb9widCZ4KmIOLw",
+   "title": "Vikas Kush Sharma",
+   "country": "IN",
+   "pillar": "1",
+   "subs": 559000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCstjsMVvSsV_kT0rworEidA",
+   "title": "Nate Jackson",
+   "country": "US",
+   "pillar": "1",
+   "subs": 873000,
+   "status": "probation",
+   "found_by": "stand up comedy crowd work"
+  },
+  {
+   "handle": "UC4XmmVkTDjkOfFnqt050aog",
+   "title": "Ian Bagg",
+   "country": "US",
+   "pillar": "1",
+   "subs": 349000,
+   "status": "probation",
+   "found_by": "stand up comedy crowd work"
+  },
+  {
+   "handle": "UCGmhWgV9bmslB0Levatl6qA",
+   "title": "Harsh gujral",
+   "country": "GB",
+   "pillar": "1",
+   "subs": 2960000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCw62Qa74SJ4NCdWG3jw7Dfw",
+   "title": "Chris Turner",
+   "country": "US",
+   "pillar": "1",
+   "subs": 566000,
+   "status": "probation",
+   "found_by": "stand up comedy crowd work"
+  },
+  {
+   "handle": "UCULlREa7lPKeU8Vd1RWWOuw",
+   "title": "Joe Dombrowski",
+   "country": "US",
+   "pillar": "1",
+   "subs": 275000,
+   "status": "probation",
+   "found_by": "stand up comedy crowd work"
+  },
+  {
+   "handle": "UCDKKgIxi5uI2QuLoHfN94Sg",
+   "title": "Pranit More Crowdwork Clips",
+   "country": "IN",
+   "pillar": "1",
+   "subs": 268000,
+   "status": "dropped",
+   "found_by": "stand up comedy crowd work",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UC7MgijK9WL_EqCo1juUERwg",
+   "title": "Don't Tell Comedy",
+   "country": "US",
+   "pillar": "1",
+   "subs": 2500000,
+   "status": "dropped",
+   "found_by": "stand up comedy special clips",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCA6007KWe65I1F6dY0tYnKA",
+   "title": "Leanne Morgan Comedy",
+   "country": "US",
+   "pillar": "1",
+   "subs": 601000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCUxc0iEpV8wZV4WLOui0RwQ",
+   "title": "Gabriel Iglesias",
+   "country": "US",
+   "pillar": "1",
+   "subs": 8590000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCv8G-xZ_BBGufjbN6jbvLMQ",
+   "title": "Chocolate Sundaes Comedy",
+   "country": "US",
+   "pillar": "1",
+   "subs": 748000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCgeGN-xr-_k8qpwntGOcVyQ",
+   "title": "Mario Adrion",
+   "country": "US",
+   "pillar": "1",
+   "subs": 546000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCZeedM8IVH_HjjflbU3-Yxg",
+   "title": "Ahren Belisle Comedy",
+   "country": "US",
+   "pillar": "1",
+   "subs": 569000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCvlVuntLjdURVD3b3Hx7kxw",
+   "title": "Dry Bar Comedy",
+   "country": "US",
+   "pillar": "1",
+   "subs": 3090000,
+   "status": "dropped",
+   "found_by": "stand up comedy special clips",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCtw7q4SyOeoCwM1i_3x8lDg",
+   "title": "Comedy Central Stand-Up",
+   "country": "US",
+   "pillar": "1",
+   "subs": 2830000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCJ9hfZ2sU7jFT9isA2rN58Q",
+   "title": "800 Pound Gorilla Media",
+   "country": "US",
+   "pillar": "1",
+   "subs": 692000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCLuYADJ6hESLHX87JnsGbjA",
+   "title": "Josh Johnson",
+   "country": "US",
+   "pillar": "1",
+   "subs": 2770000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCLZc32yrTEMxH1ZO-6fKOzA",
+   "title": "The Andrew Schulz",
+   "country": "US",
+   "pillar": "1",
+   "subs": 3000000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UCQTmZczX5kGRgaPIgpy6CyQ",
+   "title": "Max Amini",
+   "country": "US",
+   "pillar": "1",
+   "subs": 5100000,
+   "status": "probation",
+   "found_by": "stand up comedy special clips"
+  },
+  {
+   "handle": "UC4fZeoNxAXfbIpT3swsVh9w",
+   "title": "Matt and Shane's Secret Podcast",
+   "country": "GB",
+   "pillar": "2",
+   "subs": 880000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCaPOHjHoCbbnxZLHu9wgRRw",
+   "title": "AreYouGarbage? Comedy Podcast",
+   "country": "US",
+   "pillar": "2",
+   "subs": 297000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCzUjeR-Wgr0_iyL_brgx3Fw",
+   "title": "ShxtsnGigs Podcast",
+   "country": "GB",
+   "pillar": "2",
+   "subs": 2380000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCSmxtnPw-aVg_hQ9zLb_Fug",
+   "title": "Podcast Cringe",
+   "country": "GB",
+   "pillar": "2",
+   "subs": 309000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCOgGwJ2o1mxeS4eVb9_UQaw",
+   "title": "FULL SEND Podcast Clips",
+   "country": "US",
+   "pillar": "2",
+   "subs": 570000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCmMsCFzAufSYef6tA8h1hzQ",
+   "title": "You Should Know Podcast",
+   "country": "US",
+   "pillar": "2",
+   "subs": 1170000,
+   "status": "probation",
+   "found_by": "comedy podcast clips"
+  },
+  {
+   "handle": "UCi7GJNg51C3jgmYTUwqoUXA",
+   "title": "Team Coco",
+   "country": "US",
+   "pillar": "2",
+   "subs": 9230000,
+   "status": "probation",
+   "found_by": "comedy podcast full episode"
+  },
+  {
+   "handle": "UC_m9amgaxYJaNcOJfbQf-EA",
+   "title": "Satish Ray",
+   "country": "IN",
+   "pillar": "2",
+   "subs": 1930000,
+   "status": "dropped",
+   "found_by": "comedy podcast full episode",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UC2gzy_aI-luPtEpL-GzQP6w",
+   "title": "A Little Late With Lilly Singh",
+   "country": "US",
+   "pillar": "3",
+   "subs": 522000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UCi_V-NWe_nqsj5AlT3SIN_g",
+   "title": "Good Night with Ben Gleib",
+   "country": "US",
+   "pillar": "3",
+   "subs": 2920000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UC8-Th83bH_thdKZDJCrn88g",
+   "title": "The Tonight Show Starring Jimmy Fallon",
+   "country": "US",
+   "pillar": "3",
+   "subs": 34300000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UCMtFAi84ehTSYSE9XoHefig",
+   "title": "The Late Show with Stephen Colbert",
+   "country": "US",
+   "pillar": "3",
+   "subs": 10600000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UCa6vGFO9ty8v5KZJXQxdhaw",
+   "title": "Jimmy Kimmel Live",
+   "country": "US",
+   "pillar": "3",
+   "subs": 22300000,
+   "status": "dropped",
+   "found_by": "late night talk show interview",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCVTyTA7-g9nopHeHbeuvpRA",
+   "title": "Late Night with Seth Meyers",
+   "country": "US",
+   "pillar": "3",
+   "subs": 5340000,
+   "status": "dropped",
+   "found_by": "late night talk show interview",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCo3nWXH_6vVJ5-xbF3bKb3Q",
+   "title": "Conan O'Brien",
+   "country": "US",
+   "pillar": "3",
+   "subs": 631000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UCVUx0VcNxnHx7ZjuZK5Sthw",
+   "title": "Letterman",
+   "country": "US",
+   "pillar": "3",
+   "subs": 986000,
+   "status": "probation",
+   "found_by": "late night talk show interview"
+  },
+  {
+   "handle": "UCy6kyFxaMqGtpE3pQTflK8A",
+   "title": "Real Time with Bill Maher",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 2990000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCx_8ri2rYergbu_06VNSPlw",
+   "title": "The Behavior Panel",
+   "country": "US",
+   "pillar": "3",
+   "subs": 1180000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCY7dD6waquGnKTZSumPMTlQ",
+   "title": "OxfordUnion",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 2480000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCJjSDX-jUChzOEyok9XYRJQ",
+   "title": "Jubilee",
+   "country": "US",
+   "pillar": "3",
+   "subs": 11100000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCPLprhhvUopJOf3Lvv1hNZQ",
+   "title": "The Big Fat Quiz Channel",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 258000,
+   "status": "probation",
+   "found_by": "british panel show clips"
+  },
+  {
+   "handle": "UC7foTxErVJKorAitAcJuqDA",
+   "title": "BBC Comedy Greats",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 1010000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCeYy3kNtk_vhVSxZhi1WGJw",
+   "title": "Would I Lie To You?",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 347000,
+   "status": "probation",
+   "found_by": "british panel show clips"
+  },
+  {
+   "handle": "UC3ZuVjNO6CAj-DJnXHIBzKg",
+   "title": "Baby, This is Keke Palmer",
+   "country": "US",
+   "pillar": "3",
+   "subs": 1100000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCatt7TBjfBkiJWx8khav_Gg",
+   "title": "Piers Morgan Uncensored",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 4520000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UChJfh0Y4ycfMbf2SHQzRasg",
+   "title": "Loose Women",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 488000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCOlLivh3_AfkjDFy5X7EL5Q",
+   "title": "The Voice UK",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 1900000,
+   "status": "dropped",
+   "found_by": "british panel show clips",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCsZXuHKonP9utl5q2hFCkgA",
+   "title": "Studio C",
+   "country": "US",
+   "pillar": "3",
+   "subs": 3500000,
+   "status": "probation",
+   "found_by": "sketch comedy"
+  },
+  {
+   "handle": "UC3JVlyuEqD9B7VaQp7FSkIQ",
+   "title": "Shoot From The Hip",
+   "country": "GB",
+   "pillar": "3",
+   "subs": 1080000,
+   "status": "probation",
+   "found_by": "sketch comedy"
+  },
+  {
+   "handle": "UCPHJfLg1VeNBsfzzTszpmmQ",
+   "title": "Montreux Comedy",
+   "country": "FR",
+   "pillar": "3",
+   "subs": 2230000,
+   "status": "dropped",
+   "found_by": "sketch comedy",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCxY70x2COyMICgCfEwgVcJg",
+   "title": "Gilly and Keeves",
+   "country": "US",
+   "pillar": "3",
+   "subs": 1130000,
+   "status": "probation",
+   "found_by": "sketch comedy"
+  },
+  {
+   "handle": "UCdN4aXTrHAtfgbVG9HjBmxQ",
+   "title": "Key & Peele",
+   "country": "US",
+   "pillar": "3",
+   "subs": 7390000,
+   "status": "dropped",
+   "found_by": "sketch comedy",
+   "why": "já na lista base (outro handle)"
+  },
+  {
+   "handle": "UCedZvSQVma70F1O67NOuYZw",
+   "title": "MDM Sketch Comedy",
+   "country": "ZA",
+   "pillar": "3",
+   "subs": 1630000,
+   "status": "dropped",
+   "found_by": "sketch comedy",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCRAp1ynxkUjjju_nug6-E-A",
+   "title": "Sketches comedy",
+   "country": "AE",
+   "pillar": "3",
+   "subs": 731000,
+   "status": "dropped",
+   "found_by": "sketch comedy",
+   "why": "idioma/mercado (não inglês) ou fora do público"
+  },
+  {
+   "handle": "UCO22okkf9R0KfKxfqnHKjNA",
+   "title": "Killer Instinct Podcast",
+   "country": "US",
+   "pillar": "4",
+   "subs": 594000,
+   "status": "dropped",
+   "found_by": "storytelling podcast true stories",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCAecLgT7YLg93xBxjyU3jOQ",
+   "title": "HORRORble Podcast",
+   "country": "US",
+   "pillar": "4",
+   "subs": 251000,
+   "status": "dropped",
+   "found_by": "storytelling podcast true stories",
+   "why": "fora da marca (política/debate/talento/true-crime)"
+  },
+  {
+   "handle": "UCqYYyFeJ93cOjv59eX_R5aQ",
+   "title": "Fry Irish",
+   "country": "JM",
+   "pillar": "1",
+   "subs": 732000,
+   "status": "probation",
+   "found_by": "irish comedy"
+  },
+  {
+   "handle": "UCFrj6EBhnHlWqmvuwH1Ue4g",
+   "title": "Fairbairn Films",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 1670000,
+   "status": "probation",
+   "found_by": "irish comedy"
+  },
+  {
+   "handle": "UC6B561H2ARRDvsliZyyYApA",
+   "title": "David Nihill",
+   "country": "US",
+   "pillar": "1",
+   "subs": 358000,
+   "status": "probation",
+   "found_by": "irish comedy"
+  },
+  {
+   "handle": "UC40h_OcHia3R9xGVeIsTDzw",
+   "title": "The Irish Guy",
+   "country": "GB",
+   "pillar": "1",
+   "subs": 384000,
+   "status": "probation",
+   "found_by": "irish comedy"
+  },
+  {
+   "handle": "UCEpHkpv4_CgZIEadjjOv4jA",
+   "title": "Misfit Minds",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 1380000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  },
+  {
+   "handle": "UCcDj9XqT2YQERsdAnHGR7xg",
+   "title": "YeahMad",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 2470000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  },
+  {
+   "handle": "UCcKvm2VL8xTInRggo8A3alA",
+   "title": "Luke Kidgell",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 245000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  },
+  {
+   "handle": "UCVM1uxDwYNhIu3qQ0ejZtzQ",
+   "title": "Sammy Obeid",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 909000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  },
+  {
+   "handle": "UCc35WvHmQjLE8NN4Y_ITmUQ",
+   "title": "Trevor Wallace",
+   "country": "US",
+   "pillar": "1",
+   "subs": 6680000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  },
+  {
+   "handle": "UCEEYC7-n3iCQSyZBAZOmpEg",
+   "title": "OG Crew",
+   "country": "AU",
+   "pillar": "1",
+   "subs": 1700000,
+   "status": "probation",
+   "found_by": "australian comedy"
+  }
+ ]
+}

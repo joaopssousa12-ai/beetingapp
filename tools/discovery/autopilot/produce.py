@@ -34,6 +34,21 @@ def loudness(f):
     r = subprocess.run(['ffmpeg', '-nostdin', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
     m = re.findall(r'I:\s+(-?[\d.]+) LUFS', r); return float(m[-1]) if m else None
 
+def extra_qc(final, words, a, b, meta, max_gap=8.0):
+    """Ronda 7 QC additions: caption coverage (catches an incomplete transcript), black frames, long silences and the
+    REAL source resolution recorded at ingest (never an upscale presented as quality)."""
+    gaps, prev = [], a
+    for s, e, t in words + [[b, b, '']]:
+        if s - prev > max_gap: gaps.append([round(prev - a, 1), round(s - a, 1)])
+        prev = max(prev, e)
+    r = subprocess.run(['ffmpeg', '-nostdin', '-ss', '0.2', '-i', final, '-vf', 'blackdetect=d=0.4:pix_th=0.06', '-af', 'silencedetect=n=-45dB:d=4',
+                        '-f', 'null', '-'], capture_output=True, text=True).stderr
+    blacks = re.findall(r'black_start:([\d.]+) black_end:([\d.]+)', r); sil = re.findall(r'silence_start: ([\d.]+)', r)
+    m = re.search(r'(\d+)x(\d+)', meta.get('source_quality') or ''); w, h = (int(m[1]), int(m[2])) if m else (0, 0)
+    eff = min(h, w * 9 / 16) if w >= h else w
+    return {'caption_gaps': gaps, 'captions_ok': not gaps, 'black_segments': blacks, 'black_ok': not blacks, 'long_silences': sil,
+            'src_effective_h': round(eff) if m else None, 'src_ok': (eff >= 720) if m else True}
+
 def produce(spec):
     od = spec['out_dir']; os.makedirs(od, exist_ok=True); i = spec['id']
     a, b = float(spec['start']), float(spec['end'])
@@ -61,7 +76,8 @@ def produce(spec):
     qc = {'res_ok': (p['w'], p['h']) == (1080, 1920), 'dur_expected': round(b - a + 0.1, 1), 'dur': round(p['dur'], 1),
           'dur_ok': abs(p['dur'] - (b - a + 0.1)) < 0.6, 'audio': p['audio'], 'lufs': lu, 'lufs_ok': lu is not None and -21 <= lu <= -15,
           'n_caption_words': len(words), 'first_words': ' '.join(w[2] for w in words[:10]), 'last_words': ' '.join(w[2] for w in words[-12:])}
-    qc['pass'] = all(qc[k] for k in ('res_ok', 'dur_ok', 'audio', 'lufs_ok')) and qc['n_caption_words'] > 0
+    qc.update(extra_qc(final, words, a, b, spec.get('meta', {})))
+    qc['pass'] = all(qc[k] for k in ('res_ok', 'dur_ok', 'audio', 'lufs_ok', 'captions_ok', 'black_ok', 'src_ok')) and qc['n_caption_words'] > 0
     for f in (base, branded): os.remove(f)          # intermediates only (never sources)
     rec = dict(spec, final=final, cover_file=cover, sheet=sheet, qc=qc)
     json.dump(rec, open(os.path.join(od, i + '.json'), 'w'), ensure_ascii=False, indent=1)
