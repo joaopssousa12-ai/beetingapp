@@ -1,0 +1,28 @@
+{
+ "_doc": "Canais oficiais para a descoberta autónoma. country orienta a prioridade (GB > US > IE/CA/AU); pillar e series são só sugestões — a série final decide-se pelo conteúdo do momento. Handles inexistentes custam 1 unidade e ficam no log.",
+ "channels": [
+  {"handle": "@OfficialGrahamNorton", "country": "GB", "pillar": "3", "series": "THE BEST OF BRITISH TV"},
+  {"handle": "@jimmycarr", "country": "GB", "pillar": "1", "series": "CROWD WORK CHAOS"},
+  {"handle": "@MichaelMcIntyre", "country": "GB", "pillar": "1", "series": "BRITISH COMEDY"},
+  {"handle": "@BBCComedyGreats", "country": "GB", "pillar": "1", "series": "BRITISH COMEDY"},
+  {"handle": "@Taskmaster", "country": "GB", "pillar": "3", "series": "THE BEST OF BRITISH TV"},
+  {"handle": "@WouldILieToYou", "country": "GB", "pillar": "3", "series": "THE BEST OF BRITISH TV"},
+  {"handle": "@8OutOf10Cats", "country": "GB", "pillar": "3", "series": "THE BEST OF BRITISH TV"},
+  {"handle": "@RomeshRanganathan", "country": "GB", "pillar": "2", "series": "BRITISH COMEDY"},
+  {"handle": "@JoshWiddicombe", "country": "GB", "pillar": "1", "series": "BRITISH COMEDY"},
+  {"handle": "@RobBeckett", "country": "GB", "pillar": "1", "series": "BRITISH COMEDY"},
+  {"handle": "@donttellcomedy", "country": "US", "pillar": "1", "series": "CROWD WORK CHAOS"},
+  {"handle": "@DryBarComedy", "country": "US", "pillar": "1", "series": "MIC DROP MOMENTS"},
+  {"handle": "@netflixisajoke", "country": "US", "pillar": "1", "series": "MIC DROP MOMENTS"},
+  {"handle": "@LateNightSeth", "country": "US", "pillar": "3", "series": "CELEBRITY STORIES"},
+  {"handle": "@JimmyKimmelLive", "country": "US", "pillar": "3", "series": "CELEBRITY STORIES"},
+  {"handle": "@FirstWeFeast", "country": "US", "pillar": "3", "series": "CELEBRITY STORIES"},
+  {"handle": "@TheoVonClips", "country": "US", "pillar": "2", "series": "PODCAST STORIES THAT SOUND FAKE"},
+  {"handle": "@BadFriends", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES"},
+  {"handle": "@KeyAndPeele", "country": "US", "pillar": "3", "series": "MIC DROP MOMENTS"},
+  {"handle": "@justforlaughs", "country": "CA", "pillar": "1", "series": "CROWD WORK CHAOS"},
+  {"handle": "@CBCComedy", "country": "CA", "pillar": "1", "series": "MIC DROP MOMENTS"},
+  {"handle": "@FoilArmsandHog", "country": "IE", "pillar": "3", "series": "BRITISH COMEDY"},
+  {"handle": "@AuntyDonna", "country": "AU", "pillar": "3", "series": "MIC DROP MOMENTS"}
+ ]
+}
