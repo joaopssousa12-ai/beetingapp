@@ -35,7 +35,7 @@ DISCUSSION = re.compile(r"\b(i think|i believe|i disagree|i agree|actually|in my
                         r"the problem (?:is|with)|people (?:need|should)|we need)\b", re.I)
 
 VISUAL = re.compile(r"\b(face|faces|staring|stare|looking (?:at|to)|look on|zoom|hair|eyes|outfit|background|camera|"
-                    r"running (?:his|her) hands|in (?:his|her) hair|cut here|the edit)\b", re.I)
+                    r"running (?:his|her) hands|in (?:his|her) hair|cut here|the edit|shoves?|throw(?:s|ing)?|holding|danc(?:e|es|ing)|goofy|wearing|costume|prop)\b", re.I)
 
 def needs_video(text):
     """True when the comment points at something SEEN (a face, a zoom, hair): audio alone cannot confirm it."""
