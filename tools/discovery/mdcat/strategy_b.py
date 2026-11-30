@@ -73,3 +73,32 @@ def map_video_to_audio(t_video, video_dur, audio_dur, audio_segs=None, words=(),
         hits = [s for s in audio_segs if s[0] is not None and abs(s[0] - est) <= radius and any(w in s[3].lower() for w in words)]
         if hits: return min(hits, key=lambda s: abs(s[0] - est))[0], 'confirmado por texto'
     return round(est, 1), 'estimativa por duração (por confirmar)'
+
+
+def confirm_in_audio(audio_segs, words, est, radius=300, span=30.0, min_distinct=2):
+    """v3 (30/11): a comment's words confirm a time only if >=2 DIFFERENT words fall inside the same 30 s span
+    (a single common word, e.g. a name said all episode, confirmed a wrong time in Round 4). Returns (t, how, n_words)."""
+    hits = [(s[0], w) for s in audio_segs if s[0] is not None and abs(s[0] - est) <= radius
+            for w in words if w in s[3].lower()]
+    best = None
+    for t0, _ in hits:
+        ws = {w for t, w in hits if 0 <= t - t0 <= span}
+        if len(ws) >= min_distinct and (not best or len(ws) > best[2] or (len(ws) == best[2] and abs(t0 - est) < abs(best[0] - est))):
+            best = (t0, 'confirmado por texto (>=2 palavras)', len(ws))
+    return best or (round(est, 1), 'não confirmado (estimativa por duração)', len({w for _, w in hits}))
+
+
+def confirm_rare(audio_segs, words, est, radius=240, span=30.0):
+    """v4 (30/11): confirm with the comment's words weighted by RARITY in the window. A word said in many segments
+    (a host's name) is no evidence; a word said 1-2 times is. Score of a 30 s span = sum over distinct words of
+    1/count_in_window. Confirmed when score >= 1.0 (one rare word, or several semi-rare). Ties -> nearest to estimate."""
+    near = [s for s in audio_segs if s[0] is not None and abs(s[0] - est) <= radius]
+    cnt = {w: sum(1 for s in near if w in s[3].lower()) for w in words}
+    hits = [(s[0], w) for s in near for w in words if cnt[w] and w in s[3].lower()]
+    best = None
+    for t0, _ in hits:
+        ws = {w for t, w in hits if 0 <= t - t0 <= span}
+        sc = sum(1 / cnt[w] for w in ws)
+        if sc >= 1.0 and (not best or sc > best[2] + 1e-9 or (abs(sc - best[2]) < 1e-9 and abs(t0 - est) < abs(best[0] - est))):
+            best = (t0, 'confirmado por texto (palavras raras)', round(sc, 2))
+    return best or (round(est, 1), 'não confirmado (estimativa por duração)', 0)

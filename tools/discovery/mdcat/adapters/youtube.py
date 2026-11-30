@@ -66,7 +66,7 @@ def chapters(description):
         if m: out.append((_hms(m.group(1)), m.group(2).strip()[:120]))
     return out if len(out) >= 3 and out[0][0] == 0 else []
 
-def timestamp_comments(video_id, pages=1):
+def timestamp_comments(video_id, pages=1, include_owner=False):
     """API only (commentThreads.list, 1 unit/page): comments with timestamps = moments the audience liked."""
     if not API_ON: return {'status': 'requires API key', 'items': []}
     y, cl = _api(); y.COST.setdefault('commentThreads', ('general', 1)); out, tok = [], None
@@ -77,9 +77,10 @@ def timestamp_comments(video_id, pages=1):
         for t in b.get('items', []):
             s = t['snippet']['topLevelComment']['snippet']; txt = s.get('textDisplay', '')
             # the channel's own (usually pinned) comment lists its chapters/promo -> not an audience signal
-            if (s.get('authorChannelId') or {}).get('value') and s['authorChannelId']['value'] == t['snippet'].get('channelId'): continue
+            owner = bool((s.get('authorChannelId') or {}).get('value')) and s['authorChannelId']['value'] == t['snippet'].get('channelId')
+            if owner and not include_owner: continue
             for m in TS.finditer(txt):
-                out.append({'t': _hms(m.group(0)), 'likes': s.get('likeCount', 0), 'text': txt[:200]})
+                out.append({'t': _hms(m.group(0)), 'likes': s.get('likeCount', 0), 'text': txt[:300], 'owner': owner})
         tok = b.get('nextPageToken')
         if not tok: break
     return {'status': 'ok', 'items': sorted(out, key=lambda x: -x['likes'])}
