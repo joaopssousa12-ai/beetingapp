@@ -31,7 +31,9 @@ def job(c, jobname, item, stage, fn):
 
 def cmd_discover(c, a):
     import discover as D
-    picked, log, q = D.discover(a.top, history=[os.path.join(ROOT, p) for p in ('md/growth_posted.txt', 'md/growth/usados.txt')])
+    hist = os.path.join(WORK, 'used_ids.txt')       # everything already in the catalog of candidates counts as seen
+    open(hist, 'w').write('\n'.join(r[0] for r in c.execute("SELECT video_id FROM candidates WHERE video_id IS NOT NULL")))
+    picked, log, q = D.discover(a.top, history=[os.path.join(ROOT, p) for p in ('md/growth_posted.txt', 'md/growth/usados.txt')] + [hist])
     n_new = 0
     for r in picked:
         rec = {'source_kind': 'yt_clip', 'source_ref': 'yt:' + r['video'], 'video_id': r['video'], 'channel': r['channel'], 'programme': r['channel'],
@@ -42,6 +44,11 @@ def cmd_discover(c, a):
         cid, new = E.upsert(c, rec); n_new += new
         if not r['horizontal']: E.set_state(c, cid, editorial_state='RESERVA')
     print(f'descoberta: {len(picked)} candidatos ({n_new} novos), quota {q}'); [print(' ', *l) for l in log if 'ERR' in str(l) or 'not found' in str(l)]
+    if not a.no_catalog:                             # Ronda 8: the RSS/podcast catalog is part of every discovery run
+        import catalog_bridge as B
+        short, st = B.triage(c, a.per_show); linked, ns, q = B.link(c, short, a.max_search)
+        print(f"catálogo: {st['episodes_scanned']} episódios triados em {st['shows']} programas, shortlist {len(short)}, "
+              f"com vídeo oficial {sum(1 for r in linked if r['video'])}, novos {B.promote(c, linked, a.promote)}, quota {q}")
 
 def cmd_queue(c, a):
     import acquire as A
@@ -140,7 +147,8 @@ def cmd_status(c, a):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
-    p = sp.add_parser('discover'); p.add_argument('--top', type=int, default=40)
+    p = sp.add_parser('discover'); p.add_argument('--top', type=int, default=48); p.add_argument('--no-catalog', action='store_true')
+    p.add_argument('--per-show', type=int, default=12); p.add_argument('--max-search', type=int, default=10); p.add_argument('--promote', type=int, default=60)
     p = sp.add_parser('queue'); p.add_argument('--limit', type=int, default=12)
     p = sp.add_parser('ingest'); p.add_argument('cand'); p.add_argument('route'); p.add_argument('url')
     sp.add_parser('analyse')

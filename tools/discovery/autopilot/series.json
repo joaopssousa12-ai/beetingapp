@@ -1,0 +1,23 @@
+{
+ "_doc": "Mic Drop series (Master Brief v2.0, sec. 4) organised by content line. line: clips = label on a third-party moment (simple edit, NO AI voice); originals = made by us (original script + AI voice); both = works as a clip label AND as an Original format. Same visual identity for all (cover style A, #FFD60A); the series shows up in the hook, the caption hashtag and/or the cover title, never as a new design.",
+ "series": [
+  {"name": "MIC DROP MOMENTS", "line": "clips", "pillars": ["1", "2", "3", "4"], "tag": "#MicDropMoments", "default": true},
+  {"name": "NO WAY THAT HAPPENED", "line": "both", "pillars": ["1", "2", "4"], "tag": "#NoWayThatHappened", "original_as": "narrated recap of 2-3 'sounds fake' stories with the real clip as proof"},
+  {"name": "BRITISH COMEDY", "line": "clips", "pillars": ["1", "2", "3"], "tag": "#BritishComedy"},
+  {"name": "CELEBRITY STORIES", "line": "clips", "pillars": ["2", "3", "4"], "tag": "#CelebrityStories"},
+  {"name": "WILD PODCAST TAKES", "line": "both", "pillars": ["2", "4"], "tag": "#WildPodcastTakes", "original_as": "MIC DROP REACTS-style verdict on a take: agree / disagree, with the clip"},
+  {"name": "CROWD WORK CHAOS", "line": "clips", "pillars": ["1"], "tag": "#CrowdWork"},
+  {"name": "PODCAST STORIES THAT SOUND FAKE", "line": "clips", "pillars": ["2", "4"], "tag": "#PodcastStories"},
+  {"name": "THE AWKWARD MOMENT", "line": "clips", "pillars": ["2", "3"], "tag": "#Awkward"},
+  {"name": "ONE STORY, ONE PUNCHLINE", "line": "clips", "pillars": ["1", "2"], "tag": "#OneStoryOnePunchline"},
+  {"name": "THE BEST OF BRITISH TV", "line": "clips", "pillars": ["3"], "tag": "#BritishTV"},
+  {"name": "TOP 5", "line": "originals", "pillars": ["1", "2", "3", "4"], "tag": "#Top5", "needs": "5 moments from DIFFERENT episodes, written criteria, original commentary between them"},
+  {"name": "RANKED", "line": "originals", "pillars": ["1", "2", "3", "4"], "tag": "#Ranked", "needs": "explicit criteria, 3-6 items, our verdict"},
+  {"name": "YOU WON'T BELIEVE THIS STORY", "line": "originals", "pillars": ["4"], "tag": "#UnbelievableStory", "needs": "one real story told in our words (setup, context, turn, payoff); claims labelled as claims; the original clip as evidence"},
+  {"name": "MIC DROP REACTS", "line": "originals", "pillars": ["1", "2", "3", "4"], "tag": "#MicDropReacts", "needs": "our commentary is the point, not a voice over a clip"},
+  {"name": "WHO WINS?", "line": "originals", "pillars": ["1", "2", "3"], "tag": "#WhoWins", "needs": "2 moments head to head, audience votes in comments"},
+  {"name": "THE MIC DROP LIST", "line": "originals", "pillars": ["1", "2", "3", "4"], "tag": "#MicDropList", "needs": "freer list (3-4 items) with the house angle"},
+  {"name": "MIC DROP ORIGINALS", "line": "originals", "umbrella": true, "tag": "#MicDropOriginals"}
+ ],
+ "mix_guidance": "80-90% Clips / 10-20% Originals as an experimental reference, starting with 1 Original per week; not a quota."
+}
