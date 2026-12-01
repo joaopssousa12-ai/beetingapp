@@ -1,0 +1,21 @@
+{
+ "id": "orig02_top5_queen", "series": "TOP 5", "pillar": "3", "status": "APROVADO (conceito A, Ronda 9) — produção",
+ "chip": "MIC DROP ORIGINALS", "cover": {"src_beat": 9, "t": 266, "name": "Top 5", "title": "CELEBS WHO MET|THE QUEEN"},
+ "angle": "Ranked by how badly it went: same event for everyone - meeting the Queen - five different disasters.",
+ "beats": [
+  {"card": {"kicker": "TOP 5", "title": "CELEBS WHO MET\nTHE QUEEN", "sub": "ranked by how badly it went", "bg": {"cand": "m_da2e50fc4ef8", "t": 266}}, "dur": 2.0, "sfx": "whoosh"},
+  {"clip": "m_2ffc0ea6f604", "start": 318.4, "end": 336.9, "badge": "5", "name": "DANIEL CRAIG", "context": "the Queen roasted James Bond"},
+  {"card": {"kicker": "#4", "title": "KUNAL NAYYAR", "bg": {"cand": "m_52912b81ef20", "t": 145}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_52912b81ef20", "start": 138.2, "end": 157.0, "badge": "4", "name": "KUNAL NAYYAR", "context": "mid panic attack at the palace"},
+  {"card": {"kicker": "#3", "title": "SIMON PEGG", "bg": {"cand": "m_34fb2ebaf193", "t": 135}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_34fb2ebaf193", "start": 127.8, "end": 146.4, "badge": "3", "name": "SIMON PEGG", "context": "30 seconds of royal silence"},
+  {"card": {"kicker": "#2", "title": "MICHAEL SHEEN", "bg": {"cand": "m_59386df990ba", "t": 158}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_59386df990ba", "start": 148.1, "end": 166.2, "badge": "2", "name": "MICHAEL SHEEN", "context": "she gave him an OBE... then this"},
+  {"card": {"kicker": "#1", "title": "JACKIE CHAN", "bg": {"cand": "m_da2e50fc4ef8", "t": 266}}, "dur": 1.0, "sfx": "hit"},
+  {"clip": "m_da2e50fc4ef8", "start": 238.7, "end": 273.6, "badge": "1", "name": "JACKIE CHAN", "context": "his brain fully shut down"},
+  {"card": {"kicker": "YOUR CALL", "title": "WHO HAD IT\nWORST?", "sub": "comment your #1"}, "dur": 2.0, "sfx": "ding"}
+ ],
+ "caption": "Top 5 celebs who met the Queen… ranked by how badly it went 👑😬 Who had it worst? #Top5 #MicDropOriginals #TheQueen #CelebrityStories #GrahamNorton",
+ "sources": ["https://www.youtube.com/watch?v=CGs9GlVZ-s4", "https://www.youtube.com/watch?v=5-Bo4Ddkj5o", "https://www.youtube.com/watch?v=muj-GuD18_I", "https://www.youtube.com/watch?v=7OQWxl5rSAk", "https://www.youtube.com/watch?v=kkt4BBLAZck"],
+ "rights": "DIREITOS POR VERIFICAR"
+}
