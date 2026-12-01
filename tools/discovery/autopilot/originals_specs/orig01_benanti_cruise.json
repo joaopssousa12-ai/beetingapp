@@ -7,18 +7,55 @@
  "speed": 1.08,
  "chip": "MIC DROP ORIGINALS",
  "angle": "A Broadway star's divorce, fixed by the least likely gig on earth. Our narration carries the story; her own words are the proof at each turn.",
- "cover": {"src_beat": 1, "t": 112.0, "name": "Laura Benanti", "title": "DIVORCED.|THEN THIS CRUISE"},
+ "cover": {
+  "src_beat": 1,
+  "t": 112.0,
+  "name": "Laura Benanti",
+  "title": "DIVORCED.|THEN THIS CRUISE"
+ },
  "beats": [
-  {"vo": "Broadway star Laura Benanti was going through her second divorce when her agent called with the strangest job offer of her life.", "label": "YOU WON'T BELIEVE THIS"},
-  {"clip": "m_55d7b7492278", "start": 104.4, "end": 119.1, "label": "LAURA BENANTI · THE MOTH"},
-  {"vo": "She said yes. On one condition. Her mum, her dad and her little sister were coming too. Two thousand men in Speedos. One family in turtlenecks."},
-  {"clip": "m_55d7b7492278", "start": 400.2, "end": 444.6, "label": "HER DAD HAD A SYSTEM"},
-  {"vo": "Then came the final night. Her show was booked right before the ship's leather party. Nobody had time to change."},
-  {"clip": "m_55d7b7492278", "start": 507.1, "end": 525.2, "label": "THE LAST NIGHT"},
-  {"vo": "The ending? A note from the captain was taped to her door. She threw it into the sea and slept like a starfish. Would you have kept the note?", "bg": {"cand": "m_55d7b7492278", "t": 760}, "label": "THE ENDING"}
+  {
+   "vo": "Broadway star Laura Benanti was going through her second divorce when her agent called with the strangest job offer of her life.",
+   "label": "YOU WON'T BELIEVE THIS"
+  },
+  {
+   "clip": "m_55d7b7492278",
+   "start": 104.4,
+   "end": 119.1,
+   "label": "LAURA BENANTI · THE MOTH"
+  },
+  {
+   "vo": "She said yes. On one condition. Her mum, her dad and her little sister were coming too. Two thousand men in Speedos. One family in turtlenecks."
+  },
+  {
+   "clip": "m_55d7b7492278",
+   "start": 400.2,
+   "end": 444.6,
+   "label": "HER DAD HAD A SYSTEM"
+  },
+  {
+   "vo": "Then came the final night. Her show was booked right before the ship's leather party. Nobody had time to change."
+  },
+  {
+   "clip": "m_55d7b7492278",
+   "start": 507.1,
+   "end": 525.2,
+   "label": "THE LAST NIGHT"
+  },
+  {
+   "vo": "The ending? A note from the captain was taped to her door. She threw it into the sea and slept like a starfish. Would you have kept the note?",
+   "bg": {
+    "cand": "m_55d7b7492278",
+    "t": 760
+   },
+   "label": "THE ENDING"
+  }
  ],
  "caption": "She went through a divorce... then took her whole family on a gay cruise to Alaska 🛳️ Story told by Laura Benanti at The Moth. #YouWontBelieveThisStory #MicDropOriginals #TheMoth #storytime",
- "sources": ["https://www.youtube.com/watch?v=MXQgjVVhcEY"],
+ "sources": [
+  "https://www.youtube.com/watch?v=MXQgjVVhcEY"
+ ],
  "rights": "DIREITOS POR VERIFICAR",
- "ai_voice": "Kokoro TTS bm_george (local, Apache-2.0). Label as AI-generated voice on TikTok."
+ "ai_voice": "Kokoro TTS bm_george (local, Apache-2.0). Label as AI-generated voice on TikTok.",
+ "status": "REJEITADO pelo utilizador (01-12-2026): voz IA e narração interrompem a história. Não repetir."
 }

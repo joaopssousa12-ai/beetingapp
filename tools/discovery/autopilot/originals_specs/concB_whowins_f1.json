@@ -1,0 +1,14 @@
+{
+ "id": "concB_whowins_f1", "series": "WHO WINS?", "pillar": "3", "status": "CONCEITO — aguarda escolha",
+ "chip": "MIC DROP ORIGINALS", "cover": {"src_beat": 2, "t": 40, "name": "Who wins?", "title": "WORST DRIVING|LESSON"},
+ "angle": "Same job, two F1 drivers: teach Amelia Dimoldenberg to drive. Two chaotic lessons head to head; the audience picks the bigger disaster.",
+ "beats": [
+  {"vs": {"a": {"cand": "m_66cb09cf76df", "t": 150, "name": "CARLOS SAINZ"}, "b": {"cand": "m_3d09e0f73622", "t": 45, "name": "OSCAR PIASTRI"}, "question": "WORST DRIVING LESSON?"}, "dur": 2.2, "sfx": "hit"},
+  {"card": {"kicker": "A", "title": "CARLOS SAINZ", "bg": {"cand": "m_66cb09cf76df", "t": 150}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_66cb09cf76df", "start": 120, "end": 175, "badge": "A", "name": "CARLOS SAINZ", "context": "she's never driven. he's in an F1 paddock."},
+  {"card": {"kicker": "B", "title": "OSCAR PIASTRI", "bg": {"cand": "m_3d09e0f73622", "t": 45}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_3d09e0f73622", "start": 30, "end": 85, "badge": "B", "name": "OSCAR PIASTRI", "context": "lesson two. same problem."},
+  {"vs": {"a": {"cand": "m_66cb09cf76df", "t": 150, "name": "CARLOS SAINZ"}, "b": {"cand": "m_3d09e0f73622", "t": 45, "name": "OSCAR PIASTRI"}, "question": "WHO WINS? A OR B"}, "dur": 2.5, "sfx": "ding"}
+ ],
+ "caption": "Two F1 drivers. One terrified driving student. Who had the worse lesson — A or B? 🏎️ #WhoWins #MicDropOriginals #F1 #PassengerPrincess #AmeliaDimoldenberg"
+}

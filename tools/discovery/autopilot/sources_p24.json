@@ -1,42 +1,427 @@
 {
- "_doc": "Ronda 8: official podcast channels and OFFICIAL CLIP PAGES (P2/P4 first). Every handle/id was resolved with channels.list on 30-11-2026. 'show_id' links the channel to the mdcat show (RSS) so catalog episodes can be matched to official clips. kind: clips = short official highlights (preferred: 1080p, moment already isolated); full = full episodes (long -> usually 360p via vidIQ: reserve). max_s: longest clip accepted from that source. evergreen: no age limit (old moments are as good as new ones).",
+ "_doc": "Ronda 8: official podcast channels and OFFICIAL CLIP PAGES (P2/P4 first). Every handle/id was resolved with channels.list on 30-11-2026. 'show_id' links the channel to the mdcat show (RSS) so catalog episodes can be matched to official clips. kind: clips = short official highlights (preferred: 1080p, moment already isolated); full = full episodes (long -> usually 360p via vidIQ: reserve). max_s: longest clip accepted from that source. evergreen: no age limit (old moments are as good as new ones). Ronda 9: entertainment moments from ANY genre (science, sport, business, culture) - the moment is judged, not the show's genre.",
  "channels": [
-  {"handle": "@TheoVonClips", "country": "US", "pillar": "2", "series": "PODCAST STORIES THAT SOUND FAKE", "kind": "clips", "show_id": 26, "max_s": 900, "evergreen": true},
-  {"handle": "@TheoVon", "country": "US", "pillar": "2", "series": "PODCAST STORIES THAT SOUND FAKE", "kind": "full", "show_id": 26},
-  {"handle": "@BadFriendsClips", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "clips", "show_id": 22, "max_s": 900, "evergreen": true},
-  {"handle": "@YMHClips", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "clips", "show_id": 25, "max_s": 900, "evergreen": true},
-  {"handle": "@YMHStudios", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "full", "show_id": 24},
-  {"handle": "@TigerBellyClips", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "clips", "show_id": 23, "max_s": 900, "evergreen": true},
-  {"handle": "@FlagrantClips", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "clips", "max_s": 900},
-  {"handle": "@StavvysWorld", "country": "US", "pillar": "2", "series": "PODCAST STORIES THAT SOUND FAKE", "kind": "mixed", "show_id": 29, "max_s": 900},
-  {"handle": "@RickGlassman", "country": "US", "pillar": "2", "series": "WILD PODCAST TAKES", "kind": "mixed", "max_s": 900},
-  {"handle": "@SmartLess", "country": "US", "pillar": "2", "series": "CELEBRITY STORIES", "kind": "mixed", "show_id": 20, "max_s": 900},
-  {"handle": "@TeamCoco", "country": "US", "pillar": "2", "series": "CELEBRITY STORIES", "kind": "clips", "show_id": 19, "max_s": 900, "evergreen": true},
-  {"handle": "@KillTony", "country": "US", "pillar": "1", "series": "CROWD WORK CHAOS", "kind": "mixed", "show_id": 3, "max_s": 900},
-  {"handle": "@OffMenuPodcast", "country": "GB", "pillar": "2", "series": "BRITISH COMEDY", "kind": "clips", "show_id": 9, "max_s": 900, "evergreen": true},
-  {"handle": "@parentinghell", "country": "GB", "pillar": "2", "series": "BRITISH COMEDY", "kind": "clips", "show_id": 8, "max_s": 900, "evergreen": true},
-  {"handle": "@nstaaf", "country": "GB", "pillar": "2", "series": "THE MIC DROP LIST", "kind": "mixed", "show_id": 13, "max_s": 900, "evergreen": true},
-  {"handle": "@JackWhitehall", "country": "GB", "pillar": "2", "series": "BRITISH COMEDY", "kind": "mixed", "max_s": 900},
-  {"handle": "@The2Johnnies", "country": "IE", "pillar": "2", "series": "BRITISH COMEDY", "kind": "mixed", "show_id": 39, "max_s": 900, "evergreen": true},
-  {"handle": "@HamishandAndy", "country": "AU", "pillar": "2", "series": "MIC DROP MOMENTS", "kind": "mixed", "show_id": 31, "max_s": 900, "evergreen": true},
-  {"handle": "@fitzywippakate", "country": "AU", "pillar": "2", "series": "MIC DROP MOMENTS", "kind": "clips", "show_id": 32, "max_s": 600},
-  {"handle": "@JREClips", "country": "US", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "clips", "show_id": 64, "max_s": 900, "evergreen": true},
-  {"handle": "@TheDiaryOfACEO", "country": "GB", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "show_id": 56, "max_s": 900, "evergreen": true},
-  {"handle": "@ChrisWillx", "country": "GB", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "show_id": 55, "max_s": 900},
-  {"handle": "@HighPerformancePodcast", "country": "GB", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "show_id": 90554, "max_s": 900},
-  {"handle": "@restishistorypod", "country": "GB", "pillar": "4", "series": "THE MIC DROP LIST", "kind": "mixed", "show_id": 90551, "max_s": 900, "evergreen": true},
-  {"handle": "@TheMoth", "country": "US", "pillar": "4", "series": "NO WAY THAT HAPPENED", "kind": "clips", "show_id": 50, "max_s": 900, "evergreen": true},
-  {"handle": "@snapjudgment", "country": "US", "pillar": "4", "series": "NO WAY THAT HAPPENED", "kind": "clips", "show_id": 51, "max_s": 900, "evergreen": true},
-  {"handle": "@StoryCorps", "country": "US", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "clips", "max_s": 600, "evergreen": true},
-  {"handle": "@SoftWhiteUnderbelly", "country": "US", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "max_s": 900, "evergreen": true},
-  {"handle": "@DannyJonesClips", "country": "US", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "clips", "max_s": 900, "evergreen": true},
-  {"handle": "@ShawnRyanShow", "country": "US", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "max_s": 900},
-  {"handle": "@louistheroux", "country": "GB", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "show_id": 54, "max_s": 900, "evergreen": true},
-  {"handle": "@TheImperfectsPodcast", "country": "AU", "pillar": "4", "series": "YOU WON'T BELIEVE THIS STORY", "kind": "mixed", "show_id": 90562, "max_s": 900, "evergreen": true},
-  {"handle": "@ClubShayShay", "country": "US", "pillar": "4", "series": "CELEBRITY STORIES", "kind": "mixed", "max_s": 900},
-  {"handle": "@impaulsive", "country": "US", "pillar": "4", "series": "CELEBRITY STORIES", "kind": "mixed", "max_s": 900},
-  {"handle": "@CallHerDaddy", "country": "US", "pillar": "3", "series": "CELEBRITY STORIES", "kind": "mixed", "show_id": 56977, "max_s": 900},
-  {"handle": "@ArmchairExpertPod", "country": "US", "pillar": "3", "series": "CELEBRITY STORIES", "kind": "mixed", "show_id": 42, "max_s": 900},
-  {"handle": "@ameliadimoldenberg", "country": "GB", "pillar": "3", "series": "THE AWKWARD MOMENT", "kind": "mixed", "max_s": 900, "evergreen": true}
+  {
+   "handle": "@TheoVonClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "PODCAST STORIES THAT SOUND FAKE",
+   "kind": "clips",
+   "show_id": 26,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@TheoVon",
+   "country": "US",
+   "pillar": "2",
+   "series": "PODCAST STORIES THAT SOUND FAKE",
+   "kind": "full",
+   "show_id": 26
+  },
+  {
+   "handle": "@BadFriendsClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "clips",
+   "show_id": 22,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@YMHClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "clips",
+   "show_id": 25,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@YMHStudios",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "full",
+   "show_id": 24
+  },
+  {
+   "handle": "@TigerBellyClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "clips",
+   "show_id": 23,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@FlagrantClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "clips",
+   "max_s": 900
+  },
+  {
+   "handle": "@StavvysWorld",
+   "country": "US",
+   "pillar": "2",
+   "series": "PODCAST STORIES THAT SOUND FAKE",
+   "kind": "mixed",
+   "show_id": 29,
+   "max_s": 900
+  },
+  {
+   "handle": "@RickGlassman",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "mixed",
+   "max_s": 900
+  },
+  {
+   "handle": "@SmartLess",
+   "country": "US",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "show_id": 20,
+   "max_s": 900
+  },
+  {
+   "handle": "@TeamCoco",
+   "country": "US",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "clips",
+   "show_id": 19,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@KillTony",
+   "country": "US",
+   "pillar": "1",
+   "series": "CROWD WORK CHAOS",
+   "kind": "mixed",
+   "show_id": 3,
+   "max_s": 900
+  },
+  {
+   "handle": "@OffMenuPodcast",
+   "country": "GB",
+   "pillar": "2",
+   "series": "BRITISH COMEDY",
+   "kind": "clips",
+   "show_id": 9,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@parentinghell",
+   "country": "GB",
+   "pillar": "2",
+   "series": "BRITISH COMEDY",
+   "kind": "clips",
+   "show_id": 8,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@nstaaf",
+   "country": "GB",
+   "pillar": "2",
+   "series": "THE MIC DROP LIST",
+   "kind": "mixed",
+   "show_id": 13,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@JackWhitehall",
+   "country": "GB",
+   "pillar": "2",
+   "series": "BRITISH COMEDY",
+   "kind": "mixed",
+   "max_s": 900
+  },
+  {
+   "handle": "@The2Johnnies",
+   "country": "IE",
+   "pillar": "2",
+   "series": "BRITISH COMEDY",
+   "kind": "mixed",
+   "show_id": 39,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@HamishandAndy",
+   "country": "AU",
+   "pillar": "2",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "show_id": 31,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@fitzywippakate",
+   "country": "AU",
+   "pillar": "2",
+   "series": "MIC DROP MOMENTS",
+   "kind": "clips",
+   "show_id": 32,
+   "max_s": 600
+  },
+  {
+   "handle": "@JREClips",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "clips",
+   "show_id": 64,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@TheDiaryOfACEO",
+   "country": "GB",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 56,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@ChrisWillx",
+   "country": "GB",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 55,
+   "max_s": 900
+  },
+  {
+   "handle": "@HighPerformancePodcast",
+   "country": "GB",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 90554,
+   "max_s": 900
+  },
+  {
+   "handle": "@restishistorypod",
+   "country": "GB",
+   "pillar": "4",
+   "series": "THE MIC DROP LIST",
+   "kind": "mixed",
+   "show_id": 90551,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@TheMoth",
+   "country": "US",
+   "pillar": "4",
+   "series": "NO WAY THAT HAPPENED",
+   "kind": "clips",
+   "show_id": 50,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@snapjudgment",
+   "country": "US",
+   "pillar": "4",
+   "series": "NO WAY THAT HAPPENED",
+   "kind": "clips",
+   "show_id": 51,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@StoryCorps",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "clips",
+   "max_s": 600,
+   "evergreen": true
+  },
+  {
+   "handle": "@SoftWhiteUnderbelly",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@DannyJonesClips",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "clips",
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@ShawnRyanShow",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "max_s": 900
+  },
+  {
+   "handle": "@louistheroux",
+   "country": "GB",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 54,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@TheImperfectsPodcast",
+   "country": "AU",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 90562,
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@ClubShayShay",
+   "country": "US",
+   "pillar": "4",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900
+  },
+  {
+   "handle": "@impaulsive",
+   "country": "US",
+   "pillar": "4",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900
+  },
+  {
+   "handle": "@CallHerDaddy",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "show_id": 56977,
+   "max_s": 900
+  },
+  {
+   "handle": "@ArmchairExpertPod",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "show_id": 42,
+   "max_s": 900
+  },
+  {
+   "handle": "@ameliadimoldenberg",
+   "country": "GB",
+   "pillar": "3",
+   "series": "THE AWKWARD MOMENT",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true
+  },
+  {
+   "handle": "@StarTalk",
+   "country": "US",
+   "pillar": "4",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "genre": "science"
+  },
+  {
+   "handle": "@StuffYouShouldKnow",
+   "country": "US",
+   "pillar": "4",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "show_id": 62,
+   "max_s": 900,
+   "evergreen": true,
+   "genre": "culture"
+  },
+  {
+   "handle": "@lexfridman",
+   "country": "US",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "show_id": 90567,
+   "max_s": 900,
+   "genre": "science/tech"
+  },
+  {
+   "handle": "@ColinandSamir",
+   "country": "US",
+   "pillar": "4",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "max_s": 900,
+   "genre": "business/creators"
+  },
+  {
+   "handle": "@TheOverlap",
+   "country": "GB",
+   "pillar": "3",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "show_id": 90553,
+   "max_s": 900,
+   "genre": "sport"
+  },
+  {
+   "handle": "@TheRestIsFootball",
+   "country": "GB",
+   "pillar": "3",
+   "series": "MIC DROP MOMENTS",
+   "kind": "mixed",
+   "show_id": 90552,
+   "max_s": 900,
+   "genre": "sport"
+  },
+  {
+   "handle": "@NewHeightShow",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "show_id": 90547,
+   "max_s": 900,
+   "genre": "sport"
+  },
+  {
+   "handle": "@SpittinChiclets",
+   "country": "CA",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "mixed",
+   "show_id": 90550,
+   "max_s": 900,
+   "genre": "sport"
+  }
  ]
 }

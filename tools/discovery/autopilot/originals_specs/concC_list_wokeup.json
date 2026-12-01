@@ -1,0 +1,14 @@
+{
+ "id": "concC_list_wokeup", "series": "THE MIC DROP LIST", "pillar": "4", "status": "CONCEITO — aguarda escolha",
+ "chip": "MIC DROP ORIGINALS", "cover": {"src_beat": 1, "t": 33, "name": "The Mic Drop List", "title": "THEY WOKE UP|WHERE?!"},
+ "angle": "3 people who woke up somewhere they absolutely should not have been. Not a countdown: three chapters with the same header style.",
+ "beats": [
+  {"card": {"kicker": "THE MIC DROP LIST", "title": "3 PEOPLE WHO\nWOKE UP WHERE?!", "bg": {"cand": "m_73b6136c590f", "t": 33}}, "dur": 2.0, "sfx": "whoosh"},
+  {"clip": "m_73b6136c590f", "start": 18.5, "end": 59.6, "badge": "1", "name": "VINNIE JONES", "context": "a hospital bed. handcuffed to it."},
+  {"clip": "m_3ae4d5eca708", "start": 228.0, "end": 300.0, "badge": "2", "name": "THE MISSING SKIER", "context": "2,500 miles from the mountain"},
+  {"clip": "m_887cdae20e7b", "start": 302.6, "end": 376.1, "badge": "3", "name": "RICHARD HAMMOND", "context": "out of a coma"},
+  {"card": {"kicker": "YOUR CALL", "title": "WHICH ONE\nIS WORST?", "sub": "1, 2 or 3"}, "dur": 2.0, "sfx": "ding"}
+ ],
+ "caption": "3 people who woke up somewhere they really shouldn't have 😳 Which is worst — 1, 2 or 3? #TheMicDropList #MicDropOriginals #storytime",
+ "note": "usa momentos já produzidos como clips (Vinnie Jones R8, esquiador e Hammond R9): publicar só depois dos clips, ou trocar por material novo"
+}

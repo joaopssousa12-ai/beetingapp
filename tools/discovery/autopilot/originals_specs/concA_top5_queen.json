@@ -1,0 +1,20 @@
+{
+ "id": "concA_top5_queen", "series": "TOP 5", "pillar": "3", "status": "CONCEITO — aguarda escolha",
+ "chip": "MIC DROP ORIGINALS", "cover": {"src_beat": 9, "t": 230, "name": "Top 5", "title": "CELEBS WHO MET|THE QUEEN"},
+ "angle": "Ranked by how badly it went: from a royal roast to a full brain shutdown. Same event for everyone - meeting the Queen - five completely different disasters.",
+ "beats": [
+  {"card": {"kicker": "TOP 5", "title": "CELEBS WHO MET\nTHE QUEEN", "sub": "ranked by how badly it went", "bg": {"cand": "m_da2e50fc4ef8", "t": 230}}, "dur": 2.0, "sfx": "whoosh"},
+  {"clip": "m_2ffc0ea6f604", "start": 318, "end": 334, "badge": "5", "name": "DANIEL CRAIG", "context": "the Queen roasted James Bond"},
+  {"card": {"kicker": "#4", "title": "KUNAL NAYYAR", "bg": {"cand": "m_52912b81ef20", "t": 140}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_52912b81ef20", "start": 120, "end": 160, "badge": "4", "name": "KUNAL NAYYAR", "context": "panic attack in Buckingham Palace"},
+  {"card": {"kicker": "#3", "title": "SIMON PEGG", "bg": {"cand": "m_34fb2ebaf193", "t": 110}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_34fb2ebaf193", "start": 104, "end": 165, "badge": "3", "name": "SIMON PEGG", "context": "30 seconds of royal silence"},
+  {"card": {"kicker": "#2", "title": "MICHAEL SHEEN", "bg": {"cand": "m_59386df990ba", "t": 130}}, "dur": 0.8, "sfx": "whoosh"},
+  {"clip": "m_59386df990ba", "start": 120, "end": 164, "badge": "2", "name": "MICHAEL SHEEN", "context": "she gave him an OBE... then shoved him"},
+  {"card": {"kicker": "#1", "title": "JACKIE CHAN", "bg": {"cand": "m_da2e50fc4ef8", "t": 200}}, "dur": 1.0, "sfx": "hit"},
+  {"clip": "m_da2e50fc4ef8", "start": 186, "end": 276, "badge": "1", "name": "JACKIE CHAN", "context": "his brain fully shut down"},
+  {"card": {"kicker": "YOUR CALL", "title": "WHO HAD IT\nWORST?", "sub": "comment your #1"}, "dur": 2.0, "sfx": "ding"}
+ ],
+ "caption": "Top 5 celebs who met the Queen… ranked by how badly it went 👑😬 Who had it worst? #Top5 #MicDropOriginals #TheQueen #GrahamNorton #CelebrityStories",
+ "reserve": ["m_1187d1d170c7 Alan Cumming (Queen refused to give his lost Scout troop a lift)"]
+}
