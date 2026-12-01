@@ -90,27 +90,33 @@ SOCIAL_MAP = {'video_views': 'views', 'reach': 'reach', 'likes': 'likes', 'comme
               'new_followers': 'new_followers', 'profile_views': 'profile_views'}
 SOURCE_MAP = {'For You': 'src_for_you', 'Follow': 'src_follow', 'Personal Profile': 'src_profile', 'Search': 'src_search'}
 
+def _num(x):
+    try: return float(x) if '.' in str(x) else int(x)
+    except (TypeError, ValueError): return x
+
 def ingest_social(c, path, account_path=None):
     d = json.load(open(path)); ts = d.get('retrieved_at') or now(); vids = d.get('videos') or d.get('data', {}).get('videos') or []
     for v in vids:
         vid = str(v.get('item_id') or v.get('video_id') or v.get('id'))
         pub = None
         if v.get('create_time'):
-            try: pub = dt.datetime.utcfromtimestamp(int(v['create_time'])).isoformat()
+            try: pub = dt.datetime.fromtimestamp(int(v['create_time']), dt.timezone.utc).replace(tzinfo=None).isoformat()
             except Exception: pub = str(v['create_time'])
         upsert_video(c, {'video_id': vid, 'url': v.get('share_url'), 'published': pub, 'duration_s': v.get('video_duration'), 'description': v.get('caption')})
-        m = {dst: v[src] for src, dst in SOCIAL_MAP.items() if src in v and v[src] is not None}
+        m = {dst: _num(v[src]) for src, dst in SOCIAL_MAP.items() if src in v and v[src] is not None}
         srcs = v.get('impression_sources')
         if isinstance(srcs, list):
             other = 0.0
             for s in srcs:
-                k = SOURCE_MAP.get(s.get('impression_source')); val = s.get('percentage')
+                k = SOURCE_MAP.get(s.get('impression_source')); val = _num(s.get('percentage'))
                 if val is None: continue
                 if k: m[k] = val
                 else: other += val
             m['src_other'] = other
-        if 'video_view_retention' in v: m['retention'] = v['video_view_retention']
-        if 'audience_countries' in v: m['countries'] = v['audience_countries']
+        if v.get('video_view_retention'):
+            m['retention'] = sorted(([int(x['second']), _num(x['percentage'])] for x in v['video_view_retention']), key=lambda t: t[0])
+        if v.get('audience_types'): m.setdefault('countries', None); v['_types'] = v['audience_types']
+        if v.get('audience_countries'): m['countries'] = {x['country']: _num(x['percentage']) for x in v['audience_countries']}
         add_snapshot(c, vid, ts, 'tiktok_social_mcp', pub, m, raw=v)
     if account_path:
         a = json.load(open(account_path)); ats = a.get('retrieved_at') or ts
@@ -159,7 +165,9 @@ def derive(r):
            'shares_per_1k': per1k(r['shares'], v), 'saves_per_1k': per1k(r['saves'], v), 'comments_per_1k': per1k(r['comments'], v),
            'engagement_rate': round(100 * sum(r[k] for k in ('likes', 'comments', 'shares')) / v, 2) if v and None not in (r['likes'], r['comments'], r['shares']) else None,
            'watch_pct_of_duration': round(100 * r['avg_watch_s'] / r['duration_s'], 1) if r['avg_watch_s'] is not None and r['duration_s'] else None,
-           'completion_rate': r['full_watched_rate']}
+           'completion_rate': r['full_watched_rate'],
+           'retention_3s': (dict((a, b) for a, b in json.loads(r['retention_json'])).get(3) if r.get('retention_json') else None),
+           'for_you_share': r['src_for_you']}
     return out
 
 def availability(c):
@@ -194,6 +202,13 @@ def report(c, days=7):
     L += table("2. Piores vídeos (views)", sorted([r for r in pool if r['views'] is not None], key=lambda r: r['views'])[:5], 'views', 'views')
     L += table("3. Maior conversão (seguidores / 1.000 views)", sorted(pool, key=lambda r: -(r['followers_per_1k'] or -1))[:5], 'followers_per_1k', 'followers_per_1k')
     L += table("4. Maior retenção (taxa de visualização completa)", sorted(pool, key=lambda r: -(r['completion_rate'] or -1))[:5], 'completion_rate', 'completion_rate')
+    L += table("4b. Retenção aos 3 s (fração que ainda está a ver)", sorted(pool, key=lambda r: -(r['retention_3s'] or -1))[:5], 'retention_3s', 'retention_3s')
+    L += table("4c. Tempo médio visto em % da duração", sorted(pool, key=lambda r: -(r['watch_pct_of_duration'] or -1))[:5], 'watch_pct_of_duration', 'watch_pct_of_duration')
+    def med(k):
+        xs = [r[k] for r in pool if r.get(k) is not None]
+        return round(statistics.median(xs), 3) if xs else None
+    L += ["## Referências próprias do período (medianas)", "", f"- views: {med('views')} · retenção 3 s: {med('retention_3s')} · tempo visto % duração: {med('watch_pct_of_duration')} · visto até ao fim: {med('completion_rate')} · quota Para Ti: {med('for_you_share')}",
+          f"- seguidores ganhos nos vídeos do período: {sum(r['new_followers'] or 0 for r in pool)} em {sum(r['views'] or 0 for r in pool)} views · visitas ao perfil vindas dos vídeos: {sum(r['profile_views'] or 0 for r in pool)}", ""]
     L += table("5. Maior taxa de partilha (partilhas / 1.000 views)", sorted(pool, key=lambda r: -(r['shares_per_1k'] or -1))[:5], 'shares_per_1k', 'shares_per_1k')
     # duration buckets (CONFIRMED only as correlation inside our own data)
     b = {}
