@@ -422,6 +422,166 @@
    "show_id": 90550,
    "max_s": 900,
    "genre": "sport"
+  },
+  {
+   "handle": "@WILTY_TV",
+   "country": "GB",
+   "pillar": "3",
+   "series": "NO WAY THAT HAPPENED",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@flyonthewallpod",
+   "country": "US",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@howardstern",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@DinnersOnMePod",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@RosebudPodcast",
+   "country": "GB",
+   "pillar": "4",
+   "series": "YOU WON'T BELIEVE THIS STORY",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@OfficialJonathanRoss",
+   "country": "GB",
+   "pillar": "3",
+   "series": "THE BEST OF BRITISH TV",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@GreatCompanyPodcast",
+   "country": "GB",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@SteveOsWildRideClips",
+   "country": "US",
+   "pillar": "2",
+   "series": "PODCAST STORIES THAT SOUND FAKE",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@HotboxinwithMikeTyson",
+   "country": "US",
+   "pillar": "4",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@LiveAtTheApollo",
+   "country": "GB",
+   "pillar": "1",
+   "series": "BRITISH COMEDY",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@HaveAWordPod",
+   "country": "GB",
+   "pillar": "2",
+   "series": "BRITISH COMEDY",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@TheRestIsEntertainment",
+   "country": "GB",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@thatpetercrouchpodcast",
+   "country": "GB",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@ClubRandomPodcast",
+   "country": "US",
+   "pillar": "2",
+   "series": "WILD PODCAST TAKES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@Good-Hang-with-Amy-Poehler",
+   "country": "US",
+   "pillar": "2",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
+  },
+  {
+   "handle": "@RichEisenShow",
+   "country": "US",
+   "pillar": "3",
+   "series": "CELEBRITY STORIES",
+   "kind": "mixed",
+   "max_s": 900,
+   "evergreen": true,
+   "added": "2026-12-02 (Ronda 11: histórias de convidados famosos)"
   }
  ]
 }

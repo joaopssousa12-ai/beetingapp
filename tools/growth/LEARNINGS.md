@@ -40,5 +40,12 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [TESTE T1 — dez 2026] 5 histórias "nome famoso + mistério", 1,5–3 min, de fontes variadas. Comparação com a mediana das histórias (ret. 3 s 46%; seguidores/1 000 ~0).
 - [TESTE T2 — dez 2026] Abertura direta na frase-gancho em 5 clips de comédia vs os 5 anteriores do mesmo tipo.
 
+## Fontes (Ronda 11)
+- 25 novas fontes UK/US em research_notes/Mic Drop growth intelligence/fontes_ronda11.csv; 16 verificadas e acrescentadas a sources_p24.json (status: em prova).
+- Prioritárias para T1: Would I Lie To You?, Fly on the Wall, Howard Stern, Dinner's On Me, The Rosebud, Jonathan Ross.
+
+## Correção de rumo
+- Ronda 10: afirmei como certo que o TikTok mostra cada vídeo a um primeiro grupo fixo de ~150–250 pessoas. Os dados não o provam — fica [PENDENTE].
+
 ## Alterações editoriais a considerar (não aplicadas)
 - Aumentar moderadamente as histórias com convidados famosos, dentro do P4 e de histórias contadas em podcasts P2. Os pesos dos pilares mantêm-se até haver n ≥ 10 por grupo.
