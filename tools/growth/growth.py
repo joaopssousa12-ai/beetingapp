@@ -218,7 +218,13 @@ def report(c, days=7):
     L += ["## 9. Duração vs visualizações (dados próprios, correlação ≠ causa)", "", "| Duração | n | mediana views |", "|---|---|---|"]
     for k in ('<30s', '30-60s', '60-120s', '>120s'):
         if k in b: L.append(f"| {k} | {len(b[k])} | {statistics.median(b[k])} |")
-    L += ["", "## Por pilar / formato / país", "", "PENDENTE — exige ligar cada vídeo TikTok à produção (pilar, série, formato) e dados de país por vídeo (Social MCP).", "",
+    an = analyze(c, since)
+    L += ["", "## Tipo de conteúdo (etiquetas manuais em data/video_tags.csv; medianas; n<5 = sem conclusão)", "",
+          "| Tipo | n | views | ret. 3 s | ret. 10 s | % visto | até ao fim | seguidores (total) |", "|---|---|---|---|---|---|---|---|"]
+    L += [f"| {g['grupo']} | {g['n']} | {g['views']} | {g['retention_3s']} | {g['r10']} | {g['watch_pct_of_duration']} | {g['completion_rate']} | {g['followers_total']} |" for g in an['by_type']]
+    L += ["", "| Duração | n | views | ret. 3 s | ret. 10 s | % visto | até ao fim | seguidores (total) |", "|---|---|---|---|---|---|---|---|"]
+    L += [f"| {g['grupo']} | {g['n']} | {g['views']} | {g['retention_3s']} | {g['r10']} | {g['watch_pct_of_duration']} | {g['completion_rate']} | {g['followers_total']} |" for g in an['by_duration']]
+    L += ["",
           "## Oportunidades de pesquisa registadas", ""]
     ops = c.execute("SELECT * FROM search_opportunity ORDER BY discovered DESC LIMIT 15").fetchall()
     L += [f"- [{o['kind']}] **{o['term']}** · P{o['pillar']} · {o['region'] or '—'} · popularidade {o['popularity'] or '—'} · {o['angle'] or ''} ({o['confidence'] or '?'})" for o in ops] or ["Nenhuma registada ainda."]
@@ -226,6 +232,51 @@ def report(c, days=7):
     cs = c.execute("SELECT c.handle, c.category, max(s.followers) f FROM competitor c LEFT JOIN competitor_snapshot s USING(handle) GROUP BY c.handle ORDER BY f DESC LIMIT 30").fetchall()
     L += [f"- @{x['handle']} · {x['category']} · {x['f'] or 'n/d'} seguidores" for x in cs] or ["Nenhum importado ainda."]
     return "\n".join(L) + "\n"
+
+def pack_mcp(paths, out):
+    """Merge raw TikTok Social MCP post-list pages (tool-result files) into one dated JSON for ingest-social."""
+    vids, seen = [], set()
+    for f in paths:
+        for v in json.load(open(f))['data']['videos']:
+            if v['item_id'] not in seen: seen.add(v['item_id']); vids.append(v)
+    json.dump({'retrieved_at': now(), 'source': 'TikTok Social MCP account_user_post_list_get', 'videos': vids}, open(out, 'w'))
+    return len(vids)
+
+def tag(c, path):
+    """data/video_tags.csv: video_id,type,pillar,programme,notes  (type: story|standup|crowdwork|podcast_comedy|talkshow|music_campaign|original)."""
+    n = 0
+    for r in csv.DictReader(open(path)):
+        c.execute("UPDATE video SET format=?, pillar=?, programme=coalesce(?, programme) WHERE video_id=?",
+                  (r['type'], r.get('pillar') or None, r.get('programme') or None, r['video_id'])); n += 1
+    c.commit(); return n
+
+DUR_BUCKETS = ((0, 30, '15-30s'), (30, 45, '31-45s'), (45, 60, '46-60s'), (60, 90, '61-90s'), (90, 120, '91-120s'), (120, 1e9, '>120s'))
+
+def _ret(r, sec):
+    if not r.get('retention_json'): return None
+    d = dict((a, b) for a, b in json.loads(r['retention_json'])); return d.get(sec)
+
+def analyze(c, since=None):
+    """Group comparison on the latest snapshot. Medians only; n shown; no group conclusion below n=5."""
+    rows = [r for r in latest(c) if r['views'] and (not since or (r['published'] or '') >= since)]
+    for r in rows:
+        r.update(derive(r)); r['r5'] = _ret(r, 5); r['r10'] = _ret(r, 10)
+        r['favs_per_1k'] = per1k(r['saves'], r['views'])
+        r['bucket'] = next(l for a, b, l in DUR_BUCKETS if a <= (r['duration_s'] or 0) < b)
+    keys = ('views', 'retention_3s', 'r5', 'r10', 'watch_pct_of_duration', 'completion_rate', 'shares_per_1k', 'favs_per_1k', 'followers_per_1k', 'profile_visits_per_1k')
+    def grp(field):
+        out = {}
+        for r in rows: out.setdefault(r.get(field) or 'sem etiqueta', []).append(r)
+        res = []
+        for g, rs in sorted(out.items(), key=lambda x: str(x[0])):
+            line = {'grupo': g, 'n': len(rs)}
+            for k in keys:
+                xs = [r[k] for r in rs if r.get(k) is not None]
+                line[k] = round(statistics.median(xs), 3) if xs else None
+            line['followers_total'] = sum(r['new_followers'] or 0 for r in rs); line['views_total'] = sum(r['views'] for r in rs)
+            res.append(line)
+        return res
+    return {'n': len(rows), 'by_duration': grp('bucket'), 'by_type': grp('format')}
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
@@ -237,11 +288,17 @@ if __name__ == '__main__':
     p = sp.add_parser('import-competitors'); p.add_argument('path')
     p = sp.add_parser('report'); p.add_argument('--days', type=int, default=7); p.add_argument('--out')
     sp.add_parser('availability')
+    p = sp.add_parser('pack-mcp'); p.add_argument('out'); p.add_argument('paths', nargs='+')
+    p = sp.add_parser('tag'); p.add_argument('path')
+    p = sp.add_parser('analyze'); p.add_argument('--since')
     a = ap.parse_args(); c = conn()
     if a.cmd == 'ingest-metricool': print('snapshots metricool:', ingest_metricool(c, a.path))
     elif a.cmd == 'ingest-social': print('snapshots social mcp:', ingest_social(c, a.path, a.account))
     elif a.cmd == 'add-opportunity': add_opportunity(c, a); print('ok')
     elif a.cmd == 'import-competitors': print('concorrentes:', import_competitors(c, a.path))
+    elif a.cmd == 'pack-mcp': print('vídeos:', pack_mcp(a.paths, a.out))
+    elif a.cmd == 'tag': print('etiquetados:', tag(c, a.path))
+    elif a.cmd == 'analyze': print(json.dumps(analyze(c, a.since), indent=1, ensure_ascii=False))
     elif a.cmd == 'availability': print(json.dumps(availability(c), indent=1))
     else:
         r = report(c, a.days)
