@@ -33,6 +33,21 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [HIPÓTESE] Para seguidores, a história completa com payoff converte mais do que o choque inicial (bombeiro 2,65/1 000 vs Vinnie 0,45/1 000).
 - [CONFIRMADO] Os Originals não devem abrir com cartão: abrir sempre com o momento.
 
+## Ronda 13 (05-12): semana 28-11 → 04-12 (26 vídeos)
+- [CONFIRMADO] Histórias (n=15):
+  - mediana 234 views, mas 40 205 views no total;
+  - 102 seguidores (2,54 por 1 000), 5,05 partilhas e 3,26 favoritos por 1 000;
+  - 3 de 15 passaram as 2 000 views (Phil Collins, bombeiro, Vinnie Jones).
+- [CONFIRMADO] Comédia (stand-up, crowd work, podcasts e talk shows; n=10):
+  - mediana 259 views, 4 950 views no total;
+  - 5 seguidores (1,01 por 1 000), 0,4 partilhas por 1 000;
+  - 1 de 10 passou as 2 000 views (Joe Lycett).
+- [CONFIRMADO] Sem o Phil Collins, as histórias dão 1,24 seguidores por 1 000, perto da comédia (1,01). A vantagem das histórias vem de **acertar mais vezes num vídeo grande**, não da mediana. Na mediana, a comédia retém um pouco mais: 3 s 0,58 contra 0,55; 10 s 0,40 contra 0,29.
+- [CONFIRMADO] Os 4 vídeos com mais de 2 000 views foram publicados entre as 19:00 e as 21:20 UTC e abrem num acontecimento. Mas Hammond (22:29) e o Original (21:09) falharam na mesma faixa horária: a hora não chega.
+- [CONFIRMADO, fonte] O vidIQ importa vídeos do YouTube só em 360p quando passam dos ~15 min. Episódios longos (LADbible Minutes With, documentários) não entram em HD. Os clips curtos da LADbible e do Howard Stern são shorts verticais com legendas gravadas: republicar = duplicar.
+- [CONFIRMADO] Capas: a capa do R12_01 dizia "KEVIN BRIDGES", mas o frame mostrava o David Mitchell. O frame da capa tem de ser verificado por pessoa. A escolha automática por nitidez também pode saltar para outro plano (Carvey → foto do McCartney).
+- [HIPÓTESE] As histórias têm uma distribuição de "tudo ou nada": a maioria fica nas ~200 views, mas são as únicas que deram vídeos >5 000. Para testar, é preciso volume (≥10 histórias novas com abertura em acontecimento) e não médias.
+
 ## O que não funcionou
 - [CONFIRMADO] Os conteúdos musicais e de campanhas (até 24-11) têm a pior retenção: 34% aos 3 s e 10% aos 10 s.
 - [CONFIRMADO] Os vídeos de 100–130 s com início lento perdem mais de 75% do público aos 10 s (por exemplo "Part 2: one guitar…", "Long before Two and a Half Men…": 9–11% aos 10 s).
@@ -55,6 +70,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
   - famoso + conversa sem acontecimento extraordinário: Paul McCartney, Get Back (Fly on the Wall);
   - desconhecido + história forte: hitchhiker em fuga (Theo Von, produzido R8) e namoro "casual" (The Moth, R9).
   Métricas: ret. 3 s, % visto, seguidores/1 000, partilhas/1 000.
+- [TESTE T4 — Ronda 13] Lote de histórias variadas (mar, crime e prisão, vícios, emoção, celebridades), mais comédia e rua (Max Fosh), produzido a 05-12. Comparar com a comédia publicada no mesmo período: views, ret. 3/10 s, % visto, partilhas, favoritos e seguidores por 1 000. Leitura só com ≥10 histórias publicadas.
 - [TESTE T1 — dez 2026] 5 histórias "nome famoso + mistério", 1,5–3 min, de fontes variadas. Comparação com a mediana das histórias (ret. 3 s 46%; seguidores/1 000 ~0).
 - [TESTE T2 — dez 2026] Abertura direta na frase-gancho em 5 clips de comédia vs os 5 anteriores do mesmo tipo.
 
