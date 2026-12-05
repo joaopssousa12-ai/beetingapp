@@ -48,6 +48,22 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [CONFIRMADO] Capas: a capa do R12_01 dizia "KEVIN BRIDGES", mas o frame mostrava o David Mitchell. O frame da capa tem de ser verificado por pessoa. A escolha automática por nitidez também pode saltar para outro plano (Carvey → foto do McCartney).
 - [HIPÓTESE] As histórias têm uma distribuição de "tudo ou nada": a maioria fica nas ~200 views, mas são as únicas que deram vídeos >5 000. Para testar, é preciso volume (≥10 histórias novas com abertura em acontecimento) e não médias.
 
+## Regras de produção aprovadas (05-12, depois da Ronda 13)
+- **Pedido de clips = pesquisar, escolher e produzir diretamente**, com estas regras. Sem nova análise estratégica extensa.
+- **Mistura:** prioridade clara às histórias reais e fortes, mantendo a comédia e conteúdos de rua para haver amostra comparável.
+- **Rua:** 1–2 clips de **street interviews** por lote: respostas inesperadas, interações engraçadas com desconhecidos. Variar criadores, não ficar só pelo Max Fosh. Evitar compilações de terceiros.
+- **Histórias:** menos dependência de talk shows e podcasts. Explorar a fundo a LADbible Stories (Minutes With, Honesty Box, Extraordinary Lives, The Meet e outras) e fontes novas: programas, canais, entrevistas e documentários de outras plataformas, incluindo excertos noutros sítios, como o Instagram. Usar só as ferramentas existentes, sem scraping nem circunvenção.
+- **360p:** só como último recurso, para uma história excelente sem versão HD, e se a imagem continuar aceitável. Não descartar automaticamente.
+- **Diversidade obrigatória:** nunca uma sequência só de crime ou prisões. Alternar entre sobrevivência, mar e oceano, aventuras, profissões invulgares, vícios e recuperação, coincidências extraordinárias, histórias emocionais e humanas, celebridades e desconhecidos.
+- **Referência:** os vídeos com mais de 5 000 views (Phil Collins, Vinnie Jones, bombeiro). Servem para orientar o tipo de abertura e de desfecho, não para copiar o tema.
+- **Capas, estilo v2** (`tools/cover2_v2.py`, chamado pelo `cover2.py` quando `v=2`):
+  - é o padrão para clips novos;
+  - os clips anteriores estão marcados com `v=1` no `clips.json` e ficam exatamente como estavam;
+  - o v2 procura o frame mais nítido no mesmo plano, faz um realce suave, aumenta a pessoa (z 0,86), reduz o texto em 13%, mostra o selo a 0,6× e **sobe o texto 110 px** para fora da zona das views do grid do TikTok.
+  - **Verificação manual obrigatória** de que a pessoa e o frame correspondem ao conteúdo.
+- **Entrega:** mandar sempre as **legendas EN na mesma mensagem** que os vídeos.
+- **Fora de âmbito por agora:** mudar a bio, criar Originals, agendar relatórios automáticos.
+
 ## O que não funcionou
 - [CONFIRMADO] Os conteúdos musicais e de campanhas (até 24-11) têm a pior retenção: 34% aos 3 s e 10% aos 10 s.
 - [CONFIRMADO] Os vídeos de 100–130 s com início lento perdem mais de 75% do público aos 10 s (por exemplo "Part 2: one guitar…", "Long before Two and a Half Men…": 9–11% aos 10 s).
