@@ -48,6 +48,10 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [CONFIRMADO] Capas: a capa do R12_01 dizia "KEVIN BRIDGES", mas o frame mostrava o David Mitchell. O frame da capa tem de ser verificado por pessoa. A escolha automática por nitidez também pode saltar para outro plano (Carvey → foto do McCartney).
 - [HIPÓTESE] As histórias têm uma distribuição de "tudo ou nada": a maioria fica nas ~200 views, mas são as únicas que deram vídeos >5 000. Para testar, é preciso volume (≥10 histórias novas com abertura em acontecimento) e não médias.
 
+## Diretrizes finais
+- Documento de referência: `MIC_DROP_DIRETRIZES.md` (3 categorias, descoberta aberta, fluxo de produção, capas, análise). Prevalece sobre as regras abaixo quando houver diferença.
+- [CONFIRMADO] O esquiador/bombeiro arrancou devagar e chegou às ~8 000 views. **Um arranque lento não é falhanço:** ler a evolução às 24 h, 48 h, 72 h e 7 dias.
+
 ## Regras de produção aprovadas (05-12, depois da Ronda 13)
 - **Pedido de clips = pesquisar, escolher e produzir diretamente**, com estas regras. Sem nova análise estratégica extensa.
 - **Mistura:** prioridade clara às histórias reais e fortes, mantendo a comédia e conteúdos de rua para haver amostra comparável.
