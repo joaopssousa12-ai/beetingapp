@@ -21,6 +21,18 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
     - história com desfecho.
 - [CONFIRMADO, n=6] Todos os 6 seguidores atribuídos a vídeos desde 24-11 vieram de vídeos **>120 s do tipo história**.
 
+## Ronda 12 (05-12): o que fez o Phil Collins funcionar
+- [CONFIRMADO] Phil Collins ao fim de ~3,5 dias: 20 755 views, 78 seguidores (3,8/1 000), 197 partilhas, 98 favoritos, ret. 3 s 0,83, 48% visto, 36% até ao fim. A conta passou de 16 para 111 seguidores (02→05-12).
+- [CONFIRMADO] **O nome Phil Collins só é dito no FIM do clip.** Abre com "let's tell you a story about the worst phone call of all time"; capa "THE WORST PHONE CALL". A notoriedade funcionou como revelação/payoff, não como gancho.
+- [CONFIRMADO] Experiência natural 02–04-12 (clips publicados):
+  - desconhecido + história forte, abertura em tensão (bombeiro desaparecido): 6 784 views, 18 seguidores (2,65/1 000), ret. 3 s 0,81;
+  - famoso no gancho + acontecimento na 1.ª frase (Vinnie Jones): 8 914 views, 4 seguidores (0,45/1 000), ret. 3 s 0,77;
+  - famosos no gancho com abertura lenta, por referência ou pergunta (Hammond, Trejo, Sanjeev): 200–400 views, 0–1 seguidores, ret. 3 s 0,47–0,57;
+  - Original TOP 5 com cartão estático de 2 s a abrir: 247 views, ret. 3 s 0,33 (o pior).
+- [HIPÓTESE forte] O fator com mais peso é a **primeira frase**: acontecimento ou tensão imediata. O nome famoso, sozinho, não chega (Hammond, Trejo). O nome como revelação final parece ajudar a conversão (Phil Collins), mas n=1.
+- [HIPÓTESE] Para seguidores, a história completa com payoff converte mais do que o choque inicial (bombeiro 2,65/1 000 vs Vinnie 0,45/1 000).
+- [CONFIRMADO] Os Originals não devem abrir com cartão: abrir sempre com o momento.
+
 ## O que não funcionou
 - [CONFIRMADO] Os conteúdos musicais e de campanhas (até 24-11) têm a pior retenção: 34% aos 3 s e 10% aos 10 s.
 - [CONFIRMADO] Os vídeos de 100–130 s com início lento perdem mais de 75% do público aos 10 s (por exemplo "Part 2: one guitar…", "Long before Two and a Half Men…": 9–11% aos 10 s).
@@ -37,6 +49,12 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [HIPÓTESE H3] Vídeos curtos de comédia (30–60 s) retêm mais em % visto, mas convertem menos do que histórias longas.
 
 ## Testes em curso
+- [TESTE T3 — Ronda 12] Clips produzidos para comparação (todos com abertura em acontecimento):
+  - famoso + história forte: Kevin Bridges, "comprei um cavalo sem querer" (WILTY);
+  - famoso + encontro: Dana Carvey, "um Beatle bateu à porta" (Howard Stern);
+  - famoso + conversa sem acontecimento extraordinário: Paul McCartney, Get Back (Fly on the Wall);
+  - desconhecido + história forte: hitchhiker em fuga (Theo Von, produzido R8) e namoro "casual" (The Moth, R9).
+  Métricas: ret. 3 s, % visto, seguidores/1 000, partilhas/1 000.
 - [TESTE T1 — dez 2026] 5 histórias "nome famoso + mistério", 1,5–3 min, de fontes variadas. Comparação com a mediana das histórias (ret. 3 s 46%; seguidores/1 000 ~0).
 - [TESTE T2 — dez 2026] Abertura direta na frase-gancho em 5 clips de comédia vs os 5 anteriores do mesmo tipo.
 
