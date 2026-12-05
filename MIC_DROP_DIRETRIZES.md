@@ -117,6 +117,25 @@ As fontes são sobretudo blogs de ferramentas de design e um estudo da vidIQ, n�
 - **No feed, a legenda do TikTok cobre os ~270 px de baixo.** Nada importante pode ficar lá.
 - **Recorte do grid:** as fontes não concordam (3:4 ou quadrado). As capas mantêm o texto e a pessoa na zona central.
 
+### Pesquisa visual em capas reais (05-12)
+- **Amostra:** 42 capas verticais de Shorts com mais views entre os últimos ~60 uploads de 8 contas (via API oficial do YouTube):
+  - The Diary Of A CEO, LADbible Stories, First We Feast (Hot Ones), Theo Von;
+  - Specs Gonzalez, Max Fosh, Josh Pieters, Jubilee.
+- **Limites da amostra:**
+  - são capas de Shorts, não do TikTok;
+  - Graham Norton, Netflix Is A Joke, Soft White Underbelly e Chicken Shop Date não tinham Shorts verticais recentes.
+- **Padrões que se repetem:**
+  - **Entrevistas e podcasts:** plano médio-próximo. A cabeça fica perto do topo (~15–25% da altura) e o rosto no terço superior, nítido e sem zoom artificial.
+  - **Texto:** quase sempre pequeno, de 1 a 4 palavras, a meio ou um pouco abaixo. Destaca-se uma palavra-chave pela cor (amarelo, dourado, laranja).
+  - **Títulos grandes são raros.** Aparecem no vídeo de topo de Josh Pieters ("75% OF THE PUBLIC AGREE…", 6,5 M) e numa caixa branca da LADbible.
+  - **Rua e desafios** (Max Fosh, 6–40 M por vídeo): a capa mostra **a situação ou o objeto** (QR code tatuado na cabeça, cartão amarelo a arder, gato a saltar), muitas vezes num plano médio ou aberto. Às vezes há uma seta a apontar.
+  - **Coerência:** vem do cenário e do enquadramento repetidos (Jubilee, Specs, Hot Ones), não de molduras.
+  - **Capas divididas** (Theo Von): convidado em cima e momento em baixo. Usado em conteúdos de reação.
+- **Implicações para o Mic Drop, sem mudar o estilo aprovado:**
+  - nas Categorias 1 e 3, plano médio-próximo nítido como primeira escolha;
+  - na Categoria 2, preferir o frame que mostra a interação ou a situação;
+  - manter os títulos curtos (2–4 palavras) e o amarelo só na palavra ou linha-chave.
+
 ### Como escolher a imagem
 - **Escolher a imagem que melhor representa o clip e tem mais impacto.** Pode ser um plano próximo, médio ou aberto, uma interação ou um momento visual.
 - **Não fazer zoom desnecessário** nem forçar close-ups ou cortes. O enquadramento base é o da v2. Usar `z` menor (por exemplo 0,72) quando a pessoa está encostada à margem ou o plano precisa de ar.
