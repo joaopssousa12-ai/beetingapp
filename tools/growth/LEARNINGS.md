@@ -61,6 +61,9 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
   - os clips anteriores estão marcados com `v=1` no `clips.json` e ficam exatamente como estavam;
   - o v2 procura o frame mais nítido no mesmo plano, faz um realce suave, aumenta a pessoa (z 0,86), reduz o texto em 13%, mostra o selo a 0,6× e **sobe o texto 110 px** para fora da zona das views do grid do TikTok.
   - **Verificação manual obrigatória** de que a pessoa e o frame correspondem ao conteúdo.
+  - **Ajuste 05-12:** os títulos ficam −24% face à v1 e o nome −22%.
+  - **Enquadramento consistente:** plano próximo ou médio com a cara bem visível. Padrão `zoom` 1,3, com `fx`/`fy` (centro da cara) definidos na verificação manual, para a cara ocupar uma proporção parecida em todas as capas. Sem cortar a cabeça nem o rosto. Plano aberto só quando é intencional (interação ou várias pessoas).
+  - Erro apanhado no teste: o frame dos 400 s do clip da Lisa Walker mostrava a apresentadora. Confirmar sempre quem está no frame.
 - **Entrega:** mandar sempre as **legendas EN na mesma mensagem** que os vídeos.
 - **Fora de âmbito por agora:** mudar a bio, criar Originals, agendar relatórios automáticos.
 
