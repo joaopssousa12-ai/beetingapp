@@ -97,6 +97,42 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - [TESTE T1 — dez 2026] 5 histórias "nome famoso + mistério", 1,5–3 min, de fontes variadas. Comparação com a mediana das histórias (ret. 3 s 46%; seguidores/1 000 ~0).
 - [TESTE T2 — dez 2026] Abertura direta na frase-gancho em 5 clips de comédia vs os 5 anteriores do mesmo tipo.
 
+## Ferramentas e descoberta (05-12, depois do teste vidIQ/Metricool/OpusClip)
+- **vidIQ, pesquisa de vídeos muito acima do habitual da conta (TikTok + Instagram)** passa a ser fonte regular de descoberta.
+  - Custo: 5 créditos por pesquisa, cerca de 1 por ronda, alternando categorias. Renova a 19-12 (150 créditos).
+  - Modo por tema: `query`, `audienceQuery` ("Culture/Region…; Global…; Demographics…;"), `sort: outlier_score`.
+  - Serve para inteligência e descoberta, não para repostar.
+- **Localizar o original** (YouTube Data API, grátis): para cada achado, pesquisar o episódio completo, outras versões e entrevistas completas. Preferir fontes ≤8 min (1080p) ou ≤15 min (720p) no import vidIQ.
+- [CONFIRMADO] **Padrões dos vídeos que rebentam:**
+  - o gancho é texto no ecrã com a pergunta ou uma frase na 1.ª pessoa ("I killed someone", "I was 11. He was forty-six.");
+  - plano fixo de uma pessoa a falar, só voz;
+  - contas com <5K seguidores chegam a 100–2000× a própria mediana;
+  - clips antigos continuam a funcionar (Jack Whitehall / Graham Norton, de 2019).
+- [CONFIRMADO] Muitos dos vídeos de histórias com mais sucesso são de crime e prisão. Filtrar e diversificar; não glorificar crime.
+- **Fontes e criadores novos:**
+  - Histórias: Dalton Fischer Podcast, Soft White Underbelly, StraitJacket Podcast, Oldish, Are You Happy (@areyouhappyofficial), @kevinvdahlgren, Jefe Island.
+  - Podcasts e talk shows: Good Hang (Amy Poehler), RHLSTP, The Mess Around, The Romesh Ranganathan Show.
+  - Rua: The Raffle Kid (Bus Stop Trivia, UK), Cameron Barnes (UK), @maxglennyy, @eman.interview, @voxstreet_23.
+- **Originais encontrados:**
+  - Kiriakou: Dalton Fischer `2T5c5REOlyM`, LADbible Minutes With `-v55tpm11J8`, JRE `TZqADzuu73g`;
+  - Whitehall: Graham Norton `UIL9CiUDHp0`;
+  - Jake Johnson: iHeart `8d2NPEvKYoA`;
+  - Saoirse-Monica Jackson: Romesh `YcH4sBBl4jw`;
+  - Sonny Von Cleveland: Soft White Underbelly `j-97CvVFI40`, StraitJacket `8KFrQ8jVwPw`;
+  - Dane Cook (o irmão roubou-lhe ~12 M$): YMH `mE2i3PlTsvs`, Impaulsive `Qbxyeh4BRh0`, Steve-O `5ykWMU8z5-0`, Zach Sang `MbQvvglWQr4`.
+  - [PENDENTE] Mergulhadores de Palau (out/2026): só há recontos, sem entrevista dos sobreviventes. Good Hang: não está no YouTube.
+- [CONFIRMADO] **TikTok Creative Center:** sem sessão iniciada só dá uma página vazia de login; não fazer scraping. **Creator Search Insights:** só dentro da app. Alternativa: o vidIQ.
+- [CONFIRMADO] **Métricas do TikTok:** o TikTok Social (`account_user_post_list_get`, grátis) dá:
+  - retenção segundo a segundo, tempo médio, % visto até ao fim e origem do tráfego;
+  - novos seguidores, partilhas e favoritos.
+
+  O Metricool não traz retenção nem origem do tráfego do TikTok (vem vazio).
+- **Regra:** dados em falta ou atrasados ficam **[PENDENTE]**, nunca zero (`reach`=0, último dia a 0, latência de 24–48 h).
+- [CONFIRMADO] **Instagram:** conta não recomendada por conteúdo considerado não original. Não estamos a publicar Reels neste momento (o Metricool não mostra Reels desde 22-11; ligação ativa).
+- [CONFIRMADO] **OpusClip:** plano TRIAL com 0 minutos. Não comprar; manter o pipeline atual.
+- **Hooks (regra de 05-12):** frase curta retirada da própria história, no campo `hook` já existente (mesmo tamanho e posição). Sem elementos novos e sem mexer nas capas v2.
+- **Frequência:** manter o volume atual de publicação.
+
 ## Fontes (Ronda 11)
 - 25 novas fontes UK/US em research_notes/Mic Drop growth intelligence/fontes_ronda11.csv; 16 verificadas e acrescentadas a sources_p24.json (status: em prova).
 - Prioritárias para T1: Would I Lie To You?, Fly on the Wall, Howard Stern, Dinner's On Me, The Rosebud, Jonathan Ross.
