@@ -1,0 +1,69 @@
+---
+name: edicao
+description: Produz os clips do Mic Drop a partir de candidatos validados - transcrição, escolha dos segmentos (abertura no acontecimento, nunca cortar o essencial), decisão de Parte 1/2, hook, legendas EN palavra a palavra, render, loudness e QC técnico. Usar para editar, refazer legendas ou fazer o QC de clips.
+---
+
+# edicao: clips, legendas, hooks e QC
+
+## Passo 0: regras
+1. Ler `.claude/skills/ronda/REGRAS.md`, em especial N0, N1 3.4–3.5 e os conflitos C1, C2, C6 e C8.
+2. Ler as Diretrizes §5 (produção e entrega) e, no `tools/growth/LEARNINGS.md`, "O que funcionou" e "O que não funcionou".
+
+## Regras editoriais da edição
+- **Nunca cortar o essencial da história** (N1). Quem vê tem de perceber a história sem ter visto o original.
+- **Duração:** 60–75 s é uma **hipótese** de edição, não uma obrigação (N1, 10-12). O princípio é a duração mínima que preserva o contexto, a progressão e o payoff.
+  - Os dados (N5) mostram quedas fortes em clips longos com início lento.
+  - Também mostram que uma história forte longa pode funcionar (Phil Collins, 187 s).
+- **Partes:**
+  - Se a história não cabe sem cortar o essencial: **Parte 1/2**, e a Parte 1 acaba num cliffhanger.
+  - Se parecer precisar de 3 partes: **parar e perguntar ao utilizador** (conflito C2). Não decidir sozinho.
+- **Abertura no acontecimento ou na tensão.** Não abrir com setup lento nem com cartão estático.
+- **Sem narração nem voz de IA** (N0). A história é contada pelo próprio clip.
+- **Hook:** frase curta **retirada da própria história**, entre aspas, no campo `hook` já existente (mesmo tamanho e posição). Sem elementos novos.
+- **Chip:** `PESSOA × PROGRAMA`, em maiúsculas.
+- **Legendas:** inglês, palavra a palavra, revistas. Corrigir erros da transcrição; asteriscos em palavrões fortes (por exemplo `d***!`).
+- **Linguagem pouco clara** (por exemplo, outra língua mal transcrita): retirar essas legendas em vez de inventar texto.
+
+## Pipeline (preservado, não alterar)
+`S` = scratchpad da sessão. Confirmar primeiro que o pipeline existe (Passo 1 da skill `ronda`).
+
+1. **Transcrição** (em background):
+   ```bash
+   cd $S/engine/src && nohup python3 -E -s /home/user/beetingapp/tools/discovery/autopilot/words.py r{N}_<id>.mp4 ... > $S/r{N}/words.log 2>&1 &
+   ```
+   Gera `<nome>.words.json`.
+2. **Ler a transcrição:** `python3 r13/tx.py f.words.json` (frases com o tempo) e `python3 r14test/w.py f.words.json A-B ...` (palavra@tempo para cortes exatos).
+3. **Spec JSON** em `$S/r{N}/<id>.json`:
+   ```json
+   {"r{N}_<id>": {"file": "R{N}_{NN}_<Fonte>_<Pessoa>_<Titulo>.mp4", "src": "engine/src/r{N}_<ytid>.mp4",
+     "segs": [[ini, fim], ...], "hook": "\"...\"", "chip": "PESSOA × PROGRAMA",
+     "fix": {"^regex$": "substituto"},
+     "cover": {"t": ..., "xs": ..., "z": ..., "y0": ..., "name": "...", "title": "LINHA1|LINHA2", "v": 2}}}
+   ```
+   - Nas partes, o ficheiro é `R{N}_{NN}_P1_...` e na capa `"name": "Part 1"` (ou "Nome · Part 1").
+   - Os parâmetros da capa são definidos pela skill `capas`.
+4. **Gerar legendas:** `python3 r13/mk.py r{N}/<id>.json` → escreve `prod/caps/<ID>.tsv` e atualiza `prod/clips.json`.
+   - As palavras entram se `a >= seg_start - 0.3`, por isso **aparecem palavras soltas na fronteira**: ajustar o início do segmento ou apagar as linhas no tsv.
+   - Os `fix` regex podem afetar outras palavras: confirmar.
+   - Montantes: juntar as linhas que começam por ",000" ao token anterior.
+   - **Edições manuais ao tsv:** fazê-las depois do `mk.py`. Voltar a correr o `mk.py` apaga-as.
+5. **Render:** `cd $S/prod && python3 prod.py <ID> all` (em background para clips longos).
+   - `final` refaz só o final, incluindo a capa no primeiro frame.
+   - Saída em `prod/final/<file>`; capa em `prod/work/img/<ID>_cover.jpg`.
+
+## QC técnico (obrigatório, por clip)
+- **Folha de frames:** `bash r13/qc.sh FILE OUT.jpg`. Ver o enquadramento, as legendas, o chip, o hook e se não há logótipo ou legendas da fonte a colidir.
+- **Loudness:** `ffmpeg -nostats -i f -af ebur128 -f null - 2>&1 | grep ' I:' | tail -n 1` → alvo **−18 LUFS** (±0,5).
+- **Duração:** `ffprobe -v error -show_entries format=duration -of csv=p=0 f`.
+- **Texto das legendas:** ler o texto completo do tsv (`awk -F'\t' '{printf "%s ", $3}'`) e procurar palavras soltas, erros e frases cortadas.
+- **História:** confirmar que o essencial está todo lá e que não há lacunas lógicas, como uma referência a algo cortado. Se houver, reportar e propor Parte 1/2.
+- **Nota de shell:** `tail -2 a b` falha; usar `tail -n 2`.
+
+## Saída
+Clips em `prod/final/`, com QC "OK" ou problemas objetivos. Depois segue-se a skill `capas` e a entrega da `ronda`.
+
+## Nunca
+- Alterar clips já aprovados sem autorização.
+- Usar narração ou voz de IA.
+- Acrescentar elementos visuais novos.
+- Alterar o `prod.py` ou outras peças do pipeline sem autorização.

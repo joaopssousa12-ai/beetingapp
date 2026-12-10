@@ -1,0 +1,111 @@
+---
+name: ronda
+description: Skill mestra do Mic Drop. Coordena uma ronda de produção de clips de ponta a ponta (descoberta → edição → capas → QC → entrega), chamando as skills descoberta, edicao e capas por ordem, e semana/estudo-virais quando o pedido o exige. Usar quando o utilizador pede clips ("faz 6 clips", "5 histórias", "2 de cada categoria", "próxima ronda") ou uma ronda completa.
+---
+
+# ronda: skill mestra do Mic Drop
+
+Coordena o processo. **Não substitui as outras skills:** antes de cada etapa, chama a skill dessa etapa com a ferramenta `Skill` e segue as instruções que ela carrega.
+
+## Passo 0: carregar as regras (sempre, antes de tudo)
+
+1. Ler `.claude/skills/ronda/REGRAS.md` por inteiro: prioridades N0–N6, protocolo de conflitos, decisões do utilizador e conflitos conhecidos.
+2. Ler as fontes de que a ronda vai depender, sem confiar só na memória da conversa:
+   - `MIC_DROP_DIRETRIZES.md` (05-12-2026);
+   - `tools/growth/LEARNINGS.md`;
+   - `tools/discovery/autopilot/series.json`;
+   - o relatório da ronda anterior (`MIC_DROP_RONDA*.md`) e o último `reports/growth/semana_*.md`, se existirem.
+3. Se uma instrução do pedido atual contradiz uma regra: aplicar o protocolo de conflitos do REGRAS.md (identificar, classificar, seguir o nível mais alto, não inventar, reportar).
+
+## Passo 1: verificação prévia do pipeline (sem alterar nada)
+
+O pipeline vive no scratchpad da sessão (`S`). Confirmar que existe:
+
+```bash
+S=<scratchpad da sessão>
+ls $S/prod/prod.py $S/prod/clips.json $S/tools/cover2.py $S/tools/cover2_v2.py \
+   $S/r13/mk.py $S/r13/frames.py $S/r13/gridcheck.py $S/r13/qc.sh $S/r13/tx.py \
+   $S/r14test/w.py $S/brand/fonts $S/brand/A_badge.png \
+   /home/user/beetingapp/tools/discovery/autopilot/words.py
+```
+
+- **Se faltar alguma peça:** parar e reportar ao utilizador o que falta. **Não reconstruir, não substituir e não mover** o pipeline sem autorização (N0, alterações estruturais).
+- Determinar o número da ronda: `ls /home/user/beetingapp | grep entrega_ronda` → N = maior + 1.
+
+## Passo 2: interpretar o pedido
+
+| Pedido | Composição |
+|---|---|
+| Sem detalhe ("faz 6 clips") | As 3 categorias, **≥1 street interview (Categoria 2)**, Categoria 3 com prioridade clara, **sem quotas** |
+| Nomeia uma categoria ou série | Concentrar a pesquisa nela |
+| "Histórias" | Cativantes e interessantes; não só temas sombrios |
+
+- As **4 séries ativas** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são a camada editorial: cada clip fica numa categoria oficial e, quando encaixa, numa série.
+- Público: 45+, Reino Unido.
+- **Volume:** manter o volume pedido e o volume atual. Não reduzir por iniciativa própria.
+
+## Passo 3: descoberta → chamar a skill `descoberta`
+
+`Skill("descoberta")` e seguir as instruções. **Resultado esperado:** uma lista **interna** de candidatos validados, cada um com:
+- fonte HD;
+- link;
+- intervalo da história;
+- categoria e série;
+- estado de direitos.
+
+**Não se entrega ao utilizador uma lista de ideias** (Diretrizes §5).
+
+## Passo 4: edição → chamar a skill `edicao`
+
+`Skill("edicao")` para cada candidato. Inclui:
+- transcrição e escolha dos segmentos (abertura no acontecimento, nunca cortar o essencial);
+- decisão de Parte 1/2;
+- hook e legendas;
+- render e QC técnico.
+
+## Passo 5: capas → chamar a skill `capas`
+
+`Skill("capas")` para cada clip. Inclui:
+- frame de meio corpo nítido, com a pessoa certa e cor natural;
+- verificação em tamanho real;
+- verificação na grelha do perfil.
+
+A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill `capas` explica como re-renderizar o início **apenas de clips ainda não aprovados**.
+
+## Passo 6: QC final e entrega
+
+1. **Verificar todos os clips:**
+   - folha de frames;
+   - loudness −18 LUFS (±0,5);
+   - duração;
+   - legendas revistas;
+   - capa verificada.
+2. **Copiar** para `/home/user/beetingapp/entrega_rondaN/` (clips na raiz; `capas/R{N}_{NN}_capa.jpg` + `capas/grelha_R{N}.jpg`).
+3. **Git:** acrescentar `entrega_rondaN/` ao `.gitignore`, fazer commit (com as linhas de atribuição pedidas pelo sistema) e push para o branch de trabalho.
+4. **Enviar** os ficheiros ao utilizador (`SendUserFile`).
+5. **Mensagem de entrega** em português europeu, no formato N1 3.5, por clip:
+   - nome e categoria (+ série);
+   - pessoa e fonte original;
+   - link;
+   - ficheiro;
+   - duração;
+   - hook;
+   - caption EN;
+   - QC;
+   - direitos.
+
+   Sem relatório estratégico. Acrescentar só, se existirem:
+   - **Problemas reais**, de forma objetiva.
+   - **Conflitos encontrados**, conforme o protocolo do REGRAS.md.
+
+## Quando chamar as outras skills
+- `Skill("semana")`: se o utilizador pede números, um balanço ou o plano da semana, ou se a ronda precisa dos resultados recentes para escolher séries e temas.
+- `Skill("estudo-virais")`: se o utilizador pede análise de concorrentes ou tendências. Também quando a descoberta não encontra candidatos suficientes, mas só com custo zero; créditos pagos só com aprovação.
+
+## Nunca
+- Publicar, agendar ou criar tarefas automáticas.
+- Alterar clips ou capas já aprovados.
+- Mudar a bio, o nome ou a identidade visual.
+- Usar narração ou voz de IA.
+- Gastar créditos pagos sem aprovação.
+- Alterar regras editoriais sem autorização. Se os dados sugerirem uma mudança, propô-la à parte.
