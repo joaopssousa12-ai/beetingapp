@@ -48,6 +48,7 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
 - As **4 séries ativas** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são a camada editorial: cada clip fica numa categoria oficial e, quando encaixa, numa série.
 - **Critério de escolha:** a qualidade e o potencial de retenção e crescimento da história.
   - **Preferência ligeira** por histórias que interessem ao público mais maduro que temos (45+, Reino Unido).
+  - **Objetivo: ≥50% dos clips com "40+ appeal"** (REGRAS 3.1, 4.ª decisão, C14). Classificar cada clip como 40+ appeal, Broad appeal ou Younger appeal. Nunca escolher uma história inferior para cumprir a percentagem; se não se atingir, dizer quanto e porquê.
   - Os 45+ **não são requisito nem limite**: não excluir histórias com potencial para públicos mais jovens (N1 10-12).
 - **Plano de testes da ronda (REGRAS §3.8):**
   - escolher **no máximo 2 testes**, a partir das hipóteses do LEARNINGS e das propostas da `semana` e da `estudo-virais`;
@@ -107,7 +108,8 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
    - caption EN;
    - QC;
    - direitos;
-   - **teste:** ID e variante (ou "—"), e as aprendizagens aplicadas.
+   - **teste:** ID e variante (ou "—"), e as aprendizagens aplicadas;
+   - **appeal:** 40+ appeal, Broad appeal ou Younger appeal. No fim, a % de 40+ appeal da ronda.
 
    Sem relatório estratégico. Acrescentar só, se existirem:
    - **Problemas reais**, de forma objetiva.

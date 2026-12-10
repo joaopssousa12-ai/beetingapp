@@ -21,6 +21,10 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 *Estados: **ativa** (aplica-se) · **reavaliar** (contrariada em 2 leituras seguidas ou sem verificação há >8 semanas) · as **ultrapassadas** e **rejeitadas** passam para o "Histórico". Revisão a cada 4 semanas pela `semana` (REGRAS §3.8).*
 
+### Orientação de público (desde 10-12; decisão do utilizador, ver REGRAS 3.1)
+- **Orientação de público [N1, 10-12, 4.ª decisão]:** pelo menos **50% dos clips de cada ronda com "40+ appeal"**, isto é, histórias com potencial de interesse para espectadores com 40 ou mais anos. Conta o público a quem a história pode interessar, não a idade de quem aparece no vídeo. É um **objetivo, não uma quota**: nunca se escolhe uma história inferior para chegar aos 50%. Cada clip é classificado como **40+ appeal**, **Broad appeal** ou **Younger appeal**. Histórias com potencial para públicos mais jovens continuam bem-vindas; a página não passa a ser exclusivamente para um público mais velho.
+- A medir pela `semana`: a retenção e os seguidores por appeal (40+, Broad, Younger) e se os 40+ appeal confirmam a vantagem esperada. Para já é [HIPÓTESE], com base no público atual (83% com 45+).
+
 ### Registo de experiências
 *Uma variável por teste; no máximo 2 ativos por ronda; leitura aos 7 dias. Estados: ativo · ler · mantido · rejeitado · inconclusivo · reavaliar. **Um teste concluído (mantido ou rejeitado) não se repete sem justificação escrita.***
 

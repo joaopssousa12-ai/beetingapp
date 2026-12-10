@@ -28,6 +28,7 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
 - **Critério principal: potencial de retenção e crescimento** da história (abertura forte, tensão, desfecho), para qualquer público.
 - **Público** (N1 10-12, C11):
   - **preferência ligeira** por histórias que possam interessar ao público mais maduro que temos (dados de 10-12: 83% com 45+, Reino Unido);
+  - **objetivo: ≥50% dos clips com "40+ appeal"**: temas, referências e experiências com ressonância para quem tem 40 ou mais anos. Conta o público da história, não a idade de quem aparece. Classificar cada candidato como 40+ / Broad / Younger appeal. É um objetivo, nunca uma razão para escolher uma história inferior (C14);
   - os 45+ **não são requisito nem limite**: **não excluir** histórias com potencial para públicos mais jovens;
   - nesses dados, comediantes americanos recentes e conteúdo jovem ficaram nas ~200 views. Usar como pista para testar, nunca para excluir.
 - **Abertura em acontecimento ou tensão, e um desfecho memorável** (LEARNINGS R12). O nome famoso, sozinho, não chega.
@@ -78,6 +79,7 @@ Por candidato:
 - categoria e série;
 - motivo da escolha (acontecimento, tensão, desfecho), e a aprendizagem ou o padrão viral que a apoia, se houver;
 - se serve um teste da ronda (ID), sem nunca baixar a qualidade da história por isso;
+- appeal: 40+ / Broad / Younger;
 - direitos.
 
 Não entregar listas de ideias ao utilizador: a ronda entrega clips produzidos.
