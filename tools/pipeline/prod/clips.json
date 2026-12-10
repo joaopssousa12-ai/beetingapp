@@ -3276,13 +3276,13 @@
   "segs": [
    [
     0.0,
-    59.1
+    49.2
    ]
   ],
   "hook": "She survived the Titanic… and two more shipwrecks",
   "chip": "VIOLET JESSOP · TRUE STORY",
   "cover": {
-   "t": 51.5,
+   "t": 42.0,
    "xs": 0.0,
    "name": "Violet Jessop",
    "title": "MISS|UNSINKABLE",
@@ -3310,13 +3310,13 @@
   "segs": [
    [
     0.0,
-    56.0
+    45.9
    ]
   ],
   "hook": "He survived Hiroshima… then went home to Nagasaki",
   "chip": "TSUTOMU YAMAGUCHI · TRUE STORY",
   "cover": {
-   "t": 43.0,
+   "t": 37.9,
    "xs": 0.0,
    "name": "Tsutomu Yamaguchi",
    "title": "SURVIVED|BOTH BOMBS",
@@ -3344,13 +3344,13 @@
   "segs": [
    [
     0.0,
-    61.8
+    51.2
    ]
   ],
   "hook": "The war ended in 1945. Nobody told him.",
   "chip": "HIROO ONODA · TRUE STORY",
   "cover": {
-   "t": 51.0,
+   "t": 42.8,
    "xs": 0.0,
    "name": "Hiroo Onoda",
    "title": "29 YEARS|IN THE JUNGLE",
@@ -3371,5 +3371,198 @@
    "^pussy",
    "^shit"
   ]
+ },
+ "r19_caine": {
+  "file": "R19_01_GrahamNorton_MichaelCaine_JohnWayne.mp4",
+  "src": "engine/src/r19_AoEGTc0XybQ.mp4",
+  "segs": [
+   [
+    9.5,
+    116.0
+   ],
+   [
+    126.6,
+    131.5
+   ]
+  ],
+  "hook": "\"I was a week on my own in Hollywood… and in walked John Wayne.\"",
+  "chip": "MICHAEL CAINE × THE GRAHAM NORTON SHOW",
+  "test": "T5:B",
+  "cover": {
+   "t": 20.0,
+   "xs": -0.1,
+   "z": 0.5,
+   "y0": 240,
+   "name": "Michael Caine",
+   "title": "JOHN WAYNE'S|ADVICE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r19_niven": {
+  "file": "R19_02_DickCavett_DavidNiven_IronCross.mp4",
+  "src": "engine/src/r19_S1jMK-XIvUY.mp4",
+  "segs": [
+   [
+    104.3,
+    192.9
+   ]
+  ],
+  "hook": "\"I got the Iron Cross… from the Germans.\"",
+  "chip": "DAVID NIVEN × THE DICK CAVETT SHOW",
+  "test": "T5:A",
+  "cover": {
+   "t": 125.0,
+   "xs": -0.05,
+   "z": 0.55,
+   "y0": 240,
+   "name": "David Niven",
+   "title": "THE GERMAN|MEDAL",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r19_jack": {
+  "file": "R19_03_RichEisen_KevinPollak_JackNicholson.mp4",
+  "src": "engine/src/r19_uQnp9WeBz5s.mp4",
+  "segs": [
+   [
+    350.6,
+    496.2
+   ]
+  ],
+  "hook": "\"Jack Nicholson turned to me and said: you want to know surreal?\"",
+  "chip": "KEVIN POLLAK × THE RICH EISEN SHOW",
+  "test": "T5:B",
+  "cover": {
+   "t": 385.0,
+   "xs": -0.1,
+   "z": 0.55,
+   "y0": 240,
+   "name": "Kevin Pollak",
+   "title": "NICHOLSON'S|SECRET",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r19_tom": {
+  "file": "R19_04_Conan_TomJones_ElvisShower.mp4",
+  "src": "engine/src/r19_mKC6p4Nl9NM.mp4",
+  "segs": [
+   [
+    100.2,
+    192.2
+   ],
+   [
+    213.8,
+    297.0
+   ]
+  ],
+  "hook": "\"My God, I'm hearing Elvis Presley in the shower now.\"",
+  "chip": "TOM JONES × CONAN",
+  "test": "T5:A",
+  "cover": {
+   "t": 125.0,
+   "xs": -0.05,
+   "z": 0.55,
+   "y0": 240,
+   "name": "Tom Jones",
+   "title": "ELVIS IN MY|SHOWER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r19_harris": {
+  "file": "R19_05_Conan_RichardHarris_PeterOToole.mp4",
+  "src": "engine/src/r19_gCcjvjlB_W8.mp4",
+  "segs": [
+   [
+    204.0,
+    341.0
+   ]
+  ],
+  "hook": "\"We got so engrossed in telling stories that we forgot we were on stage.\"",
+  "chip": "RICHARD HARRIS × LATE NIGHT WITH CONAN O'BRIEN",
+  "test": "T5:A",
+  "cover": {
+   "t": 230.0,
+   "xs": 0.1,
+   "z": 0.6,
+   "y0": 220,
+   "name": "Richard Harris",
+   "title": "DRUNK ON|STAGE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
