@@ -34,6 +34,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T2 | Abrir direto na frase-gancho sobe a ret. 3 s | Abertura | ver "Testes em curso" | 5 clips anteriores do mesmo tipo | Ret. 3 s | [PENDENTE] leitura | — |
 | T3 | Famoso + acontecimento > famoso sem acontecimento | Tipo de história | Ronda 12 | Entre si | Ret. 3 s, % visto, seguidores/1 000 | [PENDENTE] leitura | — |
 | T4 | Lote variado de histórias vs comédia | Categoria | Ronda 13 | Comédia do mesmo período | Views, ret. 3/10 s, seguidores/1 000 | [PENDENTE] (≥10 histórias publicadas) | — |
+| T5 | Hook com a frase do momento de maior impacto retém mais do que a frase da situação inicial | Tipo de frase do hook (A = impacto; B = situação inicial) | A: R18_01 (Rachel Elwell), R18_05 (Callie Rogers) | B: R18_04 (D-Day), R18_06 (Ali × Frazier); as partes R18_02/03 ficam fora do teste | Ret. 3 s, % visto | ativo (ronda 18, 10-12); ler 7 dias após a publicação; n=2+2 → só [TESTE], repetir noutra ronda antes de concluir | — |
 
 ### Histórico de aprendizagens (ultrapassadas e rejeitadas; não se apaga)
 | # | Aprendizagem | Estado | Data | Motivo e evidência |

@@ -2874,5 +2874,400 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r18_ra": {
+  "file": "R18_01_ThisMorning_RachelElwell_FakeKidnapping.mp4",
+  "src": "engine/src/r18_ApqMFKLHFZI.mp4",
+  "segs": [
+   [
+    13.5,
+    22.6
+   ],
+   [
+    38.9,
+    44.6
+   ],
+   [
+    60.1,
+    71.6
+   ],
+   [
+    105.8,
+    112.5
+   ],
+   [
+    134.7,
+    136.2
+   ],
+   [
+    178.3,
+    184.7
+   ],
+   [
+    207.9,
+    221.0
+   ],
+   [
+    242.1,
+    257.7
+   ],
+   [
+    287.7,
+    293.0
+   ],
+   [
+    322.3,
+    325.85
+   ],
+   [
+    340.6,
+    349.7
+   ],
+   [
+    366.3,
+    371.95
+   ],
+   [
+    384.1,
+    391.3
+   ],
+   [
+    421.8,
+    433.95
+   ],
+   [
+    469.4,
+    473.0
+   ]
+  ],
+  "hook": "\"He was screaming and crying and pleading for his life.\"",
+  "chip": "RACHEL ELWELL × THIS MORNING",
+  "test": "T5:A",
+  "cover": {
+   "t": 389.0,
+   "xs": 0.05,
+   "z": 0.55,
+   "y0": 470,
+   "name": "Rachel Elwell",
+   "title": "THE FAKE|KIDNAPPING",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r18_tl1": {
+  "file": "R18_02_P1_TamronHall_LisaWright_BirthMotherOnTV.mp4",
+  "src": "engine/src/r18_b_RU9zthThc.mp4",
+  "segs": [
+   [
+    54.8,
+    64.75
+   ],
+   [
+    86.1,
+    97.0
+   ],
+   [
+    124.0,
+    140.85
+   ],
+   [
+    181.7,
+    214.2
+   ],
+   [
+    220.6,
+    230.3
+   ]
+  ],
+  "hook": "\"I didn't look like anyone in my family.\"",
+  "chip": "LISA WRIGHT × TAMRON HALL SHOW",
+  "part": 1,
+  "cover": {
+   "t": 75.0,
+   "xs": -0.05,
+   "z": 0.5,
+   "y0": 300,
+   "name": "Part 1",
+   "title": "HER MUM WAS|ON TV",
+   "v": 2,
+   "ac": "lum",
+   "cool": 0.06,
+   "sat": 0.85
+  },
+  "mode": "letterbox",
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r18_tl2": {
+  "file": "R18_03_P2_TamronHall_LynnMoody_ThatsMyMama.mp4",
+  "src": "engine/src/r18_b_RU9zthThc.mp4",
+  "segs": [
+   [
+    493.5,
+    526.6
+   ],
+   [
+    278.6,
+    288.35
+   ],
+   [
+    290.0,
+    297.1
+   ],
+   [
+    537.4,
+    543.7
+   ],
+   [
+    300.6,
+    323.0
+   ],
+   [
+    380.5,
+    410.1
+   ],
+   [
+    610.1,
+    644.6
+   ],
+   [
+    573.0,
+    592.9
+   ]
+  ],
+  "hook": "\"That lady on TV looks just like you.\"",
+  "chip": "LISA WRIGHT & LYNN MOODY × TAMRON HALL",
+  "part": 2,
+  "cover": {
+   "t": 320.0,
+   "xs": 0.15,
+   "z": 0.45,
+   "y0": 240,
+   "name": "Part 2",
+   "title": "50 YEARS|LATER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r18_ww": {
+  "file": "R18_04_Channel4News_DDay_EnemiesReunited.mp4",
+  "src": "engine/src/r18_X2JHgZLNuPw.mp4",
+  "segs": [
+   [
+    0.7,
+    20.2
+   ],
+   [
+    24.8,
+    34.9
+   ],
+   [
+    41.2,
+    60.5
+   ],
+   [
+    88.6,
+    114.1
+   ],
+   [
+    202.3,
+    207.4
+   ],
+   [
+    212.0,
+    215.8
+   ],
+   [
+    217.4,
+    225.9
+   ],
+   [
+    229.8,
+    233.3
+   ],
+   [
+    282.1,
+    290.4
+   ]
+  ],
+  "hook": "\"I am not sure what I am going to say to him.\"",
+  "chip": "HARRY REID & PAUL GOLZ × CHANNEL 4 NEWS",
+  "test": "T5:B",
+  "cover": {
+   "t": 285.0,
+   "xs": 0.4,
+   "z": 0.45,
+   "y0": 300,
+   "name": "D-Day veterans",
+   "title": "ENEMIES|REUNITED",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r18_cal": {
+  "file": "R18_05_ThisMorning_CallieRogers_YoungestLotteryWinner.mp4",
+  "src": "engine/src/r18_DCoJvbha52M.mp4",
+  "segs": [
+   [
+    3.0,
+    22.15
+   ],
+   [
+    37.4,
+    57.1
+   ],
+   [
+    57.7,
+    97.6
+   ],
+   [
+    149.0,
+    151.1
+   ],
+   [
+    207.85,
+    223.7
+   ]
+  ],
+  "hook": "\"So much happier now that you've lost all the money?\"",
+  "chip": "CALLIE ROGERS × THIS MORNING",
+  "test": "T5:A",
+  "cover": {
+   "t": 45.0,
+   "xs": -0.05,
+   "z": 0.55,
+   "y0": 470,
+   "name": "Callie Rogers",
+   "title": "£1.87M|AT 16",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r18_ali": {
+  "file": "R18_06_ESPN_AliFrazier_StudioFight.mp4",
+  "src": "engine/src/r18_Fb7MZ2kRbt4.mp4",
+  "segs": [
+   [
+    21.0,
+    38.2
+   ],
+   [
+    62.5,
+    107.6
+   ],
+   [
+    110.8,
+    135.9
+   ],
+   [
+    136.3,
+    141.3
+   ],
+   [
+    150.2,
+    156.6
+   ],
+   [
+    161.3,
+    180.2
+   ],
+   [
+    201.4,
+    209.0
+   ]
+  ],
+  "hook": "\"I decided to put Ali on the left, Frazier in the middle.\"",
+  "chip": "MUHAMMAD ALI & JOE FRAZIER × ESPN",
+  "test": "T5:B",
+  "cover": {
+   "t": 15.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 240,
+   "name": "Ali vs Frazier",
+   "title": "FIGHT IN THE|TV STUDIO",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
