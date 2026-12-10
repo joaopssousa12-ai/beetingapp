@@ -8,6 +8,7 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
 ## Passo 0: regras
 1. Ler `.claude/skills/ronda/REGRAS.md`, em especial N0, N1 3.4–3.5 e os conflitos C1, C2 e C6.
 2. Ler as Diretrizes §5 (produção e entrega) e, no `tools/growth/LEARNINGS.md`, "O que funcionou" e "O que não funcionou".
+3. **Aprendizagens (REGRAS §3.8):** ler "Aplicar na próxima ronda" (marcadas `edicao`) e os testes ativos da ronda no "Registo de experiências".
 
 ## Regras editoriais da edição
 - **Nunca cortar o essencial da história** (N1). Quem vê tem de perceber a história sem ter visto o original.
@@ -23,6 +24,15 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
 - **Chip:** `PESSOA × PROGRAMA`, em maiúsculas.
 - **Legendas:** inglês, palavra a palavra, revistas. Corrigir erros da transcrição; asteriscos em palavrões fortes (por exemplo `d***!`).
 - **Linguagem pouco clara** (por exemplo, outra língua mal transcrita): retirar essas legendas em vez de inventar texto.
+
+## Aplicar e testar melhorias (REGRAS §3.8)
+- **Em todos os clips:** aplicar as aprendizagens [CONFIRMADO] sobre o hook, a abertura, os cortes, o ritmo e a duração.
+- **Só nos clips designados para teste:**
+  - mudar **uma variável**: a frase do hook, o ponto de abertura, a densidade dos cortes, o ritmo (pausas e silêncios) ou a duração;
+  - manter o resto igual aos clips de comparação;
+  - gravar a variante no spec: `"test": "T#:variante"`. Fica no `clips.json` e é só registo, não muda o render.
+- **Limites:** nunca cortar o essencial para testar uma duração. Nunca acrescentar elementos visuais novos nem narração.
+- **O template do pipeline não se testa:** posição do hook, chip, barra e legendas. Mudanças aí são propostas para aprovação.
 
 ## Pipeline (preservado, não alterar)
 `P` = `/home/user/beetingapp/tools/pipeline` (versionado; ver `$P/README.md`). Confirmar primeiro com `bash $P/check_env.sh` (Passo 1 da skill `ronda`). Os caminhos `engine/src/...` do spec são relativos a `$P`.

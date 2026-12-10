@@ -2,6 +2,40 @@
 
 Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] em curso · [PENDENTE]
 
+**Desde 10-12, as definições das etiquetas e as regras do ciclo estão em `.claude/skills/ronda/REGRAS.md` §3.8.** Um [CONFIRMADO] exige ≥2 leituras independentes com n ≥5 por grupo, ou um teste que isolou a variável. As entradas antigas marcadas "[CONFIRMADO, n=1]" são **factos observados** (aconteceu), não padrões: a skill `semana` reclassifica-as quando houver dados.
+
+## Ciclo de aprendizagem (lido pela `ronda` antes de cada ronda)
+
+### Aplicar na próxima ronda (aprendizagens em vigor; máx. ~10, cada uma com evidência)
+*Atualizado pela `semana` e pela `estudo-virais`. Só parâmetros livres (REGRAS §3.8). Mudanças de regras vão para "Propostas para aprovação".*
+
+| # | Aprendizagem | Etiqueta | Evidência | Aplica-se a |
+|---|---|---|---|---|
+| A1 | Abrir no acontecimento ou na tensão, sem setup | [HIPÓTESE] forte | Os 4 vídeos >2 000 views até 05-12 abrem num acontecimento (correlação, n=4, sem comparação controlada; ver T2) | edicao |
+| A2 | Evitar inícios lentos em clips longos | [CONFIRMADO] | Clips de 100–130 s com início lento perderam >75% aos 10 s ("O que não funcionou", nov.) | edicao |
+| A3 | Uma "Part 2" isolada retém pior: a Parte 2 tem de abrir num momento forte da própria história | [CONFIRMADO] (retenção) / [HIPÓTESE] (solução) | As "Part 2" retêm abaixo da média das histórias | edicao |
+| A4 | Histórias = "tudo ou nada": a força está em acertar num vídeo grande, não na mediana | [HIPÓTESE] | Só histórias passaram as 5 000 views (Connery 35,7 k, Phil Collins 23,7 k, bombeiro ~16 k); a maioria fica nas ~200 | descoberta, ronda |
+| A5 | A duração, por si só, não decide: houve êxitos curtos (Connery 67 s) e longos (Phil Collins 187 s) | [HIPÓTESE] | Top de 10-12 (n pequeno) | edicao |
+| A6 | Nomes e lendas que o público atual reconhece (britânicos, TV clássica) | [HIPÓTESE] | Público 45+ e Reino Unido; Connery, Phil Collins e Vinnie Jones no top. **Preferência ligeira, nunca exclusão** | descoberta |
+| A7 | A capa tem de mostrar a pessoa certa, nítida e de meio corpo | [CONFIRMADO] (erros de pessoa) / regra N1 | Erro Kevin Bridges / David Mitchell; Robin Williams | capas |
+
+### Registo de experiências
+*Uma variável por teste; no máximo 2 ativos por ronda; leitura aos 7 dias. Estados: ativo · ler · mantido · rejeitado · inconclusivo · reavaliar.*
+
+| ID | Hipótese | Variável única | Clips de teste (ficheiro) | Comparação | Métrica principal | Estado | Resultado |
+|---|---|---|---|---|---|---|---|
+| T1 | Famoso + mistério no início retém acima da média | Tipo de história | ver "Testes em curso" | Mediana das histórias | Ret. 3 s, seguidores/1 000 | [PENDENTE] leitura | — |
+| T2 | Abrir direto na frase-gancho sobe a ret. 3 s | Abertura | ver "Testes em curso" | 5 clips anteriores do mesmo tipo | Ret. 3 s | [PENDENTE] leitura | — |
+| T3 | Famoso + acontecimento > famoso sem acontecimento | Tipo de história | Ronda 12 | Entre si | Ret. 3 s, % visto, seguidores/1 000 | [PENDENTE] leitura | — |
+| T4 | Lote variado de histórias vs comédia | Categoria | Ronda 13 | Comédia do mesmo período | Views, ret. 3/10 s, seguidores/1 000 | [PENDENTE] (≥10 histórias publicadas) | — |
+
+### Padrões de virais (escrito pela `estudo-virais`)
+*Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). Ainda sem estudo no novo formato.*
+
+### Propostas para aprovação (não aplicadas)
+*Mudanças a regras, à identidade visual, ao pipeline, às ferramentas, às séries ou ao volume que os dados sugerem. Só passam a regra com aprovação do utilizador (registo no REGRAS.md com data).*
+- (nenhuma em aberto)
+
 ## Qualidade dos dados (TikTok Social MCP)
 - [CONFIRMADO] Por vídeo há dados fiáveis de: views, gostos, comentários, partilhas, favoritos, tempo médio visto, % visto até ao fim, curva de retenção segundo a segundo, origem do tráfego e novos seguidores.
 - [CONFIRMADO] As **visitas ao perfil por vídeo vêm sempre a 0**, mesmo quando o vídeo dá seguidores (Phil Collins: 5 seguidores e 0 visitas). A conta regista 3–10 visitas ao perfil por dia. → Tratar como **inconsistente**, não como zero.

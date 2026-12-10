@@ -1,6 +1,6 @@
 ---
 name: semana
-description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa a semana por clip, categoria, série, fonte e duração, e prepara o plano da semana seguinte sem mudar regras nem volume. Usar quando o utilizador pede "números da semana", "como correu", "plano da semana" ou uma análise de resultados.
+description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa a semana por clip, categoria, série, fonte e duração, lê os testes, atualiza as aprendizagens do LEARNINGS (com etiquetas de evidência) e prepara o plano e os testes da semana seguinte, sem mudar regras nem volume. Usar quando o utilizador pede "números da semana", "como correu", "plano da semana" ou uma análise de resultados.
 ---
 
 # semana: métricas e plano semanal
@@ -49,8 +49,25 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
    - duração (≤75 s, 75–120 s, >120 s, partes);
    - tipo de pessoa (lenda, desconhecido, rua).
 3. **Público:** idade, país e género, e se está a mudar em relação à semana anterior. É **informação e hipótese**, não regra editorial (C11): serve para formular testes, não para limitar a descoberta.
-4. **Top 5 e bottom 5,** com uma hipótese para cada um: abertura, história, duração ou capa.
+4. **Top 5 e bottom 5,** com uma hipótese para cada um: abertura, história, hook, duração, ritmo ou capa. Indicar os fatores que confundem a leitura (nome famoso, tema, hora, dia).
 5. **Comparar com a semana anterior,** dizendo o que melhorou e o que piorou.
+6. **Ler os testes** do "Registo de experiências" com ≥7 dias:
+   - teste vs comparação na métrica principal, com mediana e n de cada grupo;
+   - decidir o estado: *mantido*, *rejeitado*, *inconclusivo* (repetir com mais n) ou *reavaliar*.
+7. **Reavaliar as aprendizagens em vigor:** se uma aprendizagem [CONFIRMADO] deixou de se verificar em 2 leituras seguidas, passa a *reavaliar* e propõe-se um novo teste.
+
+## Atualizar a aprendizagem (REGRAS §3.8)
+No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
+- **Registo de experiências:** estado e resultado de cada teste lido, com os números.
+- **Aplicar na próxima ronda:**
+  - acrescentar, promover ou retirar aprendizagens, cada uma com etiqueta e evidência;
+  - **só parâmetros livres** (histórias, hooks, cortes, ritmo, duração sem cortar o essencial, frame e título da capa dentro do v2);
+  - máximo ~10 linhas: as antigas e superadas saem para o histórico.
+- **Hipóteses a testar:** acrescentar as que os dados sugerem, com a proposta de teste (variável, clips, métrica).
+- **Etiquetas:**
+  - [CONFIRMADO] só com ≥2 leituras independentes e n ≥5 por grupo, ou um teste isolado;
+  - um caso isolado é [HIPÓTESE];
+  - sem dados suficientes, [PENDENTE].
 
 ## Plano da semana seguinte
 - **Volume:** manter o volume atual de produção (C9). Sugestões para mudar o volume vão em "Propostas", nunca no plano.
@@ -58,15 +75,16 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
   - pelas **3 categorias oficiais**, com as histórias como prioridade clara. As Categorias 1 e 2 só entram com momentos genuinamente fortes, **sem quotas mínimas** (N1 10-12);
   - pelas **4 séries ativas** como camada editorial: dizer que histórias encaixam em cada série.
 - **Temas e fontes a procurar,** com base no que funcionou, para a skill `descoberta` usar na próxima ronda.
+- **Testes propostos para a próxima ronda:** no máximo 2, cada um com uma variável, os clips e a métrica.
 - **Histórias candidatas a Parte 1/2.**
 - **Não incluir:**
-  - LIVE, mudança de nome ou bio, nem novas plataformas. Estão em standby (N1 3.9) até o utilizador decidir.
+  - LIVE, mudança de nome ou bio, nem novas plataformas. Estão em standby (N1 3.7) até o utilizador decidir.
   - Datas de publicação: a publicação é manual e do utilizador.
 
 ## Saídas
 - `reports/growth/semana_AAAA-MM-DD.md`: o relatório e o plano.
 - **`tools/growth/LEARNINGS.md`:**
-  - só **dados e observações** (com data, [HIPÓTESE] ou [CONFIRMADO]);
+  - resultados, padrões, experiências e aprendizagens, com data e etiqueta (ver "Atualizar a aprendizagem");
   - **nunca alterar regras aprovadas** neste ficheiro.
 - **Propostas de mudança de regras:** secção à parte, "Propostas para aprovação", no relatório e na mensagem ao utilizador. Só passam a regra quando o utilizador aprovar (atualiza-se então o REGRAS.md com a data).
 - Commit e push do relatório e dos dados.

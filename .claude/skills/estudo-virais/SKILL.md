@@ -1,13 +1,13 @@
 ---
 name: estudo-virais
-description: Estuda concorrentes, tendências e formatos virais relevantes para o Mic Drop (histórias reais com potencial de retenção e crescimento, lendas da TV, entrevistas de rua, podcasts) e transforma-os em oportunidades e hipóteses, sem mudar regras. Usar mensalmente ou quando o utilizador pede um estudo de virais, de concorrentes ou de tendências.
+description: Estuda concorrentes, tendências e formatos virais relevantes para o Mic Drop (histórias reais com potencial de retenção e crescimento, lendas da TV, entrevistas de rua, podcasts) e transforma-os em padrões, hipóteses e propostas de teste para o ciclo de aprendizagem, sem mudar regras. Usar mensalmente ou quando o utilizador pede um estudo de virais, de concorrentes ou de tendências.
 ---
 
 # estudo-virais: concorrentes, tendências e formatos
 
 ## Passo 0: regras
 1. Ler `.claude/skills/ronda/REGRAS.md`: N0, o protocolo de conflitos e N6, porque tudo o que sai daqui é hipótese.
-2. Ler `tools/growth/LEARNINGS.md`: "o que funcionou" e os padrões já vistos.
+2. Ler `tools/growth/LEARNINGS.md`: "o que funcionou", a secção "Ciclo de aprendizagem" (padrões de virais já vistos, testes ativos) e as hipóteses a testar.
 3. Ler `research_notes/Mic Drop growth intelligence/competitors.md` e `.csv`, e `research_notes/Crescer seguidores no TikTok/*.md` (algoritmo, conversão, regras das páginas de clips, riscos).
 4. Ler o último relatório semanal, para cruzar com os nossos números.
 
@@ -34,6 +34,27 @@ description: Estuda concorrentes, tendências e formatos virais relevantes para 
    - capas com pessoa de meio corpo.
 4. **Novas fontes candidatas,** que depois passam pela validação da skill `descoberta`.
 
+## Como analisar (o objetivo é aprender, não listar virais)
+Para cada clip viral relevante (que tenha muitas mais views do que a mediana da própria conta, não só muitas views):
+
+| Dimensão | O que observar |
+|---|---|
+| História | Tipo, tema, quem conta, onde está a surpresa, desfecho |
+| Hook | Primeira frase ou imagem, texto no ecrã, o que promete |
+| Estrutura | Onde abre (acontecimento, tensão, pergunta), como sobe, onde está o payoff |
+| Duração | Total, e em que segundo chega o payoff |
+| Ritmo | Cortes por minuto, pausas, silêncios e reações mantidos ou cortados |
+| Edição | Legendas, zoom, enquadramento, partes |
+| Apresentação | Capa, título e caption |
+
+Depois:
+- **Agrupar em padrões:** um padrão exige **≥3 clips de ≥2 contas**. Um caso isolado é só um exemplo.
+- **Comparar com os nossos clips:** o que fazemos igual, o que fazemos diferente e o que nunca testámos.
+- **Converter em aprendizagem:** cada padrão dá uma **[HIPÓTESE] com uma proposta de teste** (uma variável, os clips, a métrica). Se cair num parâmetro livre (REGRAS §3.8), testa-se na ronda seguinte. Se não cair, é uma proposta para aprovação.
+- **Cuidado com o enviesamento:** só se veem os virais que funcionaram (viés de sobrevivência). Procurar também clips da mesma conta e do mesmo formato que não funcionaram.
+
+**Cadência:** cerca de mensal, ou quando a `ronda` ou o utilizador pedirem. Não se criam tarefas automáticas.
+
 ## Ferramentas
 - **YouTube Data API (grátis, dentro das quotas):**
   ```bash
@@ -50,11 +71,15 @@ description: Estuda concorrentes, tendências e formatos virais relevantes para 
 - `research_notes/Mic Drop growth intelligence/estudo_virais_AAAA-MM.md`, com:
   - resumo;
   - tabela de concorrentes;
-  - padrões, cada um com [HIPÓTESE] e a evidência;
+  - padrões, cada um com [HIPÓTESE], a evidência (n de clips e de contas) e o que aprender;
   - oportunidades por categoria e série;
   - fontes candidatas;
   - riscos (direitos, políticas).
 - Atualizar `competitors.csv` quando entram concorrentes novos.
+- **LEARNINGS, "Ciclo de aprendizagem":**
+  - acrescentar os padrões em "Padrões de virais" (resumo curto e o link para o estudo);
+  - acrescentar as hipóteses com o teste proposto em "Hipóteses a testar";
+  - acrescentar as mudanças fora dos parâmetros livres em "Propostas para aprovação".
 - **Oportunidades:**
   ```bash
   python3 tools/growth/growth.py add-opportunity --term "..." --kind ... --pillar <categoria> --sources "..." --angle "..." --confidence low|medium|high

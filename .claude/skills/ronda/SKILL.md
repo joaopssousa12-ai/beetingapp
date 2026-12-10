@@ -15,7 +15,13 @@ Coordena o processo. **Não substitui as outras skills:** antes de cada etapa, c
    - `tools/growth/LEARNINGS.md`;
    - `tools/discovery/autopilot/series.json`;
    - o relatório da ronda anterior (`MIC_DROP_RONDA*.md`) e o último `reports/growth/semana_*.md`, se existirem.
-3. Se uma instrução do pedido atual contradiz uma regra: aplicar o protocolo de conflitos do REGRAS.md (identificar, classificar, seguir o nível mais alto, não inventar, reportar).
+3. **Consultar as aprendizagens (REGRAS §3.8):** no LEARNINGS, a secção "Ciclo de aprendizagem":
+   - "Aplicar na próxima ronda";
+   - "Registo de experiências" (testes ativos e por ler);
+   - "Padrões de virais".
+   - **Dados desatualizados:** se o último relatório semanal tem mais de 7 dias, ou há testes no estado "ler", chamar primeiro `Skill("semana")`. É só leitura e não tem custo.
+   - **Estudo de virais antigo:** se tem mais de ~4 semanas, propor ao utilizador uma atualização gratuita com `Skill("estudo-virais")`.
+4. Se uma instrução do pedido atual contradiz uma regra: aplicar o protocolo de conflitos do REGRAS.md (identificar, classificar, seguir o nível mais alto, não inventar, reportar).
 
 ## Passo 1: verificação prévia do pipeline (sem alterar nada)
 
@@ -34,12 +40,19 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
 
 | Pedido | Composição |
 |---|---|
-| Sem detalhe ("faz 6 clips") | **Histórias (Categoria 3) como prioridade clara.** As Categorias 1 e 2 só entram com momentos genuinamente fortes. **Sem quotas mínimas por categoria** e sem obrigação de street interview (N1 10-12) |
+| Sem detalhe ("faz 6 clips") | **Histórias genuinamente interessantes primeiro.** Se as melhores forem todas histórias, o lote é só histórias. As Categorias 1 e 2 só entram com momentos genuinamente fortes. **Sem quotas mínimas** e sem obrigação de street interview (N1 10-12). As categorias são apenas classificações |
 | Nomeia uma categoria ou série | Concentrar a pesquisa nela |
 | "Histórias" | Cativantes e interessantes; não só temas sombrios |
 
 - As **4 séries ativas** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são a camada editorial: cada clip fica numa categoria oficial e, quando encaixa, numa série.
-- **Critério de escolha:** potencial de retenção e crescimento da história. A demografia (45+, Reino Unido) é informação e hipótese, **não limita a descoberta** (N1 10-12).
+- **Critério de escolha:** a qualidade e o potencial de retenção e crescimento da história.
+  - **Preferência ligeira** por histórias que interessem ao público mais maduro que temos (45+, Reino Unido).
+  - Os 45+ **não são requisito nem limite**: não excluir histórias com potencial para públicos mais jovens (N1 10-12).
+- **Plano de testes da ronda (REGRAS §3.8):**
+  - escolher **no máximo 2 testes**, a partir das hipóteses do LEARNINGS e das propostas da `semana` e da `estudo-virais`;
+  - cada teste tem **uma variável** e um conjunto de clips designados; os outros clips servem de comparação;
+  - aplicar a todos os clips as aprendizagens [CONFIRMADO] em "Aplicar na próxima ronda";
+  - **nunca escolher uma história mais fraca para servir um teste.**
 - **Volume:** manter o volume pedido e o volume atual. Não reduzir por iniciativa própria.
 
 ## Passo 3: descoberta → chamar a skill `descoberta`
@@ -79,9 +92,10 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
    - legendas revistas;
    - capa verificada.
 2. **Copiar** de `tools/pipeline/prod/final/` para `/home/user/beetingapp/entrega_rondaN/` (clips na raiz; `capas/R{N}_{NN}_capa.jpg` + `capas/grelha_R{N}.jpg`).
-3. **Git:** acrescentar `entrega_rondaN/` ao `.gitignore`, fazer commit (com as linhas de atribuição pedidas pelo sistema) e push para o branch de trabalho.
-4. **Enviar** os ficheiros ao utilizador (`SendUserFile`).
-5. **Mensagem de entrega** em português europeu, no formato N1 3.5, por clip:
+3. **Registar os testes:** no LEARNINGS, em "Registo de experiências", acrescentar os ficheiros de cada teste, com o estado "ativo" e a data de leitura (+7 dias depois da publicação).
+4. **Git:** acrescentar `entrega_rondaN/` ao `.gitignore`, fazer commit (com as linhas de atribuição pedidas pelo sistema) e push para o branch de trabalho.
+5. **Enviar** os ficheiros ao utilizador (`SendUserFile`).
+6. **Mensagem de entrega** em português europeu, no formato N1 3.5, por clip:
    - nome e categoria (+ série);
    - pessoa e fonte original;
    - link;
@@ -90,7 +104,8 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
    - hook;
    - caption EN;
    - QC;
-   - direitos.
+   - direitos;
+   - **teste:** ID e variante (ou "—"), e as aprendizagens aplicadas.
 
    Sem relatório estratégico. Acrescentar só, se existirem:
    - **Problemas reais**, de forma objetiva.

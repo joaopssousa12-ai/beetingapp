@@ -8,6 +8,12 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
 ## Passo 0: regras
 1. Ler `.claude/skills/ronda/REGRAS.md`: N0, N1 3.6 e os conflitos C3, C4 e C10.
 2. Ler as Diretrizes §7 (thumbnails) e, no `tools/growth/LEARNINGS.md`, "Capas, estilo v2" e o erro Kevin Bridges / David Mitchell.
+3. **Resultados das capas anteriores (REGRAS §3.8):** ler "Aplicar na próxima ronda" (marcadas `capas`), os testes de capa no "Registo de experiências" e, no último relatório semanal, o que as capas dos clips do top e do bottom tinham em comum:
+   - tipo de frame (expressão, olhar, uma ou duas pessoas);
+   - título (palavras, curiosidade, nome);
+   - legibilidade na grelha.
+
+   **Ressalva:** a capa pesa pouco no "Para Ti", onde a maioria das views chega sem ver a capa, e mais na grelha do perfil. Não atribuir views à capa sem um teste.
 
 ## Regras aprovadas (não mudam sem autorização)
 - **Estilo v2:**
@@ -24,6 +30,14 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
 - **Título curto** (2–4 palavras), com o amarelo na linha-chave.
 - **Partes:** no campo do nome, "Part 1" / "Part 2" (ou "Nome · Part 1").
 - **Capas aprovadas não se alteram** sem autorização. As capas antigas (`v=1`) ficam como estão.
+
+## Aprender sem sair do estilo v2
+- **Pode variar e testar** (uma variável de cada vez, nos clips designados):
+  - a escolha do frame: expressão, olhar ou momento;
+  - o enquadramento, dentro do meio corpo;
+  - as palavras do título e o nome.
+- **Não pode variar sem aprovação:** cores, fontes, tamanho e posição do texto, selo, barra, nem nada do estilo v2 (N1).
+- Uma ideia de capa vinda dos virais que saia do v2 vai para "Propostas para aprovação".
 
 ## Como escolher o frame
 1. **Folha de candidatos:** `python3 $P/scripts/frames.py SRC t1 t2 ... OUT.jpg` (`P` = `/home/user/beetingapp/tools/pipeline`), com 8–14 tempos ao longo do segmento do clip. A nitidez só se compara dentro da mesma fonte.

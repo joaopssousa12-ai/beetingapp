@@ -9,9 +9,14 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
 1. Ler `.claude/skills/ronda/REGRAS.md`: prioridades, protocolo de conflitos, N0 e N1.
 2. Ler as Diretrizes §3 (descoberta), §4 (histórias) e §6 (qualidade e direitos) em `MIC_DROP_DIRETRIZES.md`.
 3. Ler "Ferramentas e descoberta" e "Fontes" em `tools/growth/LEARNINGS.md`, e o `series.json`.
+4. **Aprendizagens (REGRAS §3.8):** ler no LEARNINGS "Aplicar na próxima ronda" (marcadas `descoberta`), "Padrões de virais" e o top e bottom do último relatório semanal.
+   - Procurar mais histórias com os ingredientes dos clips que funcionaram.
+   - Evitar os padrões dos que falharam.
+   - Respeitar as etiquetas: uma [HIPÓTESE] orienta, não exclui.
 
 ## O que procurar
-- **Categorias oficiais:** 1 Podcasts & Entertainment · 2 Street Interviews & Public Entertainment · 3 Interesting & Unbelievable Stories.
+- **Prioridade editorial: histórias genuinamente interessantes.** Se as 5 melhores forem histórias, são 5 histórias.
+- **Categorias oficiais (apenas classificação):** 1 Podcasts & Entertainment · 2 Street Interviews & Public Entertainment · 3 Interesting & Unbelievable Stories.
   - **As histórias (Categoria 3) são a prioridade clara.**
   - **As Categorias 1 e 2 são secundárias:** só entram quando há momentos genuinamente fortes.
   - **Sem quotas mínimas por categoria** e sem obrigação de street interview por ronda (N1 10-12, C8).
@@ -21,10 +26,10 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
   - TV LEGENDS: ícones dos anos 70–90;
   - MONEY TWISTS: fortunas ganhas ou perdidas; sempre história, nunca conselho financeiro.
 - **Critério principal: potencial de retenção e crescimento** da história (abertura forte, tensão, desfecho), para qualquer público.
-- **Demografia = informação e hipótese, não regra** (N1 10-12, C11). A descoberta **não fica limitada ao público 45+**.
-  - Dados de 10-12: 83% com 45+, Reino Unido.
-  - Nesses dados, comediantes americanos recentes e conteúdo jovem ficaram nas ~200 views.
-  - Usar isto como pista para testar e comparar, nunca para excluir.
+- **Público** (N1 10-12, C11):
+  - **preferência ligeira** por histórias que possam interessar ao público mais maduro que temos (dados de 10-12: 83% com 45+, Reino Unido);
+  - os 45+ **não são requisito nem limite**: **não excluir** histórias com potencial para públicos mais jovens;
+  - nesses dados, comediantes americanos recentes e conteúdo jovem ficaram nas ~200 views. Usar como pista para testar, nunca para excluir.
 - **Abertura em acontecimento ou tensão, e um desfecho memorável** (LEARNINGS R12). O nome famoso, sozinho, não chega.
 - **Diversidade obrigatória:**
   - alternar temas (mar, sobrevivência, profissões, vícios e recuperação, emoção, coincidências, celebridades, desconhecidos, viagens);
@@ -71,7 +76,8 @@ Por candidato:
 - ficheiro local e resolução;
 - intervalo aproximado da história;
 - categoria e série;
-- motivo da escolha (acontecimento, tensão, desfecho);
+- motivo da escolha (acontecimento, tensão, desfecho), e a aprendizagem ou o padrão viral que a apoia, se houver;
+- se serve um teste da ronda (ID), sem nunca baixar a qualidade da história por isso;
 - direitos.
 
 Não entregar listas de ideias ao utilizador: a ronda entrega clips produzidos.

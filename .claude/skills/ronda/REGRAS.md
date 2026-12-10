@@ -83,14 +83,16 @@ Quando duas instruções entram em conflito:
 
   Estão definidas no `series.json` com `status: active`.
 - **[10-12] Séries antigas:** as 17 do `series.json` continuam disponíveis, em segundo plano. Executam-se primeiro as 4 novas.
-- **[10-12, 2.ª decisão] Público:** os dados demográficos são **informação e hipótese (N5/N6), não regra editorial**.
+- **[10-12, 2.ª decisão, clarificada] Público:** os dados demográficos são **informação e hipótese (N5/N6), não regra editorial**.
   - Dados de 10-12: 83% com 45+, maioritariamente britânico e feminino.
-  - **A descoberta não fica limitada ao público 45+.** O objetivo é encontrar histórias com potencial de retenção e crescimento.
+  - **Dar alguma preferência** a histórias que possam interessar ao público mais maduro que temos hoje.
+  - **Os 45+ não são requisito nem limite. Não excluir histórias com potencial para públicos mais jovens.** O objetivo é encontrar histórias com potencial de retenção e crescimento.
   - Substitui a leitura do pedido de 09-12 ("conteúdo a dar target nessas idades") como regra. Ver C11.
+- **[10-12] As três categorias oficiais mantêm-se, mas são apenas classificações.** A qualidade da história é o que determina o que se produz.
 
 ### 3.2 Pedidos e composição dos lotes
-- **[10-12, 2.ª decisão] Composição dos lotes:**
-  - **As histórias (Categoria 3) são a prioridade clara.**
+- **[10-12, 2.ª decisão, clarificada] Composição dos lotes:**
+  - **A prioridade editorial é encontrar histórias genuinamente interessantes.** Se houver 5 histórias excelentes, produzem-se 5 histórias.
   - **Street Interviews (2) e Podcasts & Entertainment (1) são categorias secundárias.** Só entram quando há momentos genuinamente fortes.
   - **Não existem quotas mínimas por categoria** e não há obrigação de entrevistas de rua por ronda.
   - Substitui a regra de 05-12 do LEARNINGS ("pelo menos uma street interview"), que está marcada lá como substituída. Ver C8.
@@ -138,6 +140,62 @@ Quando duas instruções entram em conflito:
 
 ---
 
+### 3.8 Ciclo de aprendizagem contínua [N1, 10-12]
+
+O Mic Drop aprende com os resultados e melhora a cada ronda. **A prioridade absoluta mantém-se:** encontrar e produzir histórias genuinamente interessantes. Um teste nunca justifica escolher uma história mais fraca.
+
+**O ciclo:**
+1. **Medir** (`semana`): resultados dos nossos clips.
+2. **Estudar** (`estudo-virais`): o que os clips virais relevantes nos ensinam.
+3. **Registar** no `tools/growth/LEARNINGS.md`.
+4. **Aplicar e testar** na ronda seguinte (`ronda` → `descoberta`, `edicao`, `capas`).
+5. **Medir de novo**, comparar, manter o que funciona e reavaliar o que deixou de funcionar.
+
+**Memória do sistema:** `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem". As skills leem-na antes de cada ronda.
+- **"Aplicar na próxima ronda":** aprendizagens em vigor, curtas, cada uma com etiqueta e evidência.
+- **"Registo de experiências":** cada teste, com o clip, a variante e o resultado.
+- **"Padrões de virais":** o que o estudo de virais ensinou.
+
+**Etiquetas de evidência (obrigatórias em cada aprendizagem):**
+
+| Etiqueta | Quando se usa |
+|---|---|
+| **[CONFIRMADO]** | Padrão visto em **≥2 leituras independentes** (semanas ou lotes diferentes), com **n ≥5 clips por grupo** e a mesma direção. Ou um teste que isolou a variável. Também factos verificados (ex.: dados de uma fonte) |
+| **[HIPÓTESE]** | Padrão observado uma vez, ou ideia vinda dos virais, ainda não testada |
+| **[TESTE]** | Em teste: tem um ID (T#), uma variável, um grupo de teste e um de comparação |
+| **[PENDENTE]** | Faltam dados, ou a amostra ainda é pequena para ler (vídeos com <7 dias, n <5) |
+
+**Regras de evidência:**
+- **Amostras pequenas** não dão conclusões definitivas. Um viral isolado é um caso, não um padrão.
+- **Correlação não é causalidade.** Registar os fatores que confundem a leitura (nome famoso, tema, hora, dia, duração, capa) e não atribuir o resultado a uma só variável sem teste.
+- **Ler aos 7 dias**, com a evolução às 24, 48 e 72 h. Não julgar pelas primeiras horas.
+- **Usar a mediana** e a taxa de acerto (% de clips acima de X views), não só médias. Os virais distorcem as médias.
+
+**Como se testa:**
+- **Uma variável por teste:** hook, abertura, ponto de corte, ritmo, duração, tipo de história ou frame/título da capa.
+- **No máximo 2 testes ativos por ronda.** Os clips sem teste servem de comparação.
+- **Cada clip de teste fica registado** no "Registo de experiências", com o ID do teste e a variante.
+- **Resultados:** *mantido* (passa a [CONFIRMADO] em "Aplicar na próxima ronda"), *rejeitado*, *inconclusivo* (repetir com mais n) ou *reavaliar* (uma aprendizagem que deixou de funcionar).
+
+**O que a aprendizagem pode e não pode mudar:**
+- **Pode ajustar, sem aprovação nova, dentro das regras aprovadas:**
+  - que histórias e fontes se procuram;
+  - que frase da própria história serve de hook;
+  - onde se abre e corta, e o ritmo;
+  - a duração, sempre sem cortar o essencial;
+  - a escolha do frame e as palavras do título da capa, dentro do estilo v2.
+
+  Estas mudanças são reportadas na entrega.
+- **Não pode mudar sem aprovação do utilizador:**
+  - regras editoriais aprovadas (N0–N2);
+  - identidade visual e estilo v2 (cores, fontes, tamanho e posição do texto);
+  - pipeline e ferramentas;
+  - séries ativas e volume;
+  - bio e nome.
+
+  Nestes casos gera-se uma **proposta** ("Propostas para aprovação").
+- **Sem créditos pagos nem subscrições** sem autorização (N0).
+
 ## 4. Resumo operacional por área (com fonte)
 
 | Área | Regra | Fonte | Nível |
@@ -150,6 +208,7 @@ Quando duas instruções entram em conflito:
 | Direitos | Sem evidência documental, o estado é sempre **DIREITOS POR VERIFICAR** | Rights Registry; Diretrizes §6 | N2 |
 | Capas | Estilo v2 (`cover2.py` com `v=2`). Nitidez inegociável. Verificar a pessoa no frame. Evitar lower thirds da fonte. Texto curto | Diretrizes §7 + N1 3.6 | N1/N2 |
 | Análise | Métricas por categoria, fonte, formato e clip. Ler às 24 h, 48 h, 72 h e 7 dias. Dados em falta = **[PENDENTE]**, nunca zero. Amostras pequenas não dão conclusões | Diretrizes §8; LEARNINGS | N2 |
+| Aprendizagem | Medir → estudar → registar → aplicar e testar (≤2 testes por ronda, 1 variável) → medir. Etiquetas [CONFIRMADO]/[HIPÓTESE]/[TESTE]/[PENDENTE]. Só parâmetros livres sem aprovação | §3.8 | N1 |
 | Content Rewards | Não aderir a campanhas sem aprovação explícita, campanha a campanha | Implementation Decisions §5 | N4 |
 
 ---
@@ -170,6 +229,7 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 | C8 | **Street interview obrigatória.** LEARNINGS 05-12 ("Regra do utilizador", linhas 58 e 62): "pelo menos uma street interview". Decisão de 10-12: "sem obrigação de entrevistas de rua por ronda… não existem quotas mínimas" | N3/N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** sem obrigação nem quota. As Categorias 1 e 2 só entram com momentos genuinamente fortes. A antiga sinalização do R17_06 (vox-pop de estúdio) deixa de se aplicar |
 | C9 | **Volume.** Proposta do Claude de 10-12 ("1–2 publicações por dia") vs N1/N2: manter o volume atual | N6 vs N1/N2 | **N1/N2:** volume atual. A proposta fica como sugestão não aprovada |
 | C10 | **Thumbnails, "uma cara clara pesa mais"** (pesquisa, orientação) vs meio corpo (N1) | N6/N2 orientação vs N1 | **N1:** meio corpo, com a cara nítida e legível dentro do enquadramento |
-| C11 | **Público como alvo.** Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)". Decisão de 10-12: "não quero que a descoberta fique limitada a esse público… dados como informação e hipótese" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** a demografia orienta (N5/N6) e não limita. O critério de escolha é o potencial de retenção e crescimento da história |
+| C11 | **Público como alvo.** Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)". Decisões de 10-12: dados como informação e hipótese; "alguma preferência" pelo público mais maduro, "não excluas histórias com potencial para públicos mais jovens" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** preferência ligeira pelo público mais maduro, sem requisito nem limite. O critério é o potencial de retenção e crescimento |
+| C12 | **Aprendizagem vs regras.** Os dados ou os virais sugerem mudar uma regra aprovada (ex.: duração, estilo da capa, volume) | N5/N6 vs N0–N2 | **A regra mantém-se.** A mudança vai para "Propostas para aprovação" (3.8). Só os parâmetros livres listados em 3.8 se ajustam sem aprovação |
 
 **Infraestrutura [10-12]:** o pipeline de produção está versionado no repositório, em `tools/pipeline/` (ver o `README.md` dessa pasta), com autorização do utilizador de 10-12. Os media (fontes, ficheiros de trabalho e finais) ficam fora do git. Antes de produzir, correr `bash tools/pipeline/check_env.sh`; se faltar alguma coisa, parar e reportar. Mudanças de comportamento do pipeline só com autorização.
