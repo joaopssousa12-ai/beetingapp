@@ -18,6 +18,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | A5 | A duração, por si só, não decide: houve êxitos curtos (Connery 67 s) e longos (Phil Collins 187 s) | [HIPÓTESE] | ativa | Top de 10-12 (n pequeno) | edicao | 10-12 |
 | A6 | Nomes e lendas que o público atual reconhece (britânicos, TV clássica) | [HIPÓTESE] | ativa | Público 45+ e Reino Unido; Connery, Phil Collins e Vinnie Jones no top. **Preferência ligeira, nunca exclusão** | descoberta | 10-12 |
 | A7 | A capa tem de mostrar a pessoa certa, nítida e de meio corpo | [CONFIRMADO] (erros de pessoa) / regra N1 | ativa | Erro Kevin Bridges / David Mitchell; Robin Williams | capas | 10-12 |
+| A8 | Bastidores de lendas contados por quem lá esteve (pormenor concreto e absurdo) dão mais views; histórias completas com payoff dão mais seguidores por 1 000 | [HIPÓTESE] forte | ativa | Connery 49,7 k, Clooney/J. Jackson 27 k, Phil Collins 23,7 k, Ozzy 3,2 k (lotes 01-12, 05-12, 09-12); seg./1 000: Collins 3,8 e bombeiro 2,5 vs anedotas 0,5–0,8. n<5 por grupo, sem controlo → testar (T6). Ver `reports/growth/analise_plano_20k_2026-12-10.md` | descoberta, edicao | 10-12 |
 
 *Estados: **ativa** (aplica-se) · **reavaliar** (contrariada em 2 leituras seguidas ou sem verificação há >8 semanas) · as **ultrapassadas** e **rejeitadas** passam para o "Histórico". Revisão a cada 4 semanas pela `semana` (REGRAS §3.8).*
 
