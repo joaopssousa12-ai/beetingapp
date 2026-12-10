@@ -2,6 +2,60 @@
  "_doc": "Mic Drop series (Master Brief v2.0, sec. 4) organised by content line. line: clips = label on a third-party moment (simple edit, NO AI voice); originals = made by us: concept, selection, structure, on-screen text, rank badges, VS split, sound effects - NO AI voice and NO narration (definitive decision 01-12-2026); both = works as a clip label AND as an Original format. Same visual identity for all (cover style A, #FFD60A); the series shows up in the hook, the caption hashtag and/or the cover title, never as a new design.",
  "series": [
   {
+   "name": "SEPARATED & REUNITED",
+   "line": "clips",
+   "pillars": [
+    "3",
+    "4"
+   ],
+   "tag": "#SeparatedAndReunited",
+   "status": "active",
+   "since": "2026-12-10",
+   "sponsor_fit": "DNA / genealogy",
+   "note": "Twins, DNA tests, families reunited. Part 1/2 when needed, ~60-75 s each."
+  },
+  {
+   "name": "SCAM STORIES",
+   "line": "clips",
+   "pillars": [
+    "2",
+    "3",
+    "4"
+   ],
+   "tag": "#ScamStories",
+   "status": "active",
+   "since": "2026-12-10",
+   "sponsor_fit": "cyber-security, banks (anti-fraud)",
+   "note": "Scams and scam-baiters; never glorify crime; optional on-screen tip at the end."
+  },
+  {
+   "name": "TV LEGENDS",
+   "line": "clips",
+   "pillars": [
+    "1",
+    "3"
+   ],
+   "tag": "#TVLegends",
+   "status": "active",
+   "since": "2026-12-10",
+   "sponsor_fit": "streaming / classic TV",
+   "note": "70s-90s icons (Connery, Collins, Robin Williams, Parkinson). Best performer so far."
+  },
+  {
+   "name": "MONEY TWISTS",
+   "line": "clips",
+   "pillars": [
+    "2",
+    "3",
+    "4"
+   ],
+   "tag": "#MoneyTwists",
+   "status": "active",
+   "since": "2026-12-10",
+   "sponsor_fit": "personal finance / fintech (story angle only, no advice)",
+   "note": "Lottery, fortunes won/lost, money betrayals. Story, never financial advice."
+  },
+  {
    "name": "MIC DROP MOMENTS",
    "line": "clips",
    "pillars": [
@@ -196,5 +250,6 @@
    "black/white/#FFD60A identity, Anton+Inter, cover style A"
   ],
   "process": "present 2-3 concepts to the user BEFORE producing a full Original"
- }
+ },
+ "_active_2026_12_10": "Priority: the 4 series above (status active). Existing series stay available (parked) for later."
 }
