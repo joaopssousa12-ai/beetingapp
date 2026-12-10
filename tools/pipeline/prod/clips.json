@@ -3269,5 +3269,107 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "ai_01": {
+  "file": "AI_01_TrueStory_VioletJessop_MissUnsinkable.mp4",
+  "src": "engine/src/ai_01.mp4",
+  "segs": [
+   [
+    0.0,
+    59.1
+   ]
+  ],
+  "hook": "She survived the Titanic… and two more shipwrecks",
+  "chip": "VIOLET JESSOP · TRUE STORY",
+  "cover": {
+   "t": 51.5,
+   "xs": 0.0,
+   "name": "Violet Jessop",
+   "title": "MISS|UNSINKABLE",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
+ },
+ "ai_02": {
+  "file": "AI_02_TrueStory_TsutomuYamaguchi_TwoBombs.mp4",
+  "src": "engine/src/ai_02.mp4",
+  "segs": [
+   [
+    0.0,
+    56.0
+   ]
+  ],
+  "hook": "He survived Hiroshima… then went home to Nagasaki",
+  "chip": "TSUTOMU YAMAGUCHI · TRUE STORY",
+  "cover": {
+   "t": 43.0,
+   "xs": 0.0,
+   "name": "Tsutomu Yamaguchi",
+   "title": "SURVIVED|BOTH BOMBS",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
+ },
+ "ai_03": {
+  "file": "AI_03_TrueStory_HirooOnoda_29Years.mp4",
+  "src": "engine/src/ai_03.mp4",
+  "segs": [
+   [
+    0.0,
+    61.8
+   ]
+  ],
+  "hook": "The war ended in 1945. Nobody told him.",
+  "chip": "HIROO ONODA · TRUE STORY",
+  "cover": {
+   "t": 51.0,
+   "xs": 0.0,
+   "name": "Hiroo Onoda",
+   "title": "29 YEARS|IN THE JUNGLE",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
  }
 }
