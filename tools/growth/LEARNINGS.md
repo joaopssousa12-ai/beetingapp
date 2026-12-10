@@ -179,6 +179,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
   O Metricool não traz retenção nem origem do tráfego do TikTok (vem vazio).
 - **Regra:** dados em falta ou atrasados ficam **[PENDENTE]**, nunca zero (`reach`=0, último dia a 0, latência de 24–48 h).
 - [CONFIRMADO] **Instagram:** conta não recomendada por conteúdo considerado não original. Não estamos a publicar Reels neste momento (o Metricool não mostra Reels desde 22-11; ligação ativa).
+- [REJEITADO, decisão do utilizador a 10-12] **Publicar ou agendar pelo Metricool:** já testado; os clips publicados assim tiveram 0 views. Não voltar a propor o Metricool para publicar. O objetivo é deixar os vídeos no TikTok (rascunho) para o utilizador rever e publicar no TikTok Studio ou na app.
 - [CONFIRMADO] **OpusClip:** plano TRIAL com 0 minutos. Não comprar; manter o pipeline atual.
 - **Hooks (regra de 05-12):** frase curta retirada da própria história, no campo `hook` já existente (mesmo tamanho e posição). Sem elementos novos e sem mexer nas capas v2.
 - **Frequência:** manter o volume atual de publicação.
