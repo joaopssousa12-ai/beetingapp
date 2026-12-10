@@ -66,23 +66,36 @@ Quando duas instruções entram em conflito:
 
 ## 3. N1: decisões do utilizador (datadas)
 
-### 3.1 Categorias e séries
+### 3.0 Posicionamento e direção editorial [N1, 10-12, 5.ª decisão]
+
+- **O que é o Mic Drop:** sobretudo uma página de **entretenimento** baseada em **histórias extraordinárias e momentos cativantes**. O denominador comum é **uma boa história ou um momento verdadeiramente interessante**: algo que deixe as pessoas curiosas, surpreendidas, a rir, emocionadas ou com vontade de saber o que aconteceu a seguir.
+- **Não somos** uma página exclusivamente de crime, podcasts, celebridades ou comédia.
+- **Variedade de géneros (lista aberta):** emoção, reencontros e experiências humanas; histórias engraçadas, absurdas e inesperadas; celebridades, experiências pessoais e bastidores; pessoas comuns com histórias extraordinárias; sobrevivência, aventuras e acontecimentos improváveis; coincidências e descobertas; dinheiro, heranças, lotarias e reviravoltas financeiras; burlas, fraudes, crimes e mistérios; história e acontecimentos extraordinários; momentos de podcasts, talk shows e entrevistas; street interviews e interações com desconhecidos. **Histórias leves e engraçadas são tão bem-vindas como as dramáticas.**
+- **Aprender com os nossos vencedores:** Phil Collins (história pessoal surpreendente, revelação progressiva), Vinnie Jones (história extraordinária de uma pessoa conhecida), bombeiro/esquiador desaparecido (sobrevivência) e outros que os dados da `semana` identifiquem. Procurar histórias **novas** com características narrativas semelhantes (acontecimento difícil de acreditar, experiência pessoal extraordinária, famoso com história pouco conhecida, pessoa comum com experiência surpreendente, revelação ou reviravolta, tensão forte, hook que desperta curiosidade, desfecho que recompensa). **Não copiar os mesmos temas ou fontes.** Distinguir padrões comprovados de hipóteses (etiquetas de 3.8).
+- **Orientação de pesquisa 70/30:** ~70% da exploração em histórias próximas dos padrões vencedores, ~30% em temas, formatos e fontes novos. **É uma orientação de pesquisa, não uma quota de publicação:** a qualidade decide sempre o que entra.
+- **Fontes diversas:** podcasts e entrevistas; talk shows UK e US; programas de TV; documentários; entrevistas de rua; YouTubers e criadores; histórias de pessoas comuns; arquivos e acontecimentos históricos; outras fontes relevantes. Evitar dependência de um único programa, apresentador, criador ou canal. Preferência por conteúdo relevante para o Reino Unido e os EUA, sem excluir histórias internacionais.
+- **Mic Drop Originals:** a descoberta (clips de terceiros) continua a ser o **motor principal**. Em paralelo, desenvolvem-se **progressivamente** formatos próprios (TOP 5, WHO WINS?, THE MIC DROP LIST, RANKED), **com testes próprios e sem complicar a produção atual**. Primeiro consolida-se a descoberta. Os Originals têm de acrescentar valor editorial genuíno (não são compilações de clips de terceiros), **sem narração nem voz de IA (N0)** e sem abrir com cartão (LEARNINGS R12). Não entram nas rondas por defeito: só quando o utilizador pedir ou aprovar um conceito (`series.json`, `originals_rules.process`: apresentar 2–3 conceitos antes de produzir). Ver C15 e C16.
+
+### 3.1 Categorias oficiais e categorias de histórias
 - **[05-12] Três categorias oficiais**, que se mantêm:
   - **1** Podcasts & Entertainment;
   - **2** Street Interviews & Public Entertainment;
   - **3** Interesting & Unbelievable Stories.
   - Detalhe nas Diretrizes §1.
-- **[10-12] Quatro séries prioritárias** como **camada editorial adicional** sobre as categorias. Não substituem categorias.
+- **[10-12, revisto pela 5.ª decisão de 10-12] Quatro categorias de histórias**, que são **instrumentos de organização e descoberta**, não séries de publicação:
+  - **sem quotas** e sem obrigação de preencher nenhuma;
+  - **não limitam a pesquisa:** uma história pode pertencer a **várias** ou a **nenhuma**. Não forçar classificações;
+  - não substituem as categorias oficiais.
 
-  | Série | Categoria(s) |
+  | Categoria de história | Categoria(s) oficial(is) habitual(is) |
   |---|---|
   | SEPARATED & REUNITED | 3 |
   | SCAM STORIES | 3/1 |
   | TV LEGENDS | 1/3 |
   | MONEY TWISTS | 3/1 |
 
-  Estão definidas no `series.json` com `status: active`.
-- **[10-12] Séries antigas:** as 17 do `series.json` continuam disponíveis, em segundo plano. Executam-se primeiro as 4 novas.
+  Estão definidas no `series.json` com `status: active` (o ficheiro mantém o nome técnico "series"). Ver C17.
+- **[10-12] Séries antigas:** as 17 restantes do `series.json` ficam em segundo plano, como ideias de rótulo ou de formato. Nenhuma tem prioridade de execução.
 - **[10-12, 2.ª decisão, clarificada] Público:** os dados demográficos são **informação e hipótese (N5/N6), não regra editorial**.
   - Dados de 10-12: 83% com 45+, maioritariamente britânico e feminino.
   - **Dar alguma preferência** a histórias que possam interessar ao público mais maduro que temos hoje.
@@ -94,7 +107,7 @@ Quando duas instruções entram em conflito:
 ### 3.2 Pedidos e composição dos lotes
 - **[10-12, 2.ª decisão, clarificada] Composição dos lotes:**
   - **A prioridade editorial é encontrar histórias genuinamente interessantes.** Se houver 5 histórias excelentes, produzem-se 5 histórias.
-  - **Street Interviews (2) e Podcasts & Entertainment (1) são categorias secundárias.** Só entram quando há momentos genuinamente fortes.
+  - **Street Interviews (2) e Podcasts & Entertainment (1) são categorias secundárias.** Só entram quando há momentos genuinamente fortes. Esses momentos fazem parte da variedade desejada (3.0): a qualidade decide, sem quotas em nenhum sentido.
   - **Não existem quotas mínimas por categoria** e não há obrigação de entrevistas de rua por ronda.
   - Substitui a regra de 05-12 do LEARNINGS ("pelo menos uma street interview"), que está marcada lá como substituída. Ver C8.
 - **[05-12] "Histórias"** = histórias cativantes e interessantes. Não têm de ser sombrias nem divertidas.
@@ -210,7 +223,7 @@ O Mic Drop aprende com os resultados e melhora a cada ronda. **A prioridade abso
   - regras editoriais aprovadas (N0–N2);
   - identidade visual e estilo v2 (cores, fontes, tamanho e posição do texto);
   - pipeline e ferramentas;
-  - séries ativas e volume;
+  - categorias de histórias ativas, formatos Originals e volume;
   - bio e nome.
 
   Nestes casos gera-se uma **proposta** ("Propostas para aprovação").
@@ -220,9 +233,10 @@ O Mic Drop aprende com os resultados e melhora a cada ronda. **A prioridade abso
 
 | Área | Regra | Fonte | Nível |
 |---|---|---|---|
-| Categorias | 3 oficiais, flexíveis; a Categoria 3 com prioridade clara, **sem quotas**. As Categorias 1 e 2 só entram com momentos genuinamente fortes | Diretrizes §1–2; N1 10-12 | N1/N2 |
+| Posicionamento | Entretenimento com histórias extraordinárias e momentos cativantes; variedade de géneros; aprender com os vencedores (70/30 na pesquisa, não na publicação); Originals progressivos | N1 3.0 | N1 |
+| Categorias | 4 categorias de histórias = classificação e descoberta, sem quotas, 0, 1 ou várias por história. 3 oficiais, flexíveis; a Categoria 3 com prioridade clara, **sem quotas**. As Categorias 1 e 2 só entram com momentos genuinamente fortes | Diretrizes §1–2; N1 10-12 | N1/N2 |
 | Descoberta | As fontes são ponto de partida, nunca limite. Procurar fontes novas e diversidade. Evitar compilações e shorts verticais com legendas e logótipo. A demografia é informação, não limite | Diretrizes §3; N1 10-12 | N1/N2 |
-| Temas | Alternar temas. Nunca uma sequência só de crime, prisão ou sobrevivência | Diretrizes §4 | N2 |
+| Temas | Alternar temas. Nunca uma sequência só de crime, prisão ou sobrevivência. Histórias leves e engraçadas também são bem-vindas | Diretrizes §4; N1 3.0 | N1/N2 |
 | Produção | Pedido → pesquisar → descobrir → selecionar (abrir no acontecimento) → verificar a qualidade → produzir → QC, capa e caption. Entregar clips, não listas de ideias | Diretrizes §5 | N2 |
 | Abertura | Abrir no acontecimento ou na tensão. Os Originals nunca abrem com cartão | LEARNINGS R12 | N5/N3 |
 | Direitos | Sem evidência documental, o estado é sempre **DIREITOS POR VERIFICAR** | Rights Registry; Diretrizes §6 | N2 |
@@ -244,13 +258,17 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 | C3 | **Enquadramento da capa.** LEARNINGS: o v2 "aumenta a pessoa (z 0,86)". Diretrizes §7: "plano médio-próximo como primeira escolha". 10-12: "meio corpo, sem close-ups" | N3/N2 vs N1 | **N1: meio corpo.** O valor por defeito do script não muda (pipeline preservado). A skill `capas` define `z`/`y0` por capa |
 | C4 | **Cor da capa.** v2: realce suave (autocontrast + cor +6%). 10-12: "cor natural, sem dominante amarela" | N3 vs N1 | **N1.** Usar os parâmetros **opcionais** `ac: "lum"` e `cool`/`sat`, desligados por defeito. As capas antigas não são afetadas. Ver a skill `capas` |
 | C5 | **Pilares.** Strategy 28-11: 4 pilares 30/30/20/20. Diretrizes 05-12: 3 categorias, sem quotas | N4 vs N2/N1 | **N2/N1:** 3 categorias, sem quotas. As séries antigas do `series.json` usam a numeração antiga (`pillars` 1–4); as 4 séries novas usam `categories` 1–3 |
-| C6 | **Narração.** Ronda 9: Originals com voz TTS (Kokoro). `series.json` 01-12 e N1 10-12: sem narração nem voz de IA | N4 vs N0 | **N0:** sem narração nem voz de IA. Originals fora de âmbito (LEARNINGS) |
+| C6 | **Narração.** Ronda 9: Originals com voz TTS (Kokoro). `series.json` 01-12 e N1 10-12: sem narração nem voz de IA | N4 vs N0 | **N0:** sem narração nem voz de IA, também nos Originals (ver C15) |
 | C7 | **Bio e nome.** Diretrizes §9: não alterar. Conversa de 10-12: mudança de nome em estudo | N2 vs proposta N6 | **N2:** nada muda sem autorização explícita |
 | C8 | **Street interview obrigatória.** LEARNINGS 05-12 ("Regra do utilizador", linhas 58 e 62): "pelo menos uma street interview". Decisão de 10-12: "sem obrigação de entrevistas de rua por ronda… não existem quotas mínimas" | N3/N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** sem obrigação nem quota. As Categorias 1 e 2 só entram com momentos genuinamente fortes. A antiga sinalização do R17_06 (vox-pop de estúdio) deixa de se aplicar |
 | C9 | **Volume.** Proposta do Claude de 10-12 ("1–2 publicações por dia") vs N1/N2: manter o volume atual | N6 vs N1/N2 | **N1/N2:** volume atual. A proposta fica como sugestão não aprovada |
 | C10 | **Thumbnails, "uma cara clara pesa mais"** (pesquisa, orientação) vs meio corpo (N1) | N6/N2 orientação vs N1 | **N1:** meio corpo, com a cara nítida e legível dentro do enquadramento |
 | C11 | **Público como alvo.** Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)". Decisões de 10-12: dados como informação e hipótese; "alguma preferência" pelo público mais maduro, "não excluas histórias com potencial para públicos mais jovens" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** preferência ligeira pelo público mais maduro, sem requisito nem limite. O critério é o potencial de retenção e crescimento |
 | C14 | **Objetivo 40+ appeal (≥50%) vs qualidade e lotes menores** | N1 10-12 vs N1 10-12 (a mesma mensagem: "sem escolher histórias inferiores") | **Qualidade primeiro.** Os 50% são um objetivo; se não forem atingidos com histórias fortes, reporta-se o número real e o motivo |
+| C15 | **Originals.** LEARNINGS 05-12: "Fora de âmbito por agora: criar Originals". 5.ª decisão de 10-12: desenvolver Originals progressivamente, com testes próprios, depois de consolidar a descoberta | N3 vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** Originals em desenvolvimento progressivo; não entram nas rondas por defeito; só com conceito aprovado. Sem narração (N0) |
+| C16 | **Ritmo dos Originals.** `series.json` `mix_guidance`: "80-90% Clips / 10-20% Originals… starting with 1 Original per week". 5.ª decisão de 10-12: "não quero que isto complique a produção atual; primeiro consolidamos Discovery" | N3 vs N1 | **N1:** sem meta semanal de Originals. O `mix_guidance` fica como referência experimental, não como plano |
+| C17 | **Séries vs categorias de histórias.** Decisões anteriores de 10-12 e `series.json` (`_active_2026_12_10`): "4 séries prioritárias… executam-se primeiro". 5.ª decisão de 10-12: "não são séries de publicação, não têm quotas… não devem limitar a pesquisa" | N1/N3 anterior vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12, 5.ª]:** são classificações e instrumentos de descoberta. Texto do `series.json` atualizado |
+| C18 | **Identidade da página.** Diretrizes 05-12: "Página: Comedy & Entertainment". 5.ª decisão de 10-12: entretenimento baseado em histórias extraordinárias e momentos cativantes, não exclusivamente comédia | N2 vs N1 | **N1 3.0.** Nota de remissão acrescentada às Diretrizes. O nome e a bio não mudam (3.7) |
 | C12 | **Aprendizagem vs regras.** Os dados ou os virais sugerem mudar uma regra aprovada (ex.: duração, estilo da capa, volume) | N5/N6 vs N0–N2 | **A regra mantém-se.** A mudança vai para "Propostas para aprovação" (3.8). Só os parâmetros livres listados em 3.8 se ajustam sem aprovação |
 | C13 | **Volume vs qualidade.** 05-12: "manter o volume atual". 10-12: "se só existirem 5 histórias que cumpram os critérios, entrega apenas 5" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** o volume pedido é um máximo. A qualidade nunca baixa para completar o lote. A frequência de publicação continua a ser decisão do utilizador |
 

@@ -42,10 +42,12 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
 | Pedido | Composição |
 |---|---|
 | Sem detalhe ("faz 6 clips") | **Histórias genuinamente interessantes primeiro.** Se as melhores forem todas histórias, o lote é só histórias. As Categorias 1 e 2 só entram com momentos genuinamente fortes. **Sem quotas mínimas** e sem obrigação de street interview (N1 10-12). As categorias são apenas classificações |
-| Nomeia uma categoria ou série | Concentrar a pesquisa nela |
-| "Histórias" | Cativantes e interessantes; não só temas sombrios |
+| Nomeia uma categoria oficial ou de história | Concentrar a pesquisa nela, sem deixar de aceitar uma história excelente que não encaixe |
+| "Histórias" | Cativantes e interessantes, de todos os géneros: também leves e engraçadas, não só temas sombrios |
 
-- As **4 séries ativas** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são a camada editorial: cada clip fica numa categoria oficial e, quando encaixa, numa série.
+- **Posicionamento (REGRAS 3.0):** entretenimento com histórias extraordinárias e momentos cativantes, com variedade de géneros. A descoberta segue a **orientação 70/30** (~70% da pesquisa perto dos padrões dos nossos vencedores, ~30% em temas, formatos e fontes novos). É orientação de pesquisa, não quota de publicação.
+- As **4 categorias de histórias** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são **classificações e instrumentos de descoberta**, não séries de publicação: sem quotas, não limitam a pesquisa, e cada clip pode ter várias ou nenhuma (REGRAS 3.1, C17). Cada clip fica numa categoria oficial.
+- **Originals** (TOP 5, WHO WINS?, THE MIC DROP LIST, RANKED): **não entram nas rondas por defeito.** Só quando o utilizador pedir ou aprovar um conceito, com testes próprios e sem narração (REGRAS 3.0, C15, C16).
 - **Critério de escolha:** a qualidade e o potencial de retenção e crescimento da história.
   - **Preferência ligeira** por histórias que interessem ao público mais maduro que temos (45+, Reino Unido).
   - **Objetivo: ≥50% dos clips com "40+ appeal"** (REGRAS 3.1, 4.ª decisão, C14). Classificar cada clip como 40+ appeal, Broad appeal ou Younger appeal. Nunca escolher uma história inferior para cumprir a percentagem; se não se atingir, dizer quanto e porquê.
@@ -64,7 +66,8 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
 - fonte HD;
 - link;
 - intervalo da história;
-- categoria e série;
+- categoria oficial e categoria(s) de história (0, 1 ou várias);
+- linha de pesquisa (padrão vencedor ou exploração);
 - estado de direitos.
 
 **Não se entrega ao utilizador uma lista de ideias** (Diretrizes §5).
@@ -99,7 +102,7 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
 4. **Git:** acrescentar `entrega_rondaN/` ao `.gitignore`, fazer commit (com as linhas de atribuição pedidas pelo sistema) e push para o branch de trabalho.
 5. **Enviar** os ficheiros ao utilizador (`SendUserFile`).
 6. **Mensagem de entrega** em português europeu, no formato N1 3.5, por clip:
-   - nome e categoria (+ série);
+   - nome e categoria oficial (+ categoria de história, se houver; não forçar);
    - pessoa e fonte original;
    - link;
    - ficheiro;
@@ -115,8 +118,18 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
    - **Problemas reais**, de forma objetiva.
    - **Conflitos encontrados**, conforme o protocolo do REGRAS.md.
 
+## As 6 skills e a função de cada uma (usar sempre a skill da etapa)
+| Skill | Função |
+|---|---|
+| `ronda` | Coordena; nunca faz o trabalho das outras sem as chamar |
+| `descoberta` | Encontra e valida histórias e fontes (variedade, 70/30, vencedores, direitos) |
+| `edicao` | Cortes, hook, legendas, partes, render e QC |
+| `capas` | Frame, capa v2 e verificações |
+| `semana` | Números, vencedores, testes e plano |
+| `estudo-virais` | Padrões de fora, como hipóteses e propostas |
+
 ## Quando chamar as outras skills
-- `Skill("semana")`: se o utilizador pede números, um balanço ou o plano da semana, ou se a ronda precisa dos resultados recentes para escolher séries e temas.
+- `Skill("semana")`: se o utilizador pede números, um balanço ou o plano da semana, ou se a ronda precisa dos resultados recentes para escolher temas e atualizar os vencedores de referência.
 - `Skill("estudo-virais")`: se o utilizador pede análise de concorrentes ou tendências. Também quando a descoberta não encontra candidatos suficientes, mas só com custo zero; créditos pagos só com aprovação.
 
 ## Nunca

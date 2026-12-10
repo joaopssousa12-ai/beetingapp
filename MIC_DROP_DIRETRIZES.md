@@ -2,6 +2,8 @@
 
 Este é o documento de referência para produzir clips. Complementa o `tools/growth/LEARNINGS.md` (dados e aprendizagens), que continua a ser atualizado. Não substitui nada do que já existe.
 
+> **Nota de 10-12-2026 (decisão do utilizador):** o posicionamento foi clarificado em `.claude/skills/ronda/REGRAS.md` 3.0: entretenimento baseado em histórias extraordinárias e momentos cativantes (não exclusivamente comédia), variedade de géneros, orientação de pesquisa 70/30 a partir dos nossos vencedores, categorias de histórias só como classificação e Originals progressivos. Onde este documento divergir, prevalece o REGRAS.md (C18). O resto mantém-se.
+
 Página: **Comedy & Entertainment**, com três categorias fortes, uma biblioteca variada e produção autónoma. **Menos planeamento, mais produção.**
 
 ---

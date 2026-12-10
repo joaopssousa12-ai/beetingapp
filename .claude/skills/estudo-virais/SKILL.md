@@ -72,7 +72,7 @@ Depois:
   - resumo;
   - tabela de concorrentes;
   - padrões, cada um com [HIPÓTESE], a evidência (n de clips e de contas) e o que aprender;
-  - oportunidades por categoria e série;
+  - oportunidades por categoria oficial e categoria de história, e ideias para os **30% de exploração** (temas, formatos e fontes novos, REGRAS 3.0);
   - fontes candidatas;
   - riscos (direitos, políticas).
 - Atualizar `competitors.csv` quando entram concorrentes novos.
@@ -84,7 +84,7 @@ Depois:
   ```bash
   python3 tools/growth/growth.py add-opportunity --term "..." --kind ... --pillar <categoria> --sources "..." --angle "..." --confidence low|medium|high
   ```
-- **Propostas de mudança** de formato, duração, capas ou séries: secção "Propostas para aprovação". **Nunca aplicar sem autorização.**
+- **Propostas de mudança** de formato, duração, capas, categorias de histórias ou **conceitos de Originals** (TOP 5, WHO WINS?, THE MIC DROP LIST, RANKED; com valor editorial próprio, sem narração; REGRAS 3.0, C15): secção "Propostas para aprovação". **Nunca aplicar sem autorização.**
 - Commit e push.
 
 ## Mensagem ao utilizador (PT-PT)
@@ -97,6 +97,6 @@ Depois:
 - Repostar ou copiar vídeos dos concorrentes. O estudo é só informação.
 - Fazer scraping, usar yt-dlp ou circunvenção.
 - Gastar créditos pagos sem aprovação, ou comprar planos.
-- Mudar regras, séries ativas, a identidade visual, a bio ou o nome.
+- Mudar regras, categorias de histórias ativas, formatos Originals, a identidade visual, a bio ou o nome.
 - Pôr dados pessoais do utilizador em pesquisas externas.
 - Criar tarefas automáticas.

@@ -1,6 +1,6 @@
 ---
 name: semana
-description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa a semana por clip, categoria, série, fonte e duração, lê os testes, atualiza as aprendizagens do LEARNINGS (com etiquetas de evidência) e prepara o plano e os testes da semana seguinte, sem mudar regras nem volume. Usar quando o utilizador pede "números da semana", "como correu", "plano da semana" ou uma análise de resultados.
+description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa a semana por clip, categoria, categoria de história, fonte e duração, lê os testes, atualiza as aprendizagens do LEARNINGS (com etiquetas de evidência) e prepara o plano e os testes da semana seguinte, sem mudar regras nem volume. Usar quando o utilizador pede "números da semana", "como correu", "plano da semana" ou uma análise de resultados.
 ---
 
 # semana: métricas e plano semanal
@@ -44,7 +44,7 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
    - partilhas, favoritos e seguidores ganhos.
 2. **Agregar por:**
    - **categoria oficial** (1/2/3);
-   - **série** (camada editorial, ver `series.json`);
+   - **categoria de história** (classificação, ver `series.json`; um clip pode ter várias ou nenhuma);
    - fonte;
    - duração (≤75 s, 75–120 s, >120 s, partes);
    - tipo de pessoa (lenda, desconhecido, rua).
@@ -77,7 +77,8 @@ No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
 - **Volume:** manter o volume atual de produção (C9). Sugestões para mudar o volume vão em "Propostas", nunca no plano.
 - **Distribuição:**
   - pelas **3 categorias oficiais**, com as histórias como prioridade clara. As Categorias 1 e 2 só entram com momentos genuinamente fortes, **sem quotas mínimas** (N1 10-12);
-  - pelas **4 séries ativas** como camada editorial: dizer que histórias encaixam em cada série.
+  - pelas **4 categorias de histórias**, só como classificação e pista de pesquisa (sem quotas, C17).
+- **Vencedores de referência:** atualizar no LEARNINGS a lista dos clips vencedores (pela mediana e pelos seguidores por 1 000, não só por views) e as suas **características narrativas** (tipo de história, abertura, revelação, payoff), com etiqueta de evidência, para a `descoberta` usar na parte "padrão vencedor" da orientação 70/30 (REGRAS 3.0).
 - **Temas e fontes a procurar,** com base no que funcionou, para a skill `descoberta` usar na próxima ronda.
 - **Testes propostos para a próxima ronda:** no máximo 2, cada um com uma variável, os clips e a métrica, sem repetir testes concluídos sem justificação.
 - **Histórias candidatas a Parte 1/2.**

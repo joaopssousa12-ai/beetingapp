@@ -1,6 +1,6 @@
 ---
 name: descoberta
-description: Procura e valida fontes e histórias para clips do Mic Drop (podcasts, talk shows, street interviews, histórias reais), confirma a qualidade (horizontal, HD, sem legendas gravadas), o encaixe nas 3 categorias e nas 4 séries, o potencial de retenção e o estado de direitos. Usar no início de uma ronda ou quando é preciso encontrar conteúdo novo.
+description: Procura e valida fontes e histórias para clips do Mic Drop (podcasts, talk shows, street interviews, histórias reais), confirma a qualidade (horizontal, HD, sem legendas gravadas), a classificação (3 categorias oficiais e 4 categorias de histórias, só como classificação), o potencial de retenção e o estado de direitos. Usar no início de uma ronda ou quando é preciso encontrar conteúdo novo.
 ---
 
 # descoberta: fontes, histórias e direitos
@@ -15,12 +15,24 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
    - Respeitar as etiquetas: uma [HIPÓTESE] orienta, não exclui.
 
 ## O que procurar
+- **Posicionamento (REGRAS 3.0):** entretenimento com **histórias extraordinárias e momentos cativantes**. O que se procura é algo que deixe as pessoas curiosas, surpreendidas, a rir, emocionadas ou com vontade de saber o que aconteceu a seguir. Não somos uma página só de crime, podcasts, celebridades ou comédia.
 - **Prioridade editorial: histórias genuinamente interessantes.** Se as 5 melhores forem histórias, são 5 histórias.
+- **Variedade de géneros (lista aberta, REGRAS 3.0):** emoção e reencontros; histórias engraçadas, absurdas e inesperadas; celebridades e bastidores; pessoas comuns extraordinárias; sobrevivência e aventuras; coincidências e descobertas; dinheiro, heranças e lotarias; burlas, crimes e mistérios; história; momentos de podcasts, talk shows e entrevistas; street interviews. **Não limitar a pesquisa a histórias pesadas: as leves e engraçadas também são muito bem-vindas.**
+- **Aprender com os nossos vencedores (orientação 70/30 de pesquisa):**
+  - **~70% da exploração** em histórias **novas** com as características narrativas dos nossos vencedores; **~30%** em temas, formatos e fontes novos. É uma orientação de pesquisa, **não uma quota de publicação**: a qualidade decide o que entra.
+  - **Vencedores de referência** (atualizar com o top da `semana`):
+    - **Phil Collins** (Modern Wisdom, 187 s): história pessoal surpreendente, revelação progressiva, nome dito só no fim [CONFIRMADO, n=1 para o efeito da revelação; o resto é [HIPÓTESE]];
+    - **Vinnie Jones:** história extraordinária de uma pessoa conhecida, acontecimento na 1.ª frase;
+    - **bombeiro/esquiador desaparecido:** desconhecido, sobrevivência, abertura em tensão, payoff completo (converteu mais seguidores do que o Vinnie Jones) [HIPÓTESE];
+    - outros que os dados identifiquem.
+  - **Características a procurar:** acontecimento difícil de acreditar; experiência pessoal extraordinária; famoso com história pouco conhecida; pessoa comum com experiência surpreendente; revelação ou reviravolta; tensão narrativa forte; hook que desperta curiosidade logo; desfecho que recompensa quem fica.
+  - **Padrão comprovado vs hipótese:** [CONFIRMADO] a primeira frase em acontecimento/tensão e o nome famoso sozinho não chegar (LEARNINGS R12); o resto é [HIPÓTESE] até ser confirmado nos nossos clips.
+  - **Não copiar os mesmos temas nem as mesmas fontes** dos vencedores: copiar a estrutura narrativa, não o assunto.
 - **Categorias oficiais (apenas classificação):** 1 Podcasts & Entertainment · 2 Street Interviews & Public Entertainment · 3 Interesting & Unbelievable Stories.
   - **As histórias (Categoria 3) são a prioridade clara.**
   - **As Categorias 1 e 2 são secundárias:** só entram quando há momentos genuinamente fortes.
   - **Sem quotas mínimas por categoria** e sem obrigação de street interview por ronda (N1 10-12, C8).
-- **Séries ativas (camada editorial):**
+- **Categorias de histórias (instrumentos de organização e descoberta, REGRAS 3.1, C17):** servem para gerar pistas de pesquisa e classificar, **não são séries de publicação**, não têm quotas e **não limitam a pesquisa**. Uma história pode ter **várias ou nenhuma**; não forçar.
   - SEPARATED & REUNITED: gémeos, ADN, reencontros;
   - SCAM STORIES: burlas e burlões enganados; nunca glorificar;
   - TV LEGENDS: ícones dos anos 70–90;
@@ -37,7 +49,8 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
   - nunca uma sequência só de crime ou prisão;
   - variar programas e pessoas;
   - Graham Norton só ocasionalmente;
-  - não depender da LADbible nem de uma só fonte.
+  - não depender da LADbible nem de um único programa, apresentador, criador ou canal.
+- **Tipos de fonte a diversificar (REGRAS 3.0):** podcasts e entrevistas; talk shows UK e US; programas de TV; documentários; entrevistas de rua; YouTubers e criadores; histórias de pessoas comuns; arquivos e acontecimentos históricos; outras fontes relevantes. Preferência por conteúdo relevante para o Reino Unido e os EUA, sem excluir histórias internacionais.
 
 ## Onde procurar (lista aberta; as fontes são ponto de partida, nunca limite)
 - **Ficheiros de fontes:**
@@ -76,7 +89,8 @@ Por candidato:
 - link;
 - ficheiro local e resolução;
 - intervalo aproximado da história;
-- categoria e série;
+- categoria oficial e categoria(s) de história (0, 1 ou várias; não forçar);
+- linha de pesquisa: **padrão vencedor** (com que vencedor se parece e porquê) ou **exploração** (tema, formato ou fonte novos);
 - motivo da escolha (acontecimento, tensão, desfecho), e a aprendizagem ou o padrão viral que a apoia, se houver;
 - se serve um teste da ronda (ID), sem nunca baixar a qualidade da história por isso;
 - appeal: 40+ / Broad / Younger;

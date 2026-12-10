@@ -119,7 +119,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
   - **Enquadramento (revisto 05-12, depois do feedback):** o close-up forçado com zoom 1,3 foi rejeitado (demasiado perto, perde qualidade). O padrão é **zoom 1,0**, o enquadramento base da v2. Preferir um frame da fonte que já seja um plano médio ou próximo; se a fonte só tiver um grande plano extremo de baixa qualidade, escolher um plano mais aberto (Tamara: plano médio aos 82–89 s). Qualidade acima de aproximação. Plano aberto quando é intencional (casal, interação).
   - Erro apanhado no teste: o frame dos 400 s do clip da Lisa Walker mostrava a apresentadora. Confirmar sempre quem está no frame.
 - **Entrega:** mandar sempre as **legendas EN na mesma mensagem** que os vídeos.
-- **Fora de âmbito por agora:** mudar a bio, criar Originals, agendar relatórios automáticos.
+- **Fora de âmbito por agora:** mudar a bio e agendar relatórios automáticos. **Originals [atualizado 10-12, decisão do utilizador]:** passam a desenvolvimento progressivo, com testes próprios, depois de consolidar a descoberta, e só com conceito aprovado (`.claude/skills/ronda/REGRAS.md` 3.0, C15).
 
 ## O que não funcionou
 - [CONFIRMADO] Os conteúdos musicais e de campanhas (até 24-11) têm a pior retenção: 34% aos 3 s e 10% aos 10 s.

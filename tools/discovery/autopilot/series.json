@@ -12,7 +12,7 @@
    "categories": [
     "3"
    ],
-   "layer": "editorial series on top of the 3 official categories (MIC_DROP_DIRETRIZES.md)"
+   "layer": "story category for organisation and discovery only (not a publication series, no quotas, a story may have several or none; REGRAS.md 3.1, decision 10-12)"
   },
   {
    "name": "SCAM STORIES",
@@ -26,7 +26,7 @@
     "3",
     "1"
    ],
-   "layer": "editorial series on top of the 3 official categories (MIC_DROP_DIRETRIZES.md)"
+   "layer": "story category for organisation and discovery only (not a publication series, no quotas, a story may have several or none; REGRAS.md 3.1, decision 10-12)"
   },
   {
    "name": "TV LEGENDS",
@@ -40,7 +40,7 @@
     "1",
     "3"
    ],
-   "layer": "editorial series on top of the 3 official categories (MIC_DROP_DIRETRIZES.md)"
+   "layer": "story category for organisation and discovery only (not a publication series, no quotas, a story may have several or none; REGRAS.md 3.1, decision 10-12)"
   },
   {
    "name": "MONEY TWISTS",
@@ -54,7 +54,7 @@
     "3",
     "1"
    ],
-   "layer": "editorial series on top of the 3 official categories (MIC_DROP_DIRETRIZES.md)"
+   "layer": "story category for organisation and discovery only (not a publication series, no quotas, a story may have several or none; REGRAS.md 3.1, decision 10-12)"
   },
   {
    "name": "MIC DROP MOMENTS",
@@ -252,5 +252,5 @@
   ],
   "process": "present 2-3 concepts to the user BEFORE producing a full Original"
  },
- "_active_2026_12_10": "Priority: the 4 series above (status active). Existing series stay available (parked) for later."
+ "_active_2026_12_10": "Story categories: the 4 entries with status active are classification and discovery aids, not publication series and not quotas (user decision 10-12, REGRAS.md 3.1 and C17). The other series stay parked as label/format ideas. Originals: progressive development with their own tests, no weekly target (REGRAS.md 3.0, C16)."
 }
