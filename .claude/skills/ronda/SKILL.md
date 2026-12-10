@@ -32,7 +32,8 @@ P=/home/user/beetingapp/tools/pipeline
 bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e transcritor; tem de acabar em "PIPELINE PRONTO"
 ```
 
-- **Se faltar alguma peça:** parar e reportar ao utilizador o que falta. **Não alterar o comportamento** do pipeline sem autorização (N0, alterações estruturais).
+- **Se faltarem o OpenCV ou o faster-whisper:** correr `bash $P/setup_deps.sh` (aprovado a 10-12: instala só o que falta, em versões fixas) e repetir o `check_env.sh`.
+- **Se faltar outra peça:** parar e reportar ao utilizador o que falta. **Não alterar o comportamento** do pipeline sem autorização (N0, alterações estruturais).
 - **Media:** as fontes vão para `$P/engine/src/`, que está fora do git.
 - Determinar o número da ronda: `ls /home/user/beetingapp | grep entrega_ronda` → N = maior + 1.
 
@@ -50,10 +51,11 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
   - Os 45+ **não são requisito nem limite**: não excluir histórias com potencial para públicos mais jovens (N1 10-12).
 - **Plano de testes da ronda (REGRAS §3.8):**
   - escolher **no máximo 2 testes**, a partir das hipóteses do LEARNINGS e das propostas da `semana` e da `estudo-virais`;
+  - **não repetir** um teste já concluído (no "Registo" ou no "Histórico") sem uma justificação escrita (REGRAS §3.8);
   - cada teste tem **uma variável** e um conjunto de clips designados; os outros clips servem de comparação;
-  - aplicar a todos os clips as aprendizagens [CONFIRMADO] em "Aplicar na próxima ronda";
+  - aplicar a todos os clips as aprendizagens **ativas** [CONFIRMADO] em "Aplicar na próxima ronda". As ultrapassadas e as rejeitadas não se aplicam;
   - **nunca escolher uma história mais fraca para servir um teste.**
-- **Volume:** manter o volume pedido e o volume atual. Não reduzir por iniciativa própria.
+- **Volume:** o número pedido é um **máximo**. Produzir todas as histórias que cumprem os critérios de qualidade, até esse número. **Se só 5 de 6 cumprirem, entregar 5** e dizer porquê. **Nunca completar o lote com uma história mais fraca** (N1 10-12, C13).
 
 ## Passo 3: descoberta → chamar a skill `descoberta`
 

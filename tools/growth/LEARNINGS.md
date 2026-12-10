@@ -9,18 +9,20 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 ### Aplicar na próxima ronda (aprendizagens em vigor; máx. ~10, cada uma com evidência)
 *Atualizado pela `semana` e pela `estudo-virais`. Só parâmetros livres (REGRAS §3.8). Mudanças de regras vão para "Propostas para aprovação".*
 
-| # | Aprendizagem | Etiqueta | Evidência | Aplica-se a |
-|---|---|---|---|---|
-| A1 | Abrir no acontecimento ou na tensão, sem setup | [HIPÓTESE] forte | Os 4 vídeos >2 000 views até 05-12 abrem num acontecimento (correlação, n=4, sem comparação controlada; ver T2) | edicao |
-| A2 | Evitar inícios lentos em clips longos | [CONFIRMADO] | Clips de 100–130 s com início lento perderam >75% aos 10 s ("O que não funcionou", nov.) | edicao |
-| A3 | Uma "Part 2" isolada retém pior: a Parte 2 tem de abrir num momento forte da própria história | [CONFIRMADO] (retenção) / [HIPÓTESE] (solução) | As "Part 2" retêm abaixo da média das histórias | edicao |
-| A4 | Histórias = "tudo ou nada": a força está em acertar num vídeo grande, não na mediana | [HIPÓTESE] | Só histórias passaram as 5 000 views (Connery 35,7 k, Phil Collins 23,7 k, bombeiro ~16 k); a maioria fica nas ~200 | descoberta, ronda |
-| A5 | A duração, por si só, não decide: houve êxitos curtos (Connery 67 s) e longos (Phil Collins 187 s) | [HIPÓTESE] | Top de 10-12 (n pequeno) | edicao |
-| A6 | Nomes e lendas que o público atual reconhece (britânicos, TV clássica) | [HIPÓTESE] | Público 45+ e Reino Unido; Connery, Phil Collins e Vinnie Jones no top. **Preferência ligeira, nunca exclusão** | descoberta |
-| A7 | A capa tem de mostrar a pessoa certa, nítida e de meio corpo | [CONFIRMADO] (erros de pessoa) / regra N1 | Erro Kevin Bridges / David Mitchell; Robin Williams | capas |
+| # | Aprendizagem | Etiqueta | Estado | Evidência | Aplica-se a | Última verificação |
+|---|---|---|---|---|---|---|
+| A1 | Abrir no acontecimento ou na tensão, sem setup | [HIPÓTESE] forte | ativa | Os 4 vídeos >2 000 views até 05-12 abrem num acontecimento (correlação, n=4, sem comparação controlada; ver T2) | edicao | 10-12 |
+| A2 | Evitar inícios lentos em clips longos | [CONFIRMADO] | ativa | Clips de 100–130 s com início lento perderam >75% aos 10 s ("O que não funcionou", nov.) | edicao | 10-12 |
+| A3 | Uma "Part 2" isolada retém pior: a Parte 2 tem de abrir num momento forte da própria história | [CONFIRMADO] (retenção) / [HIPÓTESE] (solução) | ativa | As "Part 2" retêm abaixo da média das histórias | edicao | 10-12 |
+| A4 | Histórias = "tudo ou nada": a força está em acertar num vídeo grande, não na mediana | [HIPÓTESE] | ativa | Só histórias passaram as 5 000 views (Connery 35,7 k, Phil Collins 23,7 k, bombeiro ~16 k); a maioria fica nas ~200 | descoberta, ronda | 10-12 |
+| A5 | A duração, por si só, não decide: houve êxitos curtos (Connery 67 s) e longos (Phil Collins 187 s) | [HIPÓTESE] | ativa | Top de 10-12 (n pequeno) | edicao | 10-12 |
+| A6 | Nomes e lendas que o público atual reconhece (britânicos, TV clássica) | [HIPÓTESE] | ativa | Público 45+ e Reino Unido; Connery, Phil Collins e Vinnie Jones no top. **Preferência ligeira, nunca exclusão** | descoberta | 10-12 |
+| A7 | A capa tem de mostrar a pessoa certa, nítida e de meio corpo | [CONFIRMADO] (erros de pessoa) / regra N1 | ativa | Erro Kevin Bridges / David Mitchell; Robin Williams | capas | 10-12 |
+
+*Estados: **ativa** (aplica-se) · **reavaliar** (contrariada em 2 leituras seguidas ou sem verificação há >8 semanas) · as **ultrapassadas** e **rejeitadas** passam para o "Histórico". Revisão a cada 4 semanas pela `semana` (REGRAS §3.8).*
 
 ### Registo de experiências
-*Uma variável por teste; no máximo 2 ativos por ronda; leitura aos 7 dias. Estados: ativo · ler · mantido · rejeitado · inconclusivo · reavaliar.*
+*Uma variável por teste; no máximo 2 ativos por ronda; leitura aos 7 dias. Estados: ativo · ler · mantido · rejeitado · inconclusivo · reavaliar. **Um teste concluído (mantido ou rejeitado) não se repete sem justificação escrita.***
 
 | ID | Hipótese | Variável única | Clips de teste (ficheiro) | Comparação | Métrica principal | Estado | Resultado |
 |---|---|---|---|---|---|---|---|
@@ -29,8 +31,13 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T3 | Famoso + acontecimento > famoso sem acontecimento | Tipo de história | Ronda 12 | Entre si | Ret. 3 s, % visto, seguidores/1 000 | [PENDENTE] leitura | — |
 | T4 | Lote variado de histórias vs comédia | Categoria | Ronda 13 | Comédia do mesmo período | Views, ret. 3/10 s, seguidores/1 000 | [PENDENTE] (≥10 histórias publicadas) | — |
 
+### Histórico de aprendizagens (ultrapassadas e rejeitadas; não se apaga)
+| # | Aprendizagem | Estado | Data | Motivo e evidência |
+|---|---|---|---|---|
+| — | (vazio) | | | |
+
 ### Padrões de virais (escrito pela `estudo-virais`)
-*Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). Ainda sem estudo no novo formato.*
+*Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). **Um padrão de virais fica sempre [HIPÓTESE] até ser validado por um teste nos nossos clips.** Ainda sem estudo no novo formato.*
 
 ### Propostas para aprovação (não aplicadas)
 *Mudanças a regras, à identidade visual, ao pipeline, às ferramentas, às séries ou ao volume que os dados sugerem. Só passam a regra com aprovação do utilizador (registo no REGRAS.md com data).*

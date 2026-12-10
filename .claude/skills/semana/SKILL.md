@@ -54,7 +54,10 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
 6. **Ler os testes** do "Registo de experiências" com ≥7 dias:
    - teste vs comparação na métrica principal, com mediana e n de cada grupo;
    - decidir o estado: *mantido*, *rejeitado*, *inconclusivo* (repetir com mais n) ou *reavaliar*.
-7. **Reavaliar as aprendizagens em vigor:** se uma aprendizagem [CONFIRMADO] deixou de se verificar em 2 leituras seguidas, passa a *reavaliar* e propõe-se um novo teste.
+7. **Reavaliar as aprendizagens (REGRAS §3.8):**
+   - **a cada 4 semanas**, verificar todas as aprendizagens ativas contra os dados recentes e atualizar a coluna "Última verificação";
+   - contrariada em 2 leituras seguidas, ou sem verificação há >8 semanas: passa a *reavaliar* e propõe-se um teste;
+   - depois da reavaliação: volta a **ativa**, ou passa a **ultrapassada** ou **rejeitada** e muda-se para o "Histórico", com a data, o motivo e os números.
 
 ## Atualizar a aprendizagem (REGRAS §3.8)
 No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
@@ -63,10 +66,11 @@ No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
   - acrescentar, promover ou retirar aprendizagens, cada uma com etiqueta e evidência;
   - **só parâmetros livres** (histórias, hooks, cortes, ritmo, duração sem cortar o essencial, frame e título da capa dentro do v2);
   - máximo ~10 linhas: as antigas e superadas saem para o histórico.
-- **Hipóteses a testar:** acrescentar as que os dados sugerem, com a proposta de teste (variável, clips, métrica).
+- **Hipóteses a testar:** acrescentar as que os dados sugerem, com a proposta de teste (variável, clips, métrica). Antes de propor, confirmar no "Registo" e no "Histórico" que o teste não foi já concluído. Se for uma repetição, escrever a justificação.
 - **Etiquetas:**
   - [CONFIRMADO] só com ≥2 leituras independentes e n ≥5 por grupo, ou um teste isolado;
   - um caso isolado é [HIPÓTESE];
+  - **padrões de virais só passam a [CONFIRMADO] depois de um teste nos nossos clips;**
   - sem dados suficientes, [PENDENTE].
 
 ## Plano da semana seguinte
@@ -75,7 +79,7 @@ No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
   - pelas **3 categorias oficiais**, com as histórias como prioridade clara. As Categorias 1 e 2 só entram com momentos genuinamente fortes, **sem quotas mínimas** (N1 10-12);
   - pelas **4 séries ativas** como camada editorial: dizer que histórias encaixam em cada série.
 - **Temas e fontes a procurar,** com base no que funcionou, para a skill `descoberta` usar na próxima ronda.
-- **Testes propostos para a próxima ronda:** no máximo 2, cada um com uma variável, os clips e a métrica.
+- **Testes propostos para a próxima ronda:** no máximo 2, cada um com uma variável, os clips e a métrica, sem repetir testes concluídos sem justificação.
 - **Histórias candidatas a Parte 1/2.**
 - **Não incluir:**
   - LIVE, mudança de nome ou bio, nem novas plataformas. Estão em standby (N1 3.7) até o utilizador decidir.

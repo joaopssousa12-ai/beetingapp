@@ -99,6 +99,7 @@ Quando duas instruções entram em conflito:
 - **[05-12] "Histórias"** = histórias cativantes e interessantes. Não têm de ser sombrias nem divertidas.
 - **[R16, 08-12] Categoria 1 diversa:** podcasts, talk shows, programas da manhã e YouTubers. Graham Norton só ocasionalmente. Não depender da LADbible nem de uma só fonte.
 - **[05-12] Volume:** manter o volume atual de produção e de publicação (Diretrizes §2, LEARNINGS). **[10-12]** Preservar o pipeline e o volume atual.
+- **[10-12, 3.ª decisão] Lotes:** o número pedido é um **máximo, não uma obrigação**. Se o pedido for de 6 clips e só 5 histórias cumprirem os critérios de qualidade, entregam-se **5**. **Nunca se escolhe uma história mais fraca para completar o lote.** Na entrega, dizer quantos se pediram e porque saíram menos. Ver C13.
 
 ### 3.3 Fontes
 - **[R16] Rejeitar:** fontes verticais, com legendas gravadas ou de baixa resolução. Procurar o original horizontal em HD.
@@ -171,6 +172,24 @@ O Mic Drop aprende com os resultados e melhora a cada ronda. **A prioridade abso
 - **Ler aos 7 dias**, com a evolução às 24, 48 e 72 h. Não julgar pelas primeiras horas.
 - **Usar a mediana** e a taxa de acerto (% de clips acima de X views), não só médias. Os virais distorcem as médias.
 
+**Estado de cada aprendizagem [N1, 10-12, 3.ª decisão]:**
+- **Ativa:** está em vigor em "Aplicar na próxima ronda".
+- **Ultrapassada:** foi substituída por uma aprendizagem melhor ou já não se aplica (mudou o contexto, o formato ou o público). Passa para o "Histórico", com a data e o motivo.
+- **Rejeitada:** um teste mostrou que não funciona. Passa para o "Histórico", com o teste e os números.
+- Nada se apaga: o histórico evita repetir erros.
+
+**Sustentabilidade do ciclo [N1, 10-12, 3.ª decisão]:**
+- **Não repetir experiências concluídas** (mantido, rejeitado) **sem justificação escrita.** Antes de propor um teste, consultar o "Registo de experiências" e o "Histórico". Justificações válidas:
+  - resultado inconclusivo por n pequeno;
+  - mudança de contexto (público, formato, algoritmo);
+  - uma aprendizagem que deixou de se verificar;
+  - uma variante materialmente diferente.
+- **Padrões de virais não passam a [CONFIRMADO] sem validação própria.** Ficam [HIPÓTESE] até um teste nos **nossos** clips confirmar o efeito. Os dados de outras contas não bastam.
+- **Reavaliação periódica:**
+  - cada aprendizagem ativa tem a data da última verificação;
+  - a `semana` revê-as **a cada 4 semanas** com os dados recentes;
+  - uma aprendizagem sem verificação há **mais de 8 semanas**, ou contrariada em **2 leituras seguidas**, passa a *reavaliar*. Aí, ou volta a ser confirmada, ou passa a ultrapassada ou rejeitada.
+
 **Como se testa:**
 - **Uma variável por teste:** hook, abertura, ponto de corte, ritmo, duração, tipo de história ou frame/título da capa.
 - **No máximo 2 testes ativos por ronda.** Os clips sem teste servem de comparação.
@@ -231,5 +250,6 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 | C10 | **Thumbnails, "uma cara clara pesa mais"** (pesquisa, orientação) vs meio corpo (N1) | N6/N2 orientação vs N1 | **N1:** meio corpo, com a cara nítida e legível dentro do enquadramento |
 | C11 | **Público como alvo.** Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)". Decisões de 10-12: dados como informação e hipótese; "alguma preferência" pelo público mais maduro, "não excluas histórias com potencial para públicos mais jovens" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** preferência ligeira pelo público mais maduro, sem requisito nem limite. O critério é o potencial de retenção e crescimento |
 | C12 | **Aprendizagem vs regras.** Os dados ou os virais sugerem mudar uma regra aprovada (ex.: duração, estilo da capa, volume) | N5/N6 vs N0–N2 | **A regra mantém-se.** A mudança vai para "Propostas para aprovação" (3.8). Só os parâmetros livres listados em 3.8 se ajustam sem aprovação |
+| C13 | **Volume vs qualidade.** 05-12: "manter o volume atual". 10-12: "se só existirem 5 histórias que cumpram os critérios, entrega apenas 5" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** o volume pedido é um máximo. A qualidade nunca baixa para completar o lote. A frequência de publicação continua a ser decisão do utilizador |
 
 **Infraestrutura [10-12]:** o pipeline de produção está versionado no repositório, em `tools/pipeline/` (ver o `README.md` dessa pasta), com autorização do utilizador de 10-12. Os media (fontes, ficheiros de trabalho e finais) ficam fora do git. Antes de produzir, correr `bash tools/pipeline/check_env.sh`; se faltar alguma coisa, parar e reportar. Mudanças de comportamento do pipeline só com autorização.

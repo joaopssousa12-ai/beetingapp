@@ -1,7 +1,7 @@
 # Python (versões testadas a 10-12-2026)
 Pillow==12.3.0
 numpy==2.5.3
-opencv-python-headless==5.1.0   # precisa de cv2.FaceDetectorYN (>=4.5.4)
+opencv-python-headless==5.1.0.95   # precisa de cv2.FaceDetectorYN (>=4.5.4)
 faster-whisper==1.2.1           # transcrição (words.py) e QC de transcrição (prod/qc.py)
 # Sistema (apt): ffmpeg (>=6), fonts-inter (/usr/share/fonts/opentype/inter/)
 # Modelo: faster-whisper large-v3-turbo (descarregado da Hugging Face na 1.ª utilização)

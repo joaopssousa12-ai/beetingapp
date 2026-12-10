@@ -22,6 +22,7 @@ A única alteração ao código é o caminho de `scripts/mk.py`, que deixou de e
 | `scripts/qc.sh` | Folha de contacto do clip final (e linha de loudness, ver "Problemas conhecidos") |
 | `scripts/test_covers.py` | Teste de regressão: regera capas e compara-as com as capas aprovadas |
 | `check_env.sh` | Verifica as dependências. Não instala nada |
+| `setup_deps.sh` | Instala **só o que falta** (OpenCV 5.1.0.95, faster-whisper 1.2.1, versões fixas) e valida. Idempotente; não toca nos ficheiros do pipeline |
 
 ## Media (fora do git)
 - **Fontes:** `engine/src/<id>.mp4`, com a transcrição ao lado em `<id>.words.json` (gerada por `../discovery/autopilot/words.py`).
@@ -39,8 +40,10 @@ python3 qc.py <ID>                                                              
 ```
 
 ## Dependências
+Nas sessões novas, o script de arranque do ambiente (aprovado a 10-12) instala o OpenCV e o faster-whisper se faltarem. Para o fazer à mão: `bash tools/pipeline/setup_deps.sh`, e depois `bash tools/pipeline/check_env.sh`.
+
 Estão em `requirements.txt`: ffmpeg ≥6, fonts-inter (apt), Pillow, numpy, OpenCV com FaceDetectorYN e faster-whisper (modelo large-v3-turbo).
 
 ## Problemas conhecidos (encontrados no teste de 10-12, não corrigidos sem autorização)
 1. **`scripts/qc.sh` não imprime o loudness.** Corre `ffmpeg -v error`, que esconde o resumo do loudnorm. Usar `prod/qc.py` para medir o LUFS.
-2. **Correr só `final` reaproveita o corte `work/<ID>_cut.mkv`.** Se o corte for antigo, o áudio pode ficar mais longo do que o vídeo. Foi o que aconteceu no R17_03 entregue: tem 2,5 s de áudio depois do último frame. Quando os segmentos mudam, usar `all` e confirmar que a diferença entre a duração do vídeo e a do áudio é ≤0,2 s.
+2. **[Corrigido no R17_03 a 10-12]** **Correr só `final` reaproveita o corte `work/<ID>_cut.mkv`.** Se o corte for antigo, o áudio pode ficar mais longo do que o vídeo. Foi o que aconteceu no R17_03 entregue a 09-12, que tinha 2,5 s de áudio depois do último frame; foi substituído a 10-12. Quando os segmentos mudam, usar `all` e confirmar que a diferença entre a duração do vídeo e a do áudio é ≤0,2 s.

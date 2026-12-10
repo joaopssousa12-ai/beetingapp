@@ -50,7 +50,7 @@ Para cada clip viral relevante (que tenha muitas mais views do que a mediana da 
 Depois:
 - **Agrupar em padrões:** um padrão exige **≥3 clips de ≥2 contas**. Um caso isolado é só um exemplo.
 - **Comparar com os nossos clips:** o que fazemos igual, o que fazemos diferente e o que nunca testámos.
-- **Converter em aprendizagem:** cada padrão dá uma **[HIPÓTESE] com uma proposta de teste** (uma variável, os clips, a métrica). Se cair num parâmetro livre (REGRAS §3.8), testa-se na ronda seguinte. Se não cair, é uma proposta para aprovação.
+- **Converter em aprendizagem:** cada padrão dá uma **[HIPÓTESE] com uma proposta de teste** (uma variável, os clips, a métrica). **Nunca [CONFIRMADO]:** um padrão de virais só se confirma com um teste nos nossos clips (REGRAS §3.8). Antes de propor, confirmar no "Registo" e no "Histórico" do LEARNINGS que não foi já testado; se for repetição, justificar. Se cair num parâmetro livre (REGRAS §3.8), testa-se na ronda seguinte. Se não cair, é uma proposta para aprovação.
 - **Cuidado com o enviesamento:** só se veem os virais que funcionaram (viés de sobrevivência). Procurar também clips da mesma conta e do mesmo formato que não funcionaram.
 
 **Cadência:** cerca de mensal, ou quando a `ronda` ou o utilizador pedirem. Não se criam tarefas automáticas.
