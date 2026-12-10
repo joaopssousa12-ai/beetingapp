@@ -1,0 +1,8 @@
+# NC: models disagree ("I don't know what I'm trying to do" / "I don't understand")
+52.64|I don't know what I'm trying to do.|~
+# NC: "I'd ever" (turbo) vs "I would" (large) vs "I'd have" (small)
+81.50|I'd ever|~
+# NC: "They're mixing in the back of the bus" (turbo/large) vs "They make sense in..." (small)
+101.82|They're mixing in the back of the bus.|~
+# NC: "Someone in/to" (likely "Selma to", not confirmed)
+116.86|Someone in|~

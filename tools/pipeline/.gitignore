@@ -1,0 +1,13 @@
+# media e ficheiros gerados (pesados) — nunca no git
+engine/
+md/
+research/
+prod/work/
+prod/final/
+prod/asr/
+prod/prev/
+*.mp4
+*.mkv
+*.wav
+*.words.json
+__pycache__/

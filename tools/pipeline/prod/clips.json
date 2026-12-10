@@ -1,0 +1,2878 @@
+{
+ "c03": {
+  "file": "R1_C03_JimmyCarr_SpareAThought.mp4",
+  "src": "md/growth/src_jimmycarr_newcastle.mp4",
+  "segs": [
+   [
+    129.9,
+    157.2
+   ]
+  ],
+  "mode": "crop",
+  "hook": "Jimmy Carr on the biggest donation ever",
+  "chip": "JIMMY CARR",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "cover": {
+   "t": 144.5,
+   "xs": 0,
+   "name": "Jimmy Carr",
+   "title": "SPARE A THOUGHT|FOR HIS KIDS",
+   "v": 1
+  },
+  "overrides": [
+   [
+    16.0,
+    19.2,
+    0.12
+   ]
+  ],
+  "fadeout": 0.5
+ },
+ "c01": {
+  "file": "R1_C01_LucasConnolly_MagicCards.mp4",
+  "src": "md/growth/src_dtc_lucasconnolly.mp4",
+  "segs": [
+   [
+    348.0,
+    425.08
+   ]
+  ],
+  "mode": "crop",
+  "hook": "what his moms found after his dumpster dive",
+  "chip": "LUCAS CONNOLLY × DON'T TELL COMEDY",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.3,
+  "cover": {
+   "t": 379.8,
+   "xs": 0,
+   "name": "Lucas Connolly",
+   "title": "THE DUMPSTER|DISCOVERY",
+   "v": 1
+  }
+ },
+ "c02p1": {
+  "file": "R1_C02_McIntyre_SilentLetterDay_P1.mp4",
+  "src": "md/growth/src_mcintyre_silentletter.mp4",
+  "segs": [
+   [
+    0.0,
+    92.42
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Michael McIntyre vs silent letters",
+  "chip": "MICHAEL MCINTYRE",
+  "part": 1,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 75.9,
+   "xs": 0,
+   "name": "Michael McIntyre",
+   "title": "SILENT LETTERS|PART 1",
+   "v": 1
+  }
+ },
+ "c02p2": {
+  "file": "R1_C02_McIntyre_SilentLetterDay_P2.mp4",
+  "src": "md/growth/src_mcintyre_silentletter.mp4",
+  "segs": [
+   [
+    92.42,
+    271.55
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Part 2: he wants a Silent Letter Day",
+  "chip": "MICHAEL MCINTYRE",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.6,
+  "cover": {
+   "t": 237.1,
+   "xs": 0,
+   "name": "Michael McIntyre",
+   "title": "SILENT LETTER DAY|PART 2",
+   "v": 1
+  }
+ },
+ "c06": {
+  "file": "R1_C06_GarySimons_TipToTip.mp4",
+  "src": "md/growth/src_dtc_garysimons.mp4",
+  "segs": [
+   [
+    0.0,
+    123.0
+   ]
+  ],
+  "mode": "crop",
+  "hook": "his girlfriend kept calling it 'tip to tip'",
+  "chip": "GARY SIMONS × DON'T TELL COMEDY",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.6,
+  "cover": {
+   "t": 19.3,
+   "xs": 0,
+   "name": "Gary Simons",
+   "title": "TIP|TO TIP",
+   "v": 1
+  },
+  "overrides": [
+   [
+    0,
+    0.5,
+    0.75
+   ]
+  ]
+ },
+ "r205": {
+  "file": "R2_05_OffMenu_BornInABubble.mp4",
+  "src": "md/growth/r2/src_offmenu_kids.mp4",
+  "segs": [
+   [
+    259.75,
+    307.1
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "his friend's school story was 2 sentences long",
+  "chip": "OFF MENU",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 293.5,
+   "xs": 0,
+   "name": "Off Menu",
+   "title": "BORN IN|A BUBBLE",
+   "v": 1
+  }
+ },
+ "r204p1": {
+  "file": "R2_04_ChuckLorre_RandyNewman_P1.mp4",
+  "src": "md/growth/r2/src_armchair_lorre.mp4",
+  "segs": [
+   [
+    26.8,
+    151.8
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Chuck Lorre on trying to reach his hero Randy Newman",
+  "chip": "CHUCK LORRE × ARMCHAIR EXPERT",
+  "part": 1,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 58.7,
+   "xs": 0,
+   "name": "Chuck Lorre",
+   "title": "HE TRIED TO REACH|RANDY NEWMAN · PART 1",
+   "v": 1
+  }
+ },
+ "r204p2": {
+  "file": "R2_04_ChuckLorre_RandyNewman_P2.mp4",
+  "src": "md/growth/r2/src_armchair_lorre.mp4",
+  "segs": [
+   [
+    152.4,
+    257.38
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Part 2: what Randy Newman's manager told him",
+  "chip": "CHUCK LORRE × ARMCHAIR EXPERT",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.1,
+  "cover": {
+   "t": 169.8,
+   "xs": 0,
+   "name": "Chuck Lorre",
+   "title": "RANDY NEWMAN|PART 2",
+   "v": 1
+  }
+ },
+ "r201": {
+  "file": "R2_01_Gretzky_HulkHogan.mp4",
+  "src": "md/growth/r2/src_theo_gretzky.mp4",
+  "segs": [
+   [
+    21.98,
+    116.46
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Wayne Gretzky says he swapped cars with Hulk Hogan",
+  "chip": "WAYNE GRETZKY × THEO VON",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 41.5,
+   "xs": 0,
+   "name": "Wayne Gretzky",
+   "title": "HULK HOGAN|HAD MY PRESENTS",
+   "v": 1
+  }
+ },
+ "r203p1": {
+  "file": "R2_03_NathanFielder_P1.mp4",
+  "src": "md/growth/r2/src_kimmel_fielder.mp4",
+  "segs": [
+   [
+    48.86,
+    54.16
+   ],
+   [
+    59.08,
+    76.02
+   ],
+   [
+    88.36,
+    129.02
+   ],
+   [
+    141.62,
+    183.785
+   ],
+   [
+    191.85,
+    261.3
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Nathan Fielder says he took the wrong suitcase",
+  "chip": "NATHAN FIELDER × JIMMY KIMMEL LIVE",
+  "part": 1,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 126.3,
+   "xs": 0,
+   "name": "Nathan Fielder",
+   "title": "THE WRONG|SUITCASE · PART 1",
+   "v": 1
+  }
+ },
+ "r203p2": {
+  "file": "R2_03_NathanFielder_P2.mp4",
+  "src": "md/growth/r2/src_kimmel_fielder.mp4",
+  "segs": [
+   [
+    261.86,
+    322.46,
+    0.25
+   ],
+   [
+    329.44,
+    388.34
+   ],
+   [
+    401.8,
+    483.3
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Part 2: what was in the baggie",
+  "chip": "NATHAN FIELDER × JIMMY KIMMEL LIVE",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.4,
+  "cover": {
+   "t": 338.7,
+   "xs": 0,
+   "name": "Nathan Fielder",
+   "title": "THE WRONG|SUITCASE · PART 2",
+   "v": 1
+  }
+ },
+ "r301": {
+  "file": "R3_01_GregDavies_WorstSchoolDay.mp4",
+  "src": "research/r3/dl/gn_gosling_greg.mp4",
+  "segs": [
+   [
+    25.45,
+    144.4
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "Greg Davies' worst ever day as a teacher",
+  "chip": "GREG DAVIES × THE GRAHAM NORTON SHOW",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.8,
+  "cover": {
+   "t": 146.7,
+   "xs": 0,
+   "name": "Greg Davies",
+   "title": "THE WORST|SCHOOL DAY",
+   "v": 1
+  }
+ },
+ "r302": {
+  "file": "R3_02_RobBeckett_FourFingers.mp4",
+  "src": "research/r3/dl/beckett_kitkat.mp4",
+  "segs": [
+   [
+    102.3,
+    239.4
+   ]
+  ],
+  "mode": "crop",
+  "hook": "he asked her how she'd eat a KitKat. it came out wrong",
+  "chip": "ROB BECKETT × LIVE AT THE APOLLO",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.4,
+  "cover": {
+   "t": 131.1,
+   "xs": 0,
+   "name": "Rob Beckett",
+   "title": "FOUR|FINGERS",
+   "v": 1
+  }
+ },
+ "r303": {
+  "file": "R3_03_HamishAndy_FakeReference.mp4",
+  "src": "research/r3/dl/hamishandy_reference.mp4",
+  "segs": [
+   [
+    10.6,
+    71.62
+   ],
+   [
+    78.95,
+    127.55
+   ],
+   [
+    145.9,
+    232.7
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "a stranger agreed to be his job reference. then the company called",
+  "chip": "HAMISH & ANDY",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.15,
+  "cover": {
+   "t": 212.0,
+   "xs": 0,
+   "name": "Hamish & Andy",
+   "title": "THE FAKE|REFERENCE",
+   "v": 1
+  }
+ },
+ "r304": {
+  "file": "R3_04_NateBargatze_WorstTimeTraveler.mp4",
+  "src": "research/r3/dl/bargatze_timetravel.mp4",
+  "segs": [
+   [
+    199.85,
+    268.45
+   ]
+  ],
+  "mode": "crop",
+  "hook": "Nate Bargatze would be the worst time traveler",
+  "chip": "NATE BARGATZE × JUST FOR LAUGHS",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.5,
+  "cover": {
+   "t": 240.0,
+   "xs": 0,
+   "name": "Nate Bargatze",
+   "title": "WORST TIME|TRAVELER",
+   "v": 1
+  }
+ },
+ "r305": {
+  "file": "R3_05_ITYSL_HotDogCar.mp4",
+  "src": "research/r3/dl/itysl_hotdog.mp4",
+  "segs": [
+   [
+    0.0,
+    90.02
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "nobody can figure out who crashed the hot dog car",
+  "chip": "TIM ROBINSON × I THINK YOU SHOULD LEAVE",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.12,
+  "cover": {
+   "t": 53.7,
+   "xs": 0,
+   "name": "Tim Robinson",
+   "title": "WHO DID|THIS?",
+   "v": 1
+  }
+ },
+ "r306": {
+  "file": "R3_06_ModernWisdom_PhilCollins.mp4",
+  "src": "research/r3/dl/mw_worstcall.mp4",
+  "segs": [
+   [
+    0.0,
+    126.38
+   ],
+   [
+    147.5,
+    159.7
+   ],
+   [
+    169.84,
+    211.47
+   ],
+   [
+    229.74,
+    236.22
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "the worst phone call a musician ever got",
+  "chip": "MODERN WISDOM",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.12,
+  "cover": {
+   "t": 90.0,
+   "xs": 0,
+   "name": "Modern Wisdom",
+   "title": "THE WORST|PHONE CALL",
+   "v": 1
+  }
+ },
+ "r12_bridges": {
+  "file": "R12_01_WILTY_KevinBridges_Horse.mp4",
+  "src": "engine/src/m_0031687c9216.mp4",
+  "segs": [
+   [
+    4.3,
+    11.0
+   ],
+   [
+    26.5,
+    30.8
+   ],
+   [
+    39.2,
+    57.3
+   ],
+   [
+    61.0,
+    63.4
+   ],
+   [
+    68.1,
+    70.3
+   ],
+   [
+    84.0,
+    99.8
+   ],
+   [
+    361.5,
+    395.0
+   ],
+   [
+    434.3,
+    445.0
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "he went horse riding on holiday… and accidentally bought the horse",
+  "chip": "KEVIN BRIDGES × WOULD I LIE TO YOU?",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.12,
+  "cover": {
+   "t": 40.0,
+   "xs": 0,
+   "name": "Kevin Bridges",
+   "title": "I ACCIDENTALLY|BOUGHT A HORSE",
+   "v": 1
+  }
+ },
+ "r12_carvey": {
+  "file": "R12_02_HowardStern_DanaCarvey_McCartney.mp4",
+  "src": "engine/src/m_93ba6093c445.mp4",
+  "segs": [
+   [
+    89.0,
+    101.9
+   ],
+   [
+    112.6,
+    139.0
+   ],
+   [
+    143.6,
+    173.3
+   ],
+   [
+    192.2,
+    208.9
+   ],
+   [
+    231.3,
+    250.7
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "a nobody comic was living in his boss's house… then a Beatle knocked on the door",
+  "chip": "DANA CARVEY × HOWARD STERN",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.12,
+  "cover": {
+   "t": 125.0,
+   "xs": 0,
+   "name": "Dana Carvey",
+   "title": "A BEATLE|KNOCKED ON THE DOOR",
+   "v": 1
+  }
+ },
+ "r12_mccartney": {
+  "file": "R12_03_FlyOnTheWall_PaulMcCartney_GetBack.mp4",
+  "src": "engine/src/m_05e2ace8b0e4.mp4",
+  "segs": [
+   [
+    34.3,
+    64.8
+   ],
+   [
+    121.4,
+    141.0
+   ],
+   [
+    151.8,
+    168.0
+   ]
+  ],
+  "mode": "letterbox",
+  "hook": "paul mccartney was blamed for breaking up the beatles… then he saw the footage",
+  "chip": "PAUL McCARTNEY × FLY ON THE WALL",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy"
+  ],
+  "fadeout": 0.12,
+  "cover": {
+   "t": 45.0,
+   "xs": 0,
+   "name": "Paul McCartney",
+   "title": "\"IT WASN'T|ME\"",
+   "v": 1
+  }
+ },
+ "r13_ozzy": {
+  "file": "R13_01_HowardStern_Ozzy_BrianWilson.mp4",
+  "src": "engine/src/r13_Dp8Voa9-vFs.mp4",
+  "segs": [
+   [
+    0.0,
+    56.9
+   ],
+   [
+    78.3,
+    108.9
+   ]
+  ],
+  "hook": "a beach boy wanted to meet him… it went horribly wrong",
+  "chip": "OZZY OSBOURNE × HOWARD STERN",
+  "cover": {
+   "t": 45.0,
+   "xs": 0,
+   "name": "Ozzy Osbourne",
+   "title": "\"WHO'S BRIAN|WILSON?\"",
+   "v": 1
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_bea": {
+  "file": "R13_02_JonathanRoss_AislingBea_CottonWool.mp4",
+  "src": "engine/src/r13_LjkByyMrB3Y.mp4",
+  "segs": [
+   [
+    252.0,
+    257.0
+   ],
+   [
+    286.4,
+    293.1
+   ],
+   [
+    298.6,
+    374.6
+   ]
+  ],
+  "hook": "a sexy scene in a jungle heatwave… then the costume lady \"whispered\"",
+  "chip": "AISLING BEA × THE JONATHAN ROSS SHOW",
+  "cover": {
+   "t": 356.0,
+   "xs": 0,
+   "name": "Aisling Bea",
+   "title": "\"YOUR BOOBS|MAKING WATER\"",
+   "v": 1
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_mortimer": {
+  "file": "R13_03_WILTY_BobMortimer_Police.mp4",
+  "src": "engine/src/m_9ef951ea0c1d.mp4",
+  "segs": [
+   [
+    0.0,
+    8.5
+   ],
+   [
+    112.4,
+    116.8
+   ],
+   [
+    129.4,
+    137.9
+   ],
+   [
+    161.6,
+    171.2
+   ],
+   [
+    173.3,
+    180.8
+   ],
+   [
+    225.0,
+    234.4
+   ],
+   [
+    264.8,
+    280.6
+   ],
+   [
+    297.2,
+    300.5
+   ],
+   [
+    313.0,
+    334.3
+   ],
+   [
+    337.7,
+    343.4
+   ],
+   [
+    369.1,
+    384.3
+   ]
+  ],
+  "hook": "the police ordered him to leave town… for frightening the locals",
+  "chip": "BOB MORTIMER × WOULD I LIE TO YOU?",
+  "cover": {
+   "t": 330.0,
+   "xs": 0,
+   "name": "Bob Mortimer",
+   "title": "THE POLICE|KICKED ME OUT",
+   "v": 1
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_annie": {
+  "file": "R13_04_StoryCorps_DannyAnnie.mp4",
+  "src": "engine/src/r13_WNfvuJr9164.mp4",
+  "segs": [
+   [
+    26.7,
+    46.4
+   ],
+   [
+    55.4,
+    66.9
+   ],
+   [
+    88.2,
+    104.2
+   ],
+   [
+    143.3,
+    149.7
+   ],
+   [
+    179.4,
+    217.3
+   ],
+   [
+    303.6,
+    314.8
+   ]
+  ],
+  "hook": "every year he asks his wife the same question… for 25 years",
+  "chip": "DANNY & ANNIE × STORYCORPS",
+  "cover": {
+   "t": 146.0,
+   "xs": -0.25,
+   "name": "Danny & Annie",
+   "title": "25 YEARS.|SAME ANSWER.",
+   "v": 2,
+   "z": 0.72
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_fosh": {
+  "file": "R13_05_MaxFosh_WelcomeToLuton.mp4",
+  "src": "engine/src/r13_Ya_LluCl16k.mp4",
+  "segs": [
+   [
+    0.0,
+    16.6
+   ],
+   [
+    33.7,
+    50.5
+   ],
+   [
+    156.8,
+    161.7
+   ],
+   [
+    196.7,
+    203.1
+   ],
+   [
+    277.6,
+    280.4
+   ],
+   [
+    309.1,
+    318.2
+   ],
+   [
+    407.0,
+    416.2
+   ],
+   [
+    446.0,
+    447.9
+   ],
+   [
+    465.7,
+    470.6
+   ],
+   [
+    473.7,
+    489.6
+   ],
+   [
+    502.6,
+    519.6
+   ],
+   [
+    526.9,
+    535.2
+   ]
+  ],
+  "hook": "he made planes landing at Gatwick think they'd landed at the wrong airport",
+  "chip": "MAX FOSH",
+  "cover": {
+   "t": 159.0,
+   "xs": 0,
+   "name": "Max Fosh",
+   "title": "WELCOME TO|LUTON",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_shark1": {
+  "file": "R13_06_ISurvived_Tamara_Shark_Part1.mp4",
+  "src": "engine/src/r13_YPsLEKPOHzE.mp4",
+  "segs": [
+   [
+    18.2,
+    31.6
+   ],
+   [
+    46.8,
+    54.7
+   ],
+   [
+    77.9,
+    99.0
+   ],
+   [
+    130.1,
+    152.3
+   ],
+   [
+    166.7,
+    176.0
+   ],
+   [
+    177.7,
+    195.5
+   ],
+   [
+    217.8,
+    250.2
+   ],
+   [
+    270.6,
+    281.9
+   ],
+   [
+    302.3,
+    318.0
+   ]
+  ],
+  "hook": "a blind date on a tiny boat… then the storm came",
+  "chip": "TAMARA × I SURVIVED (A&E)",
+  "part": 1,
+  "cover": {
+   "t": 82.5,
+   "xs": 0,
+   "name": "Tamara",
+   "title": "A BLIND DATE|AT SEA",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_shark2": {
+  "file": "R13_07_ISurvived_Tamara_Shark_Part2.mp4",
+  "src": "engine/src/r13_YPsLEKPOHzE.mp4",
+  "segs": [
+   [
+    302.3,
+    343.0
+   ],
+   [
+    389.5,
+    394.6
+   ],
+   [
+    410.4,
+    428.0
+   ],
+   [
+    446.7,
+    475.2
+   ],
+   [
+    489.2,
+    507.6
+   ],
+   [
+    559.8,
+    567.6
+   ]
+  ],
+  "hook": "part 2: a shark bumped her… and she still had 9 miles to swim",
+  "chip": "TAMARA × I SURVIVED (A&E)",
+  "part": 0,
+  "cover": {
+   "t": 89.0,
+   "xs": 0,
+   "name": "Tamara · Part 2",
+   "title": "9 MILES.|ONE SHARK.",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_lisa": {
+  "file": "R13_08_ThisMorning_LisaWalker_Gambling.mp4",
+  "src": "engine/src/r13_nO3N0E5UHgg.mp4",
+  "segs": [
+   [
+    6.6,
+    14.0
+   ],
+   [
+    157.6,
+    201.2
+   ],
+   [
+    243.1,
+    251.6
+   ],
+   [
+    335.5,
+    362.3
+   ],
+   [
+    406.5,
+    414.9
+   ],
+   [
+    444.2,
+    458.0
+   ],
+   [
+    470.8,
+    486.5
+   ],
+   [
+    498.2,
+    513.9
+   ],
+   [
+    522.0,
+    525.0
+   ]
+  ],
+  "hook": "she won £127,000 with a £1 bet… it was the worst thing that ever happened to her",
+  "chip": "LISA WALKER × THIS MORNING",
+  "cover": {
+   "t": 190.0,
+   "xs": 0,
+   "name": "Lisa Walker",
+   "title": "£1 BET.|£500K LOST.",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_levi": {
+  "file": "R13_09_ThisMorning_Levi_Suitcases.mp4",
+  "src": "engine/src/r13_FVG225EqLkQ.mp4",
+  "segs": [
+   [
+    7.0,
+    28.2
+   ],
+   [
+    63.5,
+    73.9
+   ],
+   [
+    166.0,
+    177.6
+   ],
+   [
+    182.5,
+    196.7
+   ],
+   [
+    209.8,
+    231.1
+   ],
+   [
+    386.6,
+    422.0
+   ],
+   [
+    462.7,
+    470.9
+   ],
+   [
+    517.2,
+    526.5
+   ],
+   [
+    542.7,
+    557.6
+   ]
+  ],
+  "hook": "a free trip to New York… just bring back two suitcases of \"watches\"",
+  "chip": "THIS MORNING (ITV)",
+  "cover": {
+   "t": 410.0,
+   "xs": 0,
+   "name": "This Morning",
+   "title": "\"IT WASN'T|WATCHES\"",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_vice": {
+  "file": "R13_10_VICE_PoshPete_EcuadorPrison.mp4",
+  "src": "engine/src/r13_AAPi7BF681g.mp4",
+  "segs": [
+   [
+    214.3,
+    217.6
+   ],
+   [
+    28.9,
+    33.9
+   ],
+   [
+    168.5,
+    174.2
+   ],
+   [
+    179.0,
+    199.9
+   ],
+   [
+    221.2,
+    250.6
+   ],
+   [
+    316.5,
+    352.6
+   ],
+   [
+    442.6,
+    461.3
+   ],
+   [
+    470.9,
+    476.8
+   ],
+   [
+    489.4,
+    496.4
+   ],
+   [
+    500.6,
+    506.3
+   ]
+  ],
+  "hook": "a manor house, a Mercedes… then 9 years in South America's most dangerous prison",
+  "chip": "PETER TRITTON × VICE",
+  "cover": {
+   "t": 450.0,
+   "xs": 0,
+   "name": "Peter Tritton",
+   "title": "9 YEARS.|ECUADOR PRISON.",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r13_greg": {
+  "file": "R13_11_GrahamNorton_GregDavies_SchoolTrip.mp4",
+  "src": "engine/src/r13_b59ctQTnswo.mp4",
+  "segs": [
+   [
+    172.8,
+    179.4
+   ],
+   [
+    192.0,
+    204.6
+   ],
+   [
+    206.8,
+    218.2
+   ],
+   [
+    223.7,
+    266.3
+   ]
+  ],
+  "hook": "a teacher on a school trip to Paris… and a bottle of tequila",
+  "chip": "GREG DAVIES × THE GRAHAM NORTON SHOW",
+  "cover": {
+   "t": 255.0,
+   "xs": 0,
+   "name": "Greg Davies",
+   "title": "THE TEACHER|WAS DRUNK",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r14_dane": {
+  "file": "R14_01_Impaulsive_DaneCook_BrotherStole12M.mp4",
+  "src": "engine/src/r14_Qbxyeh4BRh0.mp4",
+  "segs": [
+   [
+    21.38,
+    30.0
+   ],
+   [
+    41.0,
+    42.9
+   ],
+   [
+    74.7,
+    75.8
+   ],
+   [
+    79.4,
+    88.1
+   ],
+   [
+    93.2,
+    105.5
+   ],
+   [
+    130.1,
+    139.6
+   ],
+   [
+    153.6,
+    170.0
+   ],
+   [
+    205.0,
+    236.8
+   ]
+  ],
+  "hook": "\"You can steal anything you want from me… and you did\"",
+  "chip": "DANE COOK × IMPAULSIVE",
+  "cover": {
+   "t": 222.0,
+   "xs": 0,
+   "name": "Dane Cook",
+   "title": "MY BROTHER|STOLE $12M",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r14_bro": {
+  "file": "R14_02_SteveTV_BestFriendsAreBrothers.mp4",
+  "src": "engine/src/r14_vcOCzpkG0ws.mp4",
+  "segs": [
+   [
+    62.8,
+    67.9
+   ],
+   [
+    33.1,
+    36.3
+   ],
+   [
+    49.1,
+    52.8
+   ],
+   [
+    53.4,
+    58.7
+   ],
+   [
+    69.0,
+    75.9
+   ],
+   [
+    137.6,
+    162.6
+   ],
+   [
+    181.3,
+    256.4
+   ],
+   [
+    261.2,
+    277.0
+   ]
+  ],
+  "hook": "\"Are you brothers?\" \"No… how can we be related?\"",
+  "chip": "STEVE HARVEY (STEVE TV)",
+  "cover": {
+   "t": 273.0,
+   "xs": 0.1,
+   "name": "Walter & Alan",
+   "title": "BEST FRIENDS|ARE BROTHERS",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r14_tit": {
+  "file": "R14_03_BBC_TitanicSurvivor_Prentice.mp4",
+  "src": "engine/src/r14_Rdvdi0rQ6SU.mp4",
+  "segs": [
+   [
+    0.7,
+    10.0
+   ],
+   [
+    139.3,
+    180.9
+   ],
+   [
+    233.2,
+    283.3
+   ],
+   [
+    283.6,
+    305.0
+   ],
+   [
+    317.7,
+    364.6
+   ]
+  ],
+  "hook": "\"I think she saved my life… and I saved hers\"",
+  "chip": "TITANIC SURVIVOR × BBC ARCHIVE",
+  "cover": {
+   "t": 260.0,
+   "xs": 0.15,
+   "name": "Frank Prentice",
+   "title": "I SURVIVED|THE TITANIC",
+   "v": 2,
+   "y0": 300,
+   "z": 0.8
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r14_liv": {
+  "file": "R14_04_GMA_StrangerGaveLiver.mp4",
+  "src": "engine/src/r14_QDLcycmwB0c.mp4",
+  "segs": [
+   [
+    133.4,
+    136.9
+   ],
+   [
+    102.0,
+    113.9
+   ],
+   [
+    144.8,
+    169.0
+   ],
+   [
+    170.0,
+    208.0
+   ],
+   [
+    245.7,
+    266.0
+   ],
+   [
+    298.3,
+    309.5
+   ],
+   [
+    373.8,
+    383.4
+   ]
+  ],
+  "hook": "\"I don't know this person… and they saved my life\"",
+  "chip": "MADDIE & JALEN × GMA",
+  "cover": {
+   "t": 263.0,
+   "xs": 0.12,
+   "name": "Maddie & Jalen",
+   "title": "A STRANGER|GAVE HER HIS LIVER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r14_car": {
+  "file": "R14_05_TODAY_DeadFor90Minutes.mp4",
+  "src": "engine/src/r14_MJZCjLNhpik.mp4",
+  "segs": [
+   [
+    116.4,
+    120.9
+   ],
+   [
+    121.4,
+    133.5
+   ],
+   [
+    134.4,
+    140.7
+   ],
+   [
+    141.3,
+    143.7
+   ],
+   [
+    186.7,
+    211.1
+   ],
+   [
+    227.2,
+    256.0
+   ],
+   [
+    257.0,
+    267.3
+   ],
+   [
+    529.0,
+    542.6
+   ]
+  ],
+  "hook": "\"They were ready to call my time of death\"",
+  "chip": "CHERIE AIMEE × TODAY (NBC)",
+  "cover": {
+   "t": 70.0,
+   "xs": 0.35,
+   "name": "Cherie Aimee",
+   "title": "DEAD FOR|90 MINUTES",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_kim": {
+  "file": "R15_01_Kimmel_NameACountry.mp4",
+  "src": "engine/src/r15_kRh1zXFKC_o.mp4",
+  "segs": [
+   [
+    45.3,
+    116.8
+   ],
+   [
+    125.4,
+    150.6
+   ],
+   [
+    167.1,
+    207.4
+   ],
+   [
+    210.2,
+    214.1
+   ]
+  ],
+  "hook": "\"Can you name any country on this map?\"",
+  "chip": "STREET QUIZ × JIMMY KIMMEL LIVE",
+  "cover": {
+   "t": 120.0,
+   "xs": -0.5,
+   "name": "Jimmy Kimmel Live",
+   "title": "NAME ONE|COUNTRY",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_billy": {
+  "file": "R15_02_BillyOnTheStreet_ChrisEvans.mp4",
+  "src": "engine/src/r15_9Zja_cIAwY8.mp4",
+  "segs": [
+   [
+    41.7,
+    121.6
+   ],
+   [
+    141.3,
+    163.9
+   ],
+   [
+    185.2,
+    197.5
+   ]
+  ],
+  "hook": "\"I don't know who you are.\"",
+  "chip": "BILLY ON THE STREET × CHRIS EVANS",
+  "cover": {
+   "t": 110.0,
+   "xs": -0.37,
+   "name": "Chris Evans",
+   "title": "CAPTAIN AMERICA|ON THE STREET",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_jw": {
+  "file": "R15_03_GrahamNorton_JackWhitehall_SpainToilet.mp4",
+  "src": "engine/src/r15_UIL9CiUDHp0.mp4",
+  "segs": [
+   [
+    4.95,
+    81.0
+   ]
+  ],
+  "hook": "\"I'm not great with the old language barrier\"",
+  "chip": "JACK WHITEHALL × THE GRAHAM NORTON SHOW",
+  "cover": {
+   "t": 21.0,
+   "xs": 0.1,
+   "name": "Jack Whitehall",
+   "title": "LOST IN|TRANSLATION",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_jj": {
+  "file": "R15_04_RichEisen_JoshuaJackson_Clooney.mp4",
+  "src": "engine/src/r15__UbZp-3DMSE.mp4",
+  "segs": [
+   [
+    90.55,
+    200.5
+   ]
+  ],
+  "hook": "\"He catches her, doesn't break his sentence\"",
+  "chip": "JOSHUA JACKSON × THE RICH EISEN SHOW",
+  "cover": {
+   "t": 170.0,
+   "xs": -0.35,
+   "name": "Joshua Jackson",
+   "title": "CLOONEY DIDN'T|EVEN PAUSE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_lot": {
+  "file": "R15_05_60Minutes_JerryMarge_LotteryLoophole.mp4",
+  "src": "engine/src/r15_TTYnHr_-wcY.mp4",
+  "segs": [
+   [
+    33.5,
+    60.0
+   ],
+   [
+    114.2,
+    150.0
+   ],
+   [
+    240.2,
+    260.3
+   ],
+   [
+    465.4,
+    509.4
+   ],
+   [
+    513.7,
+    527.0
+   ],
+   [
+    813.3,
+    820.5
+   ]
+  ],
+  "hook": "\"Actually, it's just basic arithmetic.\"",
+  "chip": "JERRY & MARGE SELBEE × 60 MINUTES",
+  "cover": {
+   "t": 93.0,
+   "xs": -0.1,
+   "z": 0.55,
+   "name": "Jerry & Marge Selbee",
+   "title": "THEY CRACKED|THE LOTTERY",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_cia": {
+  "file": "R15_06_DaltonFischer_ExCIA_Kiriakou_Hypnosis.mp4",
+  "src": "engine/src/r15_xt54krA-ApU.mp4",
+  "segs": [
+   [
+    36.4,
+    47.8
+   ],
+   [
+    131.1,
+    153.7
+   ],
+   [
+    251.2,
+    258.1
+   ],
+   [
+    394.5,
+    415.0
+   ],
+   [
+    443.2,
+    481.3
+   ],
+   [
+    497.5,
+    503.0
+   ],
+   [
+    654.2,
+    705.2
+   ],
+   [
+    777.3,
+    786.4
+   ]
+  ],
+  "hook": "\"He held his arm there for three hours.\"",
+  "chip": "EX-CIA JOHN KIRIAKOU × DALTON FISCHER PODCAST",
+  "cover": {
+   "t": 410.0,
+   "xs": -0.45,
+   "name": "Ex-CIA John Kiriakou",
+   "title": "THE CIA|HYPNOTIST",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_gar": {
+  "file": "R15_07_RichEisen_AndyGarcia_SeanConnery.mp4",
+  "src": "engine/src/r15v_UzCIoZIxyV8.mp4",
+  "segs": [
+   [
+    0.0,
+    67.4
+   ]
+  ],
+  "hook": "\"Come on, kid, this is not Hamlet\"",
+  "chip": "ANDY GARCIA × THE RICH EISEN SHOW",
+  "cover": {
+   "t": 22.0,
+   "xs": 0.3,
+   "name": "Andy Garcia",
+   "title": "THIS IS NOT|HAMLET",
+   "v": 2,
+   "z": 0.48,
+   "y0": 280
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_nor": {
+  "file": "R15_08_RichEisen_EdwardNorton_PokerBadBeat.mp4",
+  "src": "engine/src/r15_LrI9Gjiaf4w.mp4",
+  "segs": [
+   [
+    93.95,
+    146.0
+   ],
+   [
+    164.1,
+    272.05
+   ]
+  ],
+  "hook": "\"And I got beat by four tens.\"",
+  "chip": "EDWARD NORTON × THE RICH EISEN SHOW",
+  "cover": {
+   "t": 125.0,
+   "xs": 0.2,
+   "name": "Edward Norton",
+   "title": "THE WORST|POKER BEAT",
+   "v": 2,
+   "y0": 330
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r15_conan": {
+  "file": "R15_09_ConanNeedsAFriend_HotOnesAftermath.mp4",
+  "src": "engine/src/r15_8qt67uXXlzc.mp4",
+  "segs": [
+   [
+    20.45,
+    26.15
+   ],
+   [
+    114.9,
+    122.2
+   ],
+   [
+    196.5,
+    314.0
+   ]
+  ],
+  "hook": "\"These are heat temperatures we've never seen\"",
+  "chip": "CONAN O'BRIEN NEEDS A FRIEND (PODCAST)",
+  "cover": {
+   "t": 285.0,
+   "xs": 0.0,
+   "name": "Conan O'Brien",
+   "title": "HOT ONES|AFTERMATH",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_eman": {
+  "file": "R16_01_EmanRTM_AustraliaDoesntExist.mp4",
+  "src": "engine/src/r16_CYMJblzrAMM.mp4",
+  "segs": [
+   [
+    185.0,
+    236.2
+   ],
+   [
+    262.5,
+    289.0
+   ],
+   [
+    327.0,
+    352.6
+   ]
+  ],
+  "hook": "\"Australia doesn't exist.\"",
+  "chip": "EMANRTM · STREET QUIZ (MANCHESTER)",
+  "cover": {
+   "t": 200.0,
+   "xs": 0.12,
+   "z": 0.62,
+   "y0": 150,
+   "name": "EmanRTM",
+   "title": "AUSTRALIA|DOESN'T EXIST",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_lt": {
+  "file": "R16_02_ChickenShopDate_LouisTheroux_JiggleJiggle.mp4",
+  "src": "engine/src/r16_Gnwr8x-W_fY.mp4",
+  "segs": [
+   [
+    120.2,
+    167.0
+   ],
+   [
+    253.2,
+    294.5
+   ]
+  ],
+  "hook": "\"My money don't jiggle jiggle, it folds.\"",
+  "chip": "LOUIS THEROUX × CHICKEN SHOP DATE",
+  "cover": {
+   "t": 149.0,
+   "xs": -0.5,
+   "z": 0.52,
+   "y0": 220,
+   "name": "Louis Theroux",
+   "title": "MY MONEY DON'T|JIGGLE JIGGLE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_od": {
+  "file": "R16_03_TheLastLeg_ChrisODowd_BanksyDog.mp4",
+  "src": "engine/src/r16_JxkJ7uOPkBs.mp4",
+  "segs": [
+   [
+    273.5,
+    284.8
+   ],
+   [
+    319.1,
+    384.2
+   ],
+   [
+    431.9,
+    453.2
+   ]
+  ],
+  "hook": "\"And to me, I thought that was art.\"",
+  "chip": "CHRIS O'DOWD × THE LAST LEG",
+  "cover": {
+   "t": 322.0,
+   "xs": 0.65,
+   "z": 0.75,
+   "name": "Chris O'Dowd",
+   "title": "MY DOG VS|A BANKSY",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_bbc": {
+  "file": "R16_05_BBC_RamsayMarcoHeston_ThreeStars.mp4",
+  "src": "engine/src/r16__5WcejDk7SQ.mp4",
+  "segs": [
+   [
+    47.4,
+    58.6
+   ],
+   [
+    315.6,
+    388.7
+   ],
+   [
+    573.6,
+    604.0
+   ]
+  ],
+  "hook": "\"I've got my three stars... and now I'm lost.\"",
+  "chip": "GORDON, MARCO & HESTON × BBC",
+  "cover": {
+   "t": 380.0,
+   "xs": -0.36,
+   "z": 0.5,
+   "y0": 240,
+   "name": "Gordon Ramsay",
+   "title": "3 MICHELIN STARS.|THEN LOST.",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_nt": {
+  "file": "R16_04_TheNewTravel_LondonLanguages.mp4",
+  "src": "engine/src/r16_0DOMlNJ9sOk.mp4",
+  "segs": [
+   [
+    8.9,
+    19.9
+   ],
+   [
+    35.1,
+    47.6
+   ],
+   [
+    80.3,
+    96.6
+   ],
+   [
+    139.9,
+    144.2
+   ],
+   [
+    237.9,
+    261.6
+   ]
+  ],
+  "hook": "\"I only speak one, because I'm English.\"",
+  "chip": "THE NEW TRAVEL · STREET (LONDON)",
+  "cover": {
+   "t": 13.0,
+   "xs": 0.02,
+   "z": 0.6,
+   "y0": 200,
+   "name": "The New Travel",
+   "title": "9 YEARS IN LONDON.|ONE LANGUAGE.",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_sc": {
+  "file": "R16_06_Channel4_MrPricky_ScamTheScammer.mp4",
+  "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
+  "segs": [
+   [
+    152.3,
+    159.5
+   ],
+   [
+    231.3,
+    248.7
+   ],
+   [
+    386.7,
+    393.3
+   ],
+   [
+    400.3,
+    451.8
+   ],
+   [
+    567.4,
+    576.2
+   ],
+   [
+    626.6,
+    673.2
+   ],
+   [
+    681.2,
+    707.4
+   ]
+  ],
+  "hook": "\"I'm going to get you to work for that money.\"",
+  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "cover": {
+   "t": 709.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 200,
+   "name": "Mr Pricky",
+   "title": "HE SCAMMED|THE SCAMMER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_sc1": {
+  "file": "R16_06_P1_Channel4_MrPricky_ScamTheScammer.mp4",
+  "segs": [
+   [
+    17.9,
+    24.1
+   ],
+   [
+    100.7,
+    146.6
+   ],
+   [
+    148.9,
+    159.5
+   ],
+   [
+    206.0,
+    218.5
+   ],
+   [
+    231.3,
+    248.7
+   ],
+   [
+    249.6,
+    295.6
+   ]
+  ],
+  "hook": "\"I'm going to have some fun with you.\"",
+  "cover": {
+   "t": 20.0,
+   "xs": -0.5,
+   "z": 0.55,
+   "y0": 200,
+   "name": "Mr Pricky · Part 1",
+   "title": "HE SCAMMED|THE SCAMMER",
+   "v": 2
+  },
+  "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
+  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_sc2": {
+  "file": "R16_07_P2_Channel4_MrPricky_ScamTheScammer.mp4",
+  "segs": [
+   [
+    295.6,
+    349.4
+   ],
+   [
+    358.9,
+    393.3
+   ],
+   [
+    400.3,
+    451.8
+   ],
+   [
+    454.4,
+    485.1
+   ]
+  ],
+  "hook": "\"He went absolutely mad.\"",
+  "cover": {
+   "t": 709.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 200,
+   "name": "Mr Pricky · Part 2",
+   "title": "THE AMSTERDAM|WEBCAM TRAP",
+   "v": 2
+  },
+  "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
+  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r16_sc3": {
+  "file": "R16_08_P3_Channel4_MrPricky_ScamTheScammer.mp4",
+  "segs": [
+   [
+    485.6,
+    524.9
+   ],
+   [
+    539.1,
+    582.1
+   ],
+   [
+    602.4,
+    612.0
+   ],
+   [
+    626.6,
+    673.2
+   ],
+   [
+    681.2,
+    717.6
+   ],
+   [
+    767.9,
+    775.9
+   ]
+  ],
+  "hook": "\"They mugged me, they've beaten me.\"",
+  "cover": {
+   "t": 500.0,
+   "xs": -0.05,
+   "z": 0.55,
+   "y0": 200,
+   "name": "Mr Pricky · Part 3",
+   "title": "£12,000 OF|CARDBOARD",
+   "v": 2
+  },
+  "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
+  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_bc": {
+  "file": "R17_01_Parkinson_BillyConnolly_BadHairDay.mp4",
+  "src": "engine/src/r17_QFTBPZdk6ac.mp4",
+  "segs": [
+   [
+    176.3,
+    200.6
+   ],
+   [
+    227.4,
+    319.0
+   ]
+  ],
+  "hook": "\"And then she says... bad hair day.\"",
+  "chip": "BILLY CONNOLLY × PARKINSON (BBC)",
+  "cover": {
+   "t": 215.0,
+   "xs": -0.05,
+   "z": 0.6,
+   "y0": 200,
+   "name": "Billy Connolly",
+   "title": "BAD HAIR|DAY",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_wh": {
+  "file": "R17_02_Kimmel_SwallowedByAWhale.mp4",
+  "src": "engine/src/r17_K7iAlZzVenU.mp4",
+  "segs": [
+   [
+    105.7,
+    124.0
+   ],
+   [
+    143.4,
+    241.1
+   ],
+   [
+    259.2,
+    281.8
+   ],
+   [
+    466.8,
+    476.5
+   ]
+  ],
+  "hook": "\"I'm in a whale's mouth. What the hell do I do?\"",
+  "chip": "MICHAEL PACKARD × JIMMY KIMMEL LIVE",
+  "cover": {
+   "t": 215.0,
+   "xs": 0.45,
+   "z": 0.6,
+   "y0": 200,
+   "name": "Michael Packard",
+   "title": "SWALLOWED|BY A WHALE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_rw": {
+  "file": "R17_03_Parkinson_RobinWilliams_ChristopherReeve.mp4",
+  "src": "engine/src/r17_uPJTfshToOU.mp4",
+  "segs": [
+   [
+    703.4,
+    761.4
+   ]
+  ],
+  "hook": "\"I came in dressed as a doctor...\"",
+  "chip": "ROBIN WILLIAMS × PARKINSON (BBC)",
+  "cover": {
+   "t": 757.0,
+   "xs": 0.0,
+   "z": 0.45,
+   "y0": 280,
+   "ac": "lum",
+   "cool": 0.06,
+   "sat": 0.85,
+   "name": "Robin Williams",
+   "title": "SUPERMAN'S|BEST FRIEND",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_tw1": {
+  "file": "R17_04_P1_BBC_TwinsSeparated70Years.mp4",
+  "src": "engine/src/r17_o0G0Eub6YmY.mp4",
+  "segs": [
+   [
+    18.2,
+    21.0
+   ],
+   [
+    25.7,
+    28.3
+   ],
+   [
+    72.8,
+    168.6
+   ],
+   [
+    204.0,
+    252.2
+   ]
+  ],
+  "hook": "\"I didn't know I had a twin brother.\"",
+  "chip": "GEORGE & LUCIAN × BBC NEWS",
+  "cover": {
+   "t": 150.0,
+   "xs": 0.47,
+   "z": 0.86,
+   "name": "Part 1",
+   "title": "SEPARATED|FOR 70 YEARS",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_tw2": {
+  "file": "R17_05_P2_BBC_TwinsReunited.mp4",
+  "src": "engine/src/r17_o0G0Eub6YmY.mp4",
+  "segs": [
+   [
+    252.6,
+    317.4
+   ],
+   [
+    359.8,
+    394.5
+   ],
+   [
+    564.0,
+    579.0
+   ],
+   [
+    617.4,
+    641.4
+   ],
+   [
+    674.0,
+    686.6
+   ]
+  ],
+  "hook": "\"There he is, my little brother George.\"",
+  "chip": "GEORGE & LUCIAN × BBC NEWS",
+  "cover": {
+   "t": 362.0,
+   "xs": 0.75,
+   "z": 0.86,
+   "name": "Part 2",
+   "title": "REUNITED|AFTER 70 YEARS",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r17_gl": {
+  "file": "R17_06_Glamour_70People_BiggestRegret.mp4",
+  "src": "engine/src/r17_N8i6rUL4UIY.mp4",
+  "segs": [
+   [
+    0.8,
+    8.3
+   ],
+   [
+    147.5,
+    150.2
+   ],
+   [
+    150.25,
+    156.3
+   ],
+   [
+    159.3,
+    170.1
+   ],
+   [
+    173.3,
+    182.3
+   ],
+   [
+    186.4,
+    189.6
+   ],
+   [
+    190.0,
+    196.1
+   ],
+   [
+    201.0,
+    204.8
+   ],
+   [
+    215.8,
+    219.0
+   ],
+   [
+    227.7,
+    231.0
+   ],
+   [
+    236.6,
+    240.2
+   ],
+   [
+    244.3,
+    246.9
+   ],
+   [
+    251.7,
+    256.3
+   ],
+   [
+    264.0,
+    268.6
+   ],
+   [
+    288.9,
+    295.6
+   ],
+   [
+    295.8,
+    301.3
+   ]
+  ],
+  "hook": "\"What is your biggest regret?\"",
+  "chip": "GLAMOUR · 70 PEOPLE, AGES 5–75",
+  "cover": {
+   "t": 290.0,
+   "xs": 0.0,
+   "z": 0.6,
+   "y0": 200,
+   "name": "Ages 5 to 75",
+   "title": "THEIR BIGGEST|REGRET",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ }
+}

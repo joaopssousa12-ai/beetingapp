@@ -55,11 +55,12 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 ## Regras de produção aprovadas (05-12, depois da Ronda 13)
 - **Pedido de clips = pesquisar, escolher e produzir diretamente**, com estas regras. Sem nova análise estratégica extensa.
 - **Mistura:** prioridade clara às histórias reais e fortes, mantendo a comédia e conteúdos de rua para haver amostra comparável.
-- **Rua:** 1–2 clips de **street interviews** por lote: respostas inesperadas, interações engraçadas com desconhecidos. Variar criadores, não ficar só pelo Max Fosh. Evitar compilações de terceiros.
+- **Rua:** [SUBSTITUÍDA a 10-12: sem quotas por categoria; ver REGRAS.md 3.2 e C8] 1–2 clips de **street interviews** por lote: respostas inesperadas, interações engraçadas com desconhecidos. Variar criadores, não ficar só pelo Max Fosh. Evitar compilações de terceiros.
 - **Histórias:** menos dependência de talk shows e podcasts. Explorar a fundo a LADbible Stories (Minutes With, Honesty Box, Extraordinary Lives, The Meet e outras) e fontes novas: programas, canais, entrevistas e documentários de outras plataformas, incluindo excertos noutros sítios, como o Instagram. Usar só as ferramentas existentes, sem scraping nem circunvenção.
 - **360p:** só como último recurso, para uma história excelente sem versão HD, e se a imagem continuar aceitável. Não descartar automaticamente.
 - **Regra do utilizador (05-12, depois da Ronda 14):**
   - Um pedido de clips sem mais detalhe = lote com **os 3 pilares**, sempre com pelo menos uma street interview (Categoria 2).
+    - **[SUBSTITUÍDA a 10-12 pelo utilizador]** Não há obrigação de street interview nem quotas mínimas por categoria. As histórias são a prioridade clara; as Categorias 1 e 2 só entram com momentos genuinamente fortes. Ver `.claude/skills/ronda/REGRAS.md` 3.2 e C8.
   - Um pedido de "histórias" **não** quer dizer só histórias sombrias ou dramáticas. O critério é serem **cativantes e interessantes** (não têm de ser divertidas), vindas também de podcasts, talk shows e entrevistas, e não só de temas sombrios.
 - **Diversidade obrigatória:** nunca uma sequência só de crime ou prisões. Alternar entre sobrevivência, mar e oceano, aventuras, profissões invulgares, vícios e recuperação, coincidências extraordinárias, histórias emocionais e humanas, celebridades e desconhecidos.
 - **Referência:** os vídeos com mais de 5 000 views (Phil Collins, Vinnie Jones, bombeiro). Servem para orientar o tipo de abertura e de desfecho, não para copiar o tema.

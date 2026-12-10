@@ -19,29 +19,27 @@ Coordena o processo. **Não substitui as outras skills:** antes de cada etapa, c
 
 ## Passo 1: verificação prévia do pipeline (sem alterar nada)
 
-O pipeline vive no scratchpad da sessão (`S`). Confirmar que existe:
+O pipeline está no repositório, em `tools/pipeline/` (`P`). Ver o `README.md` dessa pasta. Confirmar que está pronto:
 
 ```bash
-S=<scratchpad da sessão>
-ls $S/prod/prod.py $S/prod/clips.json $S/tools/cover2.py $S/tools/cover2_v2.py \
-   $S/r13/mk.py $S/r13/frames.py $S/r13/gridcheck.py $S/r13/qc.sh $S/r13/tx.py \
-   $S/r14test/w.py $S/brand/fonts $S/brand/A_badge.png \
-   /home/user/beetingapp/tools/discovery/autopilot/words.py
+P=/home/user/beetingapp/tools/pipeline
+bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e transcritor; tem de acabar em "PIPELINE PRONTO"
 ```
 
-- **Se faltar alguma peça:** parar e reportar ao utilizador o que falta. **Não reconstruir, não substituir e não mover** o pipeline sem autorização (N0, alterações estruturais).
+- **Se faltar alguma peça:** parar e reportar ao utilizador o que falta. **Não alterar o comportamento** do pipeline sem autorização (N0, alterações estruturais).
+- **Media:** as fontes vão para `$P/engine/src/`, que está fora do git.
 - Determinar o número da ronda: `ls /home/user/beetingapp | grep entrega_ronda` → N = maior + 1.
 
 ## Passo 2: interpretar o pedido
 
 | Pedido | Composição |
 |---|---|
-| Sem detalhe ("faz 6 clips") | As 3 categorias, **≥1 street interview (Categoria 2)**, Categoria 3 com prioridade clara, **sem quotas** |
+| Sem detalhe ("faz 6 clips") | **Histórias (Categoria 3) como prioridade clara.** As Categorias 1 e 2 só entram com momentos genuinamente fortes. **Sem quotas mínimas por categoria** e sem obrigação de street interview (N1 10-12) |
 | Nomeia uma categoria ou série | Concentrar a pesquisa nela |
 | "Histórias" | Cativantes e interessantes; não só temas sombrios |
 
 - As **4 séries ativas** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são a camada editorial: cada clip fica numa categoria oficial e, quando encaixa, numa série.
-- Público: 45+, Reino Unido.
+- **Critério de escolha:** potencial de retenção e crescimento da história. A demografia (45+, Reino Unido) é informação e hipótese, **não limita a descoberta** (N1 10-12).
 - **Volume:** manter o volume pedido e o volume atual. Não reduzir por iniciativa própria.
 
 ## Passo 3: descoberta → chamar a skill `descoberta`
@@ -77,10 +75,10 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
 1. **Verificar todos os clips:**
    - folha de frames;
    - loudness −18 LUFS (±0,5);
-   - duração;
+   - duração, com o vídeo e o áudio alinhados (diferença ≤0,2 s);
    - legendas revistas;
    - capa verificada.
-2. **Copiar** para `/home/user/beetingapp/entrega_rondaN/` (clips na raiz; `capas/R{N}_{NN}_capa.jpg` + `capas/grelha_R{N}.jpg`).
+2. **Copiar** de `tools/pipeline/prod/final/` para `/home/user/beetingapp/entrega_rondaN/` (clips na raiz; `capas/R{N}_{NN}_capa.jpg` + `capas/grelha_R{N}.jpg`).
 3. **Git:** acrescentar `entrega_rondaN/` ao `.gitignore`, fazer commit (com as linhas de atribuição pedidas pelo sistema) e push para o branch de trabalho.
 4. **Enviar** os ficheiros ao utilizador (`SendUserFile`).
 5. **Mensagem de entrega** em português europeu, no formato N1 3.5, por clip:

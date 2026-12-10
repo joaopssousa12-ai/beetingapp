@@ -1,6 +1,6 @@
 ---
 name: descoberta
-description: Procura e valida fontes e histórias para clips do Mic Drop (podcasts, talk shows, street interviews, histórias reais), confirma a qualidade (horizontal, HD, sem legendas gravadas), o encaixe nas 3 categorias e nas 4 séries, o público 45+ e o estado de direitos. Usar no início de uma ronda ou quando é preciso encontrar conteúdo novo.
+description: Procura e valida fontes e histórias para clips do Mic Drop (podcasts, talk shows, street interviews, histórias reais), confirma a qualidade (horizontal, HD, sem legendas gravadas), o encaixe nas 3 categorias e nas 4 séries, o potencial de retenção e o estado de direitos. Usar no início de uma ronda ou quando é preciso encontrar conteúdo novo.
 ---
 
 # descoberta: fontes, histórias e direitos
@@ -12,14 +12,19 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
 
 ## O que procurar
 - **Categorias oficiais:** 1 Podcasts & Entertainment · 2 Street Interviews & Public Entertainment · 3 Interesting & Unbelievable Stories.
-  - Categoria 3 com prioridade clara, **sem quotas**.
-  - Num pedido sem detalhe, **≥1 street interview real (Categoria 2)**. Um vox-pop de estúdio não substitui: se não houver street interview adequada, reportar como conflito (C8).
+  - **As histórias (Categoria 3) são a prioridade clara.**
+  - **As Categorias 1 e 2 são secundárias:** só entram quando há momentos genuinamente fortes.
+  - **Sem quotas mínimas por categoria** e sem obrigação de street interview por ronda (N1 10-12, C8).
 - **Séries ativas (camada editorial):**
   - SEPARATED & REUNITED: gémeos, ADN, reencontros;
   - SCAM STORIES: burlas e burlões enganados; nunca glorificar;
   - TV LEGENDS: ícones dos anos 70–90;
   - MONEY TWISTS: fortunas ganhas ou perdidas; sempre história, nunca conselho financeiro.
-- **Público 45+, maioritariamente britânico:** preferir pessoas e referências que esse público reconhece. Os dados de 10-12 mostram que comediantes americanos recentes e conteúdo jovem ficam nas ~200 views. É informação N5: orienta a escolha, não proíbe.
+- **Critério principal: potencial de retenção e crescimento** da história (abertura forte, tensão, desfecho), para qualquer público.
+- **Demografia = informação e hipótese, não regra** (N1 10-12, C11). A descoberta **não fica limitada ao público 45+**.
+  - Dados de 10-12: 83% com 45+, Reino Unido.
+  - Nesses dados, comediantes americanos recentes e conteúdo jovem ficaram nas ~200 views.
+  - Usar isto como pista para testar e comparar, nunca para excluir.
 - **Abertura em acontecimento ou tensão, e um desfecho memorável** (LEARNINGS R12). O nome famoso, sozinho, não chega.
 - **Diversidade obrigatória:**
   - alternar temas (mar, sobrevivência, profissões, vícios e recuperação, emoção, coincidências, celebridades, desconhecidos, viagens);

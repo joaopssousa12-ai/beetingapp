@@ -4,7 +4,7 @@ Este é o ficheiro de regras partilhado pelas 6 skills (ronda, descoberta, edica
 
 **Natureza do ficheiro:**
 - É um **índice consolidado**: cada regra indica a fonte de onde vem. Não cria regras novas.
-- Quando uma fonte e este índice divergirem, **prevalece a fonte** e assinala-se a divergência.
+- Quando uma fonte e este índice divergirem, **prevalece a fonte** e assinala-se a divergência. Exceção: as decisões N1 datadas da secção 3, que estão acima de todas as fontes N2–N6.
 - **Alterar uma regra editorial só com autorização explícita do utilizador.** Depois de autorizada, regista-se aqui com data, na secção 3.
 
 Consolidado a 10-12-2026 a partir de:
@@ -83,10 +83,17 @@ Quando duas instruções entram em conflito:
 
   Estão definidas no `series.json` com `status: active`.
 - **[10-12] Séries antigas:** as 17 do `series.json` continuam disponíveis, em segundo plano. Executam-se primeiro as 4 novas.
-- **[10-12] Público:** o público real tem 45+ anos (83%), maioritariamente britânico e feminino. Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)".
+- **[10-12, 2.ª decisão] Público:** os dados demográficos são **informação e hipótese (N5/N6), não regra editorial**.
+  - Dados de 10-12: 83% com 45+, maioritariamente britânico e feminino.
+  - **A descoberta não fica limitada ao público 45+.** O objetivo é encontrar histórias com potencial de retenção e crescimento.
+  - Substitui a leitura do pedido de 09-12 ("conteúdo a dar target nessas idades") como regra. Ver C11.
 
 ### 3.2 Pedidos e composição dos lotes
-- **[05-12] Pedido de clips sem detalhe** = lote com as 3 categorias e **pelo menos uma street interview (Categoria 2)**. Fonte: LEARNINGS, "Regra do utilizador".
+- **[10-12, 2.ª decisão] Composição dos lotes:**
+  - **As histórias (Categoria 3) são a prioridade clara.**
+  - **Street Interviews (2) e Podcasts & Entertainment (1) são categorias secundárias.** Só entram quando há momentos genuinamente fortes.
+  - **Não existem quotas mínimas por categoria** e não há obrigação de entrevistas de rua por ronda.
+  - Substitui a regra de 05-12 do LEARNINGS ("pelo menos uma street interview"), que está marcada lá como substituída. Ver C8.
 - **[05-12] "Histórias"** = histórias cativantes e interessantes. Não têm de ser sombrias nem divertidas.
 - **[R16, 08-12] Categoria 1 diversa:** podcasts, talk shows, programas da manhã e YouTubers. Graham Norton só ocasionalmente. Não depender da LADbible nem de uma só fonte.
 - **[05-12] Volume:** manter o volume atual de produção e de publicação (Diretrizes §2, LEARNINGS). **[10-12]** Preservar o pipeline e o volume atual.
@@ -135,8 +142,8 @@ Quando duas instruções entram em conflito:
 
 | Área | Regra | Fonte | Nível |
 |---|---|---|---|
-| Categorias | 3 oficiais, flexíveis; a Categoria 3 com prioridade clara, **sem quotas** | Diretrizes §1–2 | N2 |
-| Descoberta | As fontes são ponto de partida, nunca limite. Procurar fontes novas e diversidade. Evitar compilações e shorts verticais com legendas e logótipo | Diretrizes §3 | N2 |
+| Categorias | 3 oficiais, flexíveis; a Categoria 3 com prioridade clara, **sem quotas**. As Categorias 1 e 2 só entram com momentos genuinamente fortes | Diretrizes §1–2; N1 10-12 | N1/N2 |
+| Descoberta | As fontes são ponto de partida, nunca limite. Procurar fontes novas e diversidade. Evitar compilações e shorts verticais com legendas e logótipo. A demografia é informação, não limite | Diretrizes §3; N1 10-12 | N1/N2 |
 | Temas | Alternar temas. Nunca uma sequência só de crime, prisão ou sobrevivência | Diretrizes §4 | N2 |
 | Produção | Pedido → pesquisar → descobrir → selecionar (abrir no acontecimento) → verificar a qualidade → produzir → QC, capa e caption. Entregar clips, não listas de ideias | Diretrizes §5 | N2 |
 | Abertura | Abrir no acontecimento ou na tensão. Os Originals nunca abrem com cartão | LEARNINGS R12 | N5/N3 |
@@ -160,8 +167,9 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 | C5 | **Pilares.** Strategy 28-11: 4 pilares 30/30/20/20. Diretrizes 05-12: 3 categorias, sem quotas | N4 vs N2/N1 | **N2/N1:** 3 categorias, sem quotas. As séries antigas do `series.json` usam a numeração antiga (`pillars` 1–4); as 4 séries novas usam `categories` 1–3 |
 | C6 | **Narração.** Ronda 9: Originals com voz TTS (Kokoro). `series.json` 01-12 e N1 10-12: sem narração nem voz de IA | N4 vs N0 | **N0:** sem narração nem voz de IA. Originals fora de âmbito (LEARNINGS) |
 | C7 | **Bio e nome.** Diretrizes §9: não alterar. Conversa de 10-12: mudança de nome em estudo | N2 vs proposta N6 | **N2:** nada muda sem autorização explícita |
-| C8 | **Street interview obrigatória** (N1 05-12) vs dados: o conteúdo de rua jovem rende pouco com o público 45+ | N1 vs N5 | **N1:** manter ≥1 street interview por lote sem detalhe. Os dados servem para escolher **qual** (rua adequada a 45+), não para a retirar. Substituir por "vox-pop de estúdio" (como na R17_06) **não** cumpre a regra: assinalar como conflito e perguntar |
+| C8 | **Street interview obrigatória.** LEARNINGS 05-12 ("Regra do utilizador", linhas 58 e 62): "pelo menos uma street interview". Decisão de 10-12: "sem obrigação de entrevistas de rua por ronda… não existem quotas mínimas" | N3/N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** sem obrigação nem quota. As Categorias 1 e 2 só entram com momentos genuinamente fortes. A antiga sinalização do R17_06 (vox-pop de estúdio) deixa de se aplicar |
 | C9 | **Volume.** Proposta do Claude de 10-12 ("1–2 publicações por dia") vs N1/N2: manter o volume atual | N6 vs N1/N2 | **N1/N2:** volume atual. A proposta fica como sugestão não aprovada |
 | C10 | **Thumbnails, "uma cara clara pesa mais"** (pesquisa, orientação) vs meio corpo (N1) | N6/N2 orientação vs N1 | **N1:** meio corpo, com a cara nítida e legível dentro do enquadramento |
+| C11 | **Público como alvo.** Pedido de 09-12: "conteúdo a dar target nessas idades (40-50)". Decisão de 10-12: "não quero que a descoberta fique limitada a esse público… dados como informação e hipótese" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** a demografia orienta (N5/N6) e não limita. O critério de escolha é o potencial de retenção e crescimento da história |
 
-**Divergência de infraestrutura (não é editorial):** o pipeline de produção (`prod/prod.py`, `tools/cover2*.py`, `r13/*.py`, `r14test/w.py`, `brand/`) vive no **scratchpad da sessão**, não no repositório. Se não existir, as skills **param e reportam**. Não o reconstroem nem o movem sem autorização.
+**Infraestrutura [10-12]:** o pipeline de produção está versionado no repositório, em `tools/pipeline/` (ver o `README.md` dessa pasta), com autorização do utilizador de 10-12. Os media (fontes, ficheiros de trabalho e finais) ficam fora do git. Antes de produzir, correr `bash tools/pipeline/check_env.sh`; se faltar alguma coisa, parar e reportar. Mudanças de comportamento do pipeline só com autorização.

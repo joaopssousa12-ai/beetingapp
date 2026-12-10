@@ -1,0 +1,6 @@
+# words whose ASR start time falls on the wrong side of a cut (checked against audio energy)
+DEL 75.87 75.9
+DEL 128.97 129.0
+DEL 191.1 191.3
+191.92 192.26 I'm
+DEL 260.6 260.7

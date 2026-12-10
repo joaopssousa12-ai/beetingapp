@@ -6,7 +6,7 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
 # edicao: clips, legendas, hooks e QC
 
 ## Passo 0: regras
-1. Ler `.claude/skills/ronda/REGRAS.md`, em especial N0, N1 3.4–3.5 e os conflitos C1, C2, C6 e C8.
+1. Ler `.claude/skills/ronda/REGRAS.md`, em especial N0, N1 3.4–3.5 e os conflitos C1, C2 e C6.
 2. Ler as Diretrizes §5 (produção e entrega) e, no `tools/growth/LEARNINGS.md`, "O que funcionou" e "O que não funcionou".
 
 ## Regras editoriais da edição
@@ -25,15 +25,15 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
 - **Linguagem pouco clara** (por exemplo, outra língua mal transcrita): retirar essas legendas em vez de inventar texto.
 
 ## Pipeline (preservado, não alterar)
-`S` = scratchpad da sessão. Confirmar primeiro que o pipeline existe (Passo 1 da skill `ronda`).
+`P` = `/home/user/beetingapp/tools/pipeline` (versionado; ver `$P/README.md`). Confirmar primeiro com `bash $P/check_env.sh` (Passo 1 da skill `ronda`). Os caminhos `engine/src/...` do spec são relativos a `$P`.
 
 1. **Transcrição** (em background):
    ```bash
-   cd $S/engine/src && nohup python3 -E -s /home/user/beetingapp/tools/discovery/autopilot/words.py r{N}_<id>.mp4 ... > $S/r{N}/words.log 2>&1 &
+   mkdir -p $P/engine/src $P/prod/work && cd $P/engine/src && nohup python3 -E -s /home/user/beetingapp/tools/discovery/autopilot/words.py r{N}_<id>.mp4 ... > $P/prod/work/words_r{N}.log 2>&1 &
    ```
    Gera `<nome>.words.json`.
-2. **Ler a transcrição:** `python3 r13/tx.py f.words.json` (frases com o tempo) e `python3 r14test/w.py f.words.json A-B ...` (palavra@tempo para cortes exatos).
-3. **Spec JSON** em `$S/r{N}/<id>.json`:
+2. **Ler a transcrição:** `python3 $P/scripts/tx.py f.words.json` (frases com o tempo) e `python3 $P/scripts/w.py f.words.json A-B ...` (palavra@tempo para cortes exatos).
+3. **Spec JSON** em `$P/prod/work/r{N}_<id>.json` (fora do git; os parâmetros finais ficam no `clips.json`):
    ```json
    {"r{N}_<id>": {"file": "R{N}_{NN}_<Fonte>_<Pessoa>_<Titulo>.mp4", "src": "engine/src/r{N}_<ytid>.mp4",
      "segs": [[ini, fim], ...], "hook": "\"...\"", "chip": "PESSOA × PROGRAMA",
@@ -42,25 +42,25 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
    ```
    - Nas partes, o ficheiro é `R{N}_{NN}_P1_...` e na capa `"name": "Part 1"` (ou "Nome · Part 1").
    - Os parâmetros da capa são definidos pela skill `capas`.
-4. **Gerar legendas:** `python3 r13/mk.py r{N}/<id>.json` → escreve `prod/caps/<ID>.tsv` e atualiza `prod/clips.json`.
+4. **Gerar legendas:** `cd $P && python3 scripts/mk.py prod/work/r{N}_<id>.json` → escreve `prod/caps/<ID>.tsv` e atualiza `prod/clips.json`.
    - As palavras entram se `a >= seg_start - 0.3`, por isso **aparecem palavras soltas na fronteira**: ajustar o início do segmento ou apagar as linhas no tsv.
    - Os `fix` regex podem afetar outras palavras: confirmar.
    - Montantes: juntar as linhas que começam por ",000" ao token anterior.
    - **Edições manuais ao tsv:** fazê-las depois do `mk.py`. Voltar a correr o `mk.py` apaga-as.
-5. **Render:** `cd $S/prod && python3 prod.py <ID> all` (em background para clips longos).
-   - `final` refaz só o final, incluindo a capa no primeiro frame.
+5. **Render:** `cd $P/prod && python3 prod.py <ID> all` (em background para clips longos).
+   - `final` refaz só o final, incluindo a capa no primeiro frame, **e reaproveita o corte `work/<ID>_cut.mkv`**. Se os segmentos mudaram, usar `all`: um corte antigo deixa áudio a mais depois do último frame (aconteceu no R17_03 entregue).
    - Saída em `prod/final/<file>`; capa em `prod/work/img/<ID>_cover.jpg`.
 
 ## QC técnico (obrigatório, por clip)
-- **Folha de frames:** `bash r13/qc.sh FILE OUT.jpg`. Ver o enquadramento, as legendas, o chip, o hook e se não há logótipo ou legendas da fonte a colidir.
+- **Folha de frames:** `bash $P/scripts/qc.sh FILE OUT.jpg` (a linha de loudness deste script não imprime: medir com o comando abaixo ou com `cd $P/prod && python3 qc.py <ID>`). Ver o enquadramento, as legendas, o chip, o hook e se não há logótipo ou legendas da fonte a colidir.
 - **Loudness:** `ffmpeg -nostats -i f -af ebur128 -f null - 2>&1 | grep ' I:' | tail -n 1` → alvo **−18 LUFS** (±0,5).
-- **Duração:** `ffprobe -v error -show_entries format=duration -of csv=p=0 f`.
+- **Duração:** `ffprobe -v error -show_entries stream=codec_type,duration -of csv=p=0 f`. A diferença entre o vídeo e o áudio tem de ser ≤0,2 s.
 - **Texto das legendas:** ler o texto completo do tsv (`awk -F'\t' '{printf "%s ", $3}'`) e procurar palavras soltas, erros e frases cortadas.
 - **História:** confirmar que o essencial está todo lá e que não há lacunas lógicas, como uma referência a algo cortado. Se houver, reportar e propor Parte 1/2.
 - **Nota de shell:** `tail -2 a b` falha; usar `tail -n 2`.
 
 ## Saída
-Clips em `prod/final/`, com QC "OK" ou problemas objetivos. Depois segue-se a skill `capas` e a entrega da `ronda`.
+Clips em `$P/prod/final/`, com QC "OK" ou problemas objetivos. Depois segue-se a skill `capas` e a entrega da `ronda`.
 
 ## Nunca
 - Alterar clips já aprovados sem autorização.

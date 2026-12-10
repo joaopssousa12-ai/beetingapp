@@ -1,6 +1,6 @@
 ---
 name: estudo-virais
-description: Estuda concorrentes, tendências e formatos virais relevantes para o Mic Drop (público 45+, histórias reais, lendas da TV, entrevistas de rua) e transforma-os em oportunidades e hipóteses, sem mudar regras. Usar mensalmente ou quando o utilizador pede um estudo de virais, de concorrentes ou de tendências.
+description: Estuda concorrentes, tendências e formatos virais relevantes para o Mic Drop (histórias reais com potencial de retenção e crescimento, lendas da TV, entrevistas de rua, podcasts) e transforma-os em oportunidades e hipóteses, sem mudar regras. Usar mensalmente ou quando o utilizador pede um estudo de virais, de concorrentes ou de tendências.
 ---
 
 # estudo-virais: concorrentes, tendências e formatos
@@ -20,7 +20,7 @@ description: Estuda concorrentes, tendências e formatos virais relevantes para 
    - frequência;
    - temas com mais views;
    - como fazem as partes.
-2. **Tendências e temas em alta para o público 45+** (Reino Unido e Irlanda em primeiro):
+2. **Tendências e temas com potencial de retenção e crescimento, sem limitar o público.** Os dados demográficos atuais (45+, Reino Unido e Irlanda) são hipótese a testar, não limite (C11). Exemplos:
    - lendas dos anos 70–90;
    - reencontros;
    - burlas;

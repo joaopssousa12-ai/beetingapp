@@ -48,14 +48,14 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
    - fonte;
    - duração (≤75 s, 75–120 s, >120 s, partes);
    - tipo de pessoa (lenda, desconhecido, rua).
-3. **Público:** idade, país e género, e se está a mudar em relação à semana anterior.
+3. **Público:** idade, país e género, e se está a mudar em relação à semana anterior. É **informação e hipótese**, não regra editorial (C11): serve para formular testes, não para limitar a descoberta.
 4. **Top 5 e bottom 5,** com uma hipótese para cada um: abertura, história, duração ou capa.
 5. **Comparar com a semana anterior,** dizendo o que melhorou e o que piorou.
 
 ## Plano da semana seguinte
 - **Volume:** manter o volume atual de produção (C9). Sugestões para mudar o volume vão em "Propostas", nunca no plano.
 - **Distribuição:**
-  - pelas **3 categorias oficiais**, com ≥1 entrevista de rua;
+  - pelas **3 categorias oficiais**, com as histórias como prioridade clara. As Categorias 1 e 2 só entram com momentos genuinamente fortes, **sem quotas mínimas** (N1 10-12);
   - pelas **4 séries ativas** como camada editorial: dizer que histórias encaixam em cada série.
 - **Temas e fontes a procurar,** com base no que funcionou, para a skill `descoberta` usar na próxima ronda.
 - **Histórias candidatas a Parte 1/2.**

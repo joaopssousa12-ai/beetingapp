@@ -26,7 +26,7 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
 - **Capas aprovadas não se alteram** sem autorização. As capas antigas (`v=1`) ficam como estão.
 
 ## Como escolher o frame
-1. **Folha de candidatos:** `python3 r13/frames.py SRC t1 t2 ... OUT.jpg`, com 8–14 tempos ao longo do segmento do clip. A nitidez só se compara dentro da mesma fonte.
+1. **Folha de candidatos:** `python3 $P/scripts/frames.py SRC t1 t2 ... OUT.jpg` (`P` = `/home/user/beetingapp/tools/pipeline`), com 8–14 tempos ao longo do segmento do clip. A nitidez só se compara dentro da mesma fonte.
 2. **Preferir:**
    - planos médios em que a pessoa já aparece de meio corpo;
    - expressão natural e simpática, a olhar para a frente;
@@ -46,7 +46,7 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
   - `"cool": 0.06, "sat": 0.85`: retira o tom amarelo ou laranja da pele **e do fundo desfocado**.
   - Usar quando a capa sair amarelada. Comparar sempre com o frame original.
 
-  > Estes três parâmetros foram acrescentados a 09-12 ao `cover2_v2.py` e à lista de chaves do `prod.py`, a pedido do utilizador (capa do Robin Williams). São opcionais e só atuam quando estão presentes no spec.
+  > Estes três parâmetros foram acrescentados a 09-12 ao `cover2_v2.py` e à lista de chaves do `prod.py`, a pedido do utilizador (capa do Robin Williams). São opcionais e só atuam quando estão presentes no spec. Para confirmar que as capas aprovadas não mudam, usar a regressão `python3 $P/scripts/test_covers.py ID:capa_aprovada.jpg ...`.
 
 ## Gerar
 - **Durante a ronda:** a capa é gerada pelo render da skill `edicao` (`prod.py <ID> all`), a partir do bloco `cover` do spec.
@@ -54,10 +54,10 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
   ```bash
   python3 -I tools/cover2.py <src> <t> <xs> OUT.jpg "Nome" "LINHA1|LINHA2" '{"name":"PermanentMarker.ttf","tf":"Anton.ttf","ts":190,"z":0.5,"y0":240,"v":2,"ac":"lum","cool":0.06,"sat":0.85}'
   ```
-  Correr a partir de `S`.
+  Correr a partir de `$P`, porque as fontes da marca e o selo são relativos a essa pasta.
 - **Mudar a capa de um clip já renderizado:**
-  1. Atualizar o spec e voltar a correr `python3 r13/mk.py spec.json`. Atenção: isto regenera o tsv desse clip; reaplicar as edições manuais ao tsv, se as houver.
-  2. Correr `cd prod && python3 prod.py <ID> final`. **A capa é o primeiro frame (0,1 s) do vídeo**, por isso este passo **altera o vídeo**.
+  1. Atualizar o spec e voltar a correr `cd $P && python3 scripts/mk.py spec.json`. Atenção: isto regenera o tsv desse clip; reaplicar as edições manuais ao tsv, se as houver.
+  2. Correr `cd $P/prod && python3 prod.py <ID> final` (usar `all` se os segmentos mudaram; ver a skill `edicao`). **A capa é o primeiro frame (0,1 s) do vídeo**, por isso este passo **altera o vídeo**.
   3. Só para clips **não aprovados**, ou com autorização explícita do utilizador.
 
 ## Verificação (obrigatória, antes de entregar)
@@ -69,7 +69,7 @@ description: Seleciona frames e cria/verifica as capas do Mic Drop no estilo v2 
    - texto completo e legível;
    - nada importante nos ~270 px de baixo.
 2. **Tamanho de telemóvel:** reduzir para 540 px (`ffmpeg -v error -y -i capa -vf scale=540:-1 out.jpg`) e confirmar a leitura.
-3. **Grelha do perfil:** `python3 r13/gridcheck.py OUT capas...`. Ver o recorte da grelha: o texto e a pessoa devem ficar na zona central.
+3. **Grelha do perfil:** `python3 $P/scripts/gridcheck.py OUT capas...`. Ver o recorte da grelha: o texto e a pessoa devem ficar na zona central.
 4. **Vídeo:** extrair o 1.º frame do clip final (`ffmpeg -i clip -frames:v 1 ...`) e confirmar que é a capa aprovada.
 5. **Cópias:** `entrega_rondaN/capas/R{N}_{NN}_capa.jpg` e a grelha atualizada `capas/grelha_R{N}.jpg`.
 
