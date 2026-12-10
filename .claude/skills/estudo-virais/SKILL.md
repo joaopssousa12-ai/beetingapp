@@ -53,7 +53,7 @@ Depois:
 - **Converter em aprendizagem:** cada padrão dá uma **[HIPÓTESE] com uma proposta de teste** (uma variável, os clips, a métrica). **Nunca [CONFIRMADO]:** um padrão de virais só se confirma com um teste nos nossos clips (REGRAS §3.8). Antes de propor, confirmar no "Registo" e no "Histórico" do LEARNINGS que não foi já testado; se for repetição, justificar. Se cair num parâmetro livre (REGRAS §3.8), testa-se na ronda seguinte. Se não cair, é uma proposta para aprovação.
 - **Cuidado com o enviesamento:** só se veem os virais que funcionaram (viés de sobrevivência). Procurar também clips da mesma conta e do mesmo formato que não funcionaram.
 
-**Cadência:** cerca de mensal, ou quando a `ronda` ou o utilizador pedirem. Não se criam tarefas automáticas.
+**Cadência:** de 4 em 4 semanas, dentro da análise semanal agendada (REGRAS 3.7.1), ou quando a `ronda` ou o utilizador pedirem. Na tarefa agendada, só ferramentas grátis.
 
 ## Ferramentas
 - **YouTube Data API (grátis, dentro das quotas):**
@@ -99,4 +99,4 @@ Depois:
 - Gastar créditos pagos sem aprovação, ou comprar planos.
 - Mudar regras, categorias de histórias ativas, formatos Originals, a identidade visual, a bio ou o nome.
 - Pôr dados pessoais do utilizador em pesquisas externas.
-- Criar tarefas automáticas.
+- Criar tarefas automáticas (a análise recorrente de 10-12 já está agendada, REGRAS 3.7.1; não criar outras).

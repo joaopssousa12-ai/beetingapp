@@ -150,8 +150,15 @@ Quando duas instruções entram em conflito:
 
 ### 3.7 Em espera ou em decisão (não executar sem nova autorização)
 - **[10-12] LIVE:** em stand-by.
-- **[10-12] Nome e bio:** mudança em análise. Nada se altera sem autorização.
-- **[10-12] YouTube e Facebook:** "talvez". Não publicar nem preparar contas sem decisão.
+- **[10-12] Nome:** mudança em análise. Nada se altera sem autorização.
+
+### 3.7.1 Decisões de 10-12 sobre o plano 20k [N1, 6.ª decisão]
+- **Bio aprovada:** "Real stories that sound made up 🎤 / Unbelievable · Funny · Unforgettable". Quem a muda é o utilizador.
+- **Volume:** mantém-se o volume atual do utilizador (5–6 clips publicados por dia). Prioridade às histórias mais fortes; o número pedido continua a ser um máximo (C13).
+- **YouTube Shorts aprovado:** os mesmos clips também vão para o YouTube Shorts; a publicação é do utilizador. Facebook continua em "talvez".
+- **vidIQ:** os 20 créditos foram aprovados e gastos no estudo de virais de 10-12. Novos gastos continuam a precisar de aprovação.
+- **Análise recorrente aprovada:** uma tarefa agendada semanal (segunda-feira) corre a `semana` e, de 4 em 4 semanas, a `estudo-virais` só com ferramentas grátis. É a única tarefa automática autorizada (C19). Nunca publica nem agenda vídeos.
+- **Divisão de trabalho:** "tratas de tudo e eu só publico": a descoberta, a edição, as capas, a análise e o plano são meus; a publicação é sempre do utilizador.
 
 ---
 
@@ -269,6 +276,7 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 | C16 | **Ritmo dos Originals.** `series.json` `mix_guidance`: "80-90% Clips / 10-20% Originals… starting with 1 Original per week". 5.ª decisão de 10-12: "não quero que isto complique a produção atual; primeiro consolidamos Discovery" | N3 vs N1 | **N1:** sem meta semanal de Originals. O `mix_guidance` fica como referência experimental, não como plano |
 | C17 | **Séries vs categorias de histórias.** Decisões anteriores de 10-12 e `series.json` (`_active_2026_12_10`): "4 séries prioritárias… executam-se primeiro". 5.ª decisão de 10-12: "não são séries de publicação, não têm quotas… não devem limitar a pesquisa" | N1/N3 anterior vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12, 5.ª]:** são classificações e instrumentos de descoberta. Texto do `series.json` atualizado |
 | C18 | **Identidade da página.** Diretrizes 05-12: "Página: Comedy & Entertainment". 5.ª decisão de 10-12: entretenimento baseado em histórias extraordinárias e momentos cativantes, não exclusivamente comédia | N2 vs N1 | **N1 3.0.** Nota de remissão acrescentada às Diretrizes. O nome e a bio não mudam (3.7) |
+| C19 | **Tarefas automáticas.** N0: "não criar tarefas automáticas". 10-12: "Quero que faças esta análise recorrentemente" | N0 vs N1 (pedido explícito do utilizador) | **N1 3.7.1:** só a tarefa semanal de análise é permitida. Continua proibido criar outras e publicar ou agendar vídeos |
 | C12 | **Aprendizagem vs regras.** Os dados ou os virais sugerem mudar uma regra aprovada (ex.: duração, estilo da capa, volume) | N5/N6 vs N0–N2 | **A regra mantém-se.** A mudança vai para "Propostas para aprovação" (3.8). Só os parâmetros livres listados em 3.8 se ajustam sem aprovação |
 | C13 | **Volume vs qualidade.** 05-12: "manter o volume atual". 10-12: "se só existirem 5 histórias que cumpram os critérios, entrega apenas 5" | N1 antigo vs N1 recente, que trata explicitamente o mesmo ponto | **N1 [10-12]:** o volume pedido é um máximo. A qualidade nunca baixa para completar o lote. A frequência de publicação continua a ser decisão do utilizador |
 

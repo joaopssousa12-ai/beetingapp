@@ -43,7 +43,13 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | — | (vazio) | | | |
 
 ### Padrões de virais (escrito pela `estudo-virais`)
-*Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). **Um padrão de virais fica sempre [HIPÓTESE] até ser validado por um teste nos nossos clips.** Ainda sem estudo no novo formato.*
+*Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). **Um padrão de virais fica sempre [HIPÓTESE] até ser validado por um teste nos nossos clips.***
+Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais_2026-12.md` (4 pesquisas vidIQ, TikTok, 30 dias).
+- **V1 [HIPÓTESE]** Bastidores de lendas contados por quem lá esteve, com pormenor concreto e absurdo (≥8 clips, ≥6 contas; ex. Michael Caine 665k, Johnny Carson 273k). Reforça A8.
+- **V2 [HIPÓTESE]** Nostalgia da TV britânica 70–90 (Benny Hill 158k, Walliams 611k, Freddie Starr 270k; 5 contas).
+- **V3 [HIPÓTESE]** Onda reativa quando morre uma lenda (Michael Caine, 3 contas). Nunca testado por nós.
+- **V4 [HIPÓTESE]** História real na 1.ª pessoa com a frase-choque como título (até 1M+; 4 contas). Nunca testado: proposta de teste de hook.
+- **V5 [HIPÓTESE]** Título grande no primeiro frame + legendas dinâmicas: já fazemos; não mudar a identidade sem aprovação.
 
 ### Propostas para aprovação (não aplicadas)
 *Mudanças a regras, à identidade visual, ao pipeline, às ferramentas, às séries ou ao volume que os dados sugerem. Só passam a regra com aprovação do utilizador (registo no REGRAS.md com data).*

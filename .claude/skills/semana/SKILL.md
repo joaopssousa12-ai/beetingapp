@@ -103,7 +103,7 @@ No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
 6. Conflitos encontrados, se houver.
 
 ## Nunca
-- Criar tarefas automáticas ou agendadas.
+- Criar tarefas automáticas ou agendadas (a única permitida é a análise semanal aprovada a 10-12, REGRAS 3.7.1; não criar outras).
 - Publicar, agendar ou usar as ferramentas de escrita do TikTok ou do Metricool.
 - Pôr zeros em dados em falta.
 - Mudar regras editoriais ou o volume sem autorização.
