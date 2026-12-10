@@ -3426,8 +3426,8 @@
   "chip": "DAVID NIVEN × THE DICK CAVETT SHOW",
   "test": "T5:A",
   "cover": {
-   "t": 125.0,
-   "xs": -0.05,
+   "t": 163.0,
+   "xs": 0.0,
    "z": 0.55,
    "y0": 240,
    "name": "David Niven",
@@ -3530,18 +3530,18 @@
  },
  "r19_harris": {
   "file": "R19_05_Conan_RichardHarris_PeterOToole.mp4",
-  "src": "engine/src/r19_gCcjvjlB_W8.mp4",
+  "src": "engine/src/r19_harris169.mp4",
   "segs": [
    [
-    204.0,
-    341.0
+    4.0,
+    141.0
    ]
   ],
   "hook": "\"We got so engrossed in telling stories that we forgot we were on stage.\"",
   "chip": "RICHARD HARRIS × LATE NIGHT WITH CONAN O'BRIEN",
   "test": "T5:A",
   "cover": {
-   "t": 230.0,
+   "t": 30.0,
    "xs": 0.1,
    "z": 0.6,
    "y0": 220,
