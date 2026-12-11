@@ -4650,5 +4650,46 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r22_hanks": {
+  "file": "R22_01_JimmyKimmel_TomHanks_ClintEastwoodHorses.mp4",
+  "src": "engine/src/r22_hanks.mp4",
+  "segs": [
+   [
+    64.4,
+    92.1
+   ],
+   [
+    96.0,
+    191.2
+   ]
+  ],
+  "hook": "\"You don't want to look him in the eye for too long.\"",
+  "chip": "TOM HANKS × JIMMY KIMMEL LIVE",
+  "cover": {
+   "t": 110.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Tom Hanks",
+   "title": "CLINT TREATS US|LIKE HORSES",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
