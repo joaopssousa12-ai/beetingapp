@@ -3674,5 +3674,135 @@
    "^pussy",
    "^shit"
   ]
+ },
+ "r20_tyson": {
+  "file": "R20_01_Conan_MikeTyson_AliPhoneCall.mp4",
+  "src": "engine/src/r20_tyson.mp4",
+  "segs": [
+   [
+    1.8,
+    11.35
+   ],
+   [
+    14.25,
+    22.85
+   ],
+   [
+    35.95,
+    42.95
+   ],
+   [
+    63.45,
+    69.6
+   ],
+   [
+    69.65,
+    105.95
+   ],
+   [
+    106.15,
+    109.6
+   ],
+   [
+    118.95,
+    120.55
+   ],
+   [
+    122.45,
+    126.7
+   ],
+   [
+    127.05,
+    129.15
+   ],
+   [
+    133.15,
+    137.6
+   ],
+   [
+    137.95,
+    162.2
+   ]
+  ],
+  "hook": "\"When I get big, I'm gonna get him for you.\"",
+  "chip": "MIKE TYSON × CONAN",
+  "cover": {
+   "t": 140.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 240,
+   "ac": "lum",
+   "name": "Mike Tyson",
+   "title": "THE PROMISE|HE MADE ALI",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_daly": {
+  "file": "R20_02_Bensinger_JohnDaly_55MillionGambling.mp4",
+  "src": "engine/src/r20_daly.mp4",
+  "segs": [
+   [
+    2.9,
+    52.4
+   ],
+   [
+    53.4,
+    66.95
+   ],
+   [
+    101.1,
+    115.5
+   ],
+   [
+    185.5,
+    194.9
+   ],
+   [
+    240.15,
+    258.3
+   ]
+  ],
+  "hook": "\"I had no idea it was 55 to 57 million.\"",
+  "chip": "JOHN DALY × GRAHAM BENSINGER",
+  "cover": {
+   "t": 186.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 240,
+   "ac": "lum",
+   "name": "John Daly",
+   "title": "LOST $55M|GAMBLING",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
