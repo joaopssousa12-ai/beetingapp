@@ -4139,5 +4139,119 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r20_bacca": {
+  "file": "R20_10_P1_DiscoveryUK_MikkiMase_4Point5Million.mp4",
+  "src": "engine/src/r20_baccarat.mp4",
+  "segs": [
+   [
+    0.0,
+    15.4
+   ],
+   [
+    274.85,
+    314.75
+   ],
+   [
+    334.75,
+    344.6
+   ],
+   [
+    344.95,
+    353.6
+   ],
+   [
+    357.05,
+    362.8
+   ],
+   [
+    382.55,
+    389.7
+   ]
+  ],
+  "hook": "\"We started with $500K, and we left with $4.5 million in cash.\"",
+  "chip": "MIKKI MASE × DISCOVERY UK",
+  "cover": {
+   "t": 8.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Part 1",
+   "title": "$4.5 MILLION|IN 3 HOURS",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_baccb": {
+  "file": "R20_11_P2_DiscoveryUK_MikkiMase_CasinoChase.mp4",
+  "src": "engine/src/r20_baccarat.mp4",
+  "segs": [
+   [
+    405.65,
+    419.0
+   ],
+   [
+    453.0,
+    479.85
+   ],
+   [
+    494.75,
+    509.5
+   ],
+   [
+    529.45,
+    535.9
+   ],
+   [
+    547.55,
+    556.2
+   ],
+   [
+    566.6,
+    581.55
+   ]
+  ],
+  "hook": "\"Now we're in a high-speed pursuit up Las Vegas Boulevard.\"",
+  "chip": "MIKKI MASE × DISCOVERY UK",
+  "cover": {
+   "t": 556.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Part 2",
+   "title": "CHASED BY|AN SUV",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
