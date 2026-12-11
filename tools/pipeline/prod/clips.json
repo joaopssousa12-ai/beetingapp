@@ -3822,7 +3822,7 @@
   "chip": "FRANK SINATRA × THE TONIGHT SHOW",
   "cover": {
    "t": 260.0,
-   "xs": -0.1,
+   "xs": -0.4,
    "z": 0.62,
    "y0": 220,
    "ac": "lum",
@@ -4020,6 +4020,108 @@
    "ac": "lum",
    "name": "7/7 · Part 2",
    "title": "COULD IT|BE YOU?",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_ramsey": {
+  "file": "R20_08_FOX8_AmandaBerry_CharlesRamsey.mp4",
+  "src": "engine/src/r20_ramsey.mp4",
+  "segs": [
+   [
+    5.8,
+    16.05
+   ],
+   [
+    16.5,
+    33.8
+   ],
+   [
+    34.2,
+    48.5
+   ],
+   [
+    82.65,
+    101.7
+   ],
+   [
+    348.1,
+    377.0
+   ],
+   [
+    460.1,
+    482.5
+   ]
+  ],
+  "hook": "\"I was finally face-to-face with the man I remember seeing through that broken door.\"",
+  "chip": "AMANDA BERRY × FOX 8",
+  "cover": {
+   "t": 12.0,
+   "xs": 0.15,
+   "z": 0.6,
+   "y0": 220,
+   "ac": "lum",
+   "name": "Charles Ramsey",
+   "title": "THE MAN WHO|SAVED HER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_mccartney": {
+  "file": "R20_09_Colbert_PaulMcCartney_DreamsOfJohn.mp4",
+  "src": "engine/src/r20_mccartney.mp4",
+  "segs": [
+   [
+    240.85,
+    252.3
+   ],
+   [
+    279.25,
+    302.95
+   ],
+   [
+    303.55,
+    369.2
+   ]
+  ],
+  "hook": "\"I woke up one morning, and there was this tune in my head.\"",
+  "chip": "PAUL MCCARTNEY × THE LATE SHOW",
+  "cover": {
+   "t": 335.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 240,
+   "ac": "lum",
+   "name": "Paul McCartney",
+   "title": "WRITTEN IN|A DREAM",
    "v": 2
   },
   "mode": "letterbox",
