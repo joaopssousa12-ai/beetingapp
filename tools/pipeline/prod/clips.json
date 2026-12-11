@@ -3564,5 +3564,39 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "ai_04": {
+  "file": "AI_04_TrueStory_Apollo13_200000Miles.mp4",
+  "src": "engine/src/ai_04.mp4",
+  "segs": [
+   [
+    0.0,
+    77.9
+   ]
+  ],
+  "hook": "Their spaceship exploded… 200,000 miles from home",
+  "chip": "APOLLO 13 · TRUE STORY",
+  "cover": {
+   "t": 72.5,
+   "xs": 0.0,
+   "name": "Apollo 13",
+   "title": "200,000 MILES|FROM HOME",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
  }
 }
