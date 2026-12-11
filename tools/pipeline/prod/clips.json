@@ -4364,5 +4364,46 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r21_clooney": {
+  "file": "R21_04_GrahamNorton_GeorgeClooney_BradPittPranks.mp4",
+  "src": "engine/src/r21_clooney.mp4",
+  "segs": [
+   [
+    26.7,
+    28.2
+   ],
+   [
+    33.5,
+    161.5
+   ]
+  ],
+  "hook": "\"I've done some terrible things to Brad.\"",
+  "chip": "GEORGE CLOONEY × GRAHAM NORTON",
+  "cover": {
+   "t": 140.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "George Clooney",
+   "title": "MY PRANKS|ON BRAD PITT",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
