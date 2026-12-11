@@ -4600,7 +4600,7 @@
   "segs": [
    [
     320.85,
-    331.3
+    331.7
    ],
    [
     349.2,
@@ -4620,10 +4620,10 @@
    ],
    [
     484.3,
-    490.6
+    490.9
    ]
   ],
-  "hook": "\"I deposited 50 quid one night and got it up to 15 grand.\"",
+  "hook": "\"I deposited 50 quid one night and got it up to 12, 15 grand.\"",
   "chip": "ELLIS PLATTEN × HAPPY HOUR PODCAST",
   "cover": {
    "t": 400.0,
@@ -4632,7 +4632,7 @@
    "y0": 260,
    "ac": "lum",
    "name": "Ellis Platten",
-   "title": "£50 TO £15K|THEN I LOST IT",
+   "title": "£50 TO £12K|THEN I LOST IT",
    "v": 2
   },
   "mode": "letterbox",
