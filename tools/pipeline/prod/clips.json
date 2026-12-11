@@ -4789,5 +4789,79 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r22_caine1": {
+  "file": "R22_04_TonightShow_MichaelCaine_TenShillingCoffee.mp4",
+  "src": "engine/src/r22_caineC.mp4",
+  "segs": [
+   [
+    422.3,
+    562.1
+   ]
+  ],
+  "hook": "\"He said, 10 shillings for a pot of coffee?\"",
+  "chip": "MICHAEL CAINE × THE TONIGHT SHOW",
+  "cover": {
+   "t": 470.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Michael Caine",
+   "title": "HE PUNCHED ME|FOR A COFFEE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r22_caine2": {
+  "file": "R22_05_TonightShow_MichaelCaine_FirstStageRole.mp4",
+  "src": "engine/src/r22_caineC.mp4",
+  "segs": [
+   [
+    566.1,
+    643.1
+   ]
+  ],
+  "hook": "\"I forgot every line I was supposed to say.\"",
+  "chip": "MICHAEL CAINE × THE TONIGHT SHOW",
+  "cover": {
+   "t": 610.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Michael Caine",
+   "title": "MY FIRST ROLE|WAS A DISASTER",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
