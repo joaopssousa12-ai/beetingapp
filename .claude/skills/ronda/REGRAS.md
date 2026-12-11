@@ -160,7 +160,7 @@ Quando duas instruções entram em conflito:
 - **Análise recorrente aprovada:** uma tarefa agendada semanal (segunda-feira) corre a `semana` e, de 4 em 4 semanas, a `estudo-virais` só com ferramentas grátis. É a única tarefa automática autorizada (C19). Nunca publica nem agenda vídeos.
 - **Divisão de trabalho:** "tratas de tudo e eu só publico": a descoberta, a edição, as capas, a análise e o plano são meus; a publicação é sempre do utilizador.
 - **[10-12, 7.ª decisão] Teste "AI Stories":** o utilizador autorizou voz e vídeo de IA para um teste de 3 clips de histórias (guiões em `ai_stories/`). Regras do teste: histórias verdadeiras e verificáveis; sem rostos realistas de pessoas reais (estilo ilustrado); rótulo de conteúdo IA ativado no TikTok; nada de subscrições ou créditos sem aprovação. Os clips reais continuam sem narração (C20).
-- **[10-12] Voz padrão dos "AI Stories": 14a** (Kokoro `am_echo`, pronúncia britânica `en-gb`, velocidade 1.1). Usar sempre esta voz primeiro; outra só se o utilizador pedir. Amostras em `ai_stories/vozes*/`.
+- **[10-12] Voz padrão dos "AI Stories": 14a** (Kokoro `am_echo`, pronúncia britânica `en-gb`, velocidade **1.3**, atualizado a 11-12; antes 1.1). Usar sempre esta voz primeiro; outra só se o utilizador pedir. Amostras em `ai_stories/vozes*/`.
 
 ---
 
