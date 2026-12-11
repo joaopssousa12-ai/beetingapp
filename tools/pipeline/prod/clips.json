@@ -3637,5 +3637,42 @@
    "^pussy",
    "^shit"
   ]
+ },
+ "ai_05": {
+  "file": "AI_05_TrueStory_CaptainPhillips_Pirates.mp4",
+  "src": "engine/src/ai_05.mp4",
+  "segs": [
+   [
+    0.0,
+    53.6
+   ]
+  ],
+  "hook": "Pirates took him hostage… then the Navy SEALs arrived",
+  "chip": "CAPTAIN PHILLIPS · TRUE STORY",
+  "cover": {
+   "t": 50.5,
+   "xs": 0.0,
+   "z": 1.0,
+   "y0": 60,
+   "ac": "lum",
+   "name": "Captain Phillips",
+   "title": "TAKEN BY|PIRATES",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
  }
 }

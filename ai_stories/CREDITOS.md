@@ -37,3 +37,7 @@ Todas as fotografias: NASA, domínio público (images.nasa.gov): S70-36485, S70-
 
 ## AI_06 Gruta da Tailândia (voz: ElevenLabs, "Chris")
 Todas as fotografias: U.S. Indo-Pacific Command via DVIDS, domínio público ("U.S. Support for Missing Thai Nationals in Tham Luang Cave"): 4547268, 4547273, 4547274, 4547280, 4547282, 4547288, 4547292, 4547298, 4547299.
+
+## AI_05 Captain Phillips (2009)
+Fotografias e frames de vídeo da Marinha dos EUA, domínio público (DVIDS): 164816, 164819, 164817, 164822, 164823, 164818, 164821, 165131, 164820, 164824, 165132, 165130, 164542.
+Voz: ElevenLabs (Liam, eleven_v4, 1.3x).
