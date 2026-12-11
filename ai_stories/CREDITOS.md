@@ -32,3 +32,8 @@ No 9 Army Film &amp; Photographic Unit · https://commons.wikimedia.org/wiki/Fil
 - President Marcos and Hiroo Onoda.jpg · Public domain · Malacañang Palace · https://commons.wikimedia.org/wiki/File:President_Marcos_and_Hiroo_Onoda.jpg
 
 Voz: Kokoro TTS (modelo aberto, Apache 2.0), voz bm_george. Narração gerada por IA: ativar o rótulo de conteúdo IA no TikTok.
+## AI_04 Apollo 13 (voz: ElevenLabs, "Chris")
+Todas as fotografias: NASA, domínio público (images.nasa.gov): S70-36485, S70-34852, as13-59-8500, S70-34902, as13-60-8588, as13-60-8635, s70-35368, S70-35013, as13-62-8929, S70-35638, S70-35614, S70-15501.
+
+## AI_06 Gruta da Tailândia (voz: ElevenLabs, "Chris")
+Todas as fotografias: U.S. Indo-Pacific Command via DVIDS, domínio público ("U.S. Support for Missing Thai Nationals in Tham Luang Cave"): 4547268, 4547273, 4547274, 4547280, 4547282, 4547288, 4547292, 4547298, 4547299.
