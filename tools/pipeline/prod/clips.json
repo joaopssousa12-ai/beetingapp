@@ -3578,11 +3578,48 @@
   "chip": "APOLLO 13 · TRUE STORY",
   "cover": {
    "t": 3.2,
-   "xs": 0.0,
-   "z": 0.9,
-   "y0": 120,
+   "xs": 0.08,
+   "z": 0.98,
+   "y0": 80,
    "name": "Apollo 13",
    "title": "200,000 MILES|FROM HOME",
+   "v": 2
+  },
+  "fadeout": 0.4,
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
+ },
+ "ai_06": {
+  "file": "AI_06_TrueStory_ThaiCaveRescue_18Days.mp4",
+  "src": "engine/src/ai_06.mp4",
+  "segs": [
+   [
+    0.0,
+    66.3
+   ]
+  ],
+  "hook": "13 trapped in a flooded cave… for 18 days",
+  "chip": "THAI CAVE RESCUE · TRUE STORY",
+  "cover": {
+   "t": 25.0,
+   "xs": 0.0,
+   "z": 0.55,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Thai Cave Rescue",
+   "title": "18 DAYS|UNDERGROUND",
    "v": 2
   },
   "fadeout": 0.4,
