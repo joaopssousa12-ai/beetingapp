@@ -4744,5 +4744,50 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r22_dench": {
+  "file": "R22_03_BBCRadio4_JudiDench_MI6Lunch.mp4",
+  "src": "engine/src/r22_dench.mp4",
+  "segs": [
+   [
+    1063.85,
+    1066.9
+   ],
+   [
+    1068.75,
+    1091.9
+   ],
+   [
+    1097.4,
+    1111.35
+   ]
+  ],
+  "hook": "\"I was invited to MI6 for lunch.\"",
+  "chip": "JUDI DENCH × BBC RADIO 4",
+  "cover": {
+   "t": 1085.0,
+   "xs": 0.55,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Judi Dench",
+   "title": "MI6 COULDN'T|FIND MY HOUSE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
