@@ -3804,5 +3804,238 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r20_rickles": {
+  "file": "R20_03_Carson_FrankSinatra_DonRickles.mp4",
+  "src": "engine/src/r20_rickles169.mp4",
+  "segs": [
+   [
+    88.3,
+    99.0
+   ],
+   [
+    240.7,
+    286.0
+   ]
+  ],
+  "hook": "\"Can't you see I'm eating, Frank?\"",
+  "chip": "FRANK SINATRA × THE TONIGHT SHOW",
+  "cover": {
+   "t": 260.0,
+   "xs": -0.1,
+   "z": 0.62,
+   "y0": 220,
+   "ac": "lum",
+   "name": "Frank Sinatra",
+   "title": "DON RICKLES|PRANKED HIM",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_911a": {
+  "file": "R20_04_P1_AARP_911_StrangerSavedMyLife.mp4",
+  "src": "engine/src/r20_911.mp4",
+  "segs": [
+   [
+    0.25,
+    2.75
+   ],
+   [
+    41.35,
+    59.3
+   ],
+   [
+    61.45,
+    70.0
+   ],
+   [
+    100.85,
+    164.9
+   ]
+  ],
+  "hook": "\"I don't know how to thank this man who just saved my life.\"",
+  "chip": "9/11 SURVIVORS × AARP",
+  "cover": {
+   "t": 52.0,
+   "xs": 0.0,
+   "z": 0.6,
+   "y0": 220,
+   "ac": "lum",
+   "name": "9/11 · Part 1",
+   "title": "TRAPPED ON|THE 81ST FLOOR",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_911b": {
+  "file": "R20_05_P2_AARP_911_BloodBrothers.mp4",
+  "src": "engine/src/r20_911.mp4",
+  "segs": [
+   [
+    165.15,
+    196.6
+   ],
+   [
+    271.4,
+    307.8
+   ],
+   [
+    336.85,
+    353.3
+   ]
+  ],
+  "hook": "\"From today, you're my blood brother.\"",
+  "chip": "9/11 SURVIVORS × AARP",
+  "cover": {
+   "t": 352.0,
+   "xs": 0.0,
+   "z": 0.6,
+   "y0": 220,
+   "ac": "lum",
+   "name": "9/11 · Part 2",
+   "title": "BLOOD|BROTHERS",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_77a": {
+  "file": "R20_06_P1_BBC_77_TheWomanWhoHeldMyHand.mp4",
+  "src": "engine/src/r20_77.mp4",
+  "segs": [
+   [
+    0.0,
+    17.6
+   ],
+   [
+    83.25,
+    149.3
+   ],
+   [
+    158.95,
+    177.4
+   ]
+  ],
+  "hook": "\"Can I hold your hand?\"",
+  "chip": "7/7 SURVIVOR × BBC",
+  "cover": {
+   "t": 162.0,
+   "xs": 0.0,
+   "z": 0.45,
+   "y0": 280,
+   "ac": "lum",
+   "name": "7/7 · Part 1",
+   "title": "SHE HELD|MY HAND",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r20_77b": {
+  "file": "R20_07_P2_BBC_77_CouldItBeYou.mp4",
+  "src": "engine/src/r20_77.mp4",
+  "segs": [
+   [
+    230.5,
+    249.6
+   ],
+   [
+    249.8,
+    269.3
+   ],
+   [
+    269.6,
+    287.6
+   ],
+   [
+    287.75,
+    322.5
+   ],
+   [
+    357.4,
+    372.6
+   ]
+  ],
+  "hook": "\"Could it be you?\"",
+  "chip": "7/7 SURVIVORS × BBC",
+  "cover": {
+   "t": 265.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "7/7 · Part 2",
+   "title": "COULD IT|BE YOU?",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
