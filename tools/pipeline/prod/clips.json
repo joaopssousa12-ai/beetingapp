@@ -4458,5 +4458,197 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r21_garcia": {
+  "file": "R21_06_AFI_AndyGarcia_SeanConneryGolf.mp4",
+  "src": "engine/src/r21_garcia169.mp4",
+  "segs": [
+   [
+    38.0,
+    110.6
+   ]
+  ],
+  "hook": "\"Sean was dressed in his golf clothes.\"",
+  "chip": "ANDY GARCIA × AFI TRIBUTE",
+  "cover": {
+   "t": 90.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andy Garcia",
+   "title": "SEAN CONNERY'S|GOLF TRICK",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r21_tindera": {
+  "file": "R21_07_P1_ThisMorning_TinderSwindler_CanIUseYourName.mp4",
+  "src": "engine/src/r21_tinder169.mp4",
+  "segs": [
+   [
+    17.8,
+    25.2
+   ],
+   [
+    48.6,
+    64.0
+   ],
+   [
+    147.1,
+    157.2
+   ],
+   [
+    195.3,
+    227.2
+   ]
+  ],
+  "hook": "\"He didn't ask for money. He's very clever.\"",
+  "chip": "TINDER SWINDLER VICTIM × THIS MORNING",
+  "cover": {
+   "t": 210.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Tinder Swindler · Part 1",
+   "title": "HE TOOK|£185,000",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r21_tinderb": {
+  "file": "R21_08_P2_ThisMorning_TinderSwindler_ThatsTheGuy.mp4",
+  "src": "engine/src/r21_tinder169.mp4",
+  "segs": [
+   [
+    252.3,
+    318.0
+   ],
+   [
+    323.6,
+    335.5
+   ],
+   [
+    336.4,
+    356.7
+   ],
+   [
+    708.7,
+    717.8
+   ]
+  ],
+  "hook": "\"They looked at each other and nodded. That's the guy.\"",
+  "chip": "TINDER SWINDLER VICTIM × THIS MORNING",
+  "cover": {
+   "t": 290.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Tinder Swindler · Part 2",
+   "title": "\"THAT'S|THE GUY\"",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r21_platten": {
+  "file": "R21_09_HappyHourPodcast_EllisPlatten_50QuidTo15Grand.mp4",
+  "src": "engine/src/r21_platten.mp4",
+  "segs": [
+   [
+    320.85,
+    331.3
+   ],
+   [
+    349.2,
+    367.0
+   ],
+   [
+    369.5,
+    383.2
+   ],
+   [
+    394.2,
+    406.4
+   ],
+   [
+    440.7,
+    448.1
+   ],
+   [
+    484.3,
+    490.6
+   ]
+  ],
+  "hook": "\"I deposited 50 quid one night and got it up to 15 grand.\"",
+  "chip": "ELLIS PLATTEN × HAPPY HOUR PODCAST",
+  "cover": {
+   "t": 400.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Ellis Platten",
+   "title": "£50 TO £15K|THEN I LOST IT",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
