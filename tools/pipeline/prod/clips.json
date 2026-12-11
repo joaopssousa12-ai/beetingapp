@@ -4691,5 +4691,58 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r22_alda": {
+  "file": "R22_02_CBS_AlanAlda_ParkinsonsWithLaughter.mp4",
+  "src": "engine/src/r22_alda.mp4",
+  "segs": [
+   [
+    338.4,
+    361.0
+   ],
+   [
+    366.8,
+    381.6
+   ],
+   [
+    389.2,
+    400.0
+   ],
+   [
+    414.5,
+    440.4
+   ],
+   [
+    442.9,
+    465.0
+   ]
+  ],
+  "hook": "\"I picked up a sack of potatoes and threw it at them.\"",
+  "chip": "ALAN ALDA × CBS SUNDAY MORNING",
+  "cover": {
+   "t": 392.0,
+   "xs": 0.3,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Alan Alda",
+   "title": "PARKINSON'S IS|JUST A HOBBY",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
