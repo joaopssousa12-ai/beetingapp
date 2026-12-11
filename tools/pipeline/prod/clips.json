@@ -4327,5 +4327,42 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r21_richards": {
+  "file": "R21_03_TonightShow_KeithRichards_ChuckBerryPunch.mp4",
+  "src": "engine/src/r21_richards.mp4",
+  "segs": [
+   [
+    121.7,
+    168.2
+   ]
+  ],
+  "hook": "\"Did he punch you in the face once?\" \"Yes, he did.\"",
+  "chip": "KEITH RICHARDS × THE TONIGHT SHOW",
+  "cover": {
+   "t": 150.0,
+   "xs": -0.55,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Keith Richards",
+   "title": "CHUCK BERRY|PUNCHED ME",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
