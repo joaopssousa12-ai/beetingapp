@@ -4303,8 +4303,8 @@
   "hook": "\"I had to shoot with a lion. A wild lion.\"",
   "chip": "HUGH LAURIE × GRAHAM NORTON",
   "cover": {
-   "t": 95.0,
-   "xs": 0.0,
+   "t": 80.0,
+   "xs": 0.1,
    "z": 0.5,
    "y0": 260,
    "ac": "lum",
