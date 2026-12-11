@@ -4253,5 +4253,79 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r21_costner": {
+  "file": "R21_01_RichEisen_KevinCostner_SeanConneryAutograph.mp4",
+  "src": "engine/src/r21_costner.mp4",
+  "segs": [
+   [
+    18.4,
+    84.3
+   ]
+  ],
+  "hook": "\"This girl was really trying to get my attention.\"",
+  "chip": "KEVIN COSTNER × RICH EISEN",
+  "cover": {
+   "t": 60.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Kevin Costner",
+   "title": "SEAN CONNERY|STOLE MY MOMENT",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r21_laurie": {
+  "file": "R21_02_GrahamNorton_HughLaurie_TheLion.mp4",
+  "src": "engine/src/r21_laurie.mp4",
+  "segs": [
+   [
+    9.1,
+    116.3
+   ]
+  ],
+  "hook": "\"I had to shoot with a lion. A wild lion.\"",
+  "chip": "HUGH LAURIE × GRAHAM NORTON",
+  "cover": {
+   "t": 95.0,
+   "xs": 0.0,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Hugh Laurie",
+   "title": "THE LION|SAFETY TALK",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
