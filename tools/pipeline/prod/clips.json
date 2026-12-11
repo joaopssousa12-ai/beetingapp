@@ -4405,5 +4405,58 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r21_plant": {
+  "file": "R21_05_AXS_RobertPlant_SongForMySon.mp4",
+  "src": "engine/src/r21_plant.mp4",
+  "segs": [
+   [
+    221.9,
+    229.7
+   ],
+   [
+    243.9,
+    266.0
+   ],
+   [
+    271.7,
+    302.1
+   ],
+   [
+    349.2,
+    360.9
+   ],
+   [
+    382.2,
+    403.6
+   ]
+  ],
+  "hook": "\"Every now and again, he turns up in songs.\"",
+  "chip": "ROBERT PLANT × THE BIG INTERVIEW",
+  "cover": {
+   "t": 390.0,
+   "xs": -0.1,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Robert Plant",
+   "title": "THE SONG|FOR MY SON",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
