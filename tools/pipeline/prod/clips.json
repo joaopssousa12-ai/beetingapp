@@ -50,7 +50,7 @@
   ],
   "mode": "crop",
   "hook": "what his moms found after his dumpster dive",
-  "chip": "LUCAS CONNOLLY × DON'T TELL COMEDY",
+  "chip": "LUCAS CONNOLLY \u00d7 DON'T TELL COMEDY",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -149,7 +149,7 @@
   ],
   "mode": "crop",
   "hook": "his girlfriend kept calling it 'tip to tip'",
-  "chip": "GARY SIMONS × DON'T TELL COMEDY",
+  "chip": "GARY SIMONS \u00d7 DON'T TELL COMEDY",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -222,7 +222,7 @@
   ],
   "mode": "letterbox",
   "hook": "Chuck Lorre on trying to reach his hero Randy Newman",
-  "chip": "CHUCK LORRE × ARMCHAIR EXPERT",
+  "chip": "CHUCK LORRE \u00d7 ARMCHAIR EXPERT",
   "part": 1,
   "bleep": [
    "^nigg",
@@ -240,7 +240,7 @@
    "t": 58.7,
    "xs": 0,
    "name": "Chuck Lorre",
-   "title": "HE TRIED TO REACH|RANDY NEWMAN · PART 1",
+   "title": "HE TRIED TO REACH|RANDY NEWMAN \u00b7 PART 1",
    "v": 1
   }
  },
@@ -255,7 +255,7 @@
   ],
   "mode": "letterbox",
   "hook": "Part 2: what Randy Newman's manager told him",
-  "chip": "CHUCK LORRE × ARMCHAIR EXPERT",
+  "chip": "CHUCK LORRE \u00d7 ARMCHAIR EXPERT",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -288,7 +288,7 @@
   ],
   "mode": "letterbox",
   "hook": "Wayne Gretzky says he swapped cars with Hulk Hogan",
-  "chip": "WAYNE GRETZKY × THEO VON",
+  "chip": "WAYNE GRETZKY \u00d7 THEO VON",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -337,7 +337,7 @@
   ],
   "mode": "letterbox",
   "hook": "Nathan Fielder says he took the wrong suitcase",
-  "chip": "NATHAN FIELDER × JIMMY KIMMEL LIVE",
+  "chip": "NATHAN FIELDER \u00d7 JIMMY KIMMEL LIVE",
   "part": 1,
   "bleep": [
    "^nigg",
@@ -355,7 +355,7 @@
    "t": 126.3,
    "xs": 0,
    "name": "Nathan Fielder",
-   "title": "THE WRONG|SUITCASE · PART 1",
+   "title": "THE WRONG|SUITCASE \u00b7 PART 1",
    "v": 1
   }
  },
@@ -379,7 +379,7 @@
   ],
   "mode": "letterbox",
   "hook": "Part 2: what was in the baggie",
-  "chip": "NATHAN FIELDER × JIMMY KIMMEL LIVE",
+  "chip": "NATHAN FIELDER \u00d7 JIMMY KIMMEL LIVE",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -397,7 +397,7 @@
    "t": 338.7,
    "xs": 0,
    "name": "Nathan Fielder",
-   "title": "THE WRONG|SUITCASE · PART 2",
+   "title": "THE WRONG|SUITCASE \u00b7 PART 2",
    "v": 1
   }
  },
@@ -412,7 +412,7 @@
   ],
   "mode": "letterbox",
   "hook": "Greg Davies' worst ever day as a teacher",
-  "chip": "GREG DAVIES × THE GRAHAM NORTON SHOW",
+  "chip": "GREG DAVIES \u00d7 THE GRAHAM NORTON SHOW",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -445,7 +445,7 @@
   ],
   "mode": "crop",
   "hook": "he asked her how she'd eat a KitKat. it came out wrong",
-  "chip": "ROB BECKETT × LIVE AT THE APOLLO",
+  "chip": "ROB BECKETT \u00d7 LIVE AT THE APOLLO",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -519,7 +519,7 @@
   ],
   "mode": "crop",
   "hook": "Nate Bargatze would be the worst time traveler",
-  "chip": "NATE BARGATZE × JUST FOR LAUGHS",
+  "chip": "NATE BARGATZE \u00d7 JUST FOR LAUGHS",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -552,7 +552,7 @@
   ],
   "mode": "letterbox",
   "hook": "nobody can figure out who crashed the hot dog car",
-  "chip": "TIM ROBINSON × I THINK YOU SHOULD LEAVE",
+  "chip": "TIM ROBINSON \u00d7 I THINK YOU SHOULD LEAVE",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -657,8 +657,8 @@
    ]
   ],
   "mode": "letterbox",
-  "hook": "he went horse riding on holiday… and accidentally bought the horse",
-  "chip": "KEVIN BRIDGES × WOULD I LIE TO YOU?",
+  "hook": "he went horse riding on holiday\u2026 and accidentally bought the horse",
+  "chip": "KEVIN BRIDGES \u00d7 WOULD I LIE TO YOU?",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -706,8 +706,8 @@
    ]
   ],
   "mode": "letterbox",
-  "hook": "a nobody comic was living in his boss's house… then a Beatle knocked on the door",
-  "chip": "DANA CARVEY × HOWARD STERN",
+  "hook": "a nobody comic was living in his boss's house\u2026 then a Beatle knocked on the door",
+  "chip": "DANA CARVEY \u00d7 HOWARD STERN",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -747,8 +747,8 @@
    ]
   ],
   "mode": "letterbox",
-  "hook": "paul mccartney was blamed for breaking up the beatles… then he saw the footage",
-  "chip": "PAUL McCARTNEY × FLY ON THE WALL",
+  "hook": "paul mccartney was blamed for breaking up the beatles\u2026 then he saw the footage",
+  "chip": "PAUL McCARTNEY \u00d7 FLY ON THE WALL",
   "part": 0,
   "bleep": [
    "^nigg",
@@ -783,8 +783,8 @@
     108.9
    ]
   ],
-  "hook": "a beach boy wanted to meet him… it went horribly wrong",
-  "chip": "OZZY OSBOURNE × HOWARD STERN",
+  "hook": "a beach boy wanted to meet him\u2026 it went horribly wrong",
+  "chip": "OZZY OSBOURNE \u00d7 HOWARD STERN",
   "cover": {
    "t": 45.0,
    "xs": 0,
@@ -825,8 +825,8 @@
     374.6
    ]
   ],
-  "hook": "a sexy scene in a jungle heatwave… then the costume lady \"whispered\"",
-  "chip": "AISLING BEA × THE JONATHAN ROSS SHOW",
+  "hook": "a sexy scene in a jungle heatwave\u2026 then the costume lady \"whispered\"",
+  "chip": "AISLING BEA \u00d7 THE JONATHAN ROSS SHOW",
   "cover": {
    "t": 356.0,
    "xs": 0,
@@ -899,8 +899,8 @@
     384.3
    ]
   ],
-  "hook": "the police ordered him to leave town… for frightening the locals",
-  "chip": "BOB MORTIMER × WOULD I LIE TO YOU?",
+  "hook": "the police ordered him to leave town\u2026 for frightening the locals",
+  "chip": "BOB MORTIMER \u00d7 WOULD I LIE TO YOU?",
   "cover": {
    "t": 330.0,
    "xs": 0,
@@ -953,8 +953,8 @@
     314.8
    ]
   ],
-  "hook": "every year he asks his wife the same question… for 25 years",
-  "chip": "DANNY & ANNIE × STORYCORPS",
+  "hook": "every year he asks his wife the same question\u2026 for 25 years",
+  "chip": "DANNY & ANNIE \u00d7 STORYCORPS",
   "cover": {
    "t": 146.0,
    "xs": -0.25,
@@ -1098,8 +1098,8 @@
     318.0
    ]
   ],
-  "hook": "a blind date on a tiny boat… then the storm came",
-  "chip": "TAMARA × I SURVIVED (A&E)",
+  "hook": "a blind date on a tiny boat\u2026 then the storm came",
+  "chip": "TAMARA \u00d7 I SURVIVED (A&E)",
   "part": 1,
   "cover": {
    "t": 82.5,
@@ -1152,13 +1152,13 @@
     567.6
    ]
   ],
-  "hook": "part 2: a shark bumped her… and she still had 9 miles to swim",
-  "chip": "TAMARA × I SURVIVED (A&E)",
+  "hook": "part 2: a shark bumped her\u2026 and she still had 9 miles to swim",
+  "chip": "TAMARA \u00d7 I SURVIVED (A&E)",
   "part": 0,
   "cover": {
    "t": 89.0,
    "xs": 0,
-   "name": "Tamara · Part 2",
+   "name": "Tamara \u00b7 Part 2",
    "title": "9 MILES.|ONE SHARK.",
    "v": 2
   },
@@ -1218,13 +1218,13 @@
     525.0
    ]
   ],
-  "hook": "she won £127,000 with a £1 bet… it was the worst thing that ever happened to her",
-  "chip": "LISA WALKER × THIS MORNING",
+  "hook": "she won \u00a3127,000 with a \u00a31 bet\u2026 it was the worst thing that ever happened to her",
+  "chip": "LISA WALKER \u00d7 THIS MORNING",
   "cover": {
    "t": 190.0,
    "xs": 0,
    "name": "Lisa Walker",
-   "title": "£1 BET.|£500K LOST.",
+   "title": "\u00a31 BET.|\u00a3500K LOST.",
    "v": 2
   },
   "mode": "letterbox",
@@ -1284,7 +1284,7 @@
     557.6
    ]
   ],
-  "hook": "a free trip to New York… just bring back two suitcases of \"watches\"",
+  "hook": "a free trip to New York\u2026 just bring back two suitcases of \"watches\"",
   "chip": "THIS MORNING (ITV)",
   "cover": {
    "t": 410.0,
@@ -1354,8 +1354,8 @@
     506.3
    ]
   ],
-  "hook": "a manor house, a Mercedes… then 9 years in South America's most dangerous prison",
-  "chip": "PETER TRITTON × VICE",
+  "hook": "a manor house, a Mercedes\u2026 then 9 years in South America's most dangerous prison",
+  "chip": "PETER TRITTON \u00d7 VICE",
   "cover": {
    "t": 450.0,
    "xs": 0,
@@ -1400,8 +1400,8 @@
     266.3
    ]
   ],
-  "hook": "a teacher on a school trip to Paris… and a bottle of tequila",
-  "chip": "GREG DAVIES × THE GRAHAM NORTON SHOW",
+  "hook": "a teacher on a school trip to Paris\u2026 and a bottle of tequila",
+  "chip": "GREG DAVIES \u00d7 THE GRAHAM NORTON SHOW",
   "cover": {
    "t": 255.0,
    "xs": 0,
@@ -1462,8 +1462,8 @@
     236.8
    ]
   ],
-  "hook": "\"You can steal anything you want from me… and you did\"",
-  "chip": "DANE COOK × IMPAULSIVE",
+  "hook": "\"You can steal anything you want from me\u2026 and you did\"",
+  "chip": "DANE COOK \u00d7 IMPAULSIVE",
   "cover": {
    "t": 222.0,
    "xs": 0,
@@ -1524,7 +1524,7 @@
     277.0
    ]
   ],
-  "hook": "\"Are you brothers?\" \"No… how can we be related?\"",
+  "hook": "\"Are you brothers?\" \"No\u2026 how can we be related?\"",
   "chip": "STEVE HARVEY (STEVE TV)",
   "cover": {
    "t": 273.0,
@@ -1574,8 +1574,8 @@
     364.6
    ]
   ],
-  "hook": "\"I think she saved my life… and I saved hers\"",
-  "chip": "TITANIC SURVIVOR × BBC ARCHIVE",
+  "hook": "\"I think she saved my life\u2026 and I saved hers\"",
+  "chip": "TITANIC SURVIVOR \u00d7 BBC ARCHIVE",
   "cover": {
    "t": 260.0,
    "xs": 0.15,
@@ -1634,8 +1634,8 @@
     383.4
    ]
   ],
-  "hook": "\"I don't know this person… and they saved my life\"",
-  "chip": "MADDIE & JALEN × GMA",
+  "hook": "\"I don't know this person\u2026 and they saved my life\"",
+  "chip": "MADDIE & JALEN \u00d7 GMA",
   "cover": {
    "t": 263.0,
    "xs": 0.12,
@@ -1697,7 +1697,7 @@
    ]
   ],
   "hook": "\"They were ready to call my time of death\"",
-  "chip": "CHERIE AIMEE × TODAY (NBC)",
+  "chip": "CHERIE AIMEE \u00d7 TODAY (NBC)",
   "cover": {
    "t": 70.0,
    "xs": 0.35,
@@ -1743,7 +1743,7 @@
    ]
   ],
   "hook": "\"Can you name any country on this map?\"",
-  "chip": "STREET QUIZ × JIMMY KIMMEL LIVE",
+  "chip": "STREET QUIZ \u00d7 JIMMY KIMMEL LIVE",
   "cover": {
    "t": 120.0,
    "xs": -0.5,
@@ -1785,7 +1785,7 @@
    ]
   ],
   "hook": "\"I don't know who you are.\"",
-  "chip": "BILLY ON THE STREET × CHRIS EVANS",
+  "chip": "BILLY ON THE STREET \u00d7 CHRIS EVANS",
   "cover": {
    "t": 110.0,
    "xs": -0.37,
@@ -1819,7 +1819,7 @@
    ]
   ],
   "hook": "\"I'm not great with the old language barrier\"",
-  "chip": "JACK WHITEHALL × THE GRAHAM NORTON SHOW",
+  "chip": "JACK WHITEHALL \u00d7 THE GRAHAM NORTON SHOW",
   "cover": {
    "t": 21.0,
    "xs": 0.1,
@@ -1853,7 +1853,7 @@
    ]
   ],
   "hook": "\"He catches her, doesn't break his sentence\"",
-  "chip": "JOSHUA JACKSON × THE RICH EISEN SHOW",
+  "chip": "JOSHUA JACKSON \u00d7 THE RICH EISEN SHOW",
   "cover": {
    "t": 170.0,
    "xs": -0.35,
@@ -1907,7 +1907,7 @@
    ]
   ],
   "hook": "\"Actually, it's just basic arithmetic.\"",
-  "chip": "JERRY & MARGE SELBEE × 60 MINUTES",
+  "chip": "JERRY & MARGE SELBEE \u00d7 60 MINUTES",
   "cover": {
    "t": 93.0,
    "xs": -0.1,
@@ -1970,7 +1970,7 @@
    ]
   ],
   "hook": "\"He held his arm there for three hours.\"",
-  "chip": "EX-CIA JOHN KIRIAKOU × DALTON FISCHER PODCAST",
+  "chip": "EX-CIA JOHN KIRIAKOU \u00d7 DALTON FISCHER PODCAST",
   "cover": {
    "t": 410.0,
    "xs": -0.45,
@@ -2004,7 +2004,7 @@
    ]
   ],
   "hook": "\"Come on, kid, this is not Hamlet\"",
-  "chip": "ANDY GARCIA × THE RICH EISEN SHOW",
+  "chip": "ANDY GARCIA \u00d7 THE RICH EISEN SHOW",
   "cover": {
    "t": 22.0,
    "xs": 0.3,
@@ -2044,7 +2044,7 @@
    ]
   ],
   "hook": "\"And I got beat by four tens.\"",
-  "chip": "EDWARD NORTON × THE RICH EISEN SHOW",
+  "chip": "EDWARD NORTON \u00d7 THE RICH EISEN SHOW",
   "cover": {
    "t": 125.0,
    "xs": 0.2,
@@ -2129,7 +2129,7 @@
    ]
   ],
   "hook": "\"Australia doesn't exist.\"",
-  "chip": "EMANRTM · STREET QUIZ (MANCHESTER)",
+  "chip": "EMANRTM \u00b7 STREET QUIZ (MANCHESTER)",
   "cover": {
    "t": 200.0,
    "xs": 0.12,
@@ -2169,7 +2169,7 @@
    ]
   ],
   "hook": "\"My money don't jiggle jiggle, it folds.\"",
-  "chip": "LOUIS THEROUX × CHICKEN SHOP DATE",
+  "chip": "LOUIS THEROUX \u00d7 CHICKEN SHOP DATE",
   "cover": {
    "t": 149.0,
    "xs": -0.5,
@@ -2213,7 +2213,7 @@
    ]
   ],
   "hook": "\"And to me, I thought that was art.\"",
-  "chip": "CHRIS O'DOWD × THE LAST LEG",
+  "chip": "CHRIS O'DOWD \u00d7 THE LAST LEG",
   "cover": {
    "t": 322.0,
    "xs": 0.65,
@@ -2256,7 +2256,7 @@
    ]
   ],
   "hook": "\"I've got my three stars... and now I'm lost.\"",
-  "chip": "GORDON, MARCO & HESTON × BBC",
+  "chip": "GORDON, MARCO & HESTON \u00d7 BBC",
   "cover": {
    "t": 380.0,
    "xs": -0.36,
@@ -2308,7 +2308,7 @@
    ]
   ],
   "hook": "\"I only speak one, because I'm English.\"",
-  "chip": "THE NEW TRAVEL · STREET (LONDON)",
+  "chip": "THE NEW TRAVEL \u00b7 STREET (LONDON)",
   "cover": {
    "t": 13.0,
    "xs": 0.02,
@@ -2368,7 +2368,7 @@
    ]
   ],
   "hook": "\"I'm going to get you to work for that money.\"",
-  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "chip": "MR PRICKY \u00d7 CHANNEL 4 DOCUMENTARIES",
   "cover": {
    "t": 709.0,
    "xs": 0.0,
@@ -2428,12 +2428,12 @@
    "xs": -0.5,
    "z": 0.55,
    "y0": 200,
-   "name": "Mr Pricky · Part 1",
+   "name": "Mr Pricky \u00b7 Part 1",
    "title": "HE SCAMMED|THE SCAMMER",
    "v": 2
   },
   "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
-  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "chip": "MR PRICKY \u00d7 CHANNEL 4 DOCUMENTARIES",
   "mode": "letterbox",
   "part": 0,
   "bleep": [
@@ -2476,12 +2476,12 @@
    "xs": 0.0,
    "z": 0.55,
    "y0": 200,
-   "name": "Mr Pricky · Part 2",
+   "name": "Mr Pricky \u00b7 Part 2",
    "title": "THE AMSTERDAM|WEBCAM TRAP",
    "v": 2
   },
   "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
-  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "chip": "MR PRICKY \u00d7 CHANNEL 4 DOCUMENTARIES",
   "mode": "letterbox",
   "part": 0,
   "bleep": [
@@ -2532,12 +2532,12 @@
    "xs": -0.05,
    "z": 0.55,
    "y0": 200,
-   "name": "Mr Pricky · Part 3",
-   "title": "£12,000 OF|CARDBOARD",
+   "name": "Mr Pricky \u00b7 Part 3",
+   "title": "\u00a312,000 OF|CARDBOARD",
    "v": 2
   },
   "src": "engine/src/r16_Xy1k7OqQxiw.mp4",
-  "chip": "MR PRICKY × CHANNEL 4 DOCUMENTARIES",
+  "chip": "MR PRICKY \u00d7 CHANNEL 4 DOCUMENTARIES",
   "mode": "letterbox",
   "part": 0,
   "bleep": [
@@ -2568,7 +2568,7 @@
    ]
   ],
   "hook": "\"And then she says... bad hair day.\"",
-  "chip": "BILLY CONNOLLY × PARKINSON (BBC)",
+  "chip": "BILLY CONNOLLY \u00d7 PARKINSON (BBC)",
   "cover": {
    "t": 215.0,
    "xs": -0.05,
@@ -2616,7 +2616,7 @@
    ]
   ],
   "hook": "\"I'm in a whale's mouth. What the hell do I do?\"",
-  "chip": "MICHAEL PACKARD × JIMMY KIMMEL LIVE",
+  "chip": "MICHAEL PACKARD \u00d7 JIMMY KIMMEL LIVE",
   "cover": {
    "t": 215.0,
    "xs": 0.45,
@@ -2652,7 +2652,7 @@
    ]
   ],
   "hook": "\"I came in dressed as a doctor...\"",
-  "chip": "ROBIN WILLIAMS × PARKINSON (BBC)",
+  "chip": "ROBIN WILLIAMS \u00d7 PARKINSON (BBC)",
   "cover": {
    "t": 757.0,
    "xs": 0.0,
@@ -2703,7 +2703,7 @@
    ]
   ],
   "hook": "\"I didn't know I had a twin brother.\"",
-  "chip": "GEORGE & LUCIAN × BBC NEWS",
+  "chip": "GEORGE & LUCIAN \u00d7 BBC NEWS",
   "cover": {
    "t": 150.0,
    "xs": 0.47,
@@ -2754,7 +2754,7 @@
    ]
   ],
   "hook": "\"There he is, my little brother George.\"",
-  "chip": "GEORGE & LUCIAN × BBC NEWS",
+  "chip": "GEORGE & LUCIAN \u00d7 BBC NEWS",
   "cover": {
    "t": 362.0,
    "xs": 0.75,
@@ -2849,7 +2849,7 @@
    ]
   ],
   "hook": "\"What is your biggest regret?\"",
-  "chip": "GLAMOUR · 70 PEOPLE, AGES 5–75",
+  "chip": "GLAMOUR \u00b7 70 PEOPLE, AGES 5\u201375",
   "cover": {
    "t": 290.0,
    "xs": 0.0,
@@ -2941,7 +2941,7 @@
    ]
   ],
   "hook": "\"He was screaming and crying and pleading for his life.\"",
-  "chip": "RACHEL ELWELL × THIS MORNING",
+  "chip": "RACHEL ELWELL \u00d7 THIS MORNING",
   "test": "T5:A",
   "cover": {
    "t": 389.0,
@@ -2994,7 +2994,7 @@
    ]
   ],
   "hook": "\"I didn't look like anyone in my family.\"",
-  "chip": "LISA WRIGHT × TAMRON HALL SHOW",
+  "chip": "LISA WRIGHT \u00d7 TAMRON HALL SHOW",
   "part": 1,
   "cover": {
    "t": 75.0,
@@ -3061,7 +3061,7 @@
    ]
   ],
   "hook": "\"That lady on TV looks just like you.\"",
-  "chip": "LISA WRIGHT & LYNN MOODY × TAMRON HALL",
+  "chip": "LISA WRIGHT & LYNN MOODY \u00d7 TAMRON HALL",
   "part": 2,
   "cover": {
    "t": 320.0,
@@ -3129,7 +3129,7 @@
    ]
   ],
   "hook": "\"I am not sure what I am going to say to him.\"",
-  "chip": "HARRY REID & PAUL GOLZ × CHANNEL 4 NEWS",
+  "chip": "HARRY REID & PAUL GOLZ \u00d7 CHANNEL 4 NEWS",
   "test": "T5:B",
   "cover": {
    "t": 285.0,
@@ -3182,7 +3182,7 @@
    ]
   ],
   "hook": "\"So much happier now that you've lost all the money?\"",
-  "chip": "CALLIE ROGERS × THIS MORNING",
+  "chip": "CALLIE ROGERS \u00d7 THIS MORNING",
   "test": "T5:A",
   "cover": {
    "t": 45.0,
@@ -3190,7 +3190,7 @@
    "z": 0.55,
    "y0": 470,
    "name": "Callie Rogers",
-   "title": "£1.87M|AT 16",
+   "title": "\u00a31.87M|AT 16",
    "v": 2
   },
   "mode": "letterbox",
@@ -3243,7 +3243,7 @@
    ]
   ],
   "hook": "\"I decided to put Ali on the left, Frazier in the middle.\"",
-  "chip": "MUHAMMAD ALI & JOE FRAZIER × ESPN",
+  "chip": "MUHAMMAD ALI & JOE FRAZIER \u00d7 ESPN",
   "test": "T5:B",
   "cover": {
    "t": 15.0,
@@ -3279,8 +3279,8 @@
     49.2
    ]
   ],
-  "hook": "She survived the Titanic… and two more shipwrecks",
-  "chip": "VIOLET JESSOP · TRUE STORY",
+  "hook": "She survived the Titanic\u2026 and two more shipwrecks",
+  "chip": "VIOLET JESSOP \u00b7 TRUE STORY",
   "cover": {
    "t": 42.0,
    "xs": 0.0,
@@ -3313,8 +3313,8 @@
     45.9
    ]
   ],
-  "hook": "He survived Hiroshima… then went home to Nagasaki",
-  "chip": "TSUTOMU YAMAGUCHI · TRUE STORY",
+  "hook": "He survived Hiroshima\u2026 then went home to Nagasaki",
+  "chip": "TSUTOMU YAMAGUCHI \u00b7 TRUE STORY",
   "cover": {
    "t": 37.9,
    "xs": 0.0,
@@ -3348,7 +3348,7 @@
    ]
   ],
   "hook": "The war ended in 1945. Nobody told him.",
-  "chip": "HIROO ONODA · TRUE STORY",
+  "chip": "HIROO ONODA \u00b7 TRUE STORY",
   "cover": {
    "t": 42.8,
    "xs": 0.0,
@@ -3385,8 +3385,8 @@
     131.5
    ]
   ],
-  "hook": "\"I was a week on my own in Hollywood… and in walked John Wayne.\"",
-  "chip": "MICHAEL CAINE × THE GRAHAM NORTON SHOW",
+  "hook": "\"I was a week on my own in Hollywood\u2026 and in walked John Wayne.\"",
+  "chip": "MICHAEL CAINE \u00d7 THE GRAHAM NORTON SHOW",
   "test": "T5:B",
   "cover": {
    "t": 20.0,
@@ -3422,8 +3422,8 @@
     192.9
    ]
   ],
-  "hook": "\"I got the Iron Cross… from the Germans.\"",
-  "chip": "DAVID NIVEN × THE DICK CAVETT SHOW",
+  "hook": "\"I got the Iron Cross\u2026 from the Germans.\"",
+  "chip": "DAVID NIVEN \u00d7 THE DICK CAVETT SHOW",
   "test": "T5:A",
   "cover": {
    "t": 163.0,
@@ -3460,7 +3460,7 @@
    ]
   ],
   "hook": "\"Jack Nicholson turned to me and said: you want to know surreal?\"",
-  "chip": "KEVIN POLLAK × THE RICH EISEN SHOW",
+  "chip": "KEVIN POLLAK \u00d7 THE RICH EISEN SHOW",
   "test": "T5:B",
   "cover": {
    "t": 385.0,
@@ -3501,7 +3501,7 @@
    ]
   ],
   "hook": "\"My God, I'm hearing Elvis Presley in the shower now.\"",
-  "chip": "TOM JONES × CONAN",
+  "chip": "TOM JONES \u00d7 CONAN",
   "test": "T5:A",
   "cover": {
    "t": 125.0,
@@ -3538,7 +3538,7 @@
    ]
   ],
   "hook": "\"We got so engrossed in telling stories that we forgot we were on stage.\"",
-  "chip": "RICHARD HARRIS × LATE NIGHT WITH CONAN O'BRIEN",
+  "chip": "RICHARD HARRIS \u00d7 LATE NIGHT WITH CONAN O'BRIEN",
   "test": "T5:A",
   "cover": {
    "t": 30.0,
@@ -3574,8 +3574,8 @@
     77.9
    ]
   ],
-  "hook": "Their spaceship exploded… 200,000 miles from home",
-  "chip": "APOLLO 13 · TRUE STORY",
+  "hook": "Their spaceship exploded\u2026 200,000 miles from home",
+  "chip": "APOLLO 13 \u00b7 TRUE STORY",
   "cover": {
    "t": 3.2,
    "xs": 0.08,
@@ -3610,8 +3610,8 @@
     66.3
    ]
   ],
-  "hook": "13 trapped in a flooded cave… for 18 days",
-  "chip": "THAI CAVE RESCUE · TRUE STORY",
+  "hook": "13 trapped in a flooded cave\u2026 for 18 days",
+  "chip": "THAI CAVE RESCUE \u00b7 TRUE STORY",
   "cover": {
    "t": 25.0,
    "xs": 0.0,
@@ -3647,8 +3647,8 @@
     53.6
    ]
   ],
-  "hook": "Pirates took him hostage… then the Navy SEALs arrived",
-  "chip": "CAPTAIN PHILLIPS · TRUE STORY",
+  "hook": "Pirates took him hostage\u2026 then the Navy SEALs arrived",
+  "chip": "CAPTAIN PHILLIPS \u00b7 TRUE STORY",
   "cover": {
    "t": 50.5,
    "xs": 0.0,
@@ -3725,7 +3725,7 @@
    ]
   ],
   "hook": "\"When I get big, I'm gonna get him for you.\"",
-  "chip": "MIKE TYSON × CONAN",
+  "chip": "MIKE TYSON \u00d7 CONAN",
   "cover": {
    "t": 140.0,
    "xs": 0.0,
@@ -3778,7 +3778,7 @@
    ]
   ],
   "hook": "\"I had no idea it was 55 to 57 million.\"",
-  "chip": "JOHN DALY × GRAHAM BENSINGER",
+  "chip": "JOHN DALY \u00d7 GRAHAM BENSINGER",
   "cover": {
    "t": 186.0,
    "xs": 0.0,
@@ -3819,7 +3819,7 @@
    ]
   ],
   "hook": "\"Can't you see I'm eating, Frank?\"",
-  "chip": "FRANK SINATRA × THE TONIGHT SHOW",
+  "chip": "FRANK SINATRA \u00d7 THE TONIGHT SHOW",
   "cover": {
    "t": 260.0,
    "xs": -0.4,
@@ -3868,14 +3868,14 @@
    ]
   ],
   "hook": "\"I don't know how to thank this man who just saved my life.\"",
-  "chip": "9/11 SURVIVORS × AARP",
+  "chip": "9/11 SURVIVORS \u00d7 AARP",
   "cover": {
    "t": 52.0,
    "xs": 0.0,
    "z": 0.6,
    "y0": 220,
    "ac": "lum",
-   "name": "9/11 · Part 1",
+   "name": "9/11 \u00b7 Part 1",
    "title": "TRAPPED ON|THE 81ST FLOOR",
    "v": 2
   },
@@ -3913,14 +3913,14 @@
    ]
   ],
   "hook": "\"From today, you're my blood brother.\"",
-  "chip": "9/11 SURVIVORS × AARP",
+  "chip": "9/11 SURVIVORS \u00d7 AARP",
   "cover": {
    "t": 352.0,
    "xs": 0.0,
    "z": 0.6,
    "y0": 220,
    "ac": "lum",
-   "name": "9/11 · Part 2",
+   "name": "9/11 \u00b7 Part 2",
    "title": "BLOOD|BROTHERS",
    "v": 2
   },
@@ -3958,14 +3958,14 @@
    ]
   ],
   "hook": "\"Can I hold your hand?\"",
-  "chip": "7/7 SURVIVOR × BBC",
+  "chip": "7/7 SURVIVOR \u00d7 BBC",
   "cover": {
    "t": 162.0,
    "xs": 0.0,
    "z": 0.45,
    "y0": 280,
    "ac": "lum",
-   "name": "7/7 · Part 1",
+   "name": "7/7 \u00b7 Part 1",
    "title": "SHE HELD|MY HAND",
    "v": 2
   },
@@ -4011,14 +4011,14 @@
    ]
   ],
   "hook": "\"Could it be you?\"",
-  "chip": "7/7 SURVIVORS × BBC",
+  "chip": "7/7 SURVIVORS \u00d7 BBC",
   "cover": {
    "t": 265.0,
    "xs": 0.0,
    "z": 0.5,
    "y0": 260,
    "ac": "lum",
-   "name": "7/7 · Part 2",
+   "name": "7/7 \u00b7 Part 2",
    "title": "COULD IT|BE YOU?",
    "v": 2
   },
@@ -4068,7 +4068,7 @@
    ]
   ],
   "hook": "\"I was finally face-to-face with the man I remember seeing through that broken door.\"",
-  "chip": "AMANDA BERRY × FOX 8",
+  "chip": "AMANDA BERRY \u00d7 FOX 8",
   "cover": {
    "t": 12.0,
    "xs": 0.15,
@@ -4113,7 +4113,7 @@
    ]
   ],
   "hook": "\"I woke up one morning, and there was this tune in my head.\"",
-  "chip": "PAUL MCCARTNEY × THE LATE SHOW",
+  "chip": "PAUL MCCARTNEY \u00d7 THE LATE SHOW",
   "cover": {
    "t": 335.0,
    "xs": 0.0,
@@ -4170,7 +4170,7 @@
    ]
   ],
   "hook": "\"We started with $500K, and we left with $4.5 million in cash.\"",
-  "chip": "MIKKI MASE × DISCOVERY UK",
+  "chip": "MIKKI MASE \u00d7 DISCOVERY UK",
   "cover": {
    "t": 8.0,
    "xs": 0.0,
@@ -4227,7 +4227,7 @@
    ]
   ],
   "hook": "\"Now we're in a high-speed pursuit up Las Vegas Boulevard.\"",
-  "chip": "MIKKI MASE × DISCOVERY UK",
+  "chip": "MIKKI MASE \u00d7 DISCOVERY UK",
   "cover": {
    "t": 100.0,
    "xs": 0.0,
@@ -4264,7 +4264,7 @@
    ]
   ],
   "hook": "\"This girl was really trying to get my attention.\"",
-  "chip": "KEVIN COSTNER × RICH EISEN",
+  "chip": "KEVIN COSTNER \u00d7 RICH EISEN",
   "cover": {
    "t": 60.0,
    "xs": 0.0,
@@ -4301,7 +4301,7 @@
    ]
   ],
   "hook": "\"I had to shoot with a lion. A wild lion.\"",
-  "chip": "HUGH LAURIE × GRAHAM NORTON",
+  "chip": "HUGH LAURIE \u00d7 GRAHAM NORTON",
   "cover": {
    "t": 80.0,
    "xs": 0.1,
@@ -4338,7 +4338,7 @@
    ]
   ],
   "hook": "\"Did he punch you in the face once?\" \"Yes, he did.\"",
-  "chip": "KEITH RICHARDS × THE TONIGHT SHOW",
+  "chip": "KEITH RICHARDS \u00d7 THE TONIGHT SHOW",
   "cover": {
    "t": 150.0,
    "xs": -0.55,
@@ -4379,7 +4379,7 @@
    ]
   ],
   "hook": "\"I've done some terrible things to Brad.\"",
-  "chip": "GEORGE CLOONEY × GRAHAM NORTON",
+  "chip": "GEORGE CLOONEY \u00d7 GRAHAM NORTON",
   "cover": {
    "t": 140.0,
    "xs": 0.0,
@@ -4432,7 +4432,7 @@
    ]
   ],
   "hook": "\"Every now and again, he turns up in songs.\"",
-  "chip": "ROBERT PLANT × THE BIG INTERVIEW",
+  "chip": "ROBERT PLANT \u00d7 THE BIG INTERVIEW",
   "cover": {
    "t": 390.0,
    "xs": -0.1,
@@ -4469,7 +4469,7 @@
    ]
   ],
   "hook": "\"Sean was dressed in his golf clothes.\"",
-  "chip": "ANDY GARCIA × AFI TRIBUTE",
+  "chip": "ANDY GARCIA \u00d7 AFI TRIBUTE",
   "cover": {
    "t": 90.0,
    "xs": 0.0,
@@ -4518,15 +4518,15 @@
    ]
   ],
   "hook": "\"He didn't ask for money. He's very clever.\"",
-  "chip": "TINDER SWINDLER VICTIM × THIS MORNING",
+  "chip": "TINDER SWINDLER VICTIM \u00d7 THIS MORNING",
   "cover": {
    "t": 210.0,
    "xs": 0.0,
    "z": 0.5,
    "y0": 260,
    "ac": "lum",
-   "name": "Tinder Swindler · Part 1",
-   "title": "HE TOOK|£185,000",
+   "name": "Tinder Swindler \u00b7 Part 1",
+   "title": "HE TOOK|\u00a3185,000",
    "v": 2
   },
   "mode": "letterbox",
@@ -4567,14 +4567,14 @@
    ]
   ],
   "hook": "\"They looked at each other and nodded. That's the guy.\"",
-  "chip": "TINDER SWINDLER VICTIM × THIS MORNING",
+  "chip": "TINDER SWINDLER VICTIM \u00d7 THIS MORNING",
   "cover": {
    "t": 290.0,
    "xs": 0.0,
    "z": 0.5,
    "y0": 260,
    "ac": "lum",
-   "name": "Tinder Swindler · Part 2",
+   "name": "Tinder Swindler \u00b7 Part 2",
    "title": "\"THAT'S|THE GUY\"",
    "v": 2
   },
@@ -4624,7 +4624,7 @@
    ]
   ],
   "hook": "\"I deposited 50 quid one night and got it up to 12, 15 grand.\"",
-  "chip": "ELLIS PLATTEN × HAPPY HOUR PODCAST",
+  "chip": "ELLIS PLATTEN \u00d7 HAPPY HOUR PODCAST",
   "cover": {
    "t": 400.0,
    "xs": 0.0,
@@ -4632,7 +4632,7 @@
    "y0": 260,
    "ac": "lum",
    "name": "Ellis Platten",
-   "title": "£50 TO £12K|THEN I LOST IT",
+   "title": "\u00a350 TO \u00a312K|THEN I LOST IT",
    "v": 2
   },
   "mode": "letterbox",
@@ -4665,7 +4665,7 @@
    ]
   ],
   "hook": "\"You don't want to look him in the eye for too long.\"",
-  "chip": "TOM HANKS × JIMMY KIMMEL LIVE",
+  "chip": "TOM HANKS \u00d7 JIMMY KIMMEL LIVE",
   "cover": {
    "t": 110.0,
    "xs": 0.0,
@@ -4718,7 +4718,7 @@
    ]
   ],
   "hook": "\"I picked up a sack of potatoes and threw it at them.\"",
-  "chip": "ALAN ALDA × CBS SUNDAY MORNING",
+  "chip": "ALAN ALDA \u00d7 CBS SUNDAY MORNING",
   "cover": {
    "t": 392.0,
    "xs": 0.3,
@@ -4763,7 +4763,7 @@
    ]
   ],
   "hook": "\"I was invited to MI6 for lunch.\"",
-  "chip": "JUDI DENCH × BBC RADIO 4",
+  "chip": "JUDI DENCH \u00d7 BBC RADIO 4",
   "cover": {
    "t": 1085.0,
    "xs": 0.55,
@@ -4800,7 +4800,7 @@
    ]
   ],
   "hook": "\"He said, 10 shillings for a pot of coffee?\"",
-  "chip": "MICHAEL CAINE × THE TONIGHT SHOW",
+  "chip": "MICHAEL CAINE \u00d7 THE TONIGHT SHOW",
   "cover": {
    "t": 470.0,
    "xs": 0.0,
@@ -4837,7 +4837,7 @@
    ]
   ],
   "hook": "\"I forgot every line I was supposed to say.\"",
-  "chip": "MICHAEL CAINE × THE TONIGHT SHOW",
+  "chip": "MICHAEL CAINE \u00d7 THE TONIGHT SHOW",
   "cover": {
    "t": 610.0,
    "xs": 0.0,
@@ -4882,7 +4882,7 @@
    ]
   ],
   "hook": "\"I hope this grief stays with me.\"",
-  "chip": "ANDREW GARFIELD × THE LATE SHOW",
+  "chip": "ANDREW GARFIELD \u00d7 THE LATE SHOW",
   "cover": {
    "t": 305.0,
    "xs": 0.35,
@@ -4927,7 +4927,7 @@
    ]
   ],
   "hook": "\"When he laughed, he used to cry.\"",
-  "chip": "JUDI DENCH × LOUIS THEROUX",
+  "chip": "JUDI DENCH \u00d7 LOUIS THEROUX",
   "cover": {
    "t": 18.0,
    "xs": -0.1,
@@ -4972,7 +4972,7 @@
    ]
   ],
   "hook": "\"That's the only thing I regret in my career.\"",
-  "chip": "CHRIS EUBANK & MICHAEL WATSON × ITV",
+  "chip": "CHRIS EUBANK & MICHAEL WATSON \u00d7 ITV",
   "cover": {
    "t": 260.0,
    "xs": -0.15,
@@ -5009,7 +5009,7 @@
    ]
   ],
   "hook": "\"I would use the anger or the sadness... to work 10 times harder.\"",
-  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "chip": "ANDREW HUBERMAN \u00d7 MODERN WISDOM",
   "cover": {
    "t": 258.0,
    "xs": 0.65,
@@ -5062,7 +5062,7 @@
    ]
   ],
   "hook": "\"How are you doing? Brilliantly and terribly.\"",
-  "chip": "JORDAN PETERSON × THE DIARY OF A CEO",
+  "chip": "JORDAN PETERSON \u00d7 THE DIARY OF A CEO",
   "cover": {
    "t": 250.0,
    "xs": -0.05,
@@ -5088,5 +5088,59 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r23_peterson_v": {
+  "file": "R23_05v_DiaryOfACEO_JordanPeterson_FullScreen.mp4",
+  "src": "engine/src/r23_peterson.mp4",
+  "segs": [
+   [
+    42.6,
+    57.3
+   ],
+   [
+    64.8,
+    69.0
+   ],
+   [
+    212.6,
+    215.6
+   ],
+   [
+    218.6,
+    294.7
+   ],
+   [
+    303.8,
+    310.5
+   ]
+  ],
+  "hook": "\"How are you doing? Brilliantly and terribly.\"",
+  "chip": "JORDAN PETERSON \u00d7 THE DIARY OF A CEO",
+  "cover": {
+   "t": 250.0,
+   "xs": -0.05,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Jordan Peterson",
+   "title": "IT'S ALMOST|UNBEARABLE",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 640
  }
 }
