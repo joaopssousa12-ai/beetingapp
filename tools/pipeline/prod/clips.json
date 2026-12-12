@@ -5350,5 +5350,225 @@
    "hookfit": true,
    "fyoff": 0
   }
+ },
+ "r23_hub_testD": {
+  "file": "TEST_D_Huberman_NoHook.mp4",
+  "src": "engine/src/r23_williamson.mp4",
+  "segs": [
+   [
+    246.3,
+    299.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "cover": {
+   "t": 258.0,
+   "xs": 0.65,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Huberman",
+   "title": "YOU NEVER|DEALT WITH IT",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "case": "sentence",
+   "italic": 1,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0
+  }
+ },
+ "r23_pet_testD": {
+  "file": "TEST_D_Peterson_NoHook.mp4",
+  "src": "engine/src/r23_peterson.mp4",
+  "segs": [
+   [
+    42.6,
+    57.3
+   ],
+   [
+    64.8,
+    69.0
+   ],
+   [
+    212.6,
+    215.6
+   ],
+   [
+    218.6,
+    294.7
+   ],
+   [
+    303.8,
+    310.5
+   ]
+  ],
+  "hook": "",
+  "chip": "JORDAN PETERSON × THE DIARY OF A CEO",
+  "cover": {
+   "t": 250.0,
+   "xs": -0.05,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Jordan Peterson",
+   "title": "IT'S ALMOST|UNBEARABLE",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "case": "sentence",
+   "italic": 1,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0
+  }
+ },
+ "r23_gar_testD": {
+  "file": "TEST_D_Garfield_NoHook.mp4",
+  "src": "engine/src/r23_garfield.mp4",
+  "segs": [
+   [
+    260.9,
+    268.85
+   ],
+   [
+    280.6,
+    314.4
+   ],
+   [
+    340.95,
+    351.75
+   ]
+  ],
+  "hook": "",
+  "chip": "ANDREW GARFIELD × THE LATE SHOW",
+  "cover": {
+   "t": 305.0,
+   "xs": 0.35,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Garfield",
+   "title": "GRIEF IS|UNEXPRESSED LOVE",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "case": "sentence",
+   "italic": 1,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0
+  }
+ },
+ "r23_eub_testD": {
+  "file": "TEST_D_Eubank_NoHook.mp4",
+  "src": "engine/src/r23_eubank.mp4",
+  "segs": [
+   [
+    131.0,
+    215.4
+   ],
+   [
+    256.0,
+    296.0
+   ],
+   [
+    296.8,
+    321.4
+   ]
+  ],
+  "hook": "",
+  "chip": "CHRIS EUBANK & MICHAEL WATSON × ITV",
+  "cover": {
+   "t": 260.0,
+   "xs": -0.15,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Chris Eubank",
+   "title": "30 YEARS|OF REGRET",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "case": "sentence",
+   "italic": 1,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0
+  }
  }
 }
