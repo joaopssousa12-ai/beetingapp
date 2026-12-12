@@ -5740,5 +5740,321 @@
     "sp": 4
    }
   }
+ },
+ "r24_duvall": {
+  "file": "R24_01_GrahamNorton_RobertDuvall_Brando.mp4",
+  "src": "engine/src/r24_duvall.mp4",
+  "segs": [
+   [
+    16.5,
+    36.0
+   ],
+   [
+    42.4,
+    80.6
+   ]
+  ],
+  "hook": "",
+  "chip": "ROBERT DUVALL × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 608,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 18,
+   "xs": -0.5,
+   "name": "Robert Duvall",
+   "title": "THE BRANDO|STORY",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r24_keaton": {
+  "file": "R24_02_GrahamNorton_DianeKeaton_Pacino.mp4",
+  "src": "engine/src/r24_keaton.mp4",
+  "segs": [
+   [
+    37.5,
+    75.4
+   ]
+  ],
+  "hook": "",
+  "chip": "DIANE KEATON × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 608,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 52,
+   "xs": 0.3,
+   "name": "Diane Keaton",
+   "title": "THEY WANTED|PACINO OUT",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r24_harris": {
+  "file": "R24_03_DickCavett_RichardHarris_BarFight.mp4",
+  "src": "engine/src/r24_harris.mp4",
+  "segs": [
+   [
+    227.7,
+    297.6
+   ]
+  ],
+  "hook": "",
+  "chip": "RICHARD HARRIS × THE DICK CAVETT SHOW",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 248,
+   "xs": 0.1,
+   "name": "Richard Harris",
+   "title": "THE BAR|FIGHT",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r24_hoskins": {
+  "file": "R24_04_Conan_BobHoskins_Untouchables.mp4",
+  "src": "engine/src/r24_hoskins.mp4",
+  "segs": [
+   [
+    214.9,
+    287.3
+   ]
+  ],
+  "hook": "",
+  "chip": "BOB HOSKINS × LATE NIGHT WITH CONAN O'BRIEN",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 272,
+   "xs": 0.0,
+   "name": "Bob Hoskins",
+   "title": "PAID NOT|TO ACT",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r24_kirk": {
+  "file": "R24_05_DickCavett_KirkDouglas_JohnWayne.mp4",
+  "src": "engine/src/r24_kirk.mp4",
+  "segs": [
+   [
+    81.1,
+    130.2
+   ]
+  ],
+  "hook": "",
+  "chip": "KIRK DOUGLAS × THE DICK CAVETT SHOW",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 100,
+   "xs": 0.0,
+   "name": "Kirk Douglas",
+   "title": "JOHN WAYNE|WAS FURIOUS",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r24_gibson": {
+  "file": "R24_06_GrahamNorton_MelGibson_SeanConnery.mp4",
+  "src": "engine/src/r24_gibson.mp4",
+  "segs": [
+   [
+    5.7,
+    51.4
+   ]
+  ],
+  "hook": "",
+  "chip": "MEL GIBSON × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 608,
+  "notrack": true,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  },
+  "cover": {
+   "t": 33,
+   "xs": 0.1,
+   "name": "Mel Gibson",
+   "title": "SEAN CONNERY|TAUGHT ME",
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
