@@ -5300,5 +5300,55 @@
    "^pussy",
    "^shit"
   ]
+ },
+ "r23_hub_testC": {
+  "file": "TEST_C_Huberman_FullScreen_HookBelow.mp4",
+  "src": "engine/src/r23_williamson.mp4",
+  "segs": [
+   [
+    246.3,
+    299.0
+   ]
+  ],
+  "hook": "\"I would use the anger or the sadness... to work 10 times harder.\"",
+  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "cover": {
+   "t": 258.0,
+   "xs": 0.65,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Huberman",
+   "title": "YOU NEVER|DEALT WITH IT",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "hook": 46,
+   "cap": 54,
+   "chip": 0.7,
+   "case": "sentence",
+   "italic": 1,
+   "hl": false,
+   "hooky": 1250,
+   "capy": 0.58,
+   "hookfit": true,
+   "fyoff": 0
+  }
  }
 }

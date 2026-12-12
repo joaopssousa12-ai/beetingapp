@@ -156,6 +156,8 @@ def build_ass(cid, c, words_out, capY, fy, total):
         cur.append(w)
     if cur: chunks.append(cur)
     hook = c['hook'].replace('\n', '\\N')
+    if ui.get('hookfit'):  # hooks longos ficam com letra mais pequena (12-12)
+        n = len(c['hook']); hooksz = max(36, min(hooksz, int(hooksz * 55 / n))) if n > 55 else hooksz
     top_style = (f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,{H - fy + 40},1'
                  if c['mode'] == 'crop' else
                  f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,2,70,70,{H - fy + 50},1')
@@ -217,7 +219,7 @@ def stage_final(cid, c):
         words.append([oa, ob, show, newblock]); newblock = False
     if c['mode'] == 'crop':
         fr = json.load(open(f'{HERE}/work/{cid}_frame.json'))
-        cw = fr['cw']; fh = int(round(W * sh / cw / 2) * 2); fy = (H - fh) // 2 + 40
+        cw = fr['cw']; fh = int(round(W * sh / cw / 2) * 2); fy = (H - fh) // 2 + c.get('ui', {}).get('fyoff', 40)
         capY = fy + int(fh * c.get('ui', {}).get('capy', 0.80))
     else:
         fh = int(round(W * sh / sw / 2) * 2); fy = (H - fh) // 2
