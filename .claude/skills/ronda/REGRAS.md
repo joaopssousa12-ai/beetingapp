@@ -298,3 +298,4 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - **Material antigo ou de baixa qualidade:** decidir caso a caso. Preservar a imagem original (grão, cor e textura da época) em vez de a modernizar: sem filtros modernos, sem reconstruir caras com IA, só correções subtis. Se o ecrã inteiro não resultar, usar o enquadramento antigo (vídeo inteiro com fundo), também sem hook escrito e com as legendas novas.
 - Configuração no `clips.json` (`ui`): `hook: ""`, `mode: crop`, `cropw` para encher, `fyoff: 0`, `capy`, `capfont`, `chip` 0.7, `hl: false`.
 - **Música nos clips emocionais (12-12, utilizador):** a música tem de se ouvir bem: −25 LUFS por baixo da voz (antes −30), com a voz a −18 no total.
+- **Contorno das legendas (12-12, utilizador):** contorno preto de espessura 3 (antes 1,2), sem caixa nem faixa.
