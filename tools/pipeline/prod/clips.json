@@ -4863,5 +4863,177 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r23_garfield": {
+  "file": "R23_01_LateShow_AndrewGarfield_GriefIsLove.mp4",
+  "src": "engine/src/r23_garfield.mp4",
+  "segs": [
+   [
+    260.9,
+    268.85
+   ],
+   [
+    280.6,
+    314.4
+   ],
+   [
+    340.95,
+    351.75
+   ]
+  ],
+  "hook": "\"I hope this grief stays with me.\"",
+  "chip": "ANDREW GARFIELD × THE LATE SHOW",
+  "cover": {
+   "t": 305.0,
+   "xs": 0.35,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Garfield",
+   "title": "GRIEF IS|UNEXPRESSED LOVE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r23_dench": {
+  "file": "R23_02_LouisTheroux_JudiDench_LosingMichael.mp4",
+  "src": "engine/src/r23_dench.mp4",
+  "segs": [
+   [
+    0.0,
+    21.5
+   ],
+   [
+    153.1,
+    176.5
+   ],
+   [
+    180.8,
+    246.3
+   ]
+  ],
+  "hook": "\"When he laughed, he used to cry.\"",
+  "chip": "JUDI DENCH × LOUIS THEROUX",
+  "cover": {
+   "t": 18.0,
+   "xs": -0.1,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Judi Dench",
+   "title": "HOW I LOST|MY HUSBAND",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r23_eubank": {
+  "file": "R23_03_ITV_ChrisEubank_MichaelWatson_Forgiveness.mp4",
+  "src": "engine/src/r23_eubank.mp4",
+  "segs": [
+   [
+    131.0,
+    215.4
+   ],
+   [
+    256.0,
+    296.0
+   ],
+   [
+    296.8,
+    321.4
+   ]
+  ],
+  "hook": "\"That's the only thing I regret in my career.\"",
+  "chip": "CHRIS EUBANK & MICHAEL WATSON × ITV",
+  "cover": {
+   "t": 260.0,
+   "xs": -0.15,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Chris Eubank",
+   "title": "30 YEARS|OF REGRET",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r23_huberman": {
+  "file": "R23_04_ModernWisdom_AndrewHuberman_FeelTheFeelings.mp4",
+  "src": "engine/src/r23_williamson.mp4",
+  "segs": [
+   [
+    246.3,
+    299.0
+   ]
+  ],
+  "hook": "\"I would use the anger or the sadness... to work 10 times harder.\"",
+  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "cover": {
+   "t": 258.0,
+   "xs": 0.65,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Huberman",
+   "title": "YOU NEVER|DEALT WITH IT",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
