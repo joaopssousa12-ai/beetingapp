@@ -147,8 +147,11 @@ def build_ass(cid, c, words_out, capY, fy, total):
     from PIL import ImageFont
     ui = c.get('ui', {})
     capsz = ui.get('cap', 78 if c['mode'] == 'crop' else 70); hooksz = ui.get('hook', 64)
-    capfont = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', capsz)
-    def wide(ws): return capfont.getlength(' '.join(x[2] for x in ws)) > 930
+    cf = ui.get('capfont')  # opcional (teste 12-12): {'name': família, 'file': caminho relativo a tools/pipeline, 'sp': espaçamento}
+    capfont = ImageFont.truetype(os.path.join(SCR, cf['file']) if cf else '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', capsz)
+    def wide(ws):
+        t = ' '.join(x[2] for x in ws); t = t.upper() if cf else t
+        return capfont.getlength(t) + (len(t) * cf.get('sp', 0) if cf else 0) > 930
     chunks, cur = [], []
     for w in words_out:
         if cur and (len(cur) >= 3 or w[0] - cur[-1][1] > 0.6 or cur[-1][2][-1:] in '.?!' or w[3] or wide(cur + [w])):
@@ -164,7 +167,8 @@ def build_ass(cid, c, words_out, capY, fy, total):
     if 'hooky' in ui:  # optional: hook anchored from the top (design tests 12-12)
         top_style = f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,{ui["hooky"]},1'
     it = '-1' if ui.get('italic') else '0'
-    cap_style = (f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 6 / 78))},3,8,50,50,0,1'
+    cfn, cbold, csp = (cf['name'], '0', cf.get('sp', 0)) if cf else ('Inter Display Black', '-1', 0)
+    cap_style = ((f'Style: Cap,{cfn},{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H96000000,{cbold},{it},0,0,100,100,{csp},0,1,1.2,2,8,50,50,0,1' if cf else f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 6 / 78))},3,8,50,50,0,1')
                  if c['mode'] == 'crop' else
                  f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 5 / 70))},0,8,50,50,0,1')
     ass = f"""[Script Info]
@@ -252,9 +256,9 @@ def stage_final(cid, c):
         cmdf = f'{HERE}/work/{cid}_crop.cmd'
         v = (f"[0:v]split[a][b];[a]scale=-2:{H}:flags=bicubic,crop={W}:{H},boxblur=30:3,eq=brightness=-0.15[bg];"
              f"[b]sendcmd=f='{cmdf}',crop@fg=w={cw}:h={sh}:x={fr['first']}:y=0,scale={W}:{fh}:flags=lanczos,unsharp=5:5:0.6:5:5:0[fg];"
-             f"[bg][fg]overlay=0:{fy},setsar=1,ass={assf}[m0];")
+             f"[bg][fg]overlay=0:{fy},setsar=1,ass={assf}:fontsdir={SCR}/brand/fonts[m0];")
     else:
-        v = f"[0:v]scale={W}:{fh}:flags=lanczos,pad={W}:{H}:0:{fy}:black,setsar=1,ass={assf}[m0];"
+        v = f"[0:v]scale={W}:{fh}:flags=lanczos,pad={W}:{H}:0:{fy}:black,setsar=1,ass={assf}:fontsdir={SCR}/brand/fonts[m0];"
     v += (f"[m0]tpad=stop_mode=clone:stop_duration={END}[m1];" if END else "[m0]null[m1];")
     v += (f"[m1][1:v]overlay=(W-w)/2:1445[m2];[2:v]trim=duration={D:.3f}[bar];"
           f"[m2][bar]overlay=x='-1080+1080*t/{D:.3f}':y=1532:shortest=1[m3];")
