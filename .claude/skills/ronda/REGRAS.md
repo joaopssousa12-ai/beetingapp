@@ -293,7 +293,8 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - **Sem hook escrito:** nenhum título ou frase de hook no ecrã, nem caixa ou faixa a substituí-lo. O vídeo começa logo no momento mais interessante.
 - **O hook narrativo mantém-se obrigatório:** a primeira frase falada abre no acontecimento ou na tensão, sem introduções (LEARNINGS R12).
 - **Ecrã inteiro por defeito:** a imagem é protagonista, com zoom só até encher o ecrã. Se a fonte já for um grande plano e o ecrã inteiro deixar a cara enorme, usar menos zoom com fundo desfocado. Enquadramento natural, decidido clip a clip, sem composição rígida.
-- **Legendas:** serifadas em maiúsculas espaçadas (Cormorant SC, OFL, em `tools/pipeline/brand/fonts/`), tamanho moderado, a meio do ecrã, sem palavra destacada nem animações. A versão final do tamanho e do peso está em teste (F1/F2).
+- **Legendas:** serifadas em maiúsculas espaçadas (Cormorant SC, OFL, em `tools/pipeline/brand/fonts/`), tamanho moderado, a meio do ecrã, sem palavra destacada nem animações. Versão final aprovada (12-12): **F2**, Cormorant SC Bold, tamanho 54, espaçamento 4.
 - **Chip pequeno** com o nome e o programa (crédito à fonte). **Capa:** mantém-se o estilo v2, mas só 1 frame no início do vídeo.
 - **Material antigo ou de baixa qualidade:** decidir caso a caso. Preservar a imagem original (grão, cor e textura da época) em vez de a modernizar: sem filtros modernos, sem reconstruir caras com IA, só correções subtis. Se o ecrã inteiro não resultar, usar o enquadramento antigo (vídeo inteiro com fundo), também sem hook escrito e com as legendas novas.
 - Configuração no `clips.json` (`ui`): `hook: ""`, `mode: crop`, `cropw` para encher, `fyoff: 0`, `capy`, `capfont`, `chip` 0.7, `hl: false`.
+- **Música nos clips emocionais (12-12, utilizador):** a música tem de se ouvir bem: −25 LUFS por baixo da voz (antes −30), com a voz a −18 no total.

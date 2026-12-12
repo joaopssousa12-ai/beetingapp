@@ -5352,7 +5352,7 @@
   }
  },
  "r23_hub_testD": {
-  "file": "TEST_D_Huberman_NoHook.mp4",
+  "file": "R23_04_v2_Huberman_FeelTheFeelings.mp4",
   "src": "engine/src/r23_williamson.mp4",
   "segs": [
    [
@@ -5391,15 +5391,19 @@
   "ui": {
    "cap": 54,
    "chip": 0.7,
-   "case": "sentence",
-   "italic": 1,
+   "italic": 0,
    "hl": false,
    "capy": 0.62,
-   "fyoff": 0
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
   }
  },
  "r23_pet_testD": {
-  "file": "TEST_D_Peterson_NoHook.mp4",
+  "file": "R23_05_v2_Peterson_AlmostUnbearable.mp4",
   "src": "engine/src/r23_peterson.mp4",
   "segs": [
    [
@@ -5454,15 +5458,19 @@
   "ui": {
    "cap": 54,
    "chip": 0.7,
-   "case": "sentence",
-   "italic": 1,
+   "italic": 0,
    "hl": false,
    "capy": 0.62,
-   "fyoff": 0
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
   }
  },
  "r23_gar_testD": {
-  "file": "TEST_D_Garfield_NoHook.mp4",
+  "file": "R23_01_v2_Garfield_GriefIsLove.mp4",
   "src": "engine/src/r23_garfield.mp4",
   "segs": [
    [
@@ -5509,15 +5517,19 @@
   "ui": {
    "cap": 54,
    "chip": 0.7,
-   "case": "sentence",
-   "italic": 1,
+   "italic": 0,
    "hl": false,
    "capy": 0.62,
-   "fyoff": 0
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
   }
  },
  "r23_eub_testD": {
-  "file": "TEST_D_Eubank_NoHook.mp4",
+  "file": "R23_03_v2_Eubank_Watson_Forgiveness.mp4",
   "src": "engine/src/r23_eubank.mp4",
   "segs": [
    [
@@ -5560,15 +5572,19 @@
    "^shit"
   ],
   "fadeout": 0.12,
-  "cropw": 608,
+  "cropw": 900,
   "ui": {
    "cap": 54,
    "chip": 0.7,
-   "case": "sentence",
-   "italic": 1,
+   "italic": 0,
    "hl": false,
    "capy": 0.62,
-   "fyoff": 0
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
   }
  },
  "r23_hub_testE": {
