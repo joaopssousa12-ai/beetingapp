@@ -7337,7 +7337,7 @@
   "hook": "",
   "chip": "MARTIN SHORT",
   "mode": "crop",
-  "cropw": 900,
+  "cropw": 1920,
   "notrack": true,
   "ui": {
    "cap": 68,
