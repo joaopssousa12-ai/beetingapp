@@ -203,3 +203,4 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - Aumentar moderadamente as histórias com convidados famosos, dentro do P4 e de histórias contadas em podcasts P2. Os pesos dos pilares mantêm-se até haver n ≥ 10 por grupo.
 
 - **12-12 · Últimos 8 vídeos:** os 5 clips de lendas da R19 (Caine/Wayne, Niven, Pollak/Nicholson, Tom Jones/Elvis, Harris/O'Toole) tiveram 2,4k–3,4k views cada, 99% Para Ti; histórias com punchline deram mais seguidores. AI Story Apollo 13: 177 views, 4,5 s de tempo médio. [HIPÓTESE, n=5 / n=1] Relatório: `reports/growth/analise_ultimos8_2026-12-12.md`.
+- **12-12 R25 (formato emocional v2):** 5 clips reflexivos de podcast/entrevista com música MacLeod a −25 LUFS, sem hook escrito, ecrã inteiro, legendas Lora Bold. Choe/Bourdain, Tyson, Jelly Roll (JRE), Michelle Thaller (Big Think), Van Persie (High Performance). [PENDENTE] ler a 19-12 vs R23 (Peterson/Huberman).
