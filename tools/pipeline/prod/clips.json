@@ -7152,5 +7152,345 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r27_ramsey": {
+  "file": "R27_01_RamseyShow_DadIDidntKnowIHad_Inheritance.mp4",
+  "src": "engine/src/r27_inherit.mp4",
+  "segs": [
+   [
+    11.85,
+    96.6
+   ],
+   [
+    403.0,
+    445.95
+   ]
+  ],
+  "hook": "",
+  "chip": "THE RAMSEY SHOW",
+  "mode": "crop",
+  "cropw": 1100,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 60,
+   "xs": -0.5,
+   "name": "The Ramsey Show",
+   "title": "$14M FROM A DAD|HE NEVER MET"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r27_costner": {
+  "file": "R27_02_RichEisen_KevinCostner_SeanConneryAutograph.mp4",
+  "src": "engine/src/r27_costner.mp4",
+  "segs": [
+   [
+    18.4,
+    83.6
+   ]
+  ],
+  "hook": "",
+  "chip": "KEVIN COSTNER",
+  "mode": "crop",
+  "cropw": 1100,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 35,
+   "xs": 0.0,
+   "name": "Kevin Costner",
+   "title": "SEAN CONNERY'S|AUTOGRAPH"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r27_foster": {
+  "file": "R27_03_GrahamNorton_JodieFoster_AnthonyHopkins.mp4",
+  "src": "engine/src/r27_foster.mp4",
+  "segs": [
+   [
+    0.0,
+    63.4
+   ]
+  ],
+  "hook": "",
+  "chip": "JODIE FOSTER",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 5,
+   "xs": 0.0,
+   "name": "Jodie Foster",
+   "title": "NEVER SPOKE TO|HANNIBAL"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r27_short": {
+  "file": "R27_04_Carson_MartinShort_RichardBurton.mp4",
+  "src": "engine/src/r27_short.mp4",
+  "segs": [
+   [
+    297.2,
+    358.9
+   ]
+  ],
+  "hook": "",
+  "chip": "MARTIN SHORT",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 330,
+   "xs": 0.0,
+   "name": "Martin Short",
+   "title": "MEETING|RICHARD BURTON"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r27_rickles": {
+  "file": "R27_05_Carson_FrankSinatra_DonRickles.mp4",
+  "src": "engine/src/r27_rickles.mp4",
+  "segs": [
+   [
+    240.7,
+    285.3
+   ]
+  ],
+  "hook": "",
+  "chip": "FRANK SINATRA",
+  "mode": "crop",
+  "cropw": 900,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 265,
+   "xs": 0.0,
+   "name": "Frank Sinatra",
+   "title": "NOT NOW,|FRANK!"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r27_costner_hl": {
+  "file": "R27_02b_RichEisen_KevinCostner_SeanConneryAutograph_AMARELO.mp4",
+  "src": "engine/src/r27_costner.mp4",
+  "segs": [
+   [
+    18.4,
+    83.6
+   ]
+  ],
+  "hook": "",
+  "chip": "KEVIN COSTNER",
+  "mode": "crop",
+  "cropw": 1100,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 35,
+   "xs": 0.0,
+   "name": "Kevin Costner",
+   "title": "SEAN CONNERY'S|AUTOGRAPH"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
