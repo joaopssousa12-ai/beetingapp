@@ -100,7 +100,7 @@ def stage_frame(cid, c):
             val = None; track = None
         else:
             vals = sorted(v for _, v in pts); val = vals[len(vals) // 2]
-            track = (max(vals) - min(vals)) > 0.08 and len(pts) >= 4
+            track = (max(vals) - min(vals)) > 0.08 and len(pts) >= 4 and not c.get('notrack')  # notrack: enquadramento fixo por plano (12-12)
         for o in c.get('overrides', []):
             if o[0] <= s / FPS < o[1]: val = o[2]; track = False
         if val is None:

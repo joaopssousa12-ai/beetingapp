@@ -5585,7 +5585,8 @@
     "file": "brand/fonts/CormorantSC-Bold.ttf",
     "sp": 4
    }
-  }
+  },
+  "notrack": true
  },
  "r23_hub_testE": {
   "file": "TEST_E_Huberman_SerifCaptions.mp4",
