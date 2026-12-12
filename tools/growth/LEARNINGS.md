@@ -201,3 +201,5 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 
 ## Alterações editoriais a considerar (não aplicadas)
 - Aumentar moderadamente as histórias com convidados famosos, dentro do P4 e de histórias contadas em podcasts P2. Os pesos dos pilares mantêm-se até haver n ≥ 10 por grupo.
+
+- **12-12 · Últimos 8 vídeos:** os 5 clips de lendas da R19 (Caine/Wayne, Niven, Pollak/Nicholson, Tom Jones/Elvis, Harris/O'Toole) tiveram 2,4k–3,4k views cada, 99% Para Ti; histórias com punchline deram mais seguidores. AI Story Apollo 13: 177 views, 4,5 s de tempo médio. [HIPÓTESE, n=5 / n=1] Relatório: `reports/growth/analise_ultimos8_2026-12-12.md`.
