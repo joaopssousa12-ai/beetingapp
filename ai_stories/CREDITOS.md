@@ -41,3 +41,11 @@ Todas as fotografias: U.S. Indo-Pacific Command via DVIDS, domínio público ("U
 ## AI_05 Captain Phillips (2009)
 Fotografias e frames de vídeo da Marinha dos EUA, domínio público (DVIDS): 164816, 164819, 164817, 164822, 164823, 164818, 164821, 165131, 164820, 164824, 165132, 165130, 164542.
 Voz: ElevenLabs (Liam, eleven_v4, 1.3x).
+
+## AI_07 · Tsunami 2011 (Hiromitsu Shinkawa)
+- Fotografias: DVIDS (Defense Visual Information Distribution Service), domínio público (obra do governo dos EUA). Ex.: https://www.dvidshub.net/image/381793/operation-tomodachi
+- Voz: Kokoro (am_echo, en-gb, 1.3x), gerada localmente.
+
+## AI_08 · Harry Houdini
+- Fotografias e cartazes: Library of Congress, "no known restrictions on publication".
+- Voz: Kokoro (am_echo, en-gb, 1.3x), gerada localmente.
