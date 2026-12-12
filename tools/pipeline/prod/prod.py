@@ -193,7 +193,8 @@ Dialogue: 0,0:00:00.00,9:00:00.00,Top,,0,0,0,,{hook}
         for j, w in enumerate(ch):
             ws = w[0]; we = ch[j + 1][0] if j + 1 < len(ch) else en
             if we <= ws: continue
-            line = ' '.join(('{\\c&H00E5FF&}' + x[2] + '{\\c&HFFFFFF&}') if (k == j and ui.get('hl', True)) else x[2] for k, x in enumerate(ch))
+            kw = set(ui.get('kw', []))  # opt-in test (12-12): selected keywords always yellow
+            line = ' '.join(('{\\c&H00E5FF&}' + x[2] + '{\\c&HFFFFFF&}') if ((k == j and ui.get('hl', True)) or re.sub(r'[^a-z0-9]', '', x[2].lower()) in kw) else x[2] for k, x in enumerate(ch))
             ass += f'Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capY})}}{line}\n'
     f = f'{HERE}/work/{cid}.ass'; open(f, 'w').write(ass); return f, chunks
 
