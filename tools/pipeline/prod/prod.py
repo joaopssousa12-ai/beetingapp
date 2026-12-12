@@ -145,7 +145,9 @@ def build_ass(cid, c, words_out, capY, fy, total):
     def ts(x):
         x = max(0, x); return f'{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}'
     from PIL import ImageFont
-    capfont = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', 78 if c['mode'] == 'crop' else 70)
+    ui = c.get('ui', {})
+    capsz = ui.get('cap', 78 if c['mode'] == 'crop' else 70); hooksz = ui.get('hook', 64)
+    capfont = ImageFont.truetype('/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', capsz)
     def wide(ws): return capfont.getlength(' '.join(x[2] for x in ws)) > 930
     chunks, cur = [], []
     for w in words_out:
@@ -154,12 +156,15 @@ def build_ass(cid, c, words_out, capY, fy, total):
         cur.append(w)
     if cur: chunks.append(cur)
     hook = c['hook'].replace('\n', '\\N')
-    top_style = (f'Style: Top,Inter Display Black,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,{H - fy + 40},1'
+    top_style = (f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,3,2,70,70,{H - fy + 40},1'
                  if c['mode'] == 'crop' else
-                 f'Style: Top,Inter Display Black,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,2,70,70,{H - fy + 50},1')
-    cap_style = ('Style: Cap,Inter Display Black,78,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,3,8,50,50,0,1'
+                 f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,0,2,70,70,{H - fy + 50},1')
+    if 'hooky' in ui:  # optional: hook anchored from the top (design tests 12-12)
+        top_style = f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,{ui["hooky"]},1'
+    it = '-1' if ui.get('italic') else '0'
+    cap_style = (f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 6 / 78))},3,8,50,50,0,1'
                  if c['mode'] == 'crop' else
-                 'Style: Cap,Inter Display Black,70,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,0,8,50,50,0,1')
+                 f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 5 / 70))},0,8,50,50,0,1')
     ass = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -182,7 +187,7 @@ Dialogue: 0,0:00:00.00,9:00:00.00,Top,,0,0,0,,{hook}
         for j, w in enumerate(ch):
             ws = w[0]; we = ch[j + 1][0] if j + 1 < len(ch) else en
             if we <= ws: continue
-            line = ' '.join(('{\\c&H00E5FF&}' + x[2] + '{\\c&HFFFFFF&}') if k == j else x[2] for k, x in enumerate(ch))
+            line = ' '.join(('{\\c&H00E5FF&}' + x[2] + '{\\c&HFFFFFF&}') if (k == j and ui.get('hl', True)) else x[2] for k, x in enumerate(ch))
             ass += f'Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capY})}}{line}\n'
     f = f'{HERE}/work/{cid}.ass'; open(f, 'w').write(ass); return f, chunks
 
@@ -204,7 +209,7 @@ def stage_final(cid, c):
                 if sa - 0.3 <= a < sa and b > sa: oa = soff; ob = to_out(min(b, sb - 0.01), sm); break
         if oa is None: continue
         if ob is None: ob = oa + 0.3
-        show = t.upper()
+        show = t if c.get('ui', {}).get('case') == 'sentence' else t.upper()
         if any(p.search(t) for p in pat):
             bleeps.append((max(0, oa - 0.03), ob + 0.03)); show = mask(show)
         if t.startswith('~'):  # hidden (not confirmed) word: no caption
@@ -213,16 +218,17 @@ def stage_final(cid, c):
     if c['mode'] == 'crop':
         fr = json.load(open(f'{HERE}/work/{cid}_frame.json'))
         cw = fr['cw']; fh = int(round(W * sh / cw / 2) * 2); fy = (H - fh) // 2 + 40
-        capY = fy + int(fh * 0.80)
+        capY = fy + int(fh * c.get('ui', {}).get('capy', 0.80))
     else:
         fh = int(round(W * sh / sw / 2) * 2); fy = (H - fh) // 2
         capY = fy + fh + 60
     assf, chunks = build_ass(cid, c, words, capY, fy, total)
     # chip / end card / cover images
     os.makedirs(f'{HERE}/work/img', exist_ok=True)
-    txt = c['chip'].upper(); f = ImageFont.truetype(FONT_B, 34); w = int(f.getlength(txt)) + 64
-    chip = Image.new('RGBA', (w, 70), (0, 0, 0, 0)); d = ImageDraw.Draw(chip)
-    d.rounded_rectangle((0, 0, w - 1, 69), radius=35, fill=Y); d.text((w // 2, 35), txt, font=f, fill='#111', anchor='mm')
+    cs = c.get('ui', {}).get('chip', 1.0); chh = int(70 * cs)
+    txt = c['chip'].upper(); f = ImageFont.truetype(FONT_B, int(34 * cs)); w = int(f.getlength(txt)) + int(64 * cs)
+    chip = Image.new('RGBA', (w, chh), (0, 0, 0, 0)); d = ImageDraw.Draw(chip)
+    d.rounded_rectangle((0, 0, w - 1, chh - 1), radius=chh // 2, fill=Y); d.text((w // 2, chh // 2), txt, font=f, fill='#111', anchor='mm')
     chipf = f'{HERE}/work/img/{cid}_chip.png'; chip.save(chipf)
     part = c.get('part', 0); END = 2.2 if part else 0.0
     if part:
@@ -251,7 +257,7 @@ def stage_final(cid, c):
     v += (f"[m1][1:v]overlay=(W-w)/2:1445[m2];[2:v]trim=duration={D:.3f}[bar];"
           f"[m2][bar]overlay=x='-1080+1080*t/{D:.3f}':y=1532:shortest=1[m3];")
     inputs = ['-i', cut, '-i', chipf, '-f', 'lavfi', '-i', f'color=c=0xFFD60A:s=1080x10:r={FPS}:d={D + 1:.3f}',
-              '-loop', '1', '-framerate', str(FPS), '-t', '0.1', '-i', coverf,
+              '-loop', '1', '-framerate', str(FPS), '-t', f"{c.get('covdur', 1 / FPS):.4f}", '-i', coverf,
               '-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'sine=frequency=1000:sample_rate=48000']
     if END:
         inputs += ['-i', endf]
@@ -274,7 +280,7 @@ def stage_final(cid, c):
           f"measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true")
     a = pre + f",{ln},aresample=48000,afade=t=in:d=0.08,afade=t=out:st={total - c.get('fadeout', 0.4):.3f}:d={c.get('fadeout', 0.4)}"
     a += (f",apad=pad_dur={END}" if END else '') + "[ma2];"
-    a += "anullsrc=r=48000:cl=stereo,atrim=duration=0.1[sil];[ma2]aformat=channel_layouts=stereo[mst];"
+    a += f"anullsrc=r=48000:cl=stereo,atrim=duration={c.get('covdur', 1 / FPS):.4f}[sil];[ma2]aformat=channel_layouts=stereo[mst];"
     fc = v + a + "[cov][sil][main][mst]concat=n=2:v=1:a=1[ov][oa]"
     out = f'{HERE}/final/{c["file"]}'
     run(['ffmpeg', '-nostdin', '-v', 'error', '-y', *inputs, '-filter_complex', fc, '-map', '[ov]', '-map', '[oa]',
