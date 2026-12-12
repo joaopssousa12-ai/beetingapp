@@ -299,3 +299,4 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - Configuração no `clips.json` (`ui`): `hook: ""`, `mode: crop`, `cropw` para encher, `fyoff: 0`, `capy`, `capfont`, `chip` 0.7, `hl: false`.
 - **Música nos clips emocionais (12-12, utilizador):** a música tem de se ouvir bem: −25 LUFS por baixo da voz (antes −30), com a voz a −18 no total.
 - **Contorno das legendas (12-12, utilizador):** contorno preto de espessura 3 (antes 1,2), sem caixa nem faixa.
+- **Legendas: Lora Bold (12-12, utilizador)** — substitui a Cormorant SC. Config `ui.capfont = {'name':'Lora MD Bold','file':'brand/fonts/LoraMD-Bold.ttf','sp':3,'bord':4,'shad':2,'bold':'-1','pilk':0.667}`, `ui.cap = 86` (equivale ao tamanho "3" aprovado, contorno 3). Sempre em maiúsculas. Clips anteriores não se alteram.

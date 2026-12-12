@@ -148,7 +148,7 @@ def build_ass(cid, c, words_out, capY, fy, total):
     ui = c.get('ui', {})
     capsz = ui.get('cap', 78 if c['mode'] == 'crop' else 70); hooksz = ui.get('hook', 64)
     cf = ui.get('capfont')  # opcional (teste 12-12): {'name': família, 'file': caminho relativo a tools/pipeline, 'sp': espaçamento}
-    capfont = ImageFont.truetype(os.path.join(SCR, cf['file']) if cf else '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', capsz)
+    capfont = ImageFont.truetype(os.path.join(SCR, cf['file']) if cf else '/usr/share/fonts/opentype/inter/InterDisplay-Black.otf', int(capsz * cf.get('pilk', 1)) if cf else capsz)
     def wide(ws):
         t = ' '.join(x[2] for x in ws); t = t.upper() if cf else t
         return capfont.getlength(t) + (len(t) * cf.get('sp', 0) if cf else 0) > 930
@@ -167,8 +167,8 @@ def build_ass(cid, c, words_out, capY, fy, total):
     if 'hooky' in ui:  # optional: hook anchored from the top (design tests 12-12)
         top_style = f'Style: Top,Inter Display Black,{hooksz},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,4,2,8,70,70,{ui["hooky"]},1'
     it = '-1' if ui.get('italic') else '0'
-    cfn, cbold, csp = (cf['name'], '0', cf.get('sp', 0)) if cf else ('Inter Display Black', '-1', 0)
-    cap_style = ((f'Style: Cap,{cfn},{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H96000000,{cbold},{it},0,0,100,100,{csp},0,1,1.2,2,8,50,50,0,1' if cf else f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 6 / 78))},3,8,50,50,0,1')
+    cfn, cbold, csp = (cf['name'], cf.get('bold', '0'), cf.get('sp', 0)) if cf else ('Inter Display Black', '-1', 0)
+    cap_style = ((f'Style: Cap,{cfn},{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H96000000,{cbold},{it},0,0,100,100,{csp},0,1,{cf.get("bord", 1.2)},{cf.get("shad", 2)},8,50,50,0,1' if cf else f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 6 / 78))},3,8,50,50,0,1')
                  if c['mode'] == 'crop' else
                  f'Style: Cap,Inter Display Black,{capsz},&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,{it},0,0,100,100,0,0,1,{max(3, round(capsz * 5 / 70))},0,8,50,50,0,1')
     ass = f"""[Script Info]
