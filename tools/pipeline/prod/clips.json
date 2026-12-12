@@ -5621,5 +5621,107 @@
     "sp": 4
    }
   }
+ },
+ "r23_hub_testF1": {
+  "file": "TEST_F1_Huberman_Captions.mp4",
+  "src": "engine/src/r23_williamson.mp4",
+  "segs": [
+   [
+    246.3,
+    299.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "cover": {
+   "t": 258.0,
+   "xs": 0.65,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Huberman",
+   "title": "YOU NEVER|DEALT WITH IT",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 56,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC SemiBold",
+    "file": "brand/fonts/CormorantSC-SemiBold.ttf",
+    "sp": 4
+   }
+  }
+ },
+ "r23_hub_testF2": {
+  "file": "TEST_F2_Huberman_Captions.mp4",
+  "src": "engine/src/r23_williamson.mp4",
+  "segs": [
+   [
+    246.3,
+    299.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ANDREW HUBERMAN × MODERN WISDOM",
+  "cover": {
+   "t": 258.0,
+   "xs": 0.65,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Andrew Huberman",
+   "title": "YOU NEVER|DEALT WITH IT",
+   "v": 2
+  },
+  "mode": "crop",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cropw": 608,
+  "ui": {
+   "cap": 54,
+   "chip": 0.7,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.62,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Cormorant SC Bold",
+    "file": "brand/fonts/CormorantSC-Bold.ttf",
+    "sp": 4
+   }
+  }
  }
 }
