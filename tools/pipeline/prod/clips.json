@@ -5035,5 +5035,58 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r23_peterson": {
+  "file": "R23_05_DiaryOfACEO_JordanPeterson_AlmostUnbearable.mp4",
+  "src": "engine/src/r23_peterson.mp4",
+  "segs": [
+   [
+    42.6,
+    57.3
+   ],
+   [
+    64.8,
+    69.0
+   ],
+   [
+    212.6,
+    215.6
+   ],
+   [
+    218.6,
+    294.7
+   ],
+   [
+    303.8,
+    310.5
+   ]
+  ],
+  "hook": "\"How are you doing? Brilliantly and terribly.\"",
+  "chip": "JORDAN PETERSON × THE DIARY OF A CEO",
+  "cover": {
+   "t": 250.0,
+   "xs": -0.05,
+   "z": 0.5,
+   "y0": 260,
+   "ac": "lum",
+   "name": "Jordan Peterson",
+   "title": "IT'S ALMOST|UNBEARABLE",
+   "v": 2
+  },
+  "mode": "letterbox",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
