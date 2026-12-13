@@ -7492,5 +7492,297 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r28_hawke": {
+  "file": "R28_01_GrahamNorton_EthanHawke_RobinWilliams.mp4",
+  "src": "engine/src/r28_hawke.mp4",
+  "segs": [
+   [
+    58.4,
+    145.6
+   ]
+  ],
+  "hook": "",
+  "chip": "ETHAN HAWKE × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 115,
+   "xs": 0.1,
+   "name": "Ethan Hawke",
+   "title": "I THOUGHT ROBIN|WILLIAMS HATED ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r28_pollak": {
+  "file": "R28_02_RichEisen_KevinPollak_MatthauFredAstaire.mp4",
+  "src": "engine/src/r28_pollak.mp4",
+  "segs": [
+   [
+    33.5,
+    52.65
+   ],
+   [
+    64.5,
+    163.4
+   ]
+  ],
+  "hook": "",
+  "chip": "KEVIN POLLAK × THE RICH EISEN SHOW",
+  "mode": "crop",
+  "cropw": 1100,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 130,
+   "xs": -0.44,
+   "name": "Kevin Pollak",
+   "title": "I OWE MY BOOKIE|$2 MILLION"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r28_newman": {
+  "file": "R28_03_GrahamNorton_TomCruise_PaulNewmanLesson.mp4",
+  "src": "engine/src/r28_newman.mp4",
+  "segs": [
+   [
+    58.6,
+    69.6
+   ],
+   [
+    102.3,
+    175.6
+   ]
+  ],
+  "hook": "",
+  "chip": "TOM CRUISE × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 105,
+   "xs": 0.0,
+   "name": "Tom Cruise",
+   "title": "PAUL NEWMAN'S|COLD LESSON"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r28_hopkins": {
+  "file": "R28_04_DickCavett_AnthonyHopkins_NeverBlinked.mp4",
+  "src": "engine/src/r28_hopkins.mp4",
+  "segs": [
+   [
+    193.4,
+    225.7
+   ],
+   [
+    266.3,
+    273.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ANTHONY HOPKINS × THE DICK CAVETT SHOW",
+  "mode": "crop",
+  "cropw": 1440,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.6,
+   "y0": 240,
+   "ac": "lum",
+   "t": 200,
+   "xs": -0.12,
+   "name": "Anthony Hopkins",
+   "title": "THE MAN WHO|NEVER BLINKED"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r28_matthau": {
+  "file": "R28_05_Carson_WalterMatthau_HospitalRoommate.mp4",
+  "src": "engine/src/r28_matthauW.mp4",
+  "segs": [
+   [
+    0.0,
+    102.0
+   ]
+  ],
+  "hook": "",
+  "chip": "WALTER MATTHAU × THE TONIGHT SHOW",
+  "mode": "crop",
+  "cropw": 1920,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 20,
+   "xs": -0.27,
+   "name": "Walter Matthau",
+   "title": "THE STRANGEST|HOSPITAL ROOMMATE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }

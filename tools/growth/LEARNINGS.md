@@ -66,6 +66,7 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - [CONFIRMADO] As pesquisas em tendência (`discovery_search`) vêm vazias para esta conta. As palavras recomendadas funcionam, mas sem volume.
 
 ## O que funcionou
+- **13-12 (leitura TikTok, 320 seguidores) [HIPÓTESE, n pequeno]:** vencedores da semana: Bob Hoskins 23 895 views (37 seguidores, 95 partilhas), David Niven 17 372, Robert Duvall 6 827, Kirk Douglas 4 892, Harris/O'Toole 4 075, Pollak/Nicholson 3 827, Keith Richards/Chuck Berry 3 656. Padrão: lenda clássica de Hollywood ou do rock a contar uma anedota curta com remate (45–90 s), muitas vezes em talk shows antigos (Cavett, Conan, Carson); 40+ appeal. Fracos: Powerful Conversations (Mel 82, Sinek 45, Huberman 169), AI Stories (Apollo 183), lotaria 197. Ronda 28 aplicou este padrão aos 5 clips.
 - [CONFIRMADO, n=1] **Phil Collins / Modern Wisdom** (187 s, publicado a 01-12 às 20:52).
   - Em 14 h: 1 594 views, 100% Para Ti, 5 seguidores (3,1 por 1 000 views), 8 partilhas, 5 favoritos.
   - Retenção: 79% aos 3 s, 55% aos 10 s, 38% aos 30 s, 21% aos 180 s; 28% veem até ao fim.
