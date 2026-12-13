@@ -17,7 +17,7 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
    - `account_user_post_list_get`: vídeos com as métricas. É paginado pelo cursor: seguir até não haver mais.
    - `end_date` = ontem (D-1), porque o dia corrente ainda não fechou.
    - `account_user_benchmark_get`: opcional, para comparar com contas parecidas.
-   - **Nunca** chamar as ferramentas de escrita: publish, comment, authorize, hashtag add/delete, visibility.
+   - **Nunca** chamar as ferramentas de escrita: publish, authorize, hashtag add/delete, visibility. Respostas a comentários: só a exceção do REGRAS (texto aprovado pelo utilizador antes de publicar).
 2. **Guardar os JSON brutos** em `tools/growth/data/social_account_AAAA-MM-DD.json` e `social_video_list_AAAA-MM-DD.json`.
 3. **Ingerir os dados e gerar o relatório:**
    ```bash

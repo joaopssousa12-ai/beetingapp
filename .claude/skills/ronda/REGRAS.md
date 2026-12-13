@@ -57,7 +57,7 @@ Quando duas instruções entram em conflito:
 - **Estrutura e marca:** não fazer alterações estruturais nem criar tarefas automáticas. Não alterar a bio, o nome nem a identidade visual.
 - **Recolha de dados:** nada de scraping, yt-dlp ou outra circunvenção.
 - **Segredos:** nunca expor segredos. A chave da YouTube API é injetada pelo proxy: correr com `env -u YT_API_KEY`.
-- **TikTok Social MCP:** só leitura. Nunca chamar ferramentas de escrita, comentário ou publicação.
+- **TikTok Social MCP:** leitura livre. Nunca publicar, agendar, apagar, mudar visibilidade ou autorizações de anúncios. **Exceção aprovada a 13-12 (utilizador): responder a comentários e fixar comentários nos nossos vídeos**, mas só depois de o utilizador aprovar o texto exato de cada resposta (pode aprovar várias de uma vez). Nunca responder sem esse "sim"; nunca comentar em vídeos de outras contas.
 - **Voz:** sem narração e sem voz de IA (decisão definitiva de 01-12, reafirmada a 10-12).
 - **Crime:** não glorificar e nunca incluir instruções operacionais.
 - **Privacidade:** não pôr dados pessoais do utilizador em pedidos a serviços externos.
@@ -307,3 +307,4 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - **Legendas mais pequenas e mais abaixo (12-12, utilizador):** `ui.cap = 68` (antes 76) e `ui.capy = 0.70` (antes 0.62). Aplica-se a partir da ronda 27; os clips anteriores não se alteram.
 - **Padrão dos clips a partir da ronda 28 (12-12, utilizador):** palavra ativa da legenda a **amarelo** (`ui.hl = true`, como no R27_02b) e **chip do programa/pessoa 10% maior** (`ui.chip = 0.77`, antes 0.7). Mantêm-se Lora Bold, `cap 68`, `capy 0.70`, contorno 3. **Zoom com cuidado:** se o zoom não resultar (gravação antiga, baixa resolução, grande plano), mostrar o vídeo inteiro mais pequeno com o vídeo desfocado atrás (`cropw` até 1920); verificar sempre que a legenda fica à mesma altura dos outros clips.
 - **Chip: sempre "PESSOA × PROGRAMA"** (ex.: "KEVIN COSTNER × RICH EISEN"). Erro corrigido a 13-12: de R26_02 à R27 o chip saiu só com o nome. Se a pessoa não tiver nome público (ex.: quem liga para um programa), usar "CALLER × PROGRAMA". Nunca pôr um nome de que não haja certeza.
+- **Ciclo automático a cada 2 dias (13-12, utilizador):** tarefa agendada que lê os números, estuda virais com ferramentas grátis, produz até 5 clips com o padrão vencedor (ronda normal, mesmas regras) e prepara rascunhos de respostas a comentários novos para aprovação. Nunca publica nem agenda vídeos; não gasta créditos pagos.
