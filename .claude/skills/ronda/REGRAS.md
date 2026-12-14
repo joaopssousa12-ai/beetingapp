@@ -322,3 +322,4 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
   - zoom: HD/720p → zoom do Fallon; abaixo de 720p → sem zoom. Fundo preto. Nome e programa no canto superior esquerdo da imagem;
   - comando: `testes_design_v4/design3.py <ID> C3 <saída> <cx> auto "<Nome>" "<Programa>"` (os valores acima já são os de origem para C3). Escolher `cx` para centrar a pessoa;
   - medir na semana seguinte (tempo médio visto e % até ao fim) contra a semana anterior.
+- **Nome do programa (14-12, utilizador):** "on Programa" em amarelo, Inter Display **Bold**, tamanho **37**, contorno preto (opção C). Já é o valor de origem do `design3.py` para C3.

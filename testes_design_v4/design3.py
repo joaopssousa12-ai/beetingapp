@@ -77,7 +77,7 @@ head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H960
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
          "Style: Nr,Inter Display,30,&H00E6E6E6,&H00E6E6E6,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,2,1,9,0,0,0,1\n")
-ass = head.replace('{SGB}', '-1' if os.environ.get('SG_BOLD') == '1' else '0').replace('{SGSIZE}', os.environ.get('SG_SIZE', '32')).replace('{SGFONT}', os.environ.get('SG_FONT', 'Inter Display Medium')).replace('{SGOUT}', '&H00FFFFFF' if os.environ.get('SG_OUT') == 'white' else '&H00000000').replace('{CAPSZ}', '75' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+ass = head.replace('{SGB}', '-1' if os.environ.get('SG_BOLD', '1' if kind == 'C3' else '0') == '1' else '0').replace('{SGSIZE}', os.environ.get('SG_SIZE', '37' if kind == 'C3' else '32')).replace('{SGFONT}', os.environ.get('SG_FONT', 'Inter Display' if kind == 'C3' else 'Inter Display Medium')).replace('{SGOUT}', '&H00FFFFFF' if os.environ.get('SG_OUT') == 'white' else '&H00000000').replace('{CAPSZ}', '75' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 bars = ''
 if kind == 'C1':
     ny = by + BH + 46
