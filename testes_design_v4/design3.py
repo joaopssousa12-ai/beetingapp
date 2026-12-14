@@ -64,7 +64,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 """
 head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,0,1\n"
          "Style: Nm,Inter Display Black,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,4,0,1,2,2,7,0,0,0,1\n"
-         "Style: Sg,Inter Display,32,&H00B4B4B4,&H00B4B4B4,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
+         "Style: Sg,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Sh,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
