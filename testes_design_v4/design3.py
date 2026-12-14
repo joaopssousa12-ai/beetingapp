@@ -62,23 +62,25 @@ WrapStyle: 0
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 """
-head += ("Style: Cap,Lora MD Bold,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,0,1\n"
+head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,0,1\n"
          "Style: Nm,Inter Display Black,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,4,0,1,2,2,7,0,0,0,1\n"
+         "Style: Sg,Inter Display,32,&H00B4B4B4,&H00B4B4B4,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Sh,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
          "Style: Nr,Inter Display,30,&H00E6E6E6,&H00E6E6E6,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,2,1,9,0,0,0,1\n")
-ass = head + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+ass = head.replace('{CAPSZ}', '68' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 bars = ''
 if kind == 'C1':
     ny = by + BH + 46
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(96,{ny})}}{name.upper()}\n"
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(96,{ny + 52})}}{show.upper()}\n"
     bars = f",drawbox=x=60:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
-elif kind == 'C2':
+elif kind in ('C2', 'C3'):
     ny = by + 44
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(86,{ny})}}{name.upper()}\n"
-    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n"
+    ass += (f"Dialogue: 2,0:00:00.00,9:00:00.00,Sg,,0,0,0,,{{\\pos(86,{ny + 52})}}on {show}\n" if kind == 'C3' else
+            f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n")
     bars = f",drawbox=x=50:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
 else:
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nr,,0,0,0,,{{\\pos({W - 60},70)}}{name.upper()} · {show.upper()}\n"
@@ -101,7 +103,9 @@ for ci, ch in enumerate(CH):
 pbar_y = by - 6 if kind == 'E' else by + BH
 assf = f'{HERE}/work/{cid}_{kind}3.ass'
 open(assf, 'w').write(ass)
-vf = (f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];"
+bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
+       f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];")
+vf = (bgf +
       f"[b]crop={cw}:{sh}:{x0}:0,scale={W}:{BH}:flags=lanczos,unsharp=5:5:0.4:5:5:0,"
       f"null[fg];"
       f"[bg][fg]overlay=0:{by}{bars}[v0];[v0]ass={assf}:fontsdir={P}/brand/fonts[v1];"
