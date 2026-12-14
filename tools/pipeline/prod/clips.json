@@ -7942,7 +7942,7 @@
    "y0": 240,
    "ac": "lum",
    "t": 250,
-   "xs": 0.0,
+   "xs": -0.5,
    "name": "Patrick Stewart",
    "title": "WHY VIVIEN LEIGH|WAS CRYING"
   },
@@ -8166,7 +8166,7 @@
    "y0": 240,
    "ac": "lum",
    "t": 112,
-   "xs": 0.0,
+   "xs": -0.5,
    "name": "Paul Rudd",
    "title": "THE LINE THAT|BROKE ME"
   },
