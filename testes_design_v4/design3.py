@@ -55,6 +55,11 @@ cw = int(min(sw, cwq * sw if cwq <= 1 else cwq)) // 2 * 2
 BH = int(round(W * sh / cw / 2)) * 2
 by = (H - BH) // 2 + (40 if kind == 'E' else -40)
 x0 = max(0, min(sw - cw, int(cx * sw - cw / 2)))
+FULL = BH >= H
+if FULL:  # full-screen: fill the 9:16 frame, keep text out of TikTok's top/bottom UI
+    BH, by = H, 0
+    cw = int(round(sh * W / H / 2)) * 2
+    x0 = max(0, min(sw - cw, int(cx * sw - cw / 2)))
 
 head = f"""[Script Info]
 ScriptType: v4.00+
@@ -80,7 +85,7 @@ if kind == 'C1':
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(96,{ny + 52})}}{show.upper()}\n"
     bars = f",drawbox=x=60:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
 elif kind in ('C2', 'C3'):
-    ny = by + 44
+    ny = 200 if FULL else by + 44
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(86,{ny})}}{name.upper()}\n"
     ass += (f"Dialogue: 2,0:00:00.00,9:00:00.00,Sg,,0,0,0,,{{\\pos(86,{ny + 52})}}on {show}\n" if kind == 'C3' else
             f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n")
@@ -93,7 +98,7 @@ else:
         ass += (f"Dialogue: 2,{ts(st)},{ts(en)},Chap,,0,0,0,,{{\\pos(56,{by - 142})\\clip(0,{by - 156},{W},{by - 8})"
                 f"\\move(56,{by - 40},56,{by - 142},0,260)}}{ch['title'].upper()}\n")
 CH = chunks(6, 0.6)
-capy = by + int(BH * 0.80)
+capy = 1400 if FULL else by + int(BH * 0.80)
 for ci, ch in enumerate(CH):
     en = ch[-1][1] + 0.2 if ci == len(CH) - 1 else min(ch[-1][1] + 0.2, CH[ci + 1][0][0])
     ch = [[x[0], x[1], sentence(x[2], k == 0)] for k, x in enumerate(ch)]
