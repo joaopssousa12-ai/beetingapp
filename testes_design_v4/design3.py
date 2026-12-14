@@ -1,0 +1,118 @@
+"""Design tests R29, round 3 (user request 14-12). Does not touch the pipeline.
+usage: design3.py CID C1|C2|E OUT.mp4 CX CW NAME SHOW [CHAPTERS_JSON]
+CX = subject centre (0-1 of source width); CW = source crop width in source pixels
+(controls zoom: band height = 1080*src_h/CW; full source width = no zoom).
+C1 = Editorial: image centred vertically, captions on the image, name card below the image.
+C2 = same as C1 with name + show in the top-left corner of the image.
+E  = Chapters: chapter titles above the image, captions on the image, name top-right.
+"""
+import sys, json, subprocess, re
+P = '/home/user/beetingapp/tools/pipeline'
+HERE = P + '/prod'
+cid, kind, out, cx, cwq, name, show = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), int(sys.argv[5]), sys.argv[6], sys.argv[7]
+chapters = json.loads(sys.argv[8]) if len(sys.argv) > 8 else []
+c = json.load(open(HERE + '/clips.json'))[cid]
+seg0 = c['segs'][0][0]
+cut = f'{HERE}/work/{cid}_cut.mkv'
+final = f'{HERE}/final/{c["file"]}'
+cover = f'{HERE}/work/img/{cid}_cover.jpg'
+W, H, FPS = 1080, 1920, 30
+YEL = '&H0AD6FF&'
+pr = lambda a: subprocess.run(['ffprobe', '-v', 'error'] + a + [cut], capture_output=True, text=True).stdout.strip()
+total = float(pr(['-show_entries', 'format=duration', '-of', 'csv=p=0']))
+sw, sh = map(int, pr(['-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0']).split(','))
+words = []
+for ln in open(f'{HERE}/caps/{cid}.tsv'):
+    a, b, t = ln.rstrip('\n').split('\t')
+    a, b = float(a) - seg0, float(b) - seg0
+    if 0 <= a <= total:
+        words.append([a, min(b, a + 2), t])
+
+
+def ts(x):
+    x = max(0, x); return f'{int(x // 3600)}:{int(x % 3600 // 60):02d}:{x % 60:05.2f}'
+
+
+def chunks(maxw, maxgap):
+    out, cur = [], []
+    for w in words:
+        if cur and (len(cur) >= maxw or w[0] - cur[-1][1] > maxgap or cur[-1][2][-1:] in '.?!,'):
+            out.append(cur); cur = []
+        cur.append(w)
+    if cur: out.append(cur)
+    return out
+
+
+def sentence(t, first):
+    t = re.sub(r"^i(\b|')", lambda m: 'I' + m.group(1), t)
+    return t[:1].upper() + t[1:] if first else t
+
+
+cw = min(sw, cwq) // 2 * 2
+BH = int(round(W * sh / cw / 2)) * 2
+by = (H - BH) // 2 + (40 if kind == 'E' else -40)
+x0 = max(0, min(sw - cw, int(cx * sw - cw / 2)))
+
+head = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {W}
+PlayResY: {H}
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+"""
+head += ("Style: Cap,Lora MD Bold,62,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,0,1\n"
+         "Style: Nm,Inter Display Black,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,4,0,1,2,2,7,0,0,0,1\n"
+         "Style: Sh,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
+         "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
+         "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
+         "Style: Nr,Inter Display,30,&H00E6E6E6,&H00E6E6E6,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,2,1,9,0,0,0,1\n")
+ass = head + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+bars = ''
+if kind == 'C1':
+    ny = by + BH + 46
+    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(96,{ny})}}{name.upper()}\n"
+    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(96,{ny + 52})}}{show.upper()}\n"
+    bars = f",drawbox=x=60:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
+elif kind == 'C2':
+    ny = by + 44
+    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(86,{ny})}}{name.upper()}\n"
+    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n"
+    bars = f",drawbox=x=50:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
+else:
+    ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nr,,0,0,0,,{{\\pos({W - 60},70)}}{name.upper()} · {show.upper()}\n"
+    for i, ch in enumerate(chapters):
+        st = ch['t']; en = chapters[i + 1]['t'] if i + 1 < len(chapters) else total
+        ass += f"Dialogue: 2,{ts(st)},{ts(en)},Num,,0,0,0,,{{\\pos(60,{by - 186})\\fad(200,0)}}CHAPTER {i + 1}\n"
+        ass += (f"Dialogue: 2,{ts(st)},{ts(en)},Chap,,0,0,0,,{{\\pos(56,{by - 142})\\clip(0,{by - 156},{W},{by - 8})"
+                f"\\move(56,{by - 40},56,{by - 142},0,260)}}{ch['title'].upper()}\n")
+CH = chunks(6, 0.6)
+capy = by + int(BH * 0.80)
+for ci, ch in enumerate(CH):
+    en = ch[-1][1] + 0.2 if ci == len(CH) - 1 else min(ch[-1][1] + 0.2, CH[ci + 1][0][0])
+    ch = [[x[0], x[1], sentence(x[2], k == 0)] for k, x in enumerate(ch)]
+    for j, w in enumerate(ch):
+        ws = w[0]; we = ch[j + 1][0] if j + 1 < len(ch) else en
+        if we <= ws: continue
+        line = ' '.join(('{\\c' + YEL + '}' + x[2] + '{\\c&HFFFFFF&}') if k == j else x[2] for k, x in enumerate(ch))
+        ass += f"Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capy})}}{line}\n"
+
+pbar_y = by - 6 if kind == 'E' else by + BH
+assf = f'{HERE}/work/{cid}_{kind}3.ass'
+open(assf, 'w').write(ass)
+vf = (f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];"
+      f"[b]crop={cw}:{sh}:{x0}:0,scale={W}:{BH}:flags=lanczos,unsharp=5:5:0.4:5:5:0,"
+      f"null[fg];"
+      f"[bg][fg]overlay=0:{by}{bars}[v0];[v0]ass={assf}:fontsdir={P}/brand/fonts[v1];"
+      f"color=c=0xFFD60A:s={W}x6:r={FPS}:d={total + 1:.3f}[bar];[v1][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={pbar_y}:shortest=1[m]")
+fc = (vf + ";[m]format=yuv420p,setsar=1[main];"
+      f"[2:v]scale={W}:{H},setsar=1,fps={FPS},format=yuv420p[cov];"
+      f"anullsrc=r=48000:cl=stereo,atrim=duration={1 / FPS:.4f}[sil];[1:a]aformat=channel_layouts=stereo[a];"
+      "[cov][sil][main][a]concat=n=2:v=1:a=1[ov][oa]")
+subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', cut, '-ss', f'{1 / FPS:.4f}', '-i', final,
+                '-loop', '1', '-framerate', str(FPS), '-t', f'{1 / FPS:.4f}', '-i', cover,
+                '-filter_complex', fc, '-map', '[ov]', '-map', '[oa]', '-t', f'{total + 1 / FPS:.3f}',
+                '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', str(FPS),
+                '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', out], check=True)
+print('ok', out, 'band', BH, 'cw', cw)
