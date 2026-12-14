@@ -314,3 +314,11 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
   - legendas Lora Bold 68 por cima da imagem (a ~80% da altura da imagem), palavra ativa em amarelo; barra de progresso amarela por baixo da imagem;
   - **zoom conforme a qualidade:** fonte HD ou 720p → zoom do teste Fallon (janela de 52% da largura); abaixo de 720p → sem zoom (largura inteira);
   - produzido com `testes_design_v4/design3.py <ID> C3 <saída> <cx> auto "<Nome>" "<Programa>"` depois do render normal do `prod.py` (usa o corte, o áudio e a capa dele). O chip antigo deixa de ser usado; o nome continua a ser sempre PESSOA + PROGRAMA.
+- **Padrão final de apresentação (14-12, aprovado pelo utilizador; substitui os detalhes do C3 acima onde diferirem):**
+  - legendas **todas brancas**, sem destaque de cor nem de outro tipo, Lora Bold **75** (10% maiores), por cima da imagem a ~80% da altura;
+  - **sem barra de progresso**;
+  - **selo antigo "MIC DROP"** (microfone amarelo), ao centro, na parte preta logo por baixo da imagem; a capa mantém o selo no canto como sempre;
+  - o amarelo fica só no nome do programa ("on Programa") e no microfone do selo;
+  - zoom: HD/720p → zoom do Fallon; abaixo de 720p → sem zoom. Fundo preto. Nome e programa no canto superior esquerdo da imagem;
+  - comando: `testes_design_v4/design3.py <ID> C3 <saída> <cx> auto "<Nome>" "<Programa>"` (os valores acima já são os de origem para C3). Escolher `cx` para centrar a pessoa;
+  - medir na semana seguinte (tempo médio visto e % até ao fim) contra a semana anterior.

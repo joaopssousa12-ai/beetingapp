@@ -77,7 +77,7 @@ head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H960
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
          "Style: Nr,Inter Display,30,&H00E6E6E6,&H00E6E6E6,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,2,1,9,0,0,0,1\n")
-ass = head.replace('{CAPSZ}', '68' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
+ass = head.replace('{CAPSZ}', '75' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 bars = ''
 if kind == 'C1':
     ny = by + BH + 46
@@ -105,7 +105,7 @@ for ci, ch in enumerate(CH):
     for j, w in enumerate(ch):
         ws = w[0]; we = ch[j + 1][0] if j + 1 < len(ch) else en
         if we <= ws: continue
-        hl = os.environ.get('NOHL') != '1'
+        hl = os.environ.get('NOHL', '1' if kind == 'C3' else '0') != '1'
         line = ' '.join(('{\\c' + YEL + '}' + x[2] + '{\\c&HFFFFFF&}') if (k == j and hl) else x[2] for k, x in enumerate(ch))
         st_ = os.environ.get('HLSTYLE', '')
         if st_ == 'dim':      # active word white, the rest dimmed grey
@@ -120,8 +120,9 @@ for ci, ch in enumerate(CH):
 
 pbar_y = by - 6 if kind == 'E' else by + BH
 import os
-NOBAR = os.environ.get('NOBAR') == '1'
-BADGE = os.environ.get('BADGE') == '1'
+D3 = '1' if kind == 'C3' else '0'  # C3 = approved standard (14-12): no bar, badge below, plain white captions
+NOBAR = os.environ.get('NOBAR', D3) == '1'
+BADGE = os.environ.get('BADGE', D3) == '1'
 assf = f'{HERE}/work/{cid}_{kind}3{os.environ.get("HLSTYLE", "")}{os.getpid()}.ass'
 open(assf, 'w').write(ass)
 bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
