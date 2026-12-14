@@ -7784,5 +7784,61 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r29_fallon": {
+  "file": "R29_TEST_DOAC_JimmyFallon_Rejected_PADRAO.mp4",
+  "src": "engine/src/test_trim_fallon.mp4",
+  "segs": [
+   [
+    14.0,
+    109.9
+   ]
+  ],
+  "hook": "",
+  "chip": "JIMMY FALLON × THE DIARY OF A CEO",
+  "mode": "crop",
+  "cropw": 1150,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": true,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 25,
+   "xs": -0.27,
+   "name": "Jimmy Fallon",
+   "title": "THEY SAID I WAS|TOO GREEN"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
