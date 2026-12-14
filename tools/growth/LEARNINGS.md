@@ -158,6 +158,7 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - [TESTE T2 — dez 2026] Abertura direta na frase-gancho em 5 clips de comédia vs os 5 anteriores do mesmo tipo.
 
 ## Ferramentas e descoberta (05-12, depois do teste vidIQ/Metricool/OpusClip)
+- **[CONFIRMADO 14-12] HD de episódios longos:** `vidiq_edit_media` com `op: trim_media`, `sourceUrl` = link do YouTube, `startSeconds`/`endSeconds`, custa **1 crédito por corte** e devolve o pedaço em **1920×1080** (teste: Diary of a CEO com Jimmy Fallon, 1h39, corte de 2 min, ~1,5 Mbps, imagem nítida). Demora ~4–5 min (descarrega o episódio primeiro). Resolve o limite do `vidiq_video_upload` (episódios longos em 360p). Fluxo: encontrar o momento (transcrição ou capítulos) → cortar uma janela com folga → transcrever localmente → editar como sempre. Por confirmar: limite de duração do corte.
 - **vidIQ, pesquisa de vídeos muito acima do habitual da conta (TikTok + Instagram)** passa a ser fonte regular de descoberta.
   - Custo: 5 créditos por pesquisa, cerca de 1 por ronda, alternando categorias. Renova a 19-12 (150 créditos).
   - Modo por tema: `query`, `audienceQuery` ("Culture/Region…; Global…; Demographics…;"), `sort: outlier_score`.

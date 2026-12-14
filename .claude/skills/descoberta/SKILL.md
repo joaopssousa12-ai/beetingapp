@@ -65,6 +65,7 @@ description: Procura e valida fontes e histórias para clips do Mic Drop (podcas
   ```
   Usar para localizar o **original completo** de cada achado: episódio, entrevista ou outras versões.
 - **vidIQ:**
+  - **Episódios longos em HD (14-12):** `vidiq_edit_media` `trim_media` com o link do YouTube e o intervalo da história: 1 crédito por corte, sai em 1080p. Usar quando a importação normal daria 360p (episódios > ~15 min). Só com créditos disponíveis.
   - A pesquisa de outliers custa 5 créditos: **só com créditos disponíveis e dentro do uso aprovado** (≈1 por ronda). Com 0 créditos, não usar.
   - A importação (`vidiq_video_upload`) é grátis.
 
