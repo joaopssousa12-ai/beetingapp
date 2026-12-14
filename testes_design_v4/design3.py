@@ -107,13 +107,22 @@ for ci, ch in enumerate(CH):
         if we <= ws: continue
         hl = os.environ.get('NOHL') != '1'
         line = ' '.join(('{\\c' + YEL + '}' + x[2] + '{\\c&HFFFFFF&}') if (k == j and hl) else x[2] for k, x in enumerate(ch))
+        st_ = os.environ.get('HLSTYLE', '')
+        if st_ == 'dim':      # active word white, the rest dimmed grey
+            line = ' '.join(x[2] if k == j else '{\\1a&H60&\\3a&H90&}' + x[2] + '{\\1a&H00&\\3a&H00&}' for k, x in enumerate(ch))
+        elif st_ == 'scale':  # active word slightly bigger
+            line = ' '.join('{\\fscx114\\fscy114}' + x[2] + '{\\fscx100\\fscy100}' if k == j else x[2] for k, x in enumerate(ch))
+        elif st_ == 'under':  # active word underlined
+            line = ' '.join('{\\u1}' + x[2] + '{\\u0}' if k == j else x[2] for k, x in enumerate(ch))
+        elif st_ == 'build':  # words appear as they are said
+            line = ' '.join(x[2] if k <= j else '{\\alpha&HFF&}' + x[2] + '{\\alpha&H00&}' for k, x in enumerate(ch))
         ass += f"Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capy})}}{line}\n"
 
 pbar_y = by - 6 if kind == 'E' else by + BH
 import os
 NOBAR = os.environ.get('NOBAR') == '1'
 BADGE = os.environ.get('BADGE') == '1'
-assf = f'{HERE}/work/{cid}_{kind}3.ass'
+assf = f'{HERE}/work/{cid}_{kind}3{os.environ.get("HLSTYLE", "")}{os.getpid()}.ass'
 open(assf, 'w').write(ass)
 bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
        f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];")
@@ -127,7 +136,7 @@ if BADGE:  # old MIC DROP badge (0.6x), centred in the black area just below the
     from PIL import Image
     b = Image.open(P + '/brand/A_badge.png').convert('RGBA'); b = b.resize((int(b.width * 0.6), int(b.height * 0.6)), Image.LANCZOS)
     o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); o.alpha_composite(b, ((W - b.width) // 2, by + BH + 28))
-    badgef = f'{HERE}/work/{cid}_badge_ov.png'; o.save(badgef)
+    badgef = f'{HERE}/work/{cid}_badge_ov{os.getpid()}.png'; o.save(badgef)
     vf = vf.replace('[m]', '[m0]') + f";movie={badgef}[bd];[m0][bd]overlay=0:0:eof_action=repeat[m]"
 
 fc = (vf + ";[m]format=yuv420p,setsar=1[main];"
