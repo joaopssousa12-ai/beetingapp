@@ -9,7 +9,7 @@ W, H = 1920, 750
 im = Image.new('RGB', (W, H), OFF); d = ImageDraw.Draw(im); d.rectangle((0, 0, W, 14), fill=Y)
 f = ImageFont.truetype(F + 'DMSerifDisplay-Regular.ttf', 230)
 fs = ImageFont.truetype(F + 'Montserrat[wght].ttf', 44); fs.set_variation_by_axes([600])
-cy = 250; s = 'mic drop'; w = d.textlength(s, font=f); wd = d.textlength('.', font=f); x = (W - w - wd) / 2
+cy = 440; s = 'mic drop'; w = d.textlength(s, font=f); wd = d.textlength('.', font=f); x = (W - w - wd) / 2
 l, t, r, bt = d.textbbox((0, 0), s, font=f); y = cy - (bt - t) / 2 - t
 d.text((x, y), s, font=f, fill=K); d.text((x + w, y), '.', font=f, fill=Y)
 ss = ' '.join('STORIES WORTH WATCHING')   # letters spaced, words one gap apart
