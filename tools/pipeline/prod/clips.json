@@ -7840,5 +7840,349 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r30_norton": {
+  "file": "R30_01_Letterman_EdwardNorton_BrandoDeNiro.mp4",
+  "src": "engine/src/r30_norton.mp4",
+  "segs": [
+   [
+    785.7,
+    809.1
+   ],
+   [
+    820.8,
+    882.2
+   ]
+  ],
+  "hook": "",
+  "chip": "EDWARD NORTON × LETTERMAN",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 800,
+   "xs": 0.0,
+   "name": "Edward Norton",
+   "title": "MY FIRST SCENE WITH|BRANDO & DE NIRO"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r30_stewart": {
+  "file": "R30_02_Conan_PatrickStewart_VivienLeigh.mp4",
+  "src": "engine/src/r30_stewart.mp4",
+  "segs": [
+   [
+    33.3,
+    49.1
+   ],
+   [
+    206.8,
+    263.3
+   ]
+  ],
+  "hook": "",
+  "chip": "PATRICK STEWART × CONAN O'BRIEN NEEDS A FRIEND",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 250,
+   "xs": 0.0,
+   "name": "Patrick Stewart",
+   "title": "WHY VIVIEN LEIGH|WAS CRYING"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r30_caine": {
+  "file": "R30_03_JonathanRoss_MichaelCaine_TonyCurtis.mp4",
+  "src": "engine/src/r30_caine.mp4",
+  "segs": [
+   [
+    5.2,
+    6.5
+   ],
+   [
+    14.1,
+    40.7
+   ],
+   [
+    45.7,
+    62.5
+   ],
+   [
+    85.5,
+    93.0
+   ],
+   [
+    94.9,
+    118.3
+   ]
+  ],
+  "hook": "",
+  "chip": "MICHAEL CAINE × THE JONATHAN ROSS SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 110,
+   "xs": 0.6,
+   "name": "Michael Caine",
+   "title": "TONY CURTIS|SAVED MY LIFE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r30_estevez": {
+  "file": "R30_04_MostlySheenius_EmilioEstevez_BurningChair.mp4",
+  "src": "engine/src/r30_sheen.mp4",
+  "segs": [
+   [
+    493.7,
+    520.2
+   ],
+   [
+    533.7,
+    545.0
+   ],
+   [
+    553.5,
+    557.5
+   ],
+   [
+    558.5,
+    562.4
+   ],
+   [
+    594.0,
+    613.0
+   ],
+   [
+    623.2,
+    629.5
+   ],
+   [
+    636.5,
+    656.2
+   ],
+   [
+    667.4,
+    672.3
+   ],
+   [
+    685.4,
+    692.6
+   ],
+   [
+    694.8,
+    703.5
+   ]
+  ],
+  "hook": "",
+  "chip": "EMILIO ESTEVEZ × MOSTLY SHEENIUS",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 640,
+   "xs": 0.0,
+   "name": "Emilio Estevez",
+   "title": "I SET FIRE TO|HIS CHAIR"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r30_rudd": {
+  "file": "R30_05_Conan_PaulRudd_WillFerrell.mp4",
+  "src": "engine/src/r30_rudd.mp4",
+  "segs": [
+   [
+    28.1,
+    41.5
+   ],
+   [
+    94.2,
+    129.0
+   ]
+  ],
+  "hook": "",
+  "chip": "PAUL RUDD × CONAN O'BRIEN NEEDS A FRIEND",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 112,
+   "xs": 0.0,
+   "name": "Paul Rudd",
+   "title": "THE LINE THAT|BROKE ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
