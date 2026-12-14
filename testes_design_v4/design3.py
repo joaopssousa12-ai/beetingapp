@@ -6,7 +6,7 @@ C1 = Editorial: image centred vertically, captions on the image, name card below
 C2 = same as C1 with name + show in the top-left corner of the image.
 E  = Chapters: chapter titles above the image, captions on the image, name top-right.
 """
-import sys, json, subprocess, re
+import sys, json, subprocess, re, os
 P = '/home/user/beetingapp/tools/pipeline'
 HERE = P + '/prod'
 cid, kind, out, cx, cwq, name, show = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7]
@@ -105,12 +105,14 @@ for ci, ch in enumerate(CH):
     for j, w in enumerate(ch):
         ws = w[0]; we = ch[j + 1][0] if j + 1 < len(ch) else en
         if we <= ws: continue
-        line = ' '.join(('{\\c' + YEL + '}' + x[2] + '{\\c&HFFFFFF&}') if k == j else x[2] for k, x in enumerate(ch))
+        hl = os.environ.get('NOHL') != '1'
+        line = ' '.join(('{\\c' + YEL + '}' + x[2] + '{\\c&HFFFFFF&}') if (k == j and hl) else x[2] for k, x in enumerate(ch))
         ass += f"Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capy})}}{line}\n"
 
 pbar_y = by - 6 if kind == 'E' else by + BH
 import os
 NOBAR = os.environ.get('NOBAR') == '1'
+BADGE = os.environ.get('BADGE') == '1'
 assf = f'{HERE}/work/{cid}_{kind}3.ass'
 open(assf, 'w').write(ass)
 bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
@@ -121,6 +123,13 @@ vf = (bgf +
       f"[bg][fg]overlay=0:{by}{bars}[v0];[v0]ass={assf}:fontsdir={P}/brand/fonts[v1];"
       f"color=c=0xFFD60A:s={W}x6:r={FPS}:d={total + 1:.3f}[bar];[v1][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={pbar_y}:shortest=1[m]")
 if NOBAR: vf = vf.split(';color=c=0xFFD60A')[0].replace('[v1]', '[m]')
+if BADGE:  # old MIC DROP badge (0.6x), centred in the black area just below the image
+    from PIL import Image
+    b = Image.open(P + '/brand/A_badge.png').convert('RGBA'); b = b.resize((int(b.width * 0.6), int(b.height * 0.6)), Image.LANCZOS)
+    o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); o.alpha_composite(b, ((W - b.width) // 2, by + BH + 28))
+    badgef = f'{HERE}/work/{cid}_badge_ov.png'; o.save(badgef)
+    vf = vf.replace('[m]', '[m0]') + f";movie={badgef}[bd];[m0][bd]overlay=0:0:eof_action=repeat[m]"
+
 fc = (vf + ";[m]format=yuv420p,setsar=1[main];"
       f"[2:v]scale={W}:{H},setsar=1,fps={FPS},format=yuv420p[cov];"
       f"anullsrc=r=48000:cl=stereo,atrim=duration={1 / FPS:.4f}[sil];[1:a]aformat=channel_layouts=stereo[a];"
