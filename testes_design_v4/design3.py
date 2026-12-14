@@ -109,6 +109,8 @@ for ci, ch in enumerate(CH):
         ass += f"Dialogue: 1,{ts(ws)},{ts(we)},Cap,,0,0,0,,{{\\pos({W // 2},{capy})}}{line}\n"
 
 pbar_y = by - 6 if kind == 'E' else by + BH
+import os
+NOBAR = os.environ.get('NOBAR') == '1'
 assf = f'{HERE}/work/{cid}_{kind}3.ass'
 open(assf, 'w').write(ass)
 bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
@@ -118,6 +120,7 @@ vf = (bgf +
       f"null[fg];"
       f"[bg][fg]overlay=0:{by}{bars}[v0];[v0]ass={assf}:fontsdir={P}/brand/fonts[v1];"
       f"color=c=0xFFD60A:s={W}x6:r={FPS}:d={total + 1:.3f}[bar];[v1][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={pbar_y}:shortest=1[m]")
+if NOBAR: vf = vf.split(';color=c=0xFFD60A')[0].replace('[v1]', '[m]')
 fc = (vf + ";[m]format=yuv420p,setsar=1[main];"
       f"[2:v]scale={W}:{H},setsar=1,fps={FPS},format=yuv420p[cov];"
       f"anullsrc=r=48000:cl=stereo,atrim=duration={1 / FPS:.4f}[sil];[1:a]aformat=channel_layouts=stereo[a];"
