@@ -9,7 +9,7 @@ E  = Chapters: chapter titles above the image, captions on the image, name top-r
 import sys, json, subprocess, re
 P = '/home/user/beetingapp/tools/pipeline'
 HERE = P + '/prod'
-cid, kind, out, cx, cwq, name, show = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), int(sys.argv[5]), sys.argv[6], sys.argv[7]
+cid, kind, out, cx, cwq, name, show = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7]
 chapters = json.loads(sys.argv[8]) if len(sys.argv) > 8 else []
 c = json.load(open(HERE + '/clips.json'))[cid]
 seg0 = c['segs'][0][0]
@@ -48,7 +48,10 @@ def sentence(t, first):
     return t[:1].upper() + t[1:] if first else t
 
 
-cw = min(sw, cwq) // 2 * 2
+# CW: pixels, a fraction of the source width (e.g. 0.52), or 'auto':
+# standard (14-12): HD/720p (height >= 720) -> 0.52 of width (Fallon zoom); lower -> full width, no zoom
+cwq = (0.52 if sh >= 720 else 1.0) if cwq == 'auto' else float(cwq)
+cw = int(min(sw, cwq * sw if cwq <= 1 else cwq)) // 2 * 2
 BH = int(round(W * sh / cw / 2)) * 2
 by = (H - BH) // 2 + (40 if kind == 'E' else -40)
 x0 = max(0, min(sw - cw, int(cx * sw - cw / 2)))
@@ -64,7 +67,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 """
 head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,2,2,80,80,0,1\n"
          "Style: Nm,Inter Display Black,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1,0,0,0,100,100,4,0,1,2,2,7,0,0,0,1\n"
-         "Style: Sg,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
+         "Style: Sg,Inter Display Medium,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,0,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Sh,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
