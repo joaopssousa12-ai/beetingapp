@@ -56,10 +56,10 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **V4 [HIPÓTESE]** História real na 1.ª pessoa com a frase-choque como título (até 1M+; 4 contas). Nunca testado: proposta de teste de hook.
 - **V5 [HIPÓTESE]** Título grande no primeiro frame + legendas dinâmicas: já fazemos; não mudar a identidade sem aprovação.
 Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais_2026-12-15.md` (2 pesquisas vidIQ, 61 breakouts, 30 dias).
-- **V6 [HIPÓTESE forte]** Lenda conta história sobre outra lenda (dois nomes famosos): ≥12 clips, ≥10 contas, 100k–6,5M. Reforça V1/A8/A11. Teste T7.
+- **V6 [HIPÓTESE forte]** Lenda conta história sobre outra lenda (dois nomes famosos): ≥12 clips, ≥10 contas, 100k–6,5M. Reforça V1/A8/A11. Teste T10.
 - **V3+ [HIPÓTESE]** Onda de morte do Michael Caine (01-12): ≥4 contas, até 6,5M. Proposta: protocolo "tributo" (aprovação).
-- **V7 [HIPÓTESE]** Podcasts UK de celebridades (Alan Carr, Romesh, Walliams, Life in Film) em páginas de fãs: 5 clips, 5 contas, 123k–611k. Teste T8.
-- **V8 [HIPÓTESE]** Reencontros com celebridade (McIntyre's Big Show, BBC, 0,85–5,2M): teste T6.
+- **V7 [HIPÓTESE]** Podcasts UK de celebridades (Alan Carr, Romesh, Walliams, Life in Film) em páginas de fãs: 5 clips, 5 contas, 123k–611k. Teste T11.
+- **V8 [HIPÓTESE]** Reencontros com celebridade (McIntyre's Big Show, BBC, 0,85–5,2M): teste T9.
 - **V9 [HIPÓTESE]** Veteranos/gerações antigas com dignidade (4 clips, 4 contas, até 783k). O nosso D-Day fez 57 (abertura lenta): testar só com abertura de impacto (T5).
 
 ### Propostas para aprovação (não aplicadas)
@@ -152,6 +152,9 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - [PENDENTE] Se o enquadramento com faixas pretas ou o corte vertical em ecrã cheio muda a retenção nos primeiros segundos.
 
 ## Hipóteses a testar
+- **T9 — Reencontros com celebridade** (15-12, estudo V8): 2 clips McIntyre's Big Show vs mediana da ronda; views e seguidores/1 000.
+- **T10 — Dois nomes famosos vs um** (15-12, V6): marcar clips com 2 lendas vs 1; mediana de views e % visto.
+- **T11 — Podcasts UK vs talk shows US** (15-12, V7): 2 clips de podcasts britânicos vs mediana.
 - [HIPÓTESE H1] Histórias com **nome muito conhecido + mistério no início + desfecho** retêm e convertem acima da média da conta.
 - [HIPÓTESE H2] Começar o clip na frase mais intrigante (sem setup) sobe a retenção aos 3 s.
 - [HIPÓTESE H3] Vídeos curtos de comédia (30–60 s) retêm mais em % visto, mas convertem menos do que histórias longas.

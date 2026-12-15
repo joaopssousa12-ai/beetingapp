@@ -76,9 +76,9 @@
 
 ## 7. Testes propostos (parâmetros livres, para as próximas rondas)
 
-- **T6 — Reencontros com celebridade:** 2 clips McIntyre Big Show vs mediana da ronda; métrica: views e seguidores por 1 000.
-- **T7 — Dois nomes famosos vs um:** marcar nas próximas rondas os clips com 2 lendas (contador + alvo) vs 1; métrica: mediana de views e % visto.
-- **T8 — Podcasts UK:** 2 clips de podcasts britânicos (Alan Carr / Romesh / Life in Film) vs talk shows americanos.
+- **T9 — Reencontros com celebridade:** 2 clips McIntyre Big Show vs mediana da ronda; métrica: views e seguidores por 1 000.
+- **T10 — Dois nomes famosos vs um:** marcar nas próximas rondas os clips com 2 lendas (contador + alvo) vs 1; métrica: mediana de views e % visto.
+- **T11 — Podcasts UK:** 2 clips de podcasts britânicos (Alan Carr / Romesh / Life in Film) vs talk shows americanos.
 
 ## 8. Riscos
 
