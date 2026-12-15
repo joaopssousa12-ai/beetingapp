@@ -8349,8 +8349,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 190,
-   "xs": 0,
+   "t": 199,
+   "xs": -0.27,
    "name": "Dennis Hopper",
    "title": "NOT BETTER.|JUST SMARTER"
   },
@@ -8409,8 +8409,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 50,
-   "xs": 0,
+   "t": 54,
+   "xs": 0.6,
    "name": "Jilly Cooper",
    "title": "SEAN CONNERY|KISSED ME"
   },
