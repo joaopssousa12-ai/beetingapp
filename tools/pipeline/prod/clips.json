@@ -8184,5 +8184,249 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r31_moore": {
+  "file": "R31_01_DickCavett_RogerMoore_BrookeBond.mp4",
+  "src": "engine/src/r31_moore.mp4",
+  "segs": [
+   [
+    302.4,
+    321.9
+   ],
+   [
+    195.5,
+    226.2
+   ]
+  ],
+  "hook": "",
+  "chip": "ROGER MOORE × DICK CAVETT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 205,
+   "xs": 0,
+   "name": "Roger Moore",
+   "title": "MY NAME IS|BROOKE BOND"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r31_hopwayne": {
+  "file": "R31_02_DickCavett_DennisHopper_JohnWayneSecret.mp4",
+  "src": "engine/src/r31_hopper.mp4",
+  "segs": [
+   [
+    272.6,
+    335.3
+   ]
+  ],
+  "hook": "",
+  "chip": "DENNIS HOPPER × DICK CAVETT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 285,
+   "xs": 0,
+   "name": "Dennis Hopper",
+   "title": "JOHN WAYNE'S|SECRET TRICK"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r31_hophath": {
+  "file": "R31_03_DickCavett_DennisHopper_JustSmarter.mp4",
+  "src": "engine/src/r31_hopper.mp4",
+  "segs": [
+   [
+    31.2,
+    35.1
+   ],
+   [
+    113.1,
+    128.4
+   ],
+   [
+    140.6,
+    149.3
+   ],
+   [
+    179.9,
+    205.6
+   ]
+  ],
+  "hook": "",
+  "chip": "DENNIS HOPPER × DICK CAVETT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 190,
+   "xs": 0,
+   "name": "Dennis Hopper",
+   "title": "NOT BETTER.|JUST SMARTER"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r31_cooper": {
+  "file": "R31_04_LateLateShow_JillyCooper_ConneryKiss.mp4",
+  "src": "engine/src/r31_cooper.mp4",
+  "segs": [
+   [
+    8.7,
+    13.5
+   ],
+   [
+    15.1,
+    94.2
+   ]
+  ],
+  "hook": "",
+  "chip": "JILLY COOPER × THE LATE LATE SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 50,
+   "xs": 0,
+   "name": "Jilly Cooper",
+   "title": "SEAN CONNERY|KISSED ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
