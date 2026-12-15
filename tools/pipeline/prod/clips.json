@@ -8716,5 +8716,273 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r33_cainedietrich": {
+  "file": "R33_01_GrahamNorton_MichaelCaine_MarleneDietrich.mp4",
+  "src": "engine/src/r33_cainefreeman.mp4",
+  "segs": [
+   [
+    90.5,
+    161.4
+   ]
+  ],
+  "hook": "",
+  "chip": "MICHAEL CAINE × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 112,
+   "xs": 0,
+   "name": "Michael Caine",
+   "title": "MARLENE DIETRICH|TOLD ME OFF"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r33_cainehanks": {
+  "file": "R33_02_GrahamNorton_MichaelCaine_MyCocaine.mp4",
+  "src": "engine/src/r33_cainehanks.mp4",
+  "segs": [
+   [
+    52.8,
+    128.2
+   ]
+  ],
+  "hook": "",
+  "chip": "MICHAEL CAINE × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 58,
+   "xs": 0,
+   "name": "Michael Caine",
+   "title": "THEY THOUGHT I|WAS A DEALER"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r33_stamos": {
+  "file": "R33_03_ClubRandom_JohnStamos_SinatraSmokeOne.mp4",
+  "src": "engine/src/r33_stamos.mp4",
+  "segs": [
+   [
+    199.7,
+    212.6
+   ],
+   [
+    223.1,
+    236.6
+   ],
+   [
+    238.2,
+    244.6
+   ],
+   [
+    247.2,
+    259.1
+   ],
+   [
+    266.6,
+    283.0
+   ],
+   [
+    283.3,
+    322.2
+   ]
+  ],
+  "hook": "",
+  "chip": "JOHN STAMOS × CLUB RANDOM",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 250,
+   "xs": -0.27,
+   "name": "John Stamos",
+   "title": "FRANK SINATRA|CALLED MY NAME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r33_bridges": {
+  "file": "R33_04_WouldILieToYou_KevinBridges_BoughtAHorse.mp4",
+  "src": "engine/src/r33_bridges.mp4",
+  "segs": [
+   [
+    4.4,
+    14.4
+   ],
+   [
+    23.4,
+    31.2
+   ],
+   [
+    39.2,
+    43.7
+   ],
+   [
+    57.7,
+    63.5
+   ],
+   [
+    68.1,
+    70.5
+   ],
+   [
+    351.7,
+    389.6
+   ],
+   [
+    434.3,
+    441.0
+   ]
+  ],
+  "hook": "",
+  "chip": "KEVIN BRIDGES × WOULD I LIE TO YOU?",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 62,
+   "xs": 0,
+   "name": "Kevin Bridges",
+   "title": "I ACCIDENTALLY|BOUGHT A HORSE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
