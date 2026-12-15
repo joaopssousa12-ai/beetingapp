@@ -8984,5 +8984,189 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r33_schneider": {
+  "file": "R33_05_Heretics_RobSchneider_RichardDreyfuss.mp4",
+  "src": "engine/src/r33_schneider.mp4",
+  "segs": [
+   [
+    111.3,
+    121.95
+   ],
+   [
+    137.7,
+    216.4
+   ]
+  ],
+  "hook": "",
+  "chip": "ROB SCHNEIDER × HERETICS",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 165,
+   "xs": -0.27,
+   "name": "Rob Schneider",
+   "title": "WHAT DREYFUSS|TOLD ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r33_mccarthy": {
+  "file": "R33_06_LateShow_MelissaMcCarthy_BarbraStreisand.mp4",
+  "src": "engine/src/r33_mccarthy.mp4",
+  "segs": [
+   [
+    408.5,
+    435.0
+   ],
+   [
+    466.7,
+    483.0
+   ],
+   [
+    497.0,
+    518.5
+   ],
+   [
+    527.2,
+    558.1
+   ]
+  ],
+  "hook": "",
+  "chip": "MELISSA MCCARTHY × THE LATE SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 510,
+   "xs": -0.27,
+   "name": "Melissa McCarthy",
+   "title": "BARBRA STREISAND|CALLED ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r33_romesh": {
+  "file": "R33_07_McIntyreBigShow_Romesh_FirstGirlfriend.mp4",
+  "src": "engine/src/r33_romesh.mp4",
+  "segs": [
+   [
+    161.3,
+    245.5
+   ]
+  ],
+  "hook": "",
+  "chip": "ROMESH RANGANATHAN × MICHAEL MCINTYRE'S BIG SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 205,
+   "xs": 0,
+   "name": "Romesh",
+   "title": "MY SCHOOL CRUSH|CAME BACK"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }

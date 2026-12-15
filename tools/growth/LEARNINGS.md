@@ -30,6 +30,10 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - A medir pela `semana`: a retenção e os seguidores por appeal (40+, Broad, Younger) e se os 40+ appeal confirmam a vantagem esperada. Para já é [HIPÓTESE], com base no público atual (83% com 45+).
 
 ### Registo de experiências
+- **T12 (hook escrito no 1.º frame, aprovado 15-12)** — ativo desde R33. Com texto: R33_01 (Caine/Dietrich) e R33_04 (Bridges/cavalo). Comparação sem texto: R33_02 (Caine/Hanks) e R33_03 (Stamos/Sinatra). Métrica: retenção 3 s/10 s e % visto. Ler 7 dias após publicação. [TESTE]
+- **T9 (reencontros McIntyre's Big Show)** — ativo desde R33: R33_07 (Romesh). Comparar com a mediana das lendas. [TESTE]
+- **T10 (dois nomes vs um)** — R33: dois nomes = R33_01, R33_02, R33_03, R33_05, R33_06; um nome = R33_04, R33_07. [TESTE]
+- **Teste "Terra" (pedido do utilizador 15-12)** — 3 clips de paisagens (CC BY, sem música; música posta pelo utilizador na app): TERRA_01 (auroras, voz 14a), TERRA_02 (outono), TERRA_03 (Alpes). Métricas: views, seguidores/1000 views vs mediana das lendas. Fora da identidade da marca: só teste. [TESTE]
 *Uma variável por teste; no máximo 2 ativos por ronda; leitura aos 7 dias. Estados: ativo · ler · mantido · rejeitado · inconclusivo · reavaliar. **Um teste concluído (mantido ou rejeitado) não se repete sem justificação escrita.***
 
 | ID | Hipótese | Variável única | Clips de teste (ficheiro) | Comparação | Métrica principal | Estado | Resultado |
