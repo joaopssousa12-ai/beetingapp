@@ -76,6 +76,8 @@ head += ("Style: Cap,Lora MD Bold,{CAPSZ},&H00FFFFFF,&H00FFFFFF,&H00000000,&H960
          "Style: Sh,Inter Display,32,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,-1,0,0,0,100,100,2,0,1,2,2,7,0,0,0,1\n"
          "Style: Num,Inter Display Black,34,&H000AD6FF,&H000AD6FF,&H00000000,&H00000000,-1,0,0,0,100,100,6,0,1,2,1,7,0,0,0,1\n"
          "Style: Chap,Anton,88,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,3,1,7,0,0,0,1\n"
+         "Style: HkW,Anton,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,4,2,2,40,40,0,1\n"
+         "Style: HkY,Anton,86,&H000AD6FF,&H000AD6FF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,4,2,2,40,40,0,1\n"
          "Style: Nr,Inter Display,30,&H00E6E6E6,&H00E6E6E6,&H00000000,&H00000000,-1,0,0,0,100,100,3,0,1,2,1,9,0,0,0,1\n")
 ass = head.replace('{SGB}', '-1' if os.environ.get('SG_BOLD', '1' if kind == 'C3' else '0') == '1' else '0').replace('{SGSIZE}', os.environ.get('SG_SIZE', '37' if kind == 'C3' else '32')).replace('{SGFONT}', os.environ.get('SG_FONT', 'Inter Display' if kind == 'C3' else 'Inter Display Medium')).replace('{SGOUT}', '&H00FFFFFF' if os.environ.get('SG_OUT') == 'white' else '&H00000000').replace('{CAPSZ}', '75' if kind == 'C3' else '62') + "\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
 bars = ''
@@ -98,6 +100,14 @@ else:
         ass += (f"Dialogue: 2,{ts(st)},{ts(en)},Chap,,0,0,0,,{{\\pos(56,{by - 142})\\clip(0,{by - 156},{W},{by - 8})"
                 f"\\move(56,{by - 40},56,{by - 142},0,260)}}{ch['title'].upper()}\n")
 CH = chunks(6, 0.6)
+# T12 (15-12, aprovado): promessa da historia escrita no inicio, so com HOOK="LINHA1|LINHA2"
+HOOK = os.environ.get('HOOK', '')
+if HOOK and not FULL:
+    l1, _, l2 = HOOK.partition('|')
+    hs = float(os.environ.get('HOOK_SEC', '3.5'))
+    ass += (f"Dialogue: 3,{ts(0.1)},{ts(hs)},HkW,,0,0,0,,{{\\an2\\pos({W // 2},{by - (110 if l2 else 40)})\\fad(0,250)}}{l1.upper()}\n")
+    if l2:
+        ass += (f"Dialogue: 3,{ts(0.1)},{ts(hs)},HkY,,0,0,0,,{{\\an2\\pos({W // 2},{by - 30})\\fad(0,250)}}{l2.upper()}\n")
 capy = 1400 if FULL else by + int(BH * 0.80)
 for ci, ch in enumerate(CH):
     en = ch[-1][1] + 0.2 if ci == len(CH) - 1 else min(ch[-1][1] + 0.2, CH[ci + 1][0][0])

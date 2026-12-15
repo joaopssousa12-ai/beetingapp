@@ -323,3 +323,5 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
   - comando: `testes_design_v4/design3.py <ID> C3 <saída> <cx> auto "<Nome>" "<Programa>"` (os valores acima já são os de origem para C3). Escolher `cx` para centrar a pessoa;
   - medir na semana seguinte (tempo médio visto e % até ao fim) contra a semana anterior.
 - **Nome do programa (14-12, utilizador):** "on Programa" em amarelo, Inter Display **Bold**, tamanho **37**, contorno preto (opção C). Já é o valor de origem do `design3.py` para C3.
+- **Protocolo "tributo" (15-12, utilizador aprovou):** quando morre uma lenda, preparar no próprio dia 1–2 clips de histórias dela (o melhor material disponível, tom respeitoso, sem "RIP" oportunista sem história) para o utilizador publicar em 24–48 h. Origem: estudo de virais 15-12 (V3+).
+- **Teste A/B de texto no 1.º frame (15-12, utilizador aprovou):** em 2 clips de uma ronda, a promessa da história escrita no início (curta, estilo da marca); 2 clips comparáveis sem texto. O padrão (sem hook escrito) mantém-se nos restantes até haver leitura do teste (T12).

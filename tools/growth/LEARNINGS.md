@@ -64,8 +64,7 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 
 ### Propostas para aprovação (não aplicadas)
 *Mudanças a regras, à identidade visual, ao pipeline, às ferramentas, às séries ou ao volume que os dados sugerem. Só passam a regra com aprovação do utilizador (registo no REGRAS.md com data).*
-- **(15-12)** Protocolo "tributo": quando morre uma lenda, preparar 1–2 clips no próprio dia para publicar em 24–48 h (estudo 15-12, V3+).
-- **(15-12)** Teste A/B de texto com a promessa da história no 1.º frame (2+2 clips); contraria a direção de 14-12, só com aprovação (V4).
+- (15-12) Protocolo "tributo" e teste A/B de texto no 1.º frame: **aprovados a 15-12** (REGRAS). Teste = T12.
 
 ## Qualidade dos dados (TikTok Social MCP)
 - [CONFIRMADO] Por vídeo há dados fiáveis de: views, gostos, comentários, partilhas, favoritos, tempo médio visto, % visto até ao fim, curva de retenção segundo a segundo, origem do tráfego e novos seguidores.
