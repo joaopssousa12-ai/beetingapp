@@ -55,10 +55,17 @@ Estudo de 10-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **V3 [HIPÓTESE]** Onda reativa quando morre uma lenda (Michael Caine, 3 contas). Nunca testado por nós.
 - **V4 [HIPÓTESE]** História real na 1.ª pessoa com a frase-choque como título (até 1M+; 4 contas). Nunca testado: proposta de teste de hook.
 - **V5 [HIPÓTESE]** Título grande no primeiro frame + legendas dinâmicas: já fazemos; não mudar a identidade sem aprovação.
+Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais_2026-12-15.md` (2 pesquisas vidIQ, 61 breakouts, 30 dias).
+- **V6 [HIPÓTESE forte]** Lenda conta história sobre outra lenda (dois nomes famosos): ≥12 clips, ≥10 contas, 100k–6,5M. Reforça V1/A8/A11. Teste T7.
+- **V3+ [HIPÓTESE]** Onda de morte do Michael Caine (01-12): ≥4 contas, até 6,5M. Proposta: protocolo "tributo" (aprovação).
+- **V7 [HIPÓTESE]** Podcasts UK de celebridades (Alan Carr, Romesh, Walliams, Life in Film) em páginas de fãs: 5 clips, 5 contas, 123k–611k. Teste T8.
+- **V8 [HIPÓTESE]** Reencontros com celebridade (McIntyre's Big Show, BBC, 0,85–5,2M): teste T6.
+- **V9 [HIPÓTESE]** Veteranos/gerações antigas com dignidade (4 clips, 4 contas, até 783k). O nosso D-Day fez 57 (abertura lenta): testar só com abertura de impacto (T5).
 
 ### Propostas para aprovação (não aplicadas)
 *Mudanças a regras, à identidade visual, ao pipeline, às ferramentas, às séries ou ao volume que os dados sugerem. Só passam a regra com aprovação do utilizador (registo no REGRAS.md com data).*
-- (nenhuma em aberto)
+- **(15-12)** Protocolo "tributo": quando morre uma lenda, preparar 1–2 clips no próprio dia para publicar em 24–48 h (estudo 15-12, V3+).
+- **(15-12)** Teste A/B de texto com a promessa da história no 1.º frame (2+2 clips); contraria a direção de 14-12, só com aprovação (V4).
 
 ## Qualidade dos dados (TikTok Social MCP)
 - [CONFIRMADO] Por vídeo há dados fiáveis de: views, gostos, comentários, partilhas, favoritos, tempo médio visto, % visto até ao fim, curva de retenção segundo a segundo, origem do tráfego e novos seguidores.
