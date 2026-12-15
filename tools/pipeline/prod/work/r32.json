@@ -9,7 +9,7 @@
    ]
   ],
   "hook": "",
-  "chip": "MATT DAMON \u00d7 CONAN NEEDS A FRIEND",
+  "chip": "MATT DAMON × CONAN NEEDS A FRIEND",
   "mode": "crop",
   "cropw": 1200,
   "notrack": true,
@@ -59,7 +59,7 @@
    ]
   ],
   "hook": "",
-  "chip": "NATHAN LANE \u00d7 HOWARD STERN",
+  "chip": "NATHAN LANE × HOWARD STERN",
   "mode": "crop",
   "cropw": 1200,
   "notrack": true,
@@ -101,7 +101,7 @@
    ]
   ],
   "hook": "",
-  "chip": "TOM HARDY \u00d7 JONATHAN ROSS",
+  "chip": "TOM HARDY × JONATHAN ROSS",
   "mode": "crop",
   "cropw": 1200,
   "notrack": true,
@@ -127,8 +127,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 440,
-   "xs": 0,
+   "t": 478,
+   "xs": -0.85,
    "name": "Tom Hardy",
    "title": "I SAW BATMAN|AND FROZE"
   }
@@ -143,7 +143,7 @@
    ]
   ],
   "hook": "",
-  "chip": "SHARON STONE \u00d7 JIMMY KIMMEL",
+  "chip": "SHARON STONE × JIMMY KIMMEL",
   "mode": "crop",
   "cropw": 1200,
   "notrack": true,
@@ -169,8 +169,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 420,
-   "xs": 0,
+   "t": 404,
+   "xs": 0.27,
    "name": "Sharon Stone",
    "title": "STEVIE WONDER|SAID THIS"
   }
@@ -185,7 +185,7 @@
    ]
   ],
   "hook": "",
-  "chip": "SEAN BEAN \u00d7 JONATHAN ROSS",
+  "chip": "SEAN BEAN × JONATHAN ROSS",
   "mode": "crop",
   "cropw": 1200,
   "notrack": true,

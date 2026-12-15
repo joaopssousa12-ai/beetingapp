@@ -8585,8 +8585,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 440,
-   "xs": 0,
+   "t": 478,
+   "xs": -0.85,
    "name": "Tom Hardy",
    "title": "I SAW BATMAN|AND FROZE"
   },
@@ -8641,8 +8641,8 @@
    "z": 0.5,
    "y0": 240,
    "ac": "lum",
-   "t": 420,
-   "xs": 0,
+   "t": 404,
+   "xs": 0.27,
    "name": "Sharon Stone",
    "title": "STEVIE WONDER|SAID THIS"
   },
