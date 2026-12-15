@@ -8428,5 +8428,293 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r32_damon": {
+  "file": "R32_01_ConanNeedsAFriend_MattDamon_ClintUnforgiven.mp4",
+  "src": "engine/src/r32_damon.mp4",
+  "segs": [
+   [
+    237.4,
+    308.3
+   ]
+  ],
+  "hook": "",
+  "chip": "MATT DAMON × CONAN NEEDS A FRIEND",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 260,
+   "xs": 0,
+   "name": "Matt Damon",
+   "title": "CLINT EASTWOOD|TAUGHT ME THIS"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r32_lane": {
+  "file": "R32_02_HowardStern_NathanLane_RobinWilliams.mp4",
+  "src": "engine/src/r32_lane.mp4",
+  "segs": [
+   [
+    5.1,
+    18.3
+   ],
+   [
+    53.4,
+    103.7
+   ],
+   [
+    249.0,
+    266.8
+   ]
+  ],
+  "hook": "",
+  "chip": "NATHAN LANE × HOWARD STERN",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 60,
+   "xs": 0,
+   "name": "Nathan Lane",
+   "title": "ROBIN WILLIAMS|PROTECTED ME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r32_hardy": {
+  "file": "R32_03_JonathanRoss_TomHardy_ChristianBale.mp4",
+  "src": "engine/src/r32_hardy.mp4",
+  "segs": [
+   [
+    431.5,
+    490.0
+   ]
+  ],
+  "hook": "",
+  "chip": "TOM HARDY × JONATHAN ROSS",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 440,
+   "xs": 0,
+   "name": "Tom Hardy",
+   "title": "I SAW BATMAN|AND FROZE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r32_stone": {
+  "file": "R32_04_JimmyKimmel_SharonStone_StevieWonder.mp4",
+  "src": "engine/src/r32_stone.mp4",
+  "segs": [
+   [
+    397.9,
+    459.3
+   ]
+  ],
+  "hook": "",
+  "chip": "SHARON STONE × JIMMY KIMMEL",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 420,
+   "xs": 0,
+   "name": "Sharon Stone",
+   "title": "STEVIE WONDER|SAID THIS"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r32_bean": {
+  "file": "R32_05_JonathanRoss_SeanBean_MrBeanLetter.mp4",
+  "src": "engine/src/r32_bean.mp4",
+  "segs": [
+   [
+    281.8,
+    311.6
+   ]
+  ],
+  "hook": "",
+  "chip": "SEAN BEAN × JONATHAN ROSS",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 300,
+   "xs": 0,
+   "name": "Sean Bean",
+   "title": "THE WRONG|MR BEAN"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
