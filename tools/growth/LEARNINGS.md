@@ -30,6 +30,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - A medir pela `semana`: a retenção e os seguidores por appeal (40+, Broad, Younger) e se os 40+ appeal confirmam a vantagem esperada. Para já é [HIPÓTESE], com base no público atual (83% com 45+).
 
 ### Registo de experiências
+
+- 16-12 R34 (8 clips, podcasts/talk shows novos: Armchair Expert, Club Shay Shay, Louis Theroux Podcast, Graham Bensinger + Jonathan Ross): sem teste de variável; comparação de fontes novas vs Graham Norton/Kimmel. Ler 7 dias após publicação.
 - **T12 (hook escrito no 1.º frame, aprovado 15-12)** — ativo desde R33. Com texto: R33_01 (Caine/Dietrich) e R33_04 (Bridges/cavalo). Comparação sem texto: R33_02 (Caine/Hanks) e R33_03 (Stamos/Sinatra). Métrica: retenção 3 s/10 s e % visto. Ler 7 dias após publicação. [TESTE]
 - **T9 (reencontros McIntyre's Big Show)** — ativo desde R33: R33_07 (Romesh). Comparar com a mediana das lendas. [TESTE]
 - **T10 (dois nomes vs um)** — R33: dois nomes = R33_01, R33_02, R33_03, R33_05, R33_06; um nome = R33_04, R33_07. [TESTE]

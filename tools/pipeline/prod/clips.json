@@ -9168,5 +9168,493 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r34_dtweinstein": {
+  "file": "R34_01_ArmchairExpert_GuillermoDelToro_CameronWeinstein.mp4",
+  "src": "engine/src/r34_deltoro.mp4",
+  "segs": [
+   [
+    48.1,
+    56.5
+   ],
+   [
+    58.6,
+    107.95
+   ],
+   [
+    121.7,
+    131.4
+   ]
+  ],
+  "hook": "",
+  "chip": "GUILLERMO DEL TORO × ARMCHAIR EXPERT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 65,
+   "xs": 0.27,
+   "name": "Guillermo del Toro",
+   "title": "CAMERON NEARLY|HIT WEINSTEIN"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_dtkidnap": {
+  "file": "R34_02_ArmchairExpert_GuillermoDelToro_KidnappingCameron.mp4",
+  "src": "engine/src/r34_deltoro.mp4",
+  "segs": [
+   [
+    197.2,
+    266.6
+   ]
+  ],
+  "hook": "",
+  "chip": "GUILLERMO DEL TORO × ARMCHAIR EXPERT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 220,
+   "xs": 0.55,
+   "name": "Guillermo del Toro",
+   "title": "MY DAD WAS|KIDNAPPED"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_eastwood": {
+  "file": "R34_03_ArmchairExpert_ScottEastwood_ClintCostner.mp4",
+  "src": "engine/src/r34_eastwood.mp4",
+  "segs": [
+   [
+    467.4,
+    554.9
+   ]
+  ],
+  "hook": "",
+  "chip": "SCOTT EASTWOOD × ARMCHAIR EXPERT",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 500,
+   "xs": 0,
+   "name": "Scott Eastwood",
+   "title": "MY DAD SENT|COSTNER HOME"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_mills": {
+  "file": "R34_04_ClubShayShay_StephanieMills_MichaelJackson.mp4",
+  "src": "engine/src/r34_mj.mp4",
+  "segs": [
+   [
+    22.7,
+    68.9
+   ],
+   [
+    69.6,
+    82.6
+   ],
+   [
+    118.7,
+    142.6
+   ]
+  ],
+  "hook": "",
+  "chip": "STEPHANIE MILLS × CLUB SHAY SHAY",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 55,
+   "xs": 0,
+   "name": "Stephanie Mills",
+   "title": "I LIVED WITH|MICHAEL JACKSON"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_barkley": {
+  "file": "R34_05_ClubShayShay_CharlesBarkley_LarryBirdDrJ.mp4",
+  "src": "engine/src/r34_barkley.mp4",
+  "segs": [
+   [
+    0.0,
+    12.9
+   ],
+   [
+    24.4,
+    93.8
+   ]
+  ],
+  "hook": "",
+  "chip": "CHARLES BARKLEY × CLUB SHAY SHAY",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 50,
+   "xs": 0.27,
+   "name": "Charles Barkley",
+   "title": "LARRY BIRD vs|DR. J FIGHT"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_hammond": {
+  "file": "R34_06_JonathanRoss_AlisonHammond_MuhammadAli.mp4",
+  "src": "engine/src/r34_hammond.mp4",
+  "segs": [
+   [
+    61.7,
+    106.6
+   ],
+   [
+    123.3,
+    142.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ALISON HAMMOND × THE JONATHAN ROSS SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 85,
+   "xs": -0.2,
+   "name": "Alison Hammond",
+   "title": "MY DAD GUARDED|MUHAMMAD ALI"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_penn": {
+  "file": "R34_07_LouisTheroux_SeanPenn_MacauJail.mp4",
+  "src": "engine/src/r34_penn.mp4",
+  "segs": [
+   [
+    28.5,
+    53.6
+   ],
+   [
+    55.1,
+    61.3
+   ],
+   [
+    130.1,
+    184.9
+   ],
+   [
+    215.6,
+    219.1
+   ]
+  ],
+  "hook": "",
+  "chip": "SEAN PENN × THE LOUIS THEROUX PODCAST",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 216,
+   "xs": 0,
+   "name": "Sean Penn",
+   "title": "I ESCAPED|FROM JAIL"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r34_sheen": {
+  "file": "R34_08_GrahamBensinger_CharlieSheen_TomCruise.mp4",
+  "src": "engine/src/r34_sheen.mp4",
+  "segs": [
+   [
+    254.5,
+    299.9
+   ],
+   [
+    351.4,
+    393.1
+   ]
+  ],
+  "hook": "",
+  "chip": "CHARLIE SHEEN × GRAHAM BENSINGER",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 375,
+   "xs": 0.0,
+   "name": "Charlie Sheen",
+   "title": "TOM CRUISE TOOK|MY ROLE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
