@@ -1,0 +1,250 @@
+{
+ "read_at": "2026-12-19T13:22Z",
+ "note": "resumo da leitura account_user_post_list_get (página 1, 20 vídeos)",
+ "account": {
+  "followers_count": 598,
+  "followers_daily": {
+   "12-12": 295,
+   "12-13": 353,
+   "12-14": 384,
+   "12-15": 407,
+   "12-16": 424,
+   "12-17": 488,
+   "12-18": "[PENDENTE]"
+  },
+  "audience_ages": {
+   "55+": 0.563,
+   "45-54": 0.274,
+   "35-44": 0.106,
+   "25-34": 0.04,
+   "18-24": 0.017
+  },
+  "countries": {
+   "GB": 0.553,
+   "IE": 0.078,
+   "DE": 0.025
+  }
+ },
+ "videos": [
+  {
+   "item_id": "7719997428514016534",
+   "clip": "Tom Hardy/Bale (R32_03, Jonathan Ross)",
+   "dur": 58.6,
+   "views": 272358,
+   "avg_watch": 34.28,
+   "full_rate": 0.3798,
+   "shares": 233,
+   "favorites": 429,
+   "new_followers": 108
+  },
+  {
+   "item_id": "7720349455366573334",
+   "clip": "Tom Cruise/Paul Newman",
+   "dur": 84.4,
+   "views": 34255,
+   "avg_watch": 40.46,
+   "full_rate": 0.2513,
+   "shares": 7,
+   "favorites": 26,
+   "new_followers": 19
+  },
+  {
+   "item_id": "7719969709327764758",
+   "clip": "Robin Williams/Birdcage (Howard Stern)",
+   "dur": 81.4,
+   "views": 19380,
+   "avg_watch": 25.75,
+   "full_rate": 0.103,
+   "shares": 3,
+   "favorites": 45,
+   "new_followers": 18
+  },
+  {
+   "item_id": "7720014557632007446",
+   "clip": "Sean Bean/Mr Bean (Jonathan Ross)",
+   "dur": 29.8,
+   "views": 16759,
+   "avg_watch": 17.94,
+   "full_rate": 0.3326,
+   "shares": 1,
+   "favorites": 7,
+   "new_followers": 9
+  },
+  {
+   "item_id": "7720376563283348758",
+   "clip": "Sean Penn/Macau (R34_07, Louis Theroux)",
+   "dur": 89.7,
+   "views": 9152,
+   "avg_watch": 29.34,
+   "full_rate": 0.1398,
+   "shares": 5,
+   "favorites": 20,
+   "new_followers": 11
+  },
+  {
+   "item_id": "7719594221740526870",
+   "clip": "Roger Moore/Brooke Bond",
+   "dur": 50.3,
+   "views": 7923,
+   "avg_watch": 26.96,
+   "full_rate": 0.3342,
+   "shares": 6,
+   "favorites": 19,
+   "new_followers": 8
+  },
+  {
+   "item_id": "7720322532053667094",
+   "clip": "Jilly Cooper/Connery",
+   "dur": 84.0,
+   "views": 5600,
+   "avg_watch": 19.75,
+   "full_rate": 0.0549,
+   "shares": 1,
+   "favorites": 5,
+   "new_followers": 2
+  },
+  {
+   "item_id": "7720771022399622422",
+   "clip": "Rob Schneider/Dreyfuss (R33_05)",
+   "dur": 89.5,
+   "views": 5331,
+   "avg_watch": 29.79,
+   "full_rate": 0.1935,
+   "shares": 0,
+   "favorites": 3,
+   "new_followers": 2
+  },
+  {
+   "item_id": "7719652130444938518",
+   "clip": "Matt Damon/Eastwood (Conan)",
+   "dur": 70.9,
+   "views": 5004,
+   "avg_watch": 30.86,
+   "full_rate": 0.3299,
+   "shares": 0,
+   "favorites": 4,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7719268145512353046",
+   "clip": "Kevin Costner/girl",
+   "dur": 65.3,
+   "views": 4500,
+   "avg_watch": 23.88,
+   "full_rate": 0.13,
+   "shares": 0,
+   "favorites": 6,
+   "new_followers": 6
+  },
+  {
+   "item_id": "7719574039701949719",
+   "clip": "Pacino/Godfather",
+   "dur": 38.0,
+   "views": 2327,
+   "avg_watch": 14.91,
+   "full_rate": 0.2176,
+   "shares": 0,
+   "favorites": 5,
+   "new_followers": 2
+  },
+  {
+   "item_id": "7719630420601539862",
+   "clip": "John Wayne/Hopper",
+   "dur": 62.8,
+   "views": 1571,
+   "avg_watch": 22.8,
+   "full_rate": 0.0781,
+   "shares": 0,
+   "favorites": 2,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7720391315988532502",
+   "clip": "Caine/Hanks (R33_02)",
+   "dur": 75.4,
+   "views": 1254,
+   "avg_watch": 28.33,
+   "full_rate": 0.1455,
+   "shares": 5,
+   "favorites": 2,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7720766992159870230",
+   "clip": "McCarthy/Streisand (R33_06)",
+   "dur": 95.4,
+   "views": 791,
+   "avg_watch": 19.04,
+   "full_rate": 0.0523,
+   "shares": 0,
+   "favorites": 0,
+   "new_followers": 0
+  },
+  {
+   "item_id": "7720028158598122774",
+   "clip": "Sharon Stone/Stevie Wonder",
+   "dur": 61.4,
+   "views": 665,
+   "avg_watch": 27.61,
+   "full_rate": 0.2554,
+   "shares": 1,
+   "favorites": 1,
+   "new_followers": 0
+  },
+  {
+   "item_id": "7719282197273775362",
+   "clip": "Matthau hospital",
+   "dur": 102.0,
+   "views": 538,
+   "avg_watch": 45.48,
+   "full_rate": 0.2357,
+   "shares": 2,
+   "favorites": 3,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7720790188292705558",
+   "clip": "Kevin Bridges horse (R33_04, hook T12)",
+   "dur": 75.2,
+   "views": 408,
+   "avg_watch": 20.27,
+   "full_rate": 0.0802,
+   "shares": 0,
+   "favorites": 0,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7720766969590402326",
+   "clip": "Stamos/Sinatra (R33_03)",
+   "dur": 100.1,
+   "views": 241,
+   "avg_watch": 13.59,
+   "full_rate": 0.0407,
+   "shares": 0,
+   "favorites": 0,
+   "new_followers": 1
+  },
+  {
+   "item_id": "7719519516446739734",
+   "clip": "7/7 Part 1",
+   "dur": 102.3,
+   "views": 85,
+   "avg_watch": 6.85,
+   "full_rate": 0.0206,
+   "shares": 0,
+   "favorites": 0,
+   "new_followers": 0
+  },
+  {
+   "item_id": "7720618599689243926",
+   "clip": "Stephanie Mills/MJ (R34_04)",
+   "dur": 83.2,
+   "views": 81,
+   "avg_watch": 13.06,
+   "full_rate": 0.0543,
+   "shares": 0,
+   "favorites": 0,
+   "new_followers": 0
+  }
+ ]
+}

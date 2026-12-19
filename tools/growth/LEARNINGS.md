@@ -22,6 +22,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | A9 | Nos vencedores, ≥20% veem até ao fim e a duração típica é 45–90 s; clips >110 s ficam a meio (10–14% até ao fim) | [HIPÓTESE] | ativa | Semana 14-12: % até ao fim dos 7 maiores 14–32% (mediana 26%), duração 58–110 s; Pollak/Nicholson 146 s e Tom Jones 175 s 10–14%. Correlação: não cortar o essencial; preferir histórias que cabem em ≤90 s | edicao, descoberta | 14-12 |
 | A10 | Fora das lendas (DNA, lotaria, reencontros, Powerful Conversations, AI Stories) o lote desta semana ficou quase todo <300 views | [HIPÓTESE] | ativa | 14-12: 9 de 9 desses clips <300 views; tempo médio 4–12 s nos PC e AI vs ~28 s nas lendas | descoberta | 14-12 |
 | A11 | Histórias sobre o Sean Connery contadas por quem trabalhou com ele são o nosso tema mais forte | [HIPÓTESE] forte | ativa | 15-12: Andy Garcia/Connery golfe 22,2 k (+17 seg.), Costner/Connery 5,1 k (+10) e repost 2,3 k; maior de sempre (64 k) também Connery. n=4 de 20 no top | descoberta | 15-12 |
+| A12 | Bastidores de blockbuster com dois atores icónicos e um remate cómico curto (≤60 s) podem explodir e trazer seguidores | [HIPÓTESE] forte | ativa | 19-12: Tom Hardy/Christian Bale (Bane vs Batman, Jonathan Ross, 58,6 s) 272 k views, 38% até ao fim, 233 partilhas, 429 favoritos, **108 seguidores (0,4/1 000)**; maior de sempre. Seguem-se Cruise/Newman 34 k (+19), Robin Williams/Birdcage 19 k (+18), Sean Bean/Mr Bean 16,8 k (30 s, 33% até ao fim). n=1 para a explosão | descoberta, edicao | 19-12 |
 
 *Estados: **ativa** (aplica-se) · **reavaliar** (contrariada em 2 leituras seguidas ou sem verificação há >8 semanas) · as **ultrapassadas** e **rejeitadas** passam para o "Histórico". Revisão a cada 4 semanas pela `semana` (REGRAS §3.8).*
 
@@ -30,6 +31,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 - A medir pela `semana`: a retenção e os seguidores por appeal (40+, Broad, Younger) e se os 40+ appeal confirmam a vantagem esperada. Para já é [HIPÓTESE], com base no público atual (83% com 45+).
 
 ### Registo de experiências
+
+- 19-12 leitura (ciclo automático): R33 com 1–3 dias. Rob Schneider/Dreyfuss 5,3 k; Caine/Hanks 1,25 k; McCarthy/Streisand 791; **T12 (hook escrito) Kevin Bridges 408 e Caine/Dietrich [PENDENTE, não apareceu na pág. 1]**; Stamos 241. R34 (publicados em parte): Sean Penn 9,2 k (+11 seg.), Stephanie Mills 81 (<1 dia). Seguidores 424 (16-12) → 488 (17-12) → 598 (19-12). Ler T9/T10/T12 a 23-12.
 
 - 16-12 R34 (8 clips, podcasts/talk shows novos: Armchair Expert, Club Shay Shay, Louis Theroux Podcast, Graham Bensinger + Jonathan Ross): sem teste de variável; comparação de fontes novas vs Graham Norton/Kimmel. Ler 7 dias após publicação.
 - **T12 (hook escrito no 1.º frame, aprovado 15-12)** — ativo desde R33. Com texto: R33_01 (Caine/Dietrich) e R33_04 (Bridges/cavalo). Comparação sem texto: R33_02 (Caine/Hanks) e R33_03 (Stamos/Sinatra). Métrica: retenção 3 s/10 s e % visto. Ler 7 dias após publicação. [TESTE]
@@ -226,3 +229,5 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **12-12 · Últimos 8 vídeos:** os 5 clips de lendas da R19 (Caine/Wayne, Niven, Pollak/Nicholson, Tom Jones/Elvis, Harris/O'Toole) tiveram 2,4k–3,4k views cada, 99% Para Ti; histórias com punchline deram mais seguidores. AI Story Apollo 13: 177 views, 4,5 s de tempo médio. [HIPÓTESE, n=5 / n=1] Relatório: `reports/growth/analise_ultimos8_2026-12-12.md`.
 - **12-12 R25 (formato emocional v2):** 5 clips reflexivos de podcast/entrevista com música MacLeod a −25 LUFS, sem hook escrito, ecrã inteiro, legendas Lora Bold. Choe/Bourdain, Tyson, Jelly Roll (JRE), Michelle Thaller (Big Think), Van Persie (High Performance). [PENDENTE] ler a 19-12 vs R23 (Peterson/Huberman).
 - **12-12 R26 (emocionais = conselhos):** Rogan (falhanço), Sinek (comparação), Denzel (learn/earn/return), McConaughey/Modern Wisdom (parceiro), Naval/JRE (estar sozinho). Zoom moderado, legendas cap 76, música suave −25. [PENDENTE] ler a 19-12 vs R25.
+
+- **19-12 R35 (ciclo automático, padrão A12):** 5 clips de bastidores com atores icónicos e remate: Tom Hardy (carros roubados, mesma entrevista do viral Hardy/Bale, história independente), Jason Statham (quase afogado no Mar Negro, remate do Sly), Hugh Jackman (alfândega/Wolverine), Russell Crowe (filho viu Gladiator), Henry Cavill (Aston Martin vs Tom Cruise). Ler a 26-12: views, % visto completo, seguidores/1000 vs mediana R33/R34.

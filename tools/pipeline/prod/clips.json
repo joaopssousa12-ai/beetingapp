@@ -9656,5 +9656,345 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r35_hardy": {
+  "file": "R35_01_JonathanRoss_TomHardy_CarThief.mp4",
+  "src": "engine/src/r35_hardy.mp4",
+  "segs": [
+   [
+    112.9,
+    145.8
+   ],
+   [
+    148.4,
+    152.1
+   ],
+   [
+    174.3,
+    188.5
+   ]
+  ],
+  "hook": "",
+  "chip": "TOM HARDY × THE JONATHAN ROSS SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 120,
+   "xs": -0.44,
+   "name": "Tom Hardy",
+   "title": "HOW MANY CARS|DID YOU STEAL?"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r35_statham": {
+  "file": "R35_02_TonightShow_JasonStatham_NearlyDrowned.mp4",
+  "src": "engine/src/r35_statham.mp4",
+  "segs": [
+   [
+    69.2,
+    72.3
+   ],
+   [
+    84.5,
+    144.9
+   ],
+   [
+    179.2,
+    186.6
+   ],
+   [
+    211.3,
+    218.8
+   ]
+  ],
+  "hook": "",
+  "chip": "JASON STATHAM × THE TONIGHT SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 110,
+   "xs": -0.27,
+   "name": "Jason Statham",
+   "title": "I NEARLY DROWNED|ON SET"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r35_jackman": {
+  "file": "R35_03_TonightShow_HughJackman_CustomsWolverine.mp4",
+  "src": "engine/src/r35_jackman.mp4",
+  "segs": [
+   [
+    73.3,
+    77.6
+   ],
+   [
+    87.6,
+    117.5
+   ],
+   [
+    119.8,
+    120.7
+   ],
+   [
+    124.7,
+    144.7
+   ],
+   [
+    182.9,
+    215.9
+   ],
+   [
+    217.5,
+    222.95
+   ]
+  ],
+  "hook": "",
+  "chip": "HUGH JACKMAN × THE TONIGHT SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 100,
+   "xs": -0.27,
+   "name": "Hugh Jackman",
+   "title": "CUSTOMS CAUGHT|WOLVERINE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r35_crowe": {
+  "file": "R35_04_HowardStern_RussellCrowe_SonWatchedGladiator.mp4",
+  "src": "engine/src/r35_crowe.mp4",
+  "segs": [
+   [
+    211.3,
+    255.9
+   ]
+  ],
+  "hook": "",
+  "chip": "RUSSELL CROWE × THE HOWARD STERN SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 232,
+   "xs": -0.44,
+   "name": "Russell Crowe",
+   "title": "MY SON WATCHED|GLADIATOR"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r35_cavill": {
+  "file": "R35_05_GrahamNorton_HenryCavill_AstonMartin.mp4",
+  "src": "engine/src/r35_cruise.mp4",
+  "segs": [
+   [
+    87.0,
+    96.5
+   ],
+   [
+    109.9,
+    173.4
+   ],
+   [
+    230.8,
+    235.5
+   ],
+   [
+    245.7,
+    249.2
+   ],
+   [
+    256.5,
+    259.2
+   ],
+   [
+    271.1,
+    275.5
+   ]
+  ],
+  "hook": "",
+  "chip": "HENRY CAVILL × THE GRAHAM NORTON SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 140,
+   "xs": 0.0,
+   "name": "Henry Cavill",
+   "title": "MY DAD WANTED|AN ASTON MARTIN"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
