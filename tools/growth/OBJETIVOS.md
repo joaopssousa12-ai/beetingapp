@@ -16,15 +16,26 @@ Ritmo necessário: ~1 600 seguidores/mês em média (crescimento composto: mais 
 | Nome | Agente | Função | Quando |
 |---|---|---|---|
 | **Maestro** | sessão principal | Coordena, decide, edita clips (pipeline), publica, regras e objetivos | sempre |
-| **Radar** | scout-virais | O que está viral AGORA no TikTok no nosso nicho | diário + ciclo |
-| **Garimpeiros** ×4 | descobridor | Histórias de lendas em podcasts/talk shows novos (faixas: talk shows UK · talk shows US · podcasts novos · música/desporto) | ciclo (2 em 2 dias) |
-| **Pioneiro** | explorador | Território novo fora das lendas, 1–2 testes por ronda | ciclo |
-| **Oráculo** | analista | Modelo de previsão, testes, velocidade/canibalização | ciclo + semanal |
-| **Crítico** | critico | Revisão de qualidade e veto antes de publicar | cada ronda |
-| **Anfitrião** | comunidade | Comentários e pedidos do público | diário |
-| **Contador** | originais | Histórias originais (animação + narração) | semanal |
-| **Embaixador** | patrocinios | Media kit, marcas, monetização | semanal |
+| **Radar** | scout-virais | O que está viral AGORA no TikTok no nosso nicho | manhã 10:47 |
+| **Caçadores** ×4 | descobridor | Histórias de lendas em podcasts/talk shows, ~60% em fontes provadas e ~40% em fontes novas (faixas: talk shows UK · talk shows US · podcasts · música/desporto) | produção 14:17 |
+| **Pioneiro** | explorador | Território novo fora das lendas, 1–2 testes por ronda | produção 14:17 |
+| **Oráculo** | analista | Modelo de previsão, testes, velocidade/canibalização | manhã 10:47 + seg. 10:23 |
+| **Crítico** | critico | Revisão de qualidade e veto antes de publicar | produção (antes de publicar) |
+| **Anfitrião** | comunidade | Comentários e pedidos do público | noite 21:43 |
+| **Contador** | originais | Histórias originais (animação + narração) | seg. 10:23 |
+| **Embaixador** | patrocinios | Media kit, marcas, monetização | seg. 10:23 |
 
 Porque não mais: a YouTube API dá ~100 pesquisas/dia; 5 descobridores × 12 + Radar já usam a maior parte. Mais agentes = mais repetição, não mais histórias. Rever se a quota ou os resultados mudarem.
 
 Cada relatório semanal compara os números com o marco seguinte e diz se estamos à frente ou atrás.
+
+## Calendário automático (hora do Luxemburgo, definido pelo Maestro a 19-12)
+| Hora | Tarefa | Quem |
+|---|---|---|
+| 10:47 diário | Números + briefing para a produção | Oráculo, Radar |
+| 14:17 diário | Produção de até 5 clips e agendamento | Caçadores ×4, Pioneiro, Crítico, Maestro |
+| 19:07–00:07 de hora a hora | Leituras para o teste de espaçamento (silencioso) | — |
+| 19:00–00:00 | Janela de publicação | vidIQ |
+| 21:43 diário | Comentários dos vídeos da noite | Anfitrião |
+| segunda 10:23 | Revisão semanal, media kit, guiões originais, arrumação da memória | Maestro, Embaixador, Contador |
+
