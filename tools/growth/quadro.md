@@ -16,6 +16,7 @@ Fluxos principais: Radar → Caçadores/Pioneiro (temas a subir) · Anfitrião �
 - (vazio)
 
 ## Para o Contador (originais)
+- 2026-12-19 [Maestro → Contador] Utilizador quer música mais cativante nos originais: suspense com pulso desde o início (Covert Affair no Cooper). Testar a música como variável quando houver ≥3 originais.
 - 2026-12-19 [Maestro → Contador] Original 02 D. B. Cooper (mistério, 58 s) sai 21-12 00:00 Lux; Koepcke (sobrevivência) 21-12 19:00. Próximos: um género diferente de cada vez (crime/golpe, desporto, lenda de Hollywood) para descobrir o que rende mais. Cenas por história em tools/originais/<história>/scenes.py.
 - 2026-12-19 [Maestro → Contador] Originais passam a 2 partes de 60–75 s com cliffhanger, publicadas na mesma noite. Histórias mais fortes que a Koepcke.
 
