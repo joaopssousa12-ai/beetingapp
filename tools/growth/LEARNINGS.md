@@ -245,11 +245,10 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **19-12 (tarefa diária):** 616 seguidores (+3 desde a leitura das 18h; ~+128 desde 17-12, quase tudo do Hardy/Bane). Hardy/Bane 293,5 k (+1,1 k em 20 min, a abrandar). Sem vídeos novos >5 k hoje. Kiefer (publicado via vidIQ) 158 views em 30 min, 31 s de tempo médio, 15,7% até ao fim — à frente do Costner manual (347 em ~55 min, 23,7 s). [HIPÓTESE] a publicação via vidIQ não está a ser penalizada; ler às 24 h. Modelo: n=117 (a leitura nova exclui <48 h), R² CV 0,26, acerto top 20% 57%; backlog no topo: Dave Grohl (Grammys), Springsteen (Graham Norton), Ferguson/Beckham, Hugh Grant.
 - **19-12 (reagendado, 2 h de intervalo):** sábado UTC: Statham 19:17, Hardy (carros) 20:03 (saíram com 46 min, o utilizador pediu 2 h), M. Douglas 22:00, Jackman 00:00; domingo 20-12 UTC: McCoist 11:00, Crowe 13:00, Daltrey 15:00, K. Richards 17:00, Cavill 19:00.
 
-### Teste T-ESP — espaçamento entre publicações (19-12, ativo)
-- Pergunta: qual o espaçamento que maximiza as views por vídeo sem roubar alcance ao vídeo anterior.
-- Braços (≥5 vídeos cada, mesmas horas de pico 17–23 h UTC):
-  - **2 h**: 20-12 (McCoist, Crowe, Daltrey, Richards, Cavill) — já agendado.
-  - **3 h**: próximos ~5 vídeos (ciclo de 21-12).
-  - **4 h**: os ~5 seguintes.
-- Métricas: views às 48 h por vídeo (mediana por braço), velocidade do vídeo anterior na hora a seguir à publicação seguinte (canibalização), seguidores/1000 views. Corrigir pelo `score.py` (nome famoso, duração) — comparar resíduos, não views brutas.
-- Leitura: depois do braço de 4 h ter 48 h (≈ 27-12). [PENDENTE]
+### Teste T-ESP — espaçamento entre publicações (19-12, revisto pelo utilizador)
+- Regra do utilizador: tudo na janela de pico **19:00–00:00 Luxemburgo (18–23 h UTC)**, espaçamento curto (≥ ~1 h).
+- Braços (≥5 vídeos cada, sempre dentro da janela):
+  - **1 h (6 por noite)**: 20-12 — McCoist 19h, Daltrey 20h, Jackman 21h, K. Richards 22h, Crowe 23h, Cavill 00h (Lux).
+  - **~1 h 40 (4 por noite: 19:00, 20:40, 22:20, 00:00)**: próxima noite com clips novos.
+- Métricas: views às 48 h (resíduo vs `score.py`), canibalização (velocidade do vídeo anterior na hora a seguir), seguidores/1000 views.
+- Leitura: ~48 h depois do 2.º braço. [PENDENTE]
