@@ -326,3 +326,8 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - **Protocolo "tributo" (15-12, utilizador aprovou):** quando morre uma lenda, preparar no próprio dia 1–2 clips de histórias dela (o melhor material disponível, tom respeitoso, sem "RIP" oportunista sem história) para o utilizador publicar em 24–48 h. Origem: estudo de virais 15-12 (V3+).
 - **Teste A/B de texto no 1.º frame (15-12, utilizador aprovou):** em 2 clips de uma ronda, a promessa da história escrita no início (curta, estilo da marca); 2 clips comparáveis sem texto. O padrão (sem hook escrito) mantém-se nos restantes até haver leitura do teste (T12).
 - **Respostas a comentários (19-12, utilizador):** "não precisas da minha aprovação". Posso publicar respostas curtas e simpáticas, em inglês, aos comentários dos nossos vídeos sem pedir aprovação prévia, e mostro-as depois na entrega. Continua proibido: comentar noutras contas, apagar ou ocultar comentários, respostas polémicas, em massa ou repetidas (spam), e publicar vídeos.
+- **Agentes e tarefas (19-12, utilizador aprovou):**
+  - Skill `contexto` = briefing para agentes e sessões novas;
+  - descoberta com 4–5 agentes em paralelo por faixa de podcasts e talk shows ainda não usados (só YouTube API, sem créditos);
+  - tarefa diária às 19:43 (Luxemburgo): números, alerta de viral (>5 000 views) e respostas a comentários;
+  - o ciclo de 2 em 2 dias foi atualizado para o formato C3, os agentes em paralelo e as respostas diretas.
