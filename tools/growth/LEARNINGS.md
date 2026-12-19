@@ -245,10 +245,12 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **19-12 (tarefa diária):** 616 seguidores (+3 desde a leitura das 18h; ~+128 desde 17-12, quase tudo do Hardy/Bane). Hardy/Bane 293,5 k (+1,1 k em 20 min, a abrandar). Sem vídeos novos >5 k hoje. Kiefer (publicado via vidIQ) 158 views em 30 min, 31 s de tempo médio, 15,7% até ao fim — à frente do Costner manual (347 em ~55 min, 23,7 s). [HIPÓTESE] a publicação via vidIQ não está a ser penalizada; ler às 24 h. Modelo: n=117 (a leitura nova exclui <48 h), R² CV 0,26, acerto top 20% 57%; backlog no topo: Dave Grohl (Grammys), Springsteen (Graham Norton), Ferguson/Beckham, Hugh Grant.
 - **19-12 (reagendado, 2 h de intervalo):** sábado UTC: Statham 19:17, Hardy (carros) 20:03 (saíram com 46 min, o utilizador pediu 2 h), M. Douglas 22:00, Jackman 00:00; domingo 20-12 UTC: McCoist 11:00, Crowe 13:00, Daltrey 15:00, K. Richards 17:00, Cavill 19:00.
 
-### Teste T-ESP — espaçamento entre publicações (19-12, revisto pelo utilizador)
-- Regra do utilizador: tudo na janela de pico **19:00–00:00 Luxemburgo (18–23 h UTC)**, espaçamento curto (≥ ~1 h).
-- Braços (≥5 vídeos cada, sempre dentro da janela):
-  - **1 h (6 por noite)**: 20-12 — McCoist 19h, Daltrey 20h, Jackman 21h, K. Richards 22h, Crowe 23h, Cavill 00h (Lux).
-  - **~1 h 40 (4 por noite: 19:00, 20:40, 22:20, 00:00)**: próxima noite com clips novos.
-- Métricas: views às 48 h (resíduo vs `score.py`), canibalização (velocidade do vídeo anterior na hora a seguir), seguidores/1000 views.
-- Leitura: ~48 h depois do 2.º braço. [PENDENTE]
+### Teste T-ESP — espaçamento entre publicações (19-12, desenho final aprovado pelo utilizador)
+- Janela fixa 19:00–00:00 Luxemburgo (18–23 h UTC). Braços: **1 h** (6/noite: 19,20,21,22,23,00), **1 h 30** (4/noite: 19:00, 20:30, 22:00, 23:30), **2 h** (3/noite: 19, 21, 23).
+- 1.ª noite: 20-12 = braço 1 h. Depois rodar 1 h 30 → 2 h → repetir até ≥6 vídeos por braço (≈ 2 noites cada).
+- Equilíbrio: antes de agendar, ordenar os clips por `score.py rank` e distribuir fortes e fracos por igual entre braços; rodar a posição (o clip mais forte não fica sempre às 21 h).
+- Medição (a qualidade do vídeo confunde as views brutas, por isso não se comparam views diretamente):
+  1. **Resíduo**: log10(views 48 h) − previsão do `score.py` (que já conta nome famoso, duração, hora). Compara-se a mediana do resíduo por braço.
+  2. **Canibalização (cada vídeo é o seu próprio controlo)**: views/hora do vídeo anterior na hora antes vs na hora depois de sair o seguinte. Exige leituras de hora a hora nas noites de teste.
+  3. Seguidores por 1000 views por braço.
+- Decisão: só se a diferença for consistente nas duas medidas e nas duas noites de cada braço; senão = sem diferença → ficar com 1 h (mais vídeos no pico). [PENDENTE]
