@@ -1,4 +1,5 @@
-"""Mic Drop: modelo de aprendizagem (versão 1, 19-12-2026).
+"""Mic Drop: modelo de aprendizagem (versão 2, 19-12-2026: + hora/dia de publicação, nº de famosos,
+emojis e gancho com reticências, exclusão de vídeos com <48 h, validação cruzada leave-one-out).
 
 Aprende com TODOS os nossos vídeos: junta as leituras em tools/growth/data/,
 tira características do título e da duração, e ajusta uma regressão ridge
@@ -43,18 +44,28 @@ MULTI = [n for n in re.findall(r"[a-z']+ [a-z']+", ' '.join(FAMOUS))]
 LEGEND_WORDS = set(FAMOUS)
 STORY = re.compile(r"\b(story|stole|fired|audition|set|filming|film|movie|met|first time|prank|fight|drunk|arrest|police|nearly|almost|secret|never|told)\b")
 WEAK = re.compile(r"\b(dna|lottery|motivat|advice|life lesson|ai story|ai-|reunit|nature|stoic|grief|depress)\b")
-FEATS = ['bias', 'famous', 'two_famous', 'story_word', 'weak_genre', 'dur_le60', 'dur_60_90', 'dur_90_120', 'dur_gt120']
+FEATS = ['bias', 'famous', 'two_famous', 'story_word', 'weak_genre', 'dur_le60', 'dur_60_90', 'dur_90_120',
+         'dur_gt120', 'n_famous', 'laugh_emoji', 'ellipsis_hook', 'peak_hour', 'weekend']
+PEAK_UTC = {17, 18, 19, 20, 21, 22}   # atividade do público (account_user_get, 12–17-12): pico 17–22 h UTC
 
 
-def feats(text, dur):
+def feats(text, dur, ts=None):
+    import datetime as _dt
     t = (text or '').lower()
     words = set(re.findall(r"[a-z']+", t))
     hits = {w for w in words if w in LEGEND_WORDS and len(w) > 3}
     famous = 1.0 if hits else 0.0
     two = 1.0 if len(hits) >= 2 or ('/' in t and hits) else 0.0
     d = float(dur or 75)
+    if ts:
+        dt = _dt.datetime.fromtimestamp(int(ts), _dt.timezone.utc)
+        peak, wkend = (1.0 if dt.hour in PEAK_UTC else 0.0), (1.0 if dt.weekday() >= 5 else 0.0)
+    else:
+        peak, wkend = 1.0, 0.0
     return [1.0, famous, two, 1.0 if STORY.search(t) else 0.0, 1.0 if WEAK.search(t) else 0.0,
-            1.0 if d <= 60 else 0.0, 1.0 if 60 < d <= 90 else 0.0, 1.0 if 90 < d <= 120 else 0.0, 1.0 if d > 120 else 0.0]
+            1.0 if d <= 60 else 0.0, 1.0 if 60 < d <= 90 else 0.0, 1.0 if 90 < d <= 120 else 0.0, 1.0 if d > 120 else 0.0,
+            min(len(hits), 4) / 4, 1.0 if any(e in (text or '') for e in '😂💀🤣') else 0.0,
+            1.0 if '…' in (text or '') or '...' in t else 0.0, peak, wkend]
 
 
 def dataset():
@@ -64,11 +75,12 @@ def dataset():
         v = d['videos'] if isinstance(d, dict) and 'videos' in d else d
         for x in v:
             if isinstance(x, list):
-                r = dict(id=str(x[0]), views=x[2], dur=x[4], title=x[-1])
+                r = dict(id=str(x[0]), views=x[2], dur=x[4], title=x[-1], ts=x[1])
             else:
                 r = dict(id=str(x.get('item_id') or ''), views=x.get('video_views', x.get('views')),
                          dur=x.get('video_duration', x.get('dur')),
-                         title=x.get('caption') or x.get('clip') or x.get('title') or '')
+                         title=x.get('caption') or x.get('clip') or x.get('title') or '',
+                         ts=x.get('create_time'))
             if r['views'] is None:
                 continue
             key = r['id'] or r['title'][:40]
@@ -76,23 +88,38 @@ def dataset():
             if not o or r['views'] >= o['views']:
                 if o and not r['title']:
                     r['title'] = o['title']
+                if o and not r.get('ts'):
+                    r['ts'] = o.get('ts')
                 rows[key] = r
-    return [r for r in rows.values() if r['title']]
+    import time as _t
+    now = _t.time()
+    # vídeos com menos de 48 h ainda não têm as views finais: ficam de fora do treino
+    return [r for r in rows.values() if r['title'] and not (r.get('ts') and now - float(r['ts']) < 48 * 3600)]
+
+
+def _fit(X, y, lam=1.0):
+    I = np.eye(X.shape[1]); I[0, 0] = 0
+    return np.linalg.solve(X.T @ X + lam * I, X.T @ y)
 
 
 def train():
     R = dataset()
-    X = np.array([feats(r['title'], r['dur']) for r in R])
+    X = np.array([feats(r['title'], r['dur'], r.get('ts')) for r in R])
     y = np.array([math.log10((r['views'] or 0) + 1) for r in R])
-    lam = 1.0
-    I = np.eye(X.shape[1]); I[0, 0] = 0
-    w = np.linalg.solve(X.T @ X + lam * I, X.T @ y)
+    w = _fit(X, y)
     pred = X @ w
     r2 = 1 - ((y - pred) ** 2).sum() / ((y - y.mean()) ** 2).sum()
-    json.dump({'feats': FEATS, 'w': w.tolist(), 'n': len(R), 'r2': r2}, open(MODEL, 'w'), indent=1)
-    print(f'n={len(R)} vídeos · R²={r2:.2f} (log views)')
+    # validação honesta: prever cada vídeo com um modelo treinado sem ele
+    cv = np.array([X[i] @ _fit(np.delete(X, i, 0), np.delete(y, i)) for i in range(len(y))])
+    r2cv = 1 - ((y - cv) ** 2).sum() / ((y - y.mean()) ** 2).sum()
+    # acerto nos virais: dos 20% com mais views, quantos o modelo põe no top 20%?
+    k = max(1, len(y) // 5)
+    hit = len(set(np.argsort(-y)[:k]) & set(np.argsort(-cv)[:k])) / k
+    json.dump({'feats': FEATS, 'w': w.tolist(), 'n': len(R), 'r2': r2, 'r2_cv': r2cv, 'top20_hit': hit},
+              open(MODEL, 'w'), indent=1)
+    print(f'n={len(R)} vídeos · R²={r2:.2f} · R² validação cruzada={r2cv:.2f} · acerto no top 20%={hit:.0%}')
     for n, v in zip(FEATS, w):
-        print(f'  {n:12s} {v:+.2f}  (×{10 ** v:.1f} views)' if n != 'bias' else f'  {n:12s} {v:+.2f}')
+        print(f'  {n:13s} {v:+.2f}  (×{10 ** v:.1f} views)' if n != 'bias' else f'  {n:13s} {v:+.2f}')
     return w
 
 
@@ -103,7 +130,7 @@ def rank(path):
     out = []
     for c in C:
         txt = ' '.join(str(c.get(k, '')) for k in ('pessoa', 'historia', 'remate', 'titulo_video'))
-        p = 10 ** (np.array(feats(txt, c.get('duracao_alvo_s', 75))) @ w)
+        p = 10 ** (np.array(feats(txt, c.get('duracao_alvo_s', c.get('duracao_s', 75)), c.get('ts'))) @ w)
         out.append((p, c))
     out.sort(key=lambda t: -t[0])
     for p, c in out:
