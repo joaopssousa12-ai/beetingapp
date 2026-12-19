@@ -6,6 +6,7 @@ O **Maestro** lê o quadro em cada execução, decide e risca (~~texto~~) o que 
 Fluxos principais: Radar → Caçadores/Pioneiro (temas a subir) · Anfitrião → Caçadores/Contador (pedidos do público) · Oráculo → Todos (o que funciona/falha) · Crítico → Caçadores (problemas recorrentes) · Embaixador → Maestro (oportunidades de marca, nunca contacta sem aprovação).
 
 ## Urgente (viral a acontecer, falhas)
+- 2026-12-19 [Oráculo → Caçadores] VIRAL: Kiefer Sutherland × Shane MacGowan (Late Late Show) 10,2 k em ~4 h, 24% até ao fim, 15 partilhas, +9 seguidores → preparar Parte 2 ou outra história de rock/lenda com reviravolta emotiva para amanhã.
 - 2026-12-19 [Maestro → Caçadores] Hardy/Bane passou 290 k: procurar mais bastidores de blockbuster com 2 atores icónicos e remate ≤60 s (A12).
 
 ## Pedidos para os Caçadores e o Pioneiro
