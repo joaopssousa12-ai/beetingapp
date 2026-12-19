@@ -244,3 +244,12 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **Agenda 19/20-12 (publicada por nós via vidIQ):** 19-12 UTC: Kiefer 18:15, Statham 19:17, Hardy (carros) 20:00, M. Douglas 21:00, Cavill 22:00, K. Richards 23:00; 20-12 UTC: Jackman 00:00, Daltrey 12:00, Crowe 17:00, McCoist 19:00. Ler às 24 h e às 48 h vs os manuais.
 - **19-12 (tarefa diária):** 616 seguidores (+3 desde a leitura das 18h; ~+128 desde 17-12, quase tudo do Hardy/Bane). Hardy/Bane 293,5 k (+1,1 k em 20 min, a abrandar). Sem vídeos novos >5 k hoje. Kiefer (publicado via vidIQ) 158 views em 30 min, 31 s de tempo médio, 15,7% até ao fim — à frente do Costner manual (347 em ~55 min, 23,7 s). [HIPÓTESE] a publicação via vidIQ não está a ser penalizada; ler às 24 h. Modelo: n=117 (a leitura nova exclui <48 h), R² CV 0,26, acerto top 20% 57%; backlog no topo: Dave Grohl (Grammys), Springsteen (Graham Norton), Ferguson/Beckham, Hugh Grant.
 - **19-12 (reagendado, 2 h de intervalo):** sábado UTC: Statham 19:17, Hardy (carros) 20:03 (saíram com 46 min, o utilizador pediu 2 h), M. Douglas 22:00, Jackman 00:00; domingo 20-12 UTC: McCoist 11:00, Crowe 13:00, Daltrey 15:00, K. Richards 17:00, Cavill 19:00.
+
+### Teste T-ESP — espaçamento entre publicações (19-12, ativo)
+- Pergunta: qual o espaçamento que maximiza as views por vídeo sem roubar alcance ao vídeo anterior.
+- Braços (≥5 vídeos cada, mesmas horas de pico 17–23 h UTC):
+  - **2 h**: 20-12 (McCoist, Crowe, Daltrey, Richards, Cavill) — já agendado.
+  - **3 h**: próximos ~5 vídeos (ciclo de 21-12).
+  - **4 h**: os ~5 seguintes.
+- Métricas: views às 48 h por vídeo (mediana por braço), velocidade do vídeo anterior na hora a seguir à publicação seguinte (canibalização), seguidores/1000 views. Corrigir pelo `score.py` (nome famoso, duração) — comparar resíduos, não views brutas.
+- Leitura: depois do braço de 4 h ter 48 h (≈ 27-12). [PENDENTE]
