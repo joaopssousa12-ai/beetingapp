@@ -15,7 +15,7 @@
   "novo_programa": true,
   "confianca": "alta",
   "faixa": "actors",
-  "estado": "a produzir R36"
+  "estado": "rejeitado (história curta, sem remate)"
  },
  {
   "pessoa": "Al Pacino",
@@ -33,7 +33,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "actors",
-  "estado": "a produzir R36"
+  "estado": "transcrito; história dispersa (Conan fala muito) — talvez com cortes"
  },
  {
   "pessoa": "Sylvester Stallone",
@@ -177,7 +177,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "music",
-  "estado": "a produzir R36"
+  "estado": "feito R36"
  },
  {
   "pessoa": "Brian May",
@@ -303,7 +303,7 @@
   "novo_programa": true,
   "confianca": "alta",
   "faixa": "sport",
-  "estado": "a produzir R36"
+  "estado": "feito R36"
  },
  {
   "pessoa": "Sir Alex Ferguson / David Beckham",
@@ -447,7 +447,7 @@
   "novo_programa": true,
   "confianca": "alta",
   "faixa": "uk",
-  "estado": "a produzir R36"
+  "estado": "feito R36"
  },
  {
   "pessoa": "Peter O'Toole",
@@ -591,7 +591,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "us_podcasts",
-  "estado": "a produzir R36"
+  "estado": "feito R36"
  },
  {
   "pessoa": "Ann Wilson (Heart) on Keith Richards",
@@ -609,7 +609,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "us_podcasts",
-  "estado": "a produzir R36"
+  "estado": "feito R36"
  },
  {
   "pessoa": "David Foster",

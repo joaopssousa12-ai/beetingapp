@@ -231,3 +231,5 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - **12-12 R26 (emocionais = conselhos):** Rogan (falhanço), Sinek (comparação), Denzel (learn/earn/return), McConaughey/Modern Wisdom (parceiro), Naval/JRE (estar sozinho). Zoom moderado, legendas cap 76, música suave −25. [PENDENTE] ler a 19-12 vs R25.
 
 - **19-12 R35 (ciclo automático, padrão A12):** 5 clips de bastidores com atores icónicos e remate: Tom Hardy (carros roubados, mesma entrevista do viral Hardy/Bale, história independente), Jason Statham (quase afogado no Mar Negro, remate do Sly), Hugh Jackman (alfândega/Wolverine), Russell Crowe (filho viu Gladiator), Henry Cavill (Aston Martin vs Tom Cruise). Ler a 26-12: views, % visto completo, seguidores/1000 vs mediana R33/R34.
+
+- **19-12 R36 (1.ª ronda com 5 agentes de descoberta em paralelo):** McCoist/Gazza trutas (Sky Sports, **exploração: lendas do futebol UK**), Daltrey/Keith Moon (Howard Stern), Kiefer/Shane MacGowan (Late Late Show RTÉ, programa novo), Ann Wilson/Keith Richards (Club Random), Michael Douglas/Kirk (Club Random). Ler a 26-12: views e seguidores/1000; comparar o clip de futebol com os de Hollywood.
