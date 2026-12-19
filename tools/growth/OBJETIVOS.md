@@ -13,12 +13,18 @@ Ponto de partida 19-12-2026: ~616 seguidores.
 Ritmo necessário: ~1 600 seguidores/mês em média (crescimento composto: mais lento no início).
 
 ## Equipa (agentes em .claude/agents/)
-- **Coordenador** = sessão principal + tarefas automáticas: decide prioridades, produz/edita os clips (pipeline), publica, mantém regras e objetivos.
-- **scout-virais**: o que está viral agora.
-- **descobridor** (×4–5 em paralelo): histórias em podcasts/talk shows.
-- **analista**: modelo de previsão, testes, velocidade/canibalização.
-- **comunidade**: comentários e pedidos do público.
-- **originais**: histórias originais (animação/ilustração + narração).
-- **patrocinios**: media kit, marcas, programas de monetização.
+| Nome | Agente | Função | Quando |
+|---|---|---|---|
+| **Maestro** | sessão principal | Coordena, decide, edita clips (pipeline), publica, regras e objetivos | sempre |
+| **Radar** | scout-virais | O que está viral AGORA no TikTok no nosso nicho | diário + ciclo |
+| **Garimpeiros** ×4 | descobridor | Histórias de lendas em podcasts/talk shows novos (faixas: talk shows UK · talk shows US · podcasts novos · música/desporto) | ciclo (2 em 2 dias) |
+| **Pioneiro** | explorador | Território novo fora das lendas, 1–2 testes por ronda | ciclo |
+| **Oráculo** | analista | Modelo de previsão, testes, velocidade/canibalização | ciclo + semanal |
+| **Crítico** | critico | Revisão de qualidade e veto antes de publicar | cada ronda |
+| **Anfitrião** | comunidade | Comentários e pedidos do público | diário |
+| **Contador** | originais | Histórias originais (animação + narração) | semanal |
+| **Embaixador** | patrocinios | Media kit, marcas, monetização | semanal |
+
+Porque não mais: a YouTube API dá ~100 pesquisas/dia; 5 descobridores × 12 + Radar já usam a maior parte. Mais agentes = mais repetição, não mais histórias. Rever se a quota ou os resultados mudarem.
 
 Cada relatório semanal compara os números com o marco seguinte e diz se estamos à frente ou atrás.
