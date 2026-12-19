@@ -91,3 +91,14 @@ Um ficheiro JSON (lista) com um objeto por candidato:
 ```
 - Ordenar do melhor para o pior. Qualidade acima de quantidade.
 - Excluir histórias que já fizemos (secção 3).
+
+## 9. Aprendizagem contínua (19-12)
+- **Modelo:** `python3 tools/growth/score.py train` volta a treinar com todos os nossos vídeos e mostra o que pesa nas views. A 19-12 (n=125, R²=0.37):
+  - nome famoso: ×2,7;
+  - dois famosos: ×3,2;
+  - palavras de história: ×2,0;
+  - ≤60 s: ×1,5;
+  - 90–120 s: ×0,5.
+- **Backlog:** `tools/growth/backlog_historias.json`, com o estado de cada história. `python3 tools/growth/score.py rank tools/growth/backlog_historias.json` ordena-o.
+- **Agentes de descoberta:** acrescentar os candidatos ao backlog e evitar os que já lá estão.
+- **Ronda:** quase tudo no padrão vencedor, mais 1 clip de exploração.

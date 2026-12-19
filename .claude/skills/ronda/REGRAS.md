@@ -331,3 +331,7 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
   - descoberta com 4–5 agentes em paralelo por faixa de podcasts e talk shows ainda não usados (só YouTube API, sem créditos);
   - tarefa diária às 19:43 (Luxemburgo): números, alerta de viral (>5 000 views) e respostas a comentários;
   - o ciclo de 2 em 2 dias foi atualizado para o formato C3, os agentes em paralelo e as respostas diretas.
+- **Aprendizagem contínua e composição das rondas (19-12, utilizador):**
+  - **Modelo de previsão:** `tools/growth/score.py`. Volta a treinar com todos os nossos vídeos em cada leitura (tarefa diária) e ordena o backlog (`tools/growth/backlog_historias.json`) pela previsão de views. É um guia: a qualidade da história continua a decidir.
+  - **Composição:** cada ronda é quase toda feita de clips **parecidos com os que têm muitas views** (padrão vencedor), mais **1 clip diferente** (exploração: outro tipo de conteúdo que possa resultar com o nosso público). O clip diferente é marcado como teste e lido depois.
+  - **Backlog:** as histórias encontradas pelos agentes e ainda não produzidas ficam guardadas no backlog para as rondas seguintes.
