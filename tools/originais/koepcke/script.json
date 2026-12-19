@@ -1,0 +1,58 @@
+{
+ "title": "The girl who fell from the sky",
+ "lines": [
+  {
+   "scene": "storm",
+   "text": "On Christmas Eve, 1971, a seventeen-year-old girl fell two miles out of the sky."
+  },
+  {
+   "scene": "fall",
+   "text": "And she lived."
+  },
+  {
+   "scene": "map",
+   "text": "Juliane Koepcke was flying over the Amazon with her mother, when lightning hit the plane."
+  },
+  {
+   "scene": "break",
+   "text": "It broke apart in mid-air."
+  },
+  {
+   "scene": "seat",
+   "text": "She woke up on the jungle floor, still strapped to her seat."
+  },
+  {
+   "scene": "seat2",
+   "text": "A broken collarbone. One sandal. No glasses. And no sign of her mother."
+  },
+  {
+   "scene": "rule",
+   "text": "But she remembered one survival rule from her childhood in the jungle. Find water, and follow it downstream."
+  },
+  {
+   "scene": "river",
+   "text": "So she did. For nine days she walked and swam through the rainforest, with maggots eating into a wound on her arm."
+  },
+  {
+   "scene": "hut",
+   "text": "Then she found an empty camp by the river, and waited."
+  },
+  {
+   "scene": "canoe",
+   "text": "Hours later, lumberjacks walked in. They poured petrol on her arm to kill the maggots, and took her out by canoe."
+  },
+  {
+   "scene": "survivor",
+   "text": "Of the ninety-two people on that plane, she was the only one who made it out alive."
+  },
+  {
+   "scene": "today",
+   "text": "She went on to run a research station, in the same jungle that almost killed her."
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/LANSA_Flight_508",
+  "https://en.wikipedia.org/wiki/Juliane_Koepcke",
+  "Koepcke, J. (2011) When I Fell From the Sky (memoir)"
+ ]
+}

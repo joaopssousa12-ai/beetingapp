@@ -1,0 +1,74 @@
+[
+ {
+  "scene": "storm",
+  "text": "On Christmas Eve, 1971, a seventeen-year-old girl fell two miles out of the sky.",
+  "start": 0.3,
+  "end": 5.612
+ },
+ {
+  "scene": "fall",
+  "text": "And she lived.",
+  "start": 5.962,
+  "end": 6.965
+ },
+ {
+  "scene": "map",
+  "text": "Juliane Koepcke was flying over the Amazon with her mother, when lightning hit the plane.",
+  "start": 7.315,
+  "end": 11.325
+ },
+ {
+  "scene": "break",
+  "text": "It broke apart in mid-air.",
+  "start": 11.675,
+  "end": 13.275
+ },
+ {
+  "scene": "seat",
+  "text": "She woke up on the jungle floor, still strapped to her seat.",
+  "start": 13.625,
+  "end": 16.569
+ },
+ {
+  "scene": "seat2",
+  "text": "A broken collarbone. One sandal. No glasses. And no sign of her mother.",
+  "start": 16.919,
+  "end": 20.93
+ },
+ {
+  "scene": "rule",
+  "text": "But she remembered one survival rule from her childhood in the jungle. Find water, and follow it downstream.",
+  "start": 21.28,
+  "end": 26.571
+ },
+ {
+  "scene": "river",
+  "text": "So she did. For nine days she walked and swam through the rainforest, with maggots eating into a wound on her arm.",
+  "start": 26.921,
+  "end": 32.19
+ },
+ {
+  "scene": "hut",
+  "text": "Then she found an empty camp by the river, and waited.",
+  "start": 32.54,
+  "end": 35.271
+ },
+ {
+  "scene": "canoe",
+  "text": "Hours later, lumberjacks walked in. They poured petrol on her arm to kill the maggots, and took her out by canoe.",
+  "start": 35.621,
+  "end": 40.783
+ },
+ {
+  "scene": "survivor",
+  "text": "Of the ninety-two people on that plane, she was the only one who made it out alive.",
+  "start": 41.133,
+  "end": 45.016
+ },
+ {
+  "scene": "today",
+  "text": "She went on to run a research station, in the same jungle that almost killed her.",
+  "start": 45.366,
+  "end": 49.185
+ }
+]

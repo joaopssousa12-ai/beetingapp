@@ -46,3 +46,9 @@ entrega_ronda34/
 entrega_ronda35/
 entrega_ronda36/
 tools/originais/models/
+entrega_originais/
+tools/originais/*/*.mp3
+tools/originais/*/*.wav
+tools/originais/*/*.mp4
+tools/originais/*/*.png
+tools/originais/*/*.jpg
