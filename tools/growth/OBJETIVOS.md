@@ -39,3 +39,10 @@ Cada relatório semanal compara os números com o marco seguinte e diz se estamo
 | 21:43 diário | Comentários dos vídeos da noite | Anfitrião |
 | segunda 10:23 | Revisão semanal, media kit, guiões originais, arrumação da memória | Maestro, Embaixador, Contador |
 
+
+## Como a equipa comunica (desde 19-12, auditoria aprovada)
+- **Quadro** `tools/growth/quadro.md`: cada agente lê no início e escreve no fim (De → Para). O Maestro arruma em cada execução.
+- **Diários** `tools/growth/agentes/<nome>.md`: memória de cada agente entre execuções (o que fez, o que aprendeu).
+- **Dentro de uma execução**, os agentes em paralelo devolvem resultados ao Maestro, que decide. Entre execuções agendadas não há conversa em tempo real: o quadro e os diários são a ponte.
+- **Dados comuns:** `ledger.csv` (um vídeo por linha, quem o encontrou, nota do Crítico, views 1 h/24 h/48 h/7 d), `data/fontes.csv` (programa → mediana), `LEARNINGS.md` "Em vigor".
+- **Alerta de viral:** leitura horária → quadro "Urgente" → produção do dia seguinte faz Parte 2/história parecida.

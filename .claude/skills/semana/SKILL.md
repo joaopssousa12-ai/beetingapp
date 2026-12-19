@@ -17,7 +17,7 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
    - `account_user_post_list_get`: vídeos com as métricas. É paginado pelo cursor: seguir até não haver mais.
    - `end_date` = ontem (D-1), porque o dia corrente ainda não fechou.
    - `account_user_benchmark_get`: opcional, para comparar com contas parecidas.
-   - **Nunca** chamar as ferramentas de escrita: publish, authorize, hashtag add/delete, visibility. Respostas a comentários: só a exceção do REGRAS (texto aprovado pelo utilizador antes de publicar).
+   - **Nunca** chamar as ferramentas de escrita: publish, authorize, hashtag add/delete, visibility. Respostas a comentários: permitidas sem aprovação prévia desde 19-12 (REGRAS «Atualização 19-12») (antes: texto aprovado pelo utilizador antes de publicar).
 2. **Guardar os JSON brutos** em `tools/growth/data/social_account_AAAA-MM-DD.json` e `social_video_list_AAAA-MM-DD.json`.
 3. **Ingerir os dados e gerar o relatório:**
    ```bash
@@ -103,7 +103,7 @@ No `tools/growth/LEARNINGS.md`, secção "Ciclo de aprendizagem":
 6. Conflitos encontrados, se houver.
 
 ## Nunca
-- Criar tarefas automáticas ou agendadas (a única permitida é a análise semanal aprovada a 10-12, REGRAS 3.7.1; não criar outras).
-- Publicar, agendar ou usar as ferramentas de escrita do TikTok ou do Metricool.
+- Criar tarefas automáticas novas (as aprovadas estão em OBJETIVOS.md).
+- Publicar ou agendar (é o passo do Maestro, via vidIQ) ou usar as ferramentas de escrita do Metricool.
 - Pôr zeros em dados em falta.
 - Mudar regras editoriais ou o volume sem autorização.

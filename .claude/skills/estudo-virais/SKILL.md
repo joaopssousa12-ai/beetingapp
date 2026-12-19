@@ -99,4 +99,4 @@ Depois:
 - Gastar créditos pagos sem aprovação, ou comprar planos.
 - Mudar regras, categorias de histórias ativas, formatos Originals, a identidade visual, a bio ou o nome.
 - Pôr dados pessoais do utilizador em pesquisas externas.
-- Criar tarefas automáticas (a análise recorrente de 10-12 já está agendada, REGRAS 3.7.1; não criar outras).
+- Criar tarefas automáticas novas (as aprovadas estão em OBJETIVOS.md).

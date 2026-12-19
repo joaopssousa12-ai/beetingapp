@@ -1,4 +1,4 @@
-"""Mic Drop: modelo de aprendizagem (versão 2, 19-12-2026: + hora/dia de publicação, nº de famosos,
+"""Mic Drop: modelo de aprendizagem (versão 3, 19-12-2026: + programa/fonte e tipo de história; versão 2: + hora/dia de publicação, nº de famosos,
 emojis e gancho com reticências, exclusão de vídeos com <48 h, validação cruzada leave-one-out).
 
 Aprende com TODOS os nossos vídeos: junta as leituras em tools/growth/data/,
@@ -44,8 +44,16 @@ MULTI = [n for n in re.findall(r"[a-z']+ [a-z']+", ' '.join(FAMOUS))]
 LEGEND_WORDS = set(FAMOUS)
 STORY = re.compile(r"\b(story|stole|fired|audition|set|filming|film|movie|met|first time|prank|fight|drunk|arrest|police|nearly|almost|secret|never|told)\b")
 WEAK = re.compile(r"\b(dna|lottery|motivat|advice|life lesson|ai story|ai-|reunit|nature|stoic|grief|depress)\b")
+# v3 (19-12, auditoria): programa/fonte e tipo de história, a partir das hashtags e do texto da caption
+SHOW_UK = re.compile(r"grahamnorton|graham norton|jonathanross|jonathan ross|parkinson|wossy|alancarr|lateshow ?uk|loosewomen|thisMorning|clubrandom|romesh|walliams", re.I)
+SHOW_US = re.compile(r"fallon|kimmel|conan|letterman|howardstern|howard stern|colbert|latelateshow|corden|ellen|carson|tonightshow|snl", re.I)
+PODCAST = re.compile(r"podcast|diaryofaceo|diary of a ceo|armchair|smartless|joerogan|rogan|clubshayshay|theroux|bensinger|hotones|wtf|modernwisdom|hottopics", re.I)
+ON_SET = re.compile(r"\b(filming|film|movie|set|audition|role|cast|director|scene|stunt|oscar)\b")
+MUSIC = re.compile(r"\b(band|rock|tour|stones|beatles|album|song|gig|concert|drummer|guitar|stage)\b|#rock|#music")
+SPORT = re.compile(r"\b(football|boxing|fight|golf|rangers|united|celtic|match|goal|ring|world cup)\b|#football|#boxing")
 FEATS = ['bias', 'famous', 'two_famous', 'story_word', 'weak_genre', 'dur_le60', 'dur_60_90', 'dur_90_120',
-         'dur_gt120', 'n_famous', 'laugh_emoji', 'ellipsis_hook', 'peak_hour', 'weekend']
+         'dur_gt120', 'n_famous', 'laugh_emoji', 'ellipsis_hook', 'peak_hour', 'weekend',
+         'show_uk', 'show_us', 'podcast', 'on_set', 'music', 'sport']
 PEAK_UTC = {17, 18, 19, 20, 21, 22}   # atividade do público (account_user_get, 12–17-12): pico 17–22 h UTC
 
 
@@ -65,7 +73,9 @@ def feats(text, dur, ts=None):
     return [1.0, famous, two, 1.0 if STORY.search(t) else 0.0, 1.0 if WEAK.search(t) else 0.0,
             1.0 if d <= 60 else 0.0, 1.0 if 60 < d <= 90 else 0.0, 1.0 if 90 < d <= 120 else 0.0, 1.0 if d > 120 else 0.0,
             min(len(hits), 4) / 4, 1.0 if any(e in (text or '') for e in '😂💀🤣') else 0.0,
-            1.0 if '…' in (text or '') or '...' in t else 0.0, peak, wkend]
+            1.0 if '…' in (text or '') or '...' in t else 0.0, peak, wkend,
+            1.0 if SHOW_UK.search(t) else 0.0, 1.0 if SHOW_US.search(t) else 0.0, 1.0 if PODCAST.search(t) else 0.0,
+            1.0 if ON_SET.search(t) else 0.0, 1.0 if MUSIC.search(t) else 0.0, 1.0 if SPORT.search(t) else 0.0]
 
 
 def dataset():
@@ -129,7 +139,7 @@ def rank(path):
     C = json.load(open(path))
     out = []
     for c in C:
-        txt = ' '.join(str(c.get(k, '')) for k in ('pessoa', 'historia', 'remate', 'titulo_video'))
+        txt = ' '.join(str(c.get(k, '')) for k in ('pessoa', 'historia', 'remate', 'titulo_video', 'programa', 'caption'))
         p = 10 ** (np.array(feats(txt, c.get('duracao_alvo_s', c.get('duracao_s', 75)), c.get('ts'))) @ w)
         out.append((p, c))
     out.sort(key=lambda t: -t[0])

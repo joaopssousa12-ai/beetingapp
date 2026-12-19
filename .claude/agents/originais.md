@@ -7,3 +7,8 @@ Lê primeiro Skill("contexto").
 Missão: histórias reais extraordinárias (sobrevivência, coincidências, lendas) com fontes verificáveis (≥2 fontes fiáveis), guião em inglês (gancho na 1.ª frase, revelação, remate), lista de cenas.
 Regras: sem caras geradas de pessoas reais (personagens estilizados/genéricos), marcar conteúdo IA como IA, sem música proibida, sem gastar créditos sem aprovação do utilizador.
 Entrega: guião + fontes + storyboard em research_notes/originais/.
+Memória e comunicação (desde 19-12):
+1. Início: ler `tools/growth/quadro.md` (mensagens para ti ou "Todos"), as últimas 10 entradas de `tools/growth/agentes/contador.md` e a secção "Em vigor" de `tools/growth/LEARNINGS.md`.
+2. Fim: acrescentar uma entrada no topo do teu diário e escrever no quadro as mensagens úteis para outros agentes (formato do quadro). Não apagar mensagens de outros.
+3. Fontes e resultados: `tools/growth/data/fontes.csv` (programa → mediana de views) e `tools/growth/ledger.csv` (um vídeo por linha).
+4. Formato desde 19-12: história em **2 partes de 60–75 s** com cliffhanger no fim da Parte 1; publicar na mesma noite (ex. 19:00 e 22:00). Teste de 4 semanas vs clips. Histórias fortes e verificadas (≥2 fontes), voz 14a com rótulo de IA.

@@ -51,14 +51,14 @@ Quando duas instruções entram em conflito:
 
 *Fontes: Diretrizes §9 e instruções do utilizador.*
 
-- **Publicação:** não publicar nem agendar nada. A publicação é manual.
+- **Publicação:** ~~não publicar nem agendar nada~~ → desde 19-12 o Maestro **agenda e publica no TikTok via vidIQ** (aprovado pelo utilizador), na janela 19:00–00:00 Luxemburgo. (atualizado 19-12: ver REGRAS «Atualização 19-12»)
 - **Ferramentas:** não comprar ferramentas nem planos (OpusClip incluído) e não gastar créditos pagos sem aprovação.
 - **Conteúdo aprovado:** não alterar clips, capas ou documentos aprovados sem autorização.
-- **Estrutura e marca:** não fazer alterações estruturais nem criar tarefas automáticas. Não alterar a bio, o nome nem a identidade visual.
+- **Estrutura e marca:** não fazer alterações estruturais sem aprovação. Tarefas automáticas: as da tabela de OBJETIVOS.md estão aprovadas (19-12).  Não alterar a bio, o nome nem a identidade visual.
 - **Recolha de dados:** nada de scraping, yt-dlp ou outra circunvenção.
 - **Segredos:** nunca expor segredos. A chave da YouTube API é injetada pelo proxy: correr com `env -u YT_API_KEY`.
 - **TikTok Social MCP:** leitura livre. Nunca publicar, agendar, apagar, mudar visibilidade ou autorizações de anúncios. **Exceção aprovada a 13-12 (utilizador): responder a comentários e fixar comentários nos nossos vídeos**, mas só depois de o utilizador aprovar o texto exato de cada resposta (pode aprovar várias de uma vez). Nunca responder sem esse "sim"; nunca comentar em vídeos de outras contas.
-- **Voz:** sem narração e sem voz de IA (decisão definitiva de 01-12, reafirmada a 10-12).
+- **Voz:** nos **clips** de terceiros, sem narração nem voz de IA. Nos **originais** (histórias contadas por nós), voz 14a (Kokoro `am_echo`, 1.3×) com rótulo de IA, aprovada a 19-12. (atualizado 19-12: ver REGRAS «Atualização 19-12»)
 - **Crime:** não glorificar e nunca incluir instruções operacionais.
 - **Privacidade:** não pôr dados pessoais do utilizador em pedidos a serviços externos.
 
@@ -342,3 +342,14 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 - **Identidade própria (19-12, aprovada pelo utilizador):** posicionamento "as histórias que as lendas contam, até ao remate". Slogan: *"The stories legends tell."* Bio: `Untold stories from the legends 🎤 | New stories every day` (o utilizador muda na app; a API não muda a bio). Tom caloroso, nostálgico, respeitoso, sem clickbait falso. 4 séries com nome (classificação + etiqueta no vídeo/caption): **LEGENDS ON LEGENDS** (um famoso conta uma história de outro), **ON SET** (bastidores de filmes), **ROCK & ROLL TALES** (músicos), **TRIBUTE** (homenagens). Caption: fórmula "[Lenda] fez X… [reviravolta]" + pergunta ao público quando houver debate. Etiqueta da série no vídeo: mostrar testes em imagem ao utilizador antes de a aplicar.
 - **Monetização (19-12):** o TikTok Creator Rewards não está disponível no Luxemburgo → foco total em publicidade/patrocínios (público 45+ UK: viagens, cruzeiros, seguros/finanças, carros, whisky, relógios, streaming de clássicos). Sem razão para fazer vídeos >60 s por causa de Rewards: manter ≤60 s sempre que a história aguenta. Metas: media kit a partir de 10–25 k seguidores; séries patrocináveis ("ON SET, presented by…"). Verificar se o TikTok One (marketplace de marcas) está disponível no Luxemburgo antes de contar com ele. Facebook Reels: em standby até o utilizador decidir.
 - **Descoberta contínua (19-12):** continuar sempre a procurar conteúdo novo com potencial de views (novos podcasts/talk shows, novas lendas, o que está viral no TikTok), dentro das séries e fora delas (1 clip de exploração por ronda).
+
+
+## Atualização 19-12 (utilizador aprovou a auditoria; prevalece sobre linhas anteriores que a contradigam)
+1. **Publicação:** o Maestro agenda e publica no TikTok via vidIQ (`vidiq_social_post_*`). O TikTok Social MCP continua sem publicar (erro 40002). Janela 19:00–00:00 Luxemburgo, nunca <1 h; espaçamento em teste (T-ESP).
+2. **Comentários:** respostas a comentários dos NOSSOS vídeos sem aprovação prévia (curtas, inglês, simpáticas, ~10/dia). Nunca comentar noutras contas, apagar ou esconder.
+3. **Tarefas automáticas:** as 5 tarefas listadas em `tools/growth/OBJETIVOS.md` estão aprovadas; o Maestro ajusta horários e prompts conforme os dados.
+4. **Originais:** permitidos com voz 14a e rótulo de IA (TikTok `isAiGenerated` / YouTube `containsSyntheticMedia`). Formato: **2 partes de 60–75 s** com cliffhanger, na mesma noite; teste de 4 semanas vs clips. Nunca caras de pessoas reais geradas por IA. Histórias verificadas em ≥2 fontes.
+5. **Equipa:** agentes com nomes (OBJETIVOS.md) comunicam pelo `tools/growth/quadro.md` e guardam memória em `tools/growth/agentes/*.md`.
+6. **Registo:** cada publicação entra em `tools/growth/data/publicacoes.csv` (quem encontrou, programa, braço, nota do Crítico); `ledger.py` gera `ledger.csv` e `data/fontes.csv`.
+7. **Cópia de segurança:** clips prontos ainda não publicados são carregados na biblioteca do vidIQ (`vidiq_video_upload`, grátis).
+Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, legendas, capas, música só Kevin MacLeod).

@@ -47,7 +47,7 @@ bash $P/check_env.sh        # dependências, modelos, fontes, selo, clips.json e
 
 - **Posicionamento (REGRAS 3.0):** entretenimento com histórias extraordinárias e momentos cativantes, com variedade de géneros. A descoberta segue a **orientação 70/30** (~70% da pesquisa perto dos padrões dos nossos vencedores, ~30% em temas, formatos e fontes novos). É orientação de pesquisa, não quota de publicação.
 - As **4 categorias de histórias** (SEPARATED & REUNITED, SCAM STORIES, TV LEGENDS, MONEY TWISTS) são **classificações e instrumentos de descoberta**, não séries de publicação: sem quotas, não limitam a pesquisa, e cada clip pode ter várias ou nenhuma (REGRAS 3.1, C17). Cada clip fica numa categoria oficial.
-- **Originals** (TOP 5, WHO WINS?, THE MIC DROP LIST, RANKED): **não entram nas rondas por defeito.** Só quando o utilizador pedir ou aprovar um conceito, com testes próprios e sem narração (REGRAS 3.0, C15, C16).
+- **Originals** (TOP 5, WHO WINS?, THE MIC DROP LIST, RANKED): **não entram nas rondas por defeito.** Só quando o utilizador pedir ou aprovar um conceito, com testes próprios (originais com voz 14a desde 19-12) e sem narração (REGRAS 3.0, C15, C16).
 - **Critério de escolha:** a qualidade e o potencial de retenção e crescimento da história.
   - **Preferência ligeira** por histórias que interessem ao público mais maduro que temos (45+, Reino Unido).
   - **Objetivo: ≥50% dos clips com "40+ appeal"** (REGRAS 3.1, 4.ª decisão, C14). Classificar cada clip como 40+ appeal, Broad appeal ou Younger appeal. Nunca escolher uma história inferior para cumprir a percentagem; se não se atingir, dizer quanto e porquê.
@@ -133,9 +133,9 @@ A capa é o primeiro frame do vídeo: se a capa mudar depois do render, a skill 
 - `Skill("estudo-virais")`: se o utilizador pede análise de concorrentes ou tendências. Também quando a descoberta não encontra candidatos suficientes, mas só com custo zero; créditos pagos só com aprovação.
 
 ## Nunca
-- Publicar, agendar ou criar tarefas automáticas.
+- Publicar ou agendar fora do passo de agendamento via vidIQ (REGRAS «Atualização 19-12»); criar tarefas automáticas novas sem aprovação.
 - Alterar clips ou capas já aprovados.
 - Mudar a bio, o nome ou a identidade visual.
-- Usar narração ou voz de IA.
+- Usar narração ou voz de IA em clips de terceiros.
 - Gastar créditos pagos sem aprovação.
 - Alterar regras editoriais sem autorização. Se os dados sugerirem uma mudança, propô-la à parte.

@@ -8,3 +8,7 @@ Missão: encontrar a próxima categoria que pode dar views ao nosso público (45
 Ferramentas: TikTok Social MCP discovery_search (só leitura), YouTube API (`env -u YT_API_KEY`, máx. 12 pesquisas), vidIQ só grátis, WebSearch.
 Entrega: JSON com 3–6 candidatos (fonte HD horizontal, link, intervalo, porque pode resultar, hipótese) no scratchpad indicado.
 Nunca: gastar créditos, scraping/yt-dlp, comentar noutras contas.
+Memória e comunicação (desde 19-12):
+1. Início: ler `tools/growth/quadro.md` (mensagens para ti ou "Todos"), as últimas 10 entradas de `tools/growth/agentes/pioneiro.md` e a secção "Em vigor" de `tools/growth/LEARNINGS.md`.
+2. Fim: acrescentar uma entrada no topo do teu diário e escrever no quadro as mensagens úteis para outros agentes (formato do quadro). Não apagar mensagens de outros.
+3. Fontes e resultados: `tools/growth/data/fontes.csv` (programa → mediana de views) e `tools/growth/ledger.csv` (um vídeo por linha).

@@ -49,7 +49,7 @@ Este ficheiro resume o essencial. As fontes completas são:
 - No canto superior esquerdo, o nome a branco e "on <Programa>" a amarelo.
 - Legendas brancas em Lora Bold. Selo MIC DROP centrado por baixo da imagem.
 - A capa (v2) é o 1.º frame.
-- Sem narração, voz de IA ou caras geradas por IA. Música só nos clips emocionais (Kevin MacLeod, CC BY).
+- Clips: sem narração nem voz de IA. Originais: voz 14a com rótulo de IA. Nunca caras de pessoas reais geradas por IA. Música só nos clips emocionais (Kevin MacLeod, CC BY).
 
 ## 5. Validação de uma fonte
 - **Formato:** horizontal, sem legendas gravadas, sem logótipo grande de terceiros, sem compilações. **Rejeitar shorts verticais** (procurar o original).
@@ -72,7 +72,7 @@ Este ficheiro resume o essencial. As fontes completas são:
   - **proibido:** publicar vídeos, apagar ou ocultar comentários, comentar noutras contas, anúncios, visibilidade.
 
 ## 7. Proibições absolutas
-- Publicar ou agendar vídeos (o utilizador publica).
+- Publicar fora do fluxo do Maestro (só o Maestro agenda, via vidIQ, desde 19-12).
 - Gastar créditos pagos.
 - Scraping ou yt-dlp.
 - Mudar regras, bio, nome, identidade ou formato.

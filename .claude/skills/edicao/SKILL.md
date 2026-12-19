@@ -19,7 +19,7 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
   - Se a história não cabe sem cortar o essencial: **Parte 1/2**, e a Parte 1 acaba num cliffhanger.
   - Se parecer precisar de 3 partes: **parar e perguntar ao utilizador** (conflito C2). Não decidir sozinho.
 - **Abertura no acontecimento ou na tensão.** Não abrir com setup lento nem com cartão estático.
-- **Sem narração nem voz de IA** (N0). A história é contada pelo próprio clip.
+- **Clips: sem narração nem voz de IA** (N0; originais à parte, ver REGRAS «Atualização 19-12»). A história é contada pelo próprio clip.
 - **Hook:** frase curta **retirada da própria história**, entre aspas, no campo `hook` já existente (mesmo tamanho e posição). Sem elementos novos.
 - **Chip:** `PESSOA × PROGRAMA`, em maiúsculas.
 - **Legendas:** inglês, palavra a palavra, revistas. Corrigir erros da transcrição; asteriscos em palavrões fortes (por exemplo `d***!`).
@@ -74,6 +74,6 @@ Clips em `$P/prod/final/`, com QC "OK" ou problemas objetivos. Depois segue-se a
 
 ## Nunca
 - Alterar clips já aprovados sem autorização.
-- Usar narração ou voz de IA.
+- Usar narração ou voz de IA em clips de terceiros.
 - Acrescentar elementos visuais novos.
 - Alterar o `prod.py` ou outras peças do pipeline sem autorização.
