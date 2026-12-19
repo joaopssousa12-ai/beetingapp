@@ -360,3 +360,5 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 10. **YouTube Shorts:** publicar também no YouTube (@themicdrop_tv), público, à mesma hora do TikTok. Limite do vidIQ grátis: 3 por dia (renova às 08:00 UTC) → os 3 clips mais fortes de cada dia.
 11. **Aprender todos os dias:** a tarefa da manhã lê fontes novas sobre crescer no TikTok (algoritmo, formatos, retenção, monetização, Creator Rewards/TikTok One, regras de IA) e regista em `tools/growth/conhecimento_tiktok.md`; o que for acionável vira teste.
 12. **Originais com IA:** testar vários géneros (sobrevivência, mistério, crime, desporto, lendas) para descobrir quais as histórias que dão mais views; uma história por género antes de repetir.
+
+- **Originais (19-12 (3), utilizador):** histórias originais passam a **75–90 s** (exceção à regra ≤60 s dos clips); acima disso, Parte 1/2. Música de suspense preferida: "Hidden Agenda". D. B. Cooper com "Hidden Agenda" é o próximo post (20-12 19:00 LUX); McCoist passou para 00:00 LUX.

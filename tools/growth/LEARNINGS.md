@@ -8,7 +8,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 1. **A história é o mais importante.** Lendas a contar bastidores de outras lendas, com pormenor concreto e remate (A8 [CONFIRMADO], A11, A12).
 2. **Dois nomes famosos** no clip/caption ≈ ×4 views; um ≈ ×2 (modelo v3, n=120, R² CV 0,42) [HIPÓTESE forte].
 3. **Histórias de rodagem/set e de desporto/futebol** são as que mais sobem no modelo; talk shows UK (Graham Norton, Jonathan Ross) acima dos US [HIPÓTESE].
-4. **≤60 s quando a história aguenta**; 90–120 s rende ~0,7× (Hardy/Bane 59 s = 292 k, 38% até ao fim).
+4. **≤60 s quando a história aguenta** (clips; originais = 75–90 s por pedido do utilizador 19-12, a medir); 90–120 s rende ~0,7× (Hardy/Bane 59 s = 292 k, 38% até ao fim).
 5. **Abrir no acontecimento**, nunca em setup (A1, A2).
 6. **Caption** "[Lenda] fez X… [reviravolta]" (reticências ≈ ×2) e chip PESSOA × PROGRAMA.
 7. **Publicar 19:00–00:00 Luxemburgo** (pico 18–21 h UTC), espaçamento em teste (T-ESP), nunca <1 h.
