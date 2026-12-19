@@ -353,3 +353,10 @@ Cada linha segue o protocolo 1.1. **"Pergunta pendente"** quer dizer que não se
 6. **Registo:** cada publicação entra em `tools/growth/data/publicacoes.csv` (quem encontrou, programa, braço, nota do Crítico); `ledger.py` gera `ledger.csv` e `data/fontes.csv`.
 7. **Cópia de segurança:** clips prontos ainda não publicados são carregados na biblioteca do vidIQ (`vidiq_video_upload`, grátis).
 Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, legendas, capas, música só Kevin MacLeod).
+
+## Atualização 19-12 (2) — utilizador
+8. **Nunca publicar fora da janela 19:00–00:00 Luxemburgo** (ex. ao meio-dia): um clip bom publicado às 12 h pode ser enterrado. Ao avaliar um clip fraco, ver primeiro a hora a que saiu (o ledger guarda-a) antes de culpar a história.
+9. **Melhoria contínua:** quando um teste (conteúdo, espaçamento, horas, formato) mostrar resultado consistente, o Maestro e os agentes **adotam-no sem pedir aprovação**: registam em LEARNINGS "Em vigor" e aqui (data + números) e avisam o utilizador na mensagem seguinte. Exceções que continuam a pedir aprovação: identidade visual, bio, nome, gastos e contacto com marcas.
+10. **YouTube Shorts:** publicar também no YouTube (@themicdrop_tv), público, à mesma hora do TikTok. Limite do vidIQ grátis: 3 por dia (renova às 08:00 UTC) → os 3 clips mais fortes de cada dia.
+11. **Aprender todos os dias:** a tarefa da manhã lê fontes novas sobre crescer no TikTok (algoritmo, formatos, retenção, monetização, Creator Rewards/TikTok One, regras de IA) e regista em `tools/growth/conhecimento_tiktok.md`; o que for acionável vira teste.
+12. **Originais com IA:** testar vários géneros (sobrevivência, mistério, crime, desporto, lendas) para descobrir quais as histórias que dão mais views; uma história por género antes de repetir.

@@ -1,12 +1,13 @@
 data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_tesp,nota_critico,youtube,caption_inicio,item_id,v1h,v24h,v48h,v7d,views_ultima,seguidores
-2026-12-19T18:15,vidiq,R36_03,Kiefer Sutherland,The Late Late Show,0,Caçador,,,,0,Kiefer Sutherland fought Shane MacGowan,7721080291720219943,,,,,9247,6
-2026-12-19T19:17,vidiq,R36,Jason Statham,,0,Caçador,,,,0,Jason Statham nearly died filming,7721096317547580711,178,,,,178,0
-2026-12-19T20:03,vidiq,R36,Tom Hardy,,0,Caçador,,,,0,Tom Hardy was asked how many cars,7721108087557344545,513,,,,513,0
-2026-12-19T22:00,49ed5042,R36,Michael Douglas,,0,Caçador,,,,0,Michael Douglas,[PENDENTE],,,,,,
+2026-12-19T18:15,vidiq,R36_03,Kiefer Sutherland,The Late Late Show,0,Caçador,,,,0,Kiefer Sutherland fought Shane MacGowan,7721080291720219943,,,,,10198,9
+2026-12-19T19:17,vidiq,R36,Jason Statham,,0,Caçador,,,,0,Jason Statham nearly died filming,7721096317547580711,178,,,,234,0
+2026-12-19T20:03,vidiq,R36,Tom Hardy,,0,Caçador,,,,0,Tom Hardy was asked how many cars,7721108087557344545,513,,,,1159,1
+2026-12-19T22:00,49ed5042,R36,Michael Douglas,,0,Caçador,,,,0,Michael Douglas,7721138838302625057,36,,,,36,0
 2026-12-20T18:00,6983a9cf,R36,Gazza / Ally McCoist,,0,Caçador,,1h,,1,Gazza hid two fish,[PENDENTE],,,,,,
 2026-12-20T19:00,defc8d78,R36,Roger Daltrey / Keith Moon,Howard Stern,0,Caçador,,1h,,1,Keith Moon blew up his drum kit,[PENDENTE],,,,,,
 2026-12-20T20:00,2c8ddac9,R36,Hugh Jackman,Jimmy Fallon,0,Caçador,,1h,,1,Hugh Jackman tried to lie to customs,[PENDENTE],,,,,,
 2026-12-20T21:00,b57035ad,R36,Ann Wilson / Keith Richards,Club Random,1,Caçador,,1h,,1,The night nobody could find Keith Richards,[PENDENTE],,,,,,
 2026-12-20T22:00,99b30c09,R36,Russell Crowe,Howard Stern,0,Caçador,,1h,,1,Russell Crowe let his 4-year-old,[PENDENTE],,,,,,
-2026-12-20T23:00,5ebfb08f,R36,Henry Cavill / Tom Cruise,Graham Norton,0,Caçador,,1h,,1,Henry Cavill's dad,[PENDENTE],,,,,,
 2026-12-21T18:00,ecbd3484,ORIG_01,Juliane Koepcke,Original (animação),1,Contador,49.6,piloto,,1,She fell 2 miles from the sky,[PENDENTE],,,,,,
+2026-12-20T23:00,c282e46b,ORIG_02,D. B. Cooper,Original (animação),1,Contador,58.2,1h,,1,In 1971 he hijacked a plane,[PENDENTE],,,,,,
+2026-12-21T19:30,5ebfb08f,R36,Henry Cavill / Tom Cruise,Graham Norton,0,Caçador,,1h30,,1,Henry Cavill's dad,[PENDENTE],,,,,,

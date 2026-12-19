@@ -1,0 +1,80 @@
+[
+ {
+  "scene": "jump",
+  "text": "In 1971, a man hijacked a plane, took two hundred thousand dollars, and jumped out into the night.",
+  "start": 0.3,
+  "end": 6.06
+ },
+ {
+  "scene": "gone",
+  "text": "Nobody has seen him since.",
+  "start": 6.41,
+  "end": 8.074
+ },
+ {
+  "scene": "ticket",
+  "text": "The day before Thanksgiving, a calm man in a dark suit bought a one-way ticket from Portland to Seattle. He called himself Dan Cooper.",
+  "start": 8.424,
+  "end": 14.696
+ },
+ {
+  "scene": "drink",
+  "text": "He ordered a bourbon and Seven Up. Then he handed the flight attendant a note.",
+  "start": 15.046,
+  "end": 18.587
+ },
+ {
+  "scene": "note",
+  "text": "It said: I have a bomb in my briefcase.",
+  "start": 18.937,
+  "end": 21.092
+ },
+ {
+  "scene": "briefcase",
+  "text": "Inside were wires, a battery, and red sticks. He wanted two hundred thousand dollars, and four parachutes.",
+  "start": 21.442,
+  "end": 26.349
+ },
+ {
+  "scene": "seattle",
+  "text": "In Seattle, he got the cash, and let the other passengers go.",
+  "start": 26.699,
+  "end": 29.877
+ },
+ {
+  "scene": "night",
+  "text": "Then he ordered the crew back into the sky. Towards Mexico. Low, and slow.",
+  "start": 30.227,
+  "end": 34.025
+ },
+ {
+  "scene": "stairs",
+  "text": "Somewhere over the forests of Washington, he lowered the rear stairs, and jumped.",
+  "start": 34.375,
+  "end": 37.916
+ },
+ {
+  "scene": "search",
+  "text": "The FBI searched for years. No body. No parachute. No Dan Cooper.",
+  "start": 38.266,
+  "end": 42.17
+ },
+ {
+  "scene": "river",
+  "text": "Then in 1980, an eight-year-old boy digging by the Columbia River found bundles of rotting twenty-dollar bills.",
+  "start": 42.52,
+  "end": 48.707
+ },
+ {
+  "scene": "money",
+  "text": "The serial numbers matched. Five thousand eight hundred dollars of the ransom.",
+  "start": 49.057,
+  "end": 52.79
+ },
+ {
+  "scene": "end",
+  "text": "The rest has never been found. And neither has he. So what happened to Dan Cooper?",
+  "start": 53.14,
+  "end": 57.023
+ }
+]

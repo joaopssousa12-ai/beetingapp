@@ -403,6 +403,14 @@ def main():
     tl = json.load(open(os.path.join(folder, 'timeline.json')))
     total = tl[-1]['end'] + 1.2
     prep()
+    global SCENES
+    sp = os.path.join(folder, 'scenes.py')
+    if os.path.exists(sp):   # cenas próprias da história (ex. cooper/scenes.py)
+        import importlib.util
+        spec = importlib.util.spec_from_file_location('story_scenes', sp)
+        mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+        mod.prep()
+        SCENES = mod.SCENES
     caps = chunks(tl)
     fnt = ImageFont.truetype(FONT, 104)
     out = os.path.join(folder, 'video_noaudio.mp4')

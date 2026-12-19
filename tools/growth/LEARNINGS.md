@@ -22,8 +22,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 |---|---|---|---|---|
 | T-ESP | Espaçamento 1 h / 1 h 30 / 2 h na janela 19–00 (ver secção no fim) | 20-12 | ≥6 vídeos/braço | ativo |
 | T-VIDIQ | Publicação via vidIQ vs manual | 19-12 | 23-12 | ativo (sinal bom) |
-| T-ORIG | Originais (animação + voz 14a): piloto Koepcke 21-12; depois 2 partes de 60–75 s, 4 semanas vs clips | 21-12 | 48 h após cada | ativo |
-| T-YT | Cross-post para YouTube Shorts (@themicdrop_tv) | [PENDENTE] aprovação da privacidade | 4 semanas | proposto |
+| T-ORIG | Originais (animação + voz 14a), um género de cada vez: Cooper (mistério) 21-12 00:00, Koepcke (sobrevivência) 21-12 19:00; depois 2 partes de 60–75 s, 4 semanas vs clips | 21-12 | 48 h após cada | ativo |
+| T-YT | Cross-post para YouTube Shorts (@themicdrop_tv), público, 3/dia | 20-12 | 4 semanas | ativo |
 | T9/T10/T12 | Reencontros; dois nomes vs um; hook escrito | 15-12 | 23-12 | ler |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 

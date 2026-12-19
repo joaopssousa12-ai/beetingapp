@@ -1,0 +1,24 @@
+{
+ "title": "The man who jumped out of a plane with $200,000",
+ "lines": [
+  {"scene": "jump", "text": "In 1971, a man hijacked a plane, took two hundred thousand dollars, and jumped out into the night."},
+  {"scene": "gone", "text": "Nobody has seen him since."},
+  {"scene": "ticket", "text": "The day before Thanksgiving, a calm man in a dark suit bought a one-way ticket from Portland to Seattle. He called himself Dan Cooper."},
+  {"scene": "drink", "text": "He ordered a bourbon and Seven Up. Then he handed the flight attendant a note."},
+  {"scene": "note", "text": "It said: I have a bomb in my briefcase."},
+  {"scene": "briefcase", "text": "Inside were wires, a battery, and red sticks. He wanted two hundred thousand dollars, and four parachutes."},
+  {"scene": "seattle", "text": "In Seattle, he got the cash, and let the other passengers go."},
+  {"scene": "night", "text": "Then he ordered the crew back into the sky. Towards Mexico. Low, and slow."},
+  {"scene": "stairs", "text": "Somewhere over the forests of Washington, he lowered the rear stairs, and jumped."},
+  {"scene": "search", "text": "The FBI searched for years. No body. No parachute. No Dan Cooper."},
+  {"scene": "river", "text": "Then in 1980, an eight-year-old boy digging by the Columbia River found bundles of rotting twenty-dollar bills."},
+  {"scene": "money", "text": "The serial numbers matched. Five thousand eight hundred dollars of the ransom."},
+  {"scene": "end", "text": "The rest has never been found. And neither has he. So what happened to Dan Cooper?"}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/D._B._Cooper",
+  "https://www.pbs.org/video/the-odd-thing-about-db-cooper-xhtyjd",
+  "https://www.coinworld.com/news/us-coins/1971-skyjacking-cash-ransom-found-by-eight-year-old-in-1980.html",
+  "https://www.nbcnews.com/id/wbna22478557"
+ ]
+}
