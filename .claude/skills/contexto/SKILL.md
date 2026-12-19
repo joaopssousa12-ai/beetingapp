@@ -102,3 +102,9 @@ Um ficheiro JSON (lista) com um objeto por candidato:
 - **Backlog:** `tools/growth/backlog_historias.json`, com o estado de cada história. `python3 tools/growth/score.py rank tools/growth/backlog_historias.json` ordena-o.
 - **Agentes de descoberta:** acrescentar os candidatos ao backlog e evitar os que já lá estão.
 - **Ronda:** quase tudo no padrão vencedor, mais 1 clip de exploração.
+
+## 10. Identidade e negócio (aprovado 19-12)
+- Slogan: "The stories legends tell." Posicionamento: as histórias que as lendas contam, até ao remate.
+- Séries: LEGENDS ON LEGENDS · ON SET · ROCK & ROLL TALES · TRIBUTE. Classificar cada candidato numa série (ou "exploração").
+- Objetivo final: patrocínios e publicidade (Creator Rewards não existe no Luxemburgo). Clips ≤60 s sempre que a história aguenta.
+- Caption: "[Lenda] fez X… [reviravolta]" + pergunta ao público quando houver debate.
