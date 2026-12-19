@@ -9996,5 +9996,341 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r36_mccoist": {
+  "file": "R36_01_SkySports_AllyMcCoist_GazzaTrout.mp4",
+  "src": "engine/src/r36_mccoist.mp4",
+  "segs": [
+   [
+    57.7,
+    86.8
+   ],
+   [
+    92.1,
+    107.9
+   ],
+   [
+    119.0,
+    146.3
+   ],
+   [
+    154.4,
+    181.4
+   ],
+   [
+    188.8,
+    193.0
+   ]
+  ],
+  "hook": "",
+  "chip": "ALLY McCOIST × SKY SPORTS",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 70,
+   "xs": -0.11,
+   "name": "Ally McCoist",
+   "title": "GAZZA HID A FISH|IN HIS CAR"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r36_daltrey": {
+  "file": "R36_02_HowardStern_RogerDaltrey_KeithMoonDrum.mp4",
+  "src": "engine/src/r36_daltrey.mp4",
+  "segs": [
+   [
+    33.5,
+    47.4
+   ],
+   [
+    49.2,
+    106.0
+   ],
+   [
+    116.0,
+    139.3
+   ]
+  ],
+  "hook": "",
+  "chip": "ROGER DALTREY × THE HOWARD STERN SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 60,
+   "xs": 0.27,
+   "name": "Roger Daltrey",
+   "title": "KEITH MOON BLEW|UP THE DRUMS"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r36_kiefer": {
+  "file": "R36_03_LateLateShow_KieferSutherland_ShaneMacGowan.mp4",
+  "src": "engine/src/r36_kiefer.mp4",
+  "segs": [
+   [
+    0,
+    10.6
+   ],
+   [
+    37.5,
+    57.5
+   ],
+   [
+    75.4,
+    96.0
+   ],
+   [
+    105.4,
+    110.3
+   ],
+   [
+    110.6,
+    128.3
+   ],
+   [
+    129.2,
+    149.3
+   ]
+  ],
+  "hook": "",
+  "chip": "KIEFER SUTHERLAND × THE LATE LATE SHOW",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 45,
+   "xs": 0.16,
+   "name": "Kiefer Sutherland",
+   "title": "I FOUGHT|SHANE MACGOWAN"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r36_wilson": {
+  "file": "R36_04_ClubRandom_AnnWilson_KeithRichards.mp4",
+  "src": "engine/src/r36_wilson.mp4",
+  "segs": [
+   [
+    0,
+    8.6
+   ],
+   [
+    35.0,
+    57.6
+   ],
+   [
+    69.2,
+    79.9
+   ],
+   [
+    110.85,
+    151.9
+   ]
+  ],
+  "hook": "",
+  "chip": "ANN WILSON × CLUB RANDOM",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 5,
+   "xs": 0.0,
+   "name": "Ann Wilson",
+   "title": "NOBODY COULD|FIND KEITH"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r36_douglas": {
+  "file": "R36_05_ClubRandom_MichaelDouglas_KirkDouglasSet.mp4",
+  "src": "engine/src/r36_douglas.mp4",
+  "segs": [
+   [
+    0,
+    67.3
+   ]
+  ],
+  "hook": "",
+  "chip": "MICHAEL DOUGLAS × CLUB RANDOM",
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 12,
+   "xs": 0.27,
+   "name": "Michael Douglas",
+   "title": "I WALKED IN ON|MY DAD FILMING"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
