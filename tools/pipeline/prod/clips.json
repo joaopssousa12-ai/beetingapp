@@ -10332,5 +10332,298 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r37_springsteen": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R37_01_GrahamNorton_Springsteen_ElvisGraceland.mp4",
+  "src": "engine/src/r37_mbXCfpYZwIk.mp4",
+  "segs": [
+   [
+    0,
+    116.8
+   ]
+  ],
+  "chip": "BRUCE SPRINGSTEEN × GRAHAM NORTON",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 75,
+   "xs": 0,
+   "name": "Bruce Springsteen",
+   "title": "I JUMPED|ELVIS' WALL"
+  },
+  "hook": ""
+ },
+ "r37_ringo": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R37_02_HowardStern_RingoStarr_QuitBeatles.mp4",
+  "src": "engine/src/r37_FyUWkcb7BM4.mp4",
+  "segs": [
+   [
+    3.8,
+    52.4
+   ],
+   [
+    64.7,
+    74.0
+   ]
+  ],
+  "chip": "RINGO STARR × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 5,
+   "xs": -1,
+   "name": "Ringo Starr",
+   "title": "THE DAY I|QUIT THE BEATLES"
+  },
+  "hook": ""
+ },
+ "r37_joel": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R37_03_HowardStern_BillyJoel_MurrayChaseFight.mp4",
+  "src": "engine/src/r37_G6YqnxiCDfE.mp4",
+  "segs": [
+   [
+    0,
+    13.6
+   ],
+   [
+    33.2,
+    81.0
+   ]
+  ],
+  "chip": "BILLY JOEL × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 45,
+   "xs": 0.4,
+   "name": "Billy Joel",
+   "title": "MURRAY VS|CHEVY CHASE"
+  },
+  "hook": ""
+ },
+ "r37_ferrell": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R37_04_LateLateShow_WillFerrell_ElfJamesCaan.mp4",
+  "src": "engine/src/r37_z2clY4TrbR4.mp4",
+  "segs": [
+   [
+    16.1,
+    62.9
+   ],
+   [
+    75.1,
+    117.5
+   ]
+  ],
+  "chip": "WILL FERRELL × JAMES CORDEN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 100,
+   "xs": 0.5,
+   "name": "Will Ferrell",
+   "title": "WHAT JAMES CAAN|TOLD ME"
+  },
+  "hook": ""
+ },
+ "r37_may": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R37_05_LateLateShow_BrianMay_MeetingFreddie.mp4",
+  "src": "engine/src/r37_wN_dFLj3qQg.mp4",
+  "segs": [
+   [
+    1.0,
+    35.5
+   ]
+  ],
+  "chip": "BRIAN MAY × THE LATE LATE SHOW",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 10,
+   "xs": 0,
+   "name": "Brian May",
+   "title": "WHAT FREDDIE|TOLD US"
+  },
+  "test": "T-CR:curto",
+  "hook": ""
  }
 }
