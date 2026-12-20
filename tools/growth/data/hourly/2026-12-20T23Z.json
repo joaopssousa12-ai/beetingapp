@@ -1,0 +1,208 @@
+{
+ "read_at": "2026-12-20T23:09:27Z",
+ "note": "captions omitidas por brevidade",
+ "data": {
+  "videos": [
+   {
+    "item_id": "7721525283886550311",
+    "who": "McCoist/Gazza",
+    "create_time": 1797807706,
+    "video_duration": 103.5,
+    "video_views": 18,
+    "average_time_watched": 0,
+    "full_video_watched_rate": 0,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721509775732739361",
+    "who": "Crowe",
+    "create_time": 1797804096,
+    "video_duration": 44.651,
+    "video_views": 169,
+    "average_time_watched": 13.46,
+    "full_video_watched_rate": 0.2061,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721494259454446887",
+    "who": "Richards",
+    "create_time": 1797800480,
+    "video_duration": 83.034,
+    "video_views": 170,
+    "average_time_watched": 13.79,
+    "full_video_watched_rate": 0.0539,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721478886533467425",
+    "who": "Jackman",
+    "create_time": 1797796897,
+    "video_duration": 93.716,
+    "video_views": 394,
+    "average_time_watched": 24.65,
+    "full_video_watched_rate": 0.1018,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721463611511639329",
+    "who": "Daltrey/Moon",
+    "create_time": 1797793347,
+    "video_duration": 94.101,
+    "video_views": 882,
+    "average_time_watched": 20.35,
+    "full_video_watched_rate": 0.0993,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721448756209585441",
+    "who": "Noir farol",
+    "create_time": 1797789888,
+    "video_duration": 26.977,
+    "video_views": 75,
+    "average_time_watched": 2.37,
+    "full_video_watched_rate": 0.0128,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721433627451608359",
+    "who": "Ferrell",
+    "create_time": 1797786373,
+    "video_duration": 89.267,
+    "video_views": 4750,
+    "average_time_watched": 20.66,
+    "full_video_watched_rate": 0.0603,
+    "new_followers": 2
+   },
+   {
+    "item_id": "7721138838302625057",
+    "who": "Douglas",
+    "create_time": 1797717727,
+    "video_duration": 67.35,
+    "video_views": 142,
+    "average_time_watched": 19.4,
+    "full_video_watched_rate": 0.0549,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721108087557344545",
+    "who": "Hardy",
+    "create_time": 1797710564,
+    "video_duration": 50.9,
+    "video_views": 1398,
+    "average_time_watched": 17.93,
+    "full_video_watched_rate": 0.0957,
+    "new_followers": 1
+   },
+   {
+    "item_id": "7721096317547580711",
+    "who": "Statham",
+    "create_time": 1797707821,
+    "video_duration": 78.5,
+    "video_views": 274,
+    "average_time_watched": 19.18,
+    "full_video_watched_rate": 0.1288,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721080291720219943",
+    "who": "Kiefer",
+    "create_time": 1797704099,
+    "video_duration": 94.013,
+    "video_views": 11151,
+    "average_time_watched": 41.32,
+    "full_video_watched_rate": 0.2487,
+    "new_followers": 10
+   },
+   {
+    "item_id": "7721073891124301078",
+    "who": "Costner",
+    "create_time": 1797702609,
+    "video_duration": 87.553,
+    "video_views": 1573,
+    "average_time_watched": 25.13,
+    "full_video_watched_rate": 0.1348,
+    "new_followers": 2
+   },
+   {
+    "item_id": "7721055614717201686",
+    "who": "Barkley",
+    "create_time": 1797698356,
+    "video_duration": 82.369,
+    "video_views": 122,
+    "average_time_watched": 22.32,
+    "full_video_watched_rate": 0.126,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721040354568408342",
+    "who": "del Toro",
+    "create_time": 1797694803,
+    "video_duration": 69.44,
+    "video_views": 199,
+    "average_time_watched": 17.23,
+    "full_video_watched_rate": 0.1014,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7721015513844960534",
+    "who": "Romesh",
+    "create_time": 1797689021,
+    "video_duration": 84.246,
+    "video_views": 472,
+    "average_time_watched": 19.05,
+    "full_video_watched_rate": 0.0869,
+    "new_followers": 1
+   },
+   {
+    "item_id": "7720790188292705558",
+    "who": "Bridges",
+    "create_time": 1797636561,
+    "video_duration": 75.2,
+    "video_views": 444,
+    "average_time_watched": 19.69,
+    "full_video_watched_rate": 0.0776,
+    "new_followers": 1
+   },
+   {
+    "item_id": "7720771022399622422",
+    "who": "Dreyfuss",
+    "create_time": 1797632096,
+    "video_duration": 89.45,
+    "video_views": 10706,
+    "average_time_watched": 39.44,
+    "full_video_watched_rate": 0.2913,
+    "new_followers": 7
+   },
+   {
+    "item_id": "7720766992159870230",
+    "who": "McCarthy",
+    "create_time": 1797631157,
+    "video_duration": 95.354,
+    "video_views": 903,
+    "average_time_watched": 19.92,
+    "full_video_watched_rate": 0.0593,
+    "new_followers": 0
+   },
+   {
+    "item_id": "7720766969590402326",
+    "who": "Stamos",
+    "create_time": 1797631153,
+    "video_duration": 100.054,
+    "video_views": 258,
+    "average_time_watched": 14.85,
+    "full_video_watched_rate": 0.0532,
+    "new_followers": 1
+   },
+   {
+    "item_id": "7720618599689243926",
+    "who": "Mills",
+    "create_time": 1797596606,
+    "video_duration": 83.2,
+    "video_views": 92,
+    "average_time_watched": 14.56,
+    "full_video_watched_rate": 0.068,
+    "new_followers": 0
+   }
+  ]
+ }
+}
