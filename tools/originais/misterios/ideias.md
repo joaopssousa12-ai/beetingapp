@@ -17,3 +17,6 @@ Todas as histórias são originais (ficção), com uma pista justa que se pode d
 ## 20-12 (utilizador): o A (noir) está aprovado. A série não é só de mistérios
 Também entram histórias reais, caricatas e inventadas (se forem boas). Os mistérios são um dos géneros.
 Estilo anime em teste: imagens anime geradas (vidIQ, 12 créditos cada, só com aprovação) e animadas por nós, ou versão grátis cel-shaded.
+
+## Estrutura de 4 passos (20-12)
+Pessoa + o que perde + tempo → "e agora?" → detalhe que muda tudo → nova pergunta. Exemplo: anime "The Report".
