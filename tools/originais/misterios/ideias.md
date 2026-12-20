@@ -13,3 +13,7 @@ Todas as histórias são originais (ficção), com uma pista justa que se pode d
 | 6 | The Dark Theatre | crime | as luzes apagaram-se por completo | o porteiro que "viu que ninguém saiu" |
 | 7 | The Prize Marrow | caricato (feira da aldeia) | o vencedor do ano passado sabia o peso exato | o vizinho que diz o peso que nunca foi anunciado |
 | 8 | The Lottery Ticket | caricato | ninguém disse a cor do envelope | quem diz "nunca toquei no envelope amarelo" |
+
+## 20-12 (utilizador): o A (noir) está aprovado. A série não é só de mistérios
+Também entram histórias reais, caricatas e inventadas (se forem boas). Os mistérios são um dos géneros.
+Estilo anime em teste: imagens anime geradas (vidIQ, 12 créditos cada, só com aprovação) e animadas por nós, ou versão grátis cel-shaded.
