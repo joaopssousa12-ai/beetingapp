@@ -1,0 +1,168 @@
+{
+ "read_at": "2026-12-20T21:09:33Z",
+ "note": "captions omitidas por brevidade",
+ "data": {
+  "videos": [
+   {
+    "item_id": "7721494259454446887",
+    "who": "Richards",
+    "create_time": 1797800480,
+    "video_views": 25,
+    "average_time_watched": 0,
+    "full_video_watched_rate": 0
+   },
+   {
+    "item_id": "7721478886533467425",
+    "who": "Jackman",
+    "create_time": 1797796897,
+    "video_views": 145,
+    "average_time_watched": 19.78,
+    "full_video_watched_rate": 0.0678
+   },
+   {
+    "item_id": "7721463611511639329",
+    "who": "Daltrey/Moon",
+    "create_time": 1797793347,
+    "video_views": 670,
+    "average_time_watched": 20.93,
+    "full_video_watched_rate": 0.1055
+   },
+   {
+    "item_id": "7721448756209585441",
+    "who": "Noir farol",
+    "create_time": 1797789888,
+    "video_views": 67,
+    "average_time_watched": 2.62,
+    "full_video_watched_rate": 0.0154
+   },
+   {
+    "item_id": "7721433627451608359",
+    "who": "Ferrell",
+    "create_time": 1797786373,
+    "video_views": 3913,
+    "average_time_watched": 19.8,
+    "full_video_watched_rate": 0.0549
+   },
+   {
+    "item_id": "7721138838302625057",
+    "who": "Douglas",
+    "create_time": 1797717727,
+    "video_views": 142,
+    "average_time_watched": 19.4,
+    "full_video_watched_rate": 0.0549
+   },
+   {
+    "item_id": "7721108087557344545",
+    "who": "Hardy",
+    "create_time": 1797710564,
+    "video_views": 1389,
+    "average_time_watched": 17.91,
+    "full_video_watched_rate": 0.0956
+   },
+   {
+    "item_id": "7721096317547580711",
+    "who": "Statham",
+    "create_time": 1797707821,
+    "video_views": 274,
+    "average_time_watched": 19.23,
+    "full_video_watched_rate": 0.1293
+   },
+   {
+    "item_id": "7721080291720219943",
+    "who": "Kiefer",
+    "create_time": 1797704099,
+    "video_views": 11097,
+    "average_time_watched": 41.29,
+    "full_video_watched_rate": 0.2486
+   },
+   {
+    "item_id": "7721073891124301078",
+    "who": "Costner",
+    "create_time": 1797702609,
+    "video_views": 1543,
+    "average_time_watched": 24.81,
+    "full_video_watched_rate": 0.1333
+   },
+   {
+    "item_id": "7721055614717201686",
+    "who": "Barkley",
+    "create_time": 1797698356,
+    "video_views": 122,
+    "average_time_watched": 22.32,
+    "full_video_watched_rate": 0.126
+   },
+   {
+    "item_id": "7721040354568408342",
+    "who": "del Toro",
+    "create_time": 1797694803,
+    "video_views": 196,
+    "average_time_watched": 17.46,
+    "full_video_watched_rate": 0.1029
+   },
+   {
+    "item_id": "7721015513844960534",
+    "who": "Romesh",
+    "create_time": 1797689021,
+    "video_views": 471,
+    "average_time_watched": 19.09,
+    "full_video_watched_rate": 0.087
+   },
+   {
+    "item_id": "7720790188292705558",
+    "who": "Bridges",
+    "create_time": 1797636561,
+    "video_views": 444,
+    "average_time_watched": 19.69,
+    "full_video_watched_rate": 0.0776
+   },
+   {
+    "item_id": "7720771022399622422",
+    "who": "Dreyfuss",
+    "create_time": 1797632096,
+    "video_views": 10419,
+    "average_time_watched": 38.98,
+    "full_video_watched_rate": 0.2864
+   },
+   {
+    "item_id": "7720766992159870230",
+    "who": "McCarthy",
+    "create_time": 1797631157,
+    "video_views": 898,
+    "average_time_watched": 19.97,
+    "full_video_watched_rate": 0.0596
+   },
+   {
+    "item_id": "7720766969590402326",
+    "who": "Stamos",
+    "create_time": 1797631153,
+    "video_views": 258,
+    "average_time_watched": 14.85,
+    "full_video_watched_rate": 0.0532
+   },
+   {
+    "item_id": "7720618599689243926",
+    "who": "Mills",
+    "create_time": 1797596606,
+    "video_views": 92,
+    "average_time_watched": 14.56,
+    "full_video_watched_rate": 0.068
+   },
+   {
+    "item_id": "7720391315988532502",
+    "who": "Caine",
+    "create_time": 1797543686,
+    "video_views": 1278,
+    "average_time_watched": 28.45,
+    "full_video_watched_rate": 0.1481
+   },
+   {
+    "item_id": "7720376563283348758",
+    "who": "Penn",
+    "create_time": 1797540248,
+    "video_views": 9473,
+    "average_time_watched": 29.28,
+    "full_video_watched_rate": 0.1389
+   }
+  ]
+ }
+}
