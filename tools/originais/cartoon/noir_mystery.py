@@ -6,14 +6,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cartoon import P, Pen, W, H, FPS, FONTS, build_voice, caption_chunks, draw_caption, bez
 
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
-LINES = [
-    dict(who='narr', voice='bm_george', speed=1.15, text="Midnight. Grey Rock Lighthouse. The keeper is found at the bottom of the stairs.", scene='tower', gap=0.35),
-    dict(who='narr', voice='bm_george', speed=1.15, text="The police know one thing for sure. The lighthouse went dark at exactly eleven o'clock.", scene='clock', gap=0.35),
-    dict(who='narr', voice='bm_george', speed=1.15, text="Three people were on the island that night.", scene='lineup', gap=0.3),
-    dict(who='fisher', voice='am_fenrir', speed=1.1, text="I was out at sea until dawn. Never came near the place.", scene='s1', gap=0.3),
-    dict(who='sister', voice='bf_emma', speed=1.1, text="I sat by my window all night, watching the light go round and round.", scene='s2', gap=0.3),
-    dict(who='neigh', voice='bm_lewis', speed=1.1, text="I was asleep. The storm woke me up at two.", scene='s3', gap=0.4),
-    dict(who='narr', voice='bm_george', speed=1.15, text="One of them is lying. Who did it? Comment your answer.", scene='final', gap=0.9),
+LINES = [  # só narrador (voz 14a), as personagens não falam (pedido 20-12)
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="Midnight. Grey Rock Lighthouse. The keeper is found at the bottom of the stairs.", scene='tower', gap=0.35),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="The police know one thing for sure. The lighthouse went dark at exactly eleven o'clock.", scene='clock', gap=0.35),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="Three people were on the island that night.", scene='lineup', gap=0.3),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="The fisherman says he was out at sea until dawn, and never came near the place.", scene='s1', gap=0.35),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="The sister says she sat by her window all night, watching the light go round and round.", scene='s2', gap=0.35),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="The neighbour says he was asleep, until the storm woke him at two.", scene='s3', gap=0.45),
+    dict(who='narr', voice='am_echo', speed=1.3, lang='en-gb', text="One of them is lying. Who did it? Comment your answer.", scene='final', gap=0.9),
 ]
 tl, env, dur = build_voice(OUT, LINES)
 caps = caption_chunks(tl)
