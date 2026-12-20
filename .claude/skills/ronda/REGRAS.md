@@ -362,3 +362,6 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 12. **Originais com IA:** testar vários géneros (sobrevivência, mistério, crime, desporto, lendas) para descobrir quais as histórias que dão mais views; uma história por género antes de repetir.
 
 - **Originais (19-12 (3), utilizador):** histórias originais passam a **75–90 s** (exceção à regra ≤60 s dos clips); acima disso, Parte 1/2. Música de suspense preferida: "Hidden Agenda". D. B. Cooper com "Hidden Agenda" é o próximo post (20-12 19:00 LUX); McCoist passou para 00:00 LUX.
+
+- **Horas pedidas (20-12):** quando o utilizador diz "às 00h" sem data, é a **próxima** meia-noite (a dessa noite). Erro de 19-12: o Cooper ficou para a meia-noite seguinte. Na dúvida, confirmar a data na resposta.
+- **3D (20-12):** grátis = Blender + MPFB (humanos CC0) no CPU, qualidade de jogo, não de cinema; pago e barato = Kling (~9–10 $/mês, conta do utilizador) ou créditos vidIQ (MiniMax ~360/min, automatizável por mim). Nunca caras IA de pessoas reais.
