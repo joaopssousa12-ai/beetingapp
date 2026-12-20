@@ -125,22 +125,38 @@ def train():
     # acerto nos virais: dos 20% com mais views, quantos o modelo põe no top 20%?
     k = max(1, len(y) // 5)
     hit = len(set(np.argsort(-y)[:k]) & set(np.argsort(-cv)[:k])) / k
-    json.dump({'feats': FEATS, 'w': w.tolist(), 'n': len(R), 'r2': r2, 'r2_cv': r2cv, 'top20_hit': hit},
+    support = X.sum(0).astype(int).tolist()   # nº de vídeos com cada característica (20-12)
+    json.dump({'feats': FEATS, 'w': w.tolist(), 'n': len(R), 'r2': r2, 'r2_cv': r2cv, 'top20_hit': hit,
+               'support': support},
               open(MODEL, 'w'), indent=1)
     print(f'n={len(R)} vídeos · R²={r2:.2f} · R² validação cruzada={r2cv:.2f} · acerto no top 20%={hit:.0%}')
     for n, v in zip(FEATS, w):
-        print(f'  {n:13s} {v:+.2f}  (×{10 ** v:.1f} views)' if n != 'bias' else f'  {n:13s} {v:+.2f}')
+        print(f'  {n:13s} {v:+.2f}  (×{10 ** v:.1f} views)  n={support[FEATS.index(n)]}' if n != 'bias' else f'  {n:13s} {v:+.2f}')
     return w
 
 
-def rank(path):
+def rank(path, min_support=5):
+    """20-12: (1) só ordena histórias 'por fazer' (feitas/rejeitadas ficam de fora);
+    (2) duração = duracao_alvo_s ou 60 s (duracao_s é a duração do vídeo-fonte, não do clip);
+    (3) características com <min_support vídeos no treino não contam (ex.: 'sport' = 3 clips,
+    todos a mesma história do Connery no golfe -> sinal falso, não é 'futebol')."""
     m = json.load(open(MODEL))
     w = np.array(m['w'])
+    sup = m.get('support')
+    if sup:
+        weak = [n for n, k in zip(m['feats'], sup) if n != 'bias' and k < min_support]
+        for n in weak:
+            w[m['feats'].index(n)] = 0.0
+        if weak:
+            print(f"(ignorado no rank por n<{min_support}: {', '.join(weak)})")
     C = json.load(open(path))
     out = []
     for c in C:
+        est = str(c.get('estado', 'por fazer')).lower()
+        if not est.startswith('por fazer'):
+            continue
         txt = ' '.join(str(c.get(k, '')) for k in ('pessoa', 'historia', 'remate', 'titulo_video', 'programa', 'caption'))
-        p = 10 ** (np.array(feats(txt, c.get('duracao_alvo_s', c.get('duracao_s', 75)), c.get('ts'))) @ w)
+        p = 10 ** (np.array(feats(txt, c.get('duracao_alvo_s', 60), c.get('ts'))) @ w)
         out.append((p, c))
     out.sort(key=lambda t: -t[0])
     for p, c in out:
