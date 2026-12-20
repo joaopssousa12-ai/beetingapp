@@ -132,3 +132,7 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
   2. **Canibalização (cada vídeo é o seu próprio controlo)**: views/hora do vídeo anterior na hora antes vs na hora depois de sair o seguinte. Exige leituras de hora a hora nas noites de teste.
   3. Seguidores por 1000 views por braço.
 - Decisão: só se a diferença for consistente nas duas medidas e nas duas noites de cada braço; senão = sem diferença → ficar com 1 h (mais vídeos no pico). [PENDENTE]
+
+### 20-12 (domingo): janela alargada
+- Pedido do utilizador: ao domingo começar às 17h de Portugal (= 17:00 UTC = 18h Lux). Teste: Will Ferrell (R37_04) às 17:00Z, antes do braço de 1 h (18–23Z). Comparar views/48 h com a mediana da noite. [HIPÓTESE]
+- Cooper (D.B. Cooper) retirado do TikTok por decisão do utilizador; o noir do farol (A2) entrou às 18:00Z.
