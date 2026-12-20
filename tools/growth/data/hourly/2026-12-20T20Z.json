@@ -1,0 +1,124 @@
+{
+ "read_at": "2026-12-20T20:09:23Z",
+ "note": "captions omitidas por brevidade; ver 18Z para texto completo",
+ "data": {
+  "videos": [
+   {
+    "item_id": "7721478886533467425",
+    "who": "Jackman",
+    "create_time": 1797796897,
+    "video_views": 16,
+    "average_time_watched": 0,
+    "full_video_watched_rate": 0
+   },
+   {
+    "item_id": "7721463611511639329",
+    "who": "Daltrey/Moon",
+    "create_time": 1797793347,
+    "video_views": 416,
+    "average_time_watched": 21.17,
+    "full_video_watched_rate": 0.1091,
+    "likes": 3
+   },
+   {
+    "item_id": "7721448756209585441",
+    "who": "Noir farol",
+    "create_time": 1797789888,
+    "video_views": 47,
+    "average_time_watched": 3.02,
+    "full_video_watched_rate": 0.025
+   },
+   {
+    "item_id": "7721433627451608359",
+    "who": "Ferrell",
+    "create_time": 1797786373,
+    "video_views": 1020,
+    "average_time_watched": 22.82,
+    "full_video_watched_rate": 0.0649,
+    "likes": 9
+   },
+   {
+    "item_id": "7721138838302625057",
+    "who": "Douglas",
+    "video_views": 142
+   },
+   {
+    "item_id": "7721108087557344545",
+    "who": "Hardy",
+    "video_views": 1389
+   },
+   {
+    "item_id": "7721096317547580711",
+    "who": "Statham",
+    "video_views": 274
+   },
+   {
+    "item_id": "7721080291720219943",
+    "who": "Kiefer",
+    "video_views": 11075,
+    "new_followers": 9
+   },
+   {
+    "item_id": "7721073891124301078",
+    "who": "Costner",
+    "video_views": 1525
+   },
+   {
+    "item_id": "7721055614717201686",
+    "who": "Barkley",
+    "video_views": 122
+   },
+   {
+    "item_id": "7721040354568408342",
+    "who": "del Toro",
+    "video_views": 196
+   },
+   {
+    "item_id": "7721015513844960534",
+    "who": "Romesh",
+    "video_views": 471
+   },
+   {
+    "item_id": "7720790188292705558",
+    "who": "Bridges",
+    "video_views": 444
+   },
+   {
+    "item_id": "7720771022399622422",
+    "who": "Dreyfuss",
+    "video_views": 10220
+   },
+   {
+    "item_id": "7720766992159870230",
+    "who": "McCarthy",
+    "video_views": 895
+   },
+   {
+    "item_id": "7720766969590402326",
+    "who": "Stamos",
+    "video_views": 258
+   },
+   {
+    "item_id": "7720618599689243926",
+    "who": "Mills",
+    "video_views": 92
+   },
+   {
+    "item_id": "7720391315988532502",
+    "who": "Caine",
+    "video_views": 1278
+   },
+   {
+    "item_id": "7720376563283348758",
+    "who": "Penn",
+    "video_views": 9462
+   },
+   {
+    "item_id": "7720349455366573334",
+    "who": "Cruise/Newman",
+    "video_views": 46837,
+    "new_followers": 27
+   }
+  ]
+ }
+}
