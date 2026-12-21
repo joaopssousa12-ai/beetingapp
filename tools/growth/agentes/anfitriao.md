@@ -1,6 +1,15 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-21 (segunda, ~22:20 Lux)
+- Fiz: li os comentários de 8 vídeos e publiquei 6 respostas em inglês, todas diferentes.
+- Respondi a: Keith/Ann Wilson 7721641940568556301 (testemunha do concerto de Boulder, George Thorogood), 7721606013603201822 ("Keith is a good guy"), 7721809884580840231 ("everyone loves keef"), 7721772278307980045 ("Keith is fine now"); Sheen 7721557719878697750 (Stone queria o Cruise como Bud Fox), 7721812285658202882 ("The Oliverisms").
+- Não respondi a: críticas ao Bill Maher (Club Random), "Not true", "bullshit story", a pergunta sobre a arma debaixo da almofada (debate), "traductor", emojis, "Tom Hanks should of got it" e "Robert Pattinson" (debate de elenco), Dreyfuss ("Zzzz", "Nothing matters", "Rob needs to be in more movies": pessoa ainda por confirmar).
+- Números: Keith 15 comentários (+2 respostas de terceiros), Sheen 6 top-level (+5 respostas), Kiefer 5 e Hardy 2 (nada novo, já respondidos a 20-12), Dreyfuss 4, Ferrell 1 (já respondido), Cavill 0, Koepcke 0.
+- Pedidos do público: nenhum explícito. Sinais: Oliver Stone/bastidores de elenco (Sheen vs Cruise, Platoon/Wall Street/Born on the 4th of July) gera debate e respostas longas; Keith Richards continua a ser o nome que mais puxa comentários.
+- Invulgar: o TikTok escondeu sozinho 5 comentários ofensivos (Keith: "nitwit", "douchebag", "So are you"; Sheen: "DRUGGIE", "sheen is much better than tom"); não fomos nós. Um seguidor diz que esteve no concerto de Boulder (Folsom Field) contado pela Ann Wilson. O Club Random atrai ataques ao anfitrião (Bill Maher) em vez de à história.
+- Passo a fazer: no Club Random, não responder a nada sobre o Maher; continuar a guardar os comment_id respondidos aqui.
+
 ## 2026-12-20 (domingo, ~23:57 UTC)
 - Fiz: li os comentários de 10 vídeos (4 de hoje + 6 recentes) e publiquei 9 respostas em inglês, todas diferentes.
 - Respondi a: Ferrell 7721489665937867542 (piada RHCP/Chad Smith); Kiefer 7721102193323918102 (história do troco), 7721091075737813782 ("Brilliant story"), 7721210001616536342 ("no grudge"), 7721092123571995431 ("arguing on Scotland"); Hardy 7721127872070501142 ("car back"), 7721127573942698774 ("Love this man"); Cruise/Newman 7721303239312605975 ("90 mph"), 7721319297213743894 ("mistakes to grow"). Antes já existia a nossa resposta a 7720362370219950887 (Cruise).

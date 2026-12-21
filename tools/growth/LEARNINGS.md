@@ -33,6 +33,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 ## Pedidos do público (escrito pelo Anfitrião; usado pelos Caçadores e pelo Contador)
 | Data | Vídeo | Pedido | Estado |
 |---|---|---|---|
+| 2026-12-21 | Charlie Sheen × Tom Cruise (7721544154114706710) | Sem pedido explícito. Sinal: debate de elenco (Stone queria o Cruise como Bud Fox; Born on the 4th of July; "The Oliverisms") com 5 respostas entre seguidores → mais histórias de Oliver Stone / papéis perdidos entre lendas [HIPÓTESE, n=3 comentários] | aberto |
+| 2026-12-21 | Ann Wilson × Keith Richards (7721494259454446887) | Sem pedido explícito. Keith é o nome que mais comenta (15, mais da noite); testemunha do concerto de Boulder com George Thorogood e os Stones → mais histórias de Keith/Stones contadas por outras lendas [HIPÓTESE] | aberto |
 | 2026-12-20 | Kiefer × MacGowan (7721080291720219943) | Sem pedido explícito. Sinal: interesse forte no Shane MacGowan (história pessoal de um seguidor sobre a generosidade dele; 'Shane don't hold no grudge') → reforça a Springsteen sobre MacGowan (rOlAxENYtpg) no backlog [HIPÓTESE, n=2 comentários] | aberto |
 | 2026-12-20 | Dreyfuss (7720771022399622422) | Sem pedido explícito. 'Rob needs to be in more movies' (pessoa por confirmar; 1 comentário) [HIPÓTESE fraca] | aberto |
 
