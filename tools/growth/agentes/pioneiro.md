@@ -2,6 +2,12 @@
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
 
+## 2026-12-21 — Exploração fora de lenda × lenda (sobrevivência / herói comum)
+- Fiz: 6 pesquisas YouTube API (BA Flight 9/Eric Moody, BA 5390, Touching the Void ×2, Beck Weathers, Sully) + detalhes/descrições (grátis). 2 candidatos no backlog com "linha": "exploração" (faixa exploracao_sobrevivencia); JSON em /tmp/claude-0/s/026715669720/scratchpad/pion2112/candidatos_exploracao.json. Sem créditos (transcrição do vidIQ custa 5 cr → intervalos aproximados).
+- Encontrei: (1) Eric Moody, "We have a small problem. All four engines have stopped", no QI (doUuULVBNWw, 248 s, HD, 1,74 M views; versão BBC uCnE5vymcqg 126 k; GB News 1.ª pessoa aY3YXgyQ_I4 358 s). (2) Sully no This Morning (TKAOgjhFzOA, 360 s, HD, 510 k) como controlo. Sinal de procura: shorts sobre BA 9 (s1k9tuBc0HA 7,3 M em 6 semanas) e Touching the Void (D2XxyxsNU_M 170 k em 3 semanas) a subir este mês, quase todos de canais "faceless" com IA.
+- Falhou: Touching the Void e Beck Weathers sem fonte HD curta na 1.ª pessoa (Kenton Cool 59 min → 360p; Dallas Morning News sem licença clara); BA 5390 só documentários Mayday (logótipo de terceiros).
+- Diferente: para exploração, procurar o desconhecido extraordinário **dentro de um programa conhecido** (QI, This Morning) em vez de canais de histórias: junta-se a novidade do tema ao reconhecimento do programa, que é o que faltou aos testes de DNA/lotaria.
+
 ## 2026-12-20 — Natal (pista do Radar)
 - Fiz: 10 pesquisas YouTube API (Home Alone, Die Hard, Love Actually, Elf). 4 candidatos no backlog (faixa natal_exploracao), JSON em /tmp/claude-0/s/026715669720/scratchpad/pioneiro2012/candidatos_natal.json.
 - Encontrei: Ferrell/Elf + James Caan (Late Late Show Corden, z2clY4TrbR4, 130 s, rank 4809 = 1.º do backlog); Culkin mordido pelo Pesci (Kimmel DduqTiX_Aas, 770 s, 720p, intervalo por confirmar); Bryce Dallas Howard + Catherine O'Hara, irmão esquecido num Krispy Kreme (Kelly Clarkson 7REMhbX7Mz8); Daniel Stern sobre Pesci (Studio 22, reserva).
