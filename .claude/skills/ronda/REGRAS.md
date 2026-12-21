@@ -365,3 +365,10 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 
 - **Horas pedidas (20-12):** quando o utilizador diz "às 00h" sem data, é a **próxima** meia-noite (a dessa noite). Erro de 19-12: o Cooper ficou para a meia-noite seguinte. Na dúvida, confirmar a data na resposta.
 - **3D (20-12):** grátis = Blender + MPFB (humanos CC0) no CPU, qualidade de jogo, não de cinema; pago e barato = Kling (~9–10 $/mês, conta do utilizador) ou créditos vidIQ (MiniMax ~360/min, automatizável por mim). Nunca caras IA de pessoas reais.
+
+## Atualização 21-12 (aprovado pelo utilizador)
+- T-DOM: 1 clip forte por semana ao domingo às 10:00 Lux (09:00 UK), 4 semanas, contra a mediana da semana na janela 19–00. A janela 19–00 continua a regra.
+- T-ESP: a canibalização passa a medir-se sobre TODOS os vídeos com <48 h, não só o anterior.
+- Crítico: duas notas (ALCANCE e RETENÇÃO) + faixa de previsão 48 h; duração não desconta até 95 s; RETENÇÃO ≤4 se os 3 primeiros segundos falham.
+- Primeiro plano de cada clip = acontecimento + nome reconhecível. Originais: pessoa/ação concreta no 1.º plano, sem pergunta "who did it".
+- Original 03 "The Last Train Home" (Yamaguchi, 2 partes) aprovado para produção com voz grátis do vidIQ.
