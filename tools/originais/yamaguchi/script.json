@@ -1,0 +1,143 @@
+{
+ "story": "Tsutomu Yamaguchi - the man who survived both atomic bombs",
+ "genre": "historia real / sobrevivencia",
+ "voice": "14a (narrador, rotulo AI-generated voice)",
+ "music": "Hidden Agenda (Kevin MacLeod, CC BY 4.0), ~-25 LUFS com ducking; voz -16 LUFS",
+ "parts": [
+  {
+   "part": 1,
+   "title": "One day left",
+   "caption": "He had one day left in Hiroshima... then he caught the train home. Part 1 #truestory #history #ww2",
+   "on_screen_end": "PART 2 - TONIGHT 22:00",
+   "lines": [
+    {
+     "scene": "p1_01_hook",
+     "text": "Tsutomu Yamaguchi had one day left. One more day of work, and he could go home to his wife and his baby son."
+    },
+    {
+     "scene": "p1_02_city",
+     "text": "The city was Hiroshima. The date was the sixth of August, 1945."
+    },
+    {
+     "scene": "p1_03_shipyard",
+     "text": "He was a ship engineer, at the end of a three-month business trip. At a quarter past eight, he was walking to the shipyard for the last time."
+    },
+    {
+     "scene": "p1_04_plane",
+     "text": "He heard a plane. He looked up, and saw something drifting down beneath two small parachutes."
+    },
+    {
+     "scene": "p1_05_flash",
+     "text": "Then the sky lit up, he said, like a giant magnesium flare."
+    },
+    {
+     "scene": "p1_06_ditch",
+     "text": "He threw himself into a ditch. The blast lifted him off the ground, spun him round, and dropped him in a potato field."
+    },
+    {
+     "scene": "p1_07_wake",
+     "text": "When he came to, his face and arms were burned. Both his eardrums had burst. He was less than two miles from the bomb."
+    },
+    {
+     "scene": "p1_08_cloud",
+     "text": "Above the city stood a cloud shaped like a mushroom."
+    },
+    {
+     "scene": "p1_09_night",
+     "text": "He found two colleagues still alive. They spent the night in a shelter."
+    },
+    {
+     "scene": "p1_10_thought",
+     "text": "By morning, he had one thought. Get home. Find his wife. Hold his son."
+    },
+    {
+     "scene": "p1_11_river",
+     "text": "The bridges were gone. At one river, he had to swim across, through the bodies."
+    },
+    {
+     "scene": "p1_12_train",
+     "text": "Somehow, the trains were still running. He climbed aboard with the burned and the dying, and rode through the night."
+    },
+    {
+     "scene": "p1_13_platform",
+     "text": "At dawn on the eighth of August, the train pulled into his home town."
+    },
+    {
+     "scene": "p1_14_reveal",
+     "text": "His home town was Nagasaki."
+    },
+    {
+     "scene": "p1_15_card",
+     "text": "Part two, tonight."
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "title": "The window turned white",
+   "caption": "His boss said he was mad... then the window turned white. Part 2 #truestory #history #ww2",
+   "on_screen_start": "PART 2",
+   "lines": [
+    {
+     "scene": "p2_01_recap",
+     "text": "Three days after Hiroshima, Tsutomu Yamaguchi was home in Nagasaki, wrapped in bandages."
+    },
+    {
+     "scene": "p2_02_ghost",
+     "text": "His own mother said he looked like a ghost. But on the ninth of August, he went to work."
+    },
+    {
+     "scene": "p2_03_meeting",
+     "text": "That morning, his director demanded a full report. So Yamaguchi told him. One plane. One bomb. A whole city, gone."
+    },
+    {
+     "scene": "p2_04_mad",
+     "text": "His boss told him he must be mad. How could one bomb destroy an entire city?"
+    },
+    {
+     "scene": "p2_05_white",
+     "text": "And at that moment, the window turned white."
+    },
+    {
+     "scene": "p2_06_floor",
+     "text": "Yamaguchi knew that light. He dropped to the floor, just before the glass blew in across the room."
+    },
+    {
+     "scene": "p2_07_followed",
+     "text": "His bandages were torn off. Again, he was less than two miles away. Later he said: I thought the mushroom cloud had followed me from Hiroshima."
+    },
+    {
+     "scene": "p2_08_house",
+     "text": "He ran for home. Part of the house had been destroyed. His wife and his baby son had been at home that morning."
+    },
+    {
+     "scene": "p2_09_twist",
+     "text": "But they were alive. His wife had taken the baby out, to find ointment for his burns. When the flash came, they were sheltering in a tunnel."
+    },
+    {
+     "scene": "p2_10_payoff",
+     "text": "The burns from the first bomb had saved his family from the second."
+    },
+    {
+     "scene": "p2_11_record",
+     "text": "Around a hundred and sixty-five people may have lived through both bombs. Only one was ever officially recognised, in 2009. Tsutomu Yamaguchi."
+    },
+    {
+     "scene": "p2_12_end",
+     "text": "He died the following year, aged ninety-three, after telling his story all the way to the United Nations. In his words: it is my destiny to talk about it."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.history.com/news/the-man-who-survived-two-atomic-bombs",
+  "https://www.rte.ie/news/2010/0106/126036-japan",
+  "https://www.nbcnews.com/id/wbna34722073",
+  "https://www.biography.com/history-culture/a44577392/tsutomu-yamaguchi-hiroshima-and-nagasaki-bombing-survivor",
+  "https://www.mentalfloss.com/history/man-who-survived-hiroshima-and-nagasaki",
+  "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi",
+  "https://www.theguardian.com/world/2009/mar/25/hiroshima-nagasaki-survivor-japan",
+  "https://www.independent.co.uk/news/world/asia/how-i-survived-hiroshima-ndash-and-then-nagasaki-1654294.html",
+  "https://www.telegraph.co.uk/news/obituaries/6943088/Tsutomu-Yamaguchi.html"
+ ]
+}
