@@ -372,3 +372,6 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - Crítico: duas notas (ALCANCE e RETENÇÃO) + faixa de previsão 48 h; duração não desconta até 95 s; RETENÇÃO ≤4 se os 3 primeiros segundos falham.
 - Primeiro plano de cada clip = acontecimento + nome reconhecível. Originais: pessoa/ação concreta no 1.º plano, sem pergunta "who did it".
 - Original 03 "The Last Train Home" (Yamaguchi, 2 partes) aprovado para produção com voz grátis do vidIQ.
+
+## Atualização 21-12 noite: originais pausados
+- Por indicação do utilizador e confirmado pelos dados (tempo médio 2,7–9 s vs 18–41 s dos clips), os originais animados com voz IA ficam **pausados**. Não produzir nem publicar originais sem nova decisão do utilizador. The Report e Yamaguchi ficam em rascunho no vidIQ.

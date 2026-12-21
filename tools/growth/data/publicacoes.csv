@@ -22,5 +22,3 @@ data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_
 2026-12-25T18:00,9830ef74,R38_02,Macaulay Culkin / Joe Pesci,Jimmy Kimmel Live,0,Caçador,69.7,natal,7.5,0,Macaulay Culkin was 9 when Joe Pesci
 2026-12-23T22:00,37a60e3e,R38_03,Dolly Parton / Elvis,Howard Stern,0,Caçador,77.3,2h,7.5,0,Elvis wanted to record Dolly Parton's
 2026-12-24T18:00,d0446828,R38_05,Capitão Eric Moody,QI,1,Pioneiro,77.6,2h,5.5,0,All four engines stopped at 37000 ft
-2026-12-26T20:00,c4de3ec4,ORIG_03_P1,Tsutomu Yamaguchi,Original,1,Contador,67.1,2h,,0,He had one day left in Hiroshima
-2026-12-26T22:00,c805be3e,ORIG_03_P2,Tsutomu Yamaguchi,Original,1,Contador,67.4,2h,,0,Three days after Hiroshima
