@@ -17,3 +17,8 @@ data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_
 2026-12-22T19:30,906a9643,R37_02,Ringo Starr,Howard Stern,0,Caçador,58.3,1h30,8,0,Ringo Starr quit the Beatles
 2026-12-22T21:00,25a48dca,R37_05,Brian May / Freddie Mercury,The Late Late Show,1,Caçador,34.8,1h30,6.5,0,Brian May on meeting Freddie
 2026-12-21T00:15,manual,R36,Charlie Sheen / Tom Cruise,,0,utilizador,,fora-janela,,0,(publicado à mão pelo utilizador a partir dos rascunhos)
+2026-12-22T22:30,52a63911,R38_01,Martin Scorsese / De Niro,The Late Show,0,Caçador,46.2,1h30,8,0,Martin Scorsese had producers banging
+2026-12-23T18:00,7add747c,R38_04,Elton John / Rod Stewart,Graham Norton,0,Caçador,69.3,2h,8,0,Elton John saw Rod Stewart's giant blimp
+2026-12-23T20:00,9830ef74,R38_02,Macaulay Culkin / Joe Pesci,Jimmy Kimmel Live,0,Caçador,69.7,2h,7.5,0,Macaulay Culkin was 9 when Joe Pesci
+2026-12-23T22:00,37a60e3e,R38_03,Dolly Parton / Elvis,Howard Stern,0,Caçador,77.3,2h,7.5,0,Elvis wanted to record Dolly Parton's
+2026-12-24T18:00,d0446828,R38_05,Capitão Eric Moody,QI,1,Pioneiro,77.6,2h,5.5,0,All four engines stopped at 37000 ft
