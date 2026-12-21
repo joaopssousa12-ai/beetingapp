@@ -1,6 +1,19 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-21 — Ronda 38 (5 clips), 1.ª ronda com as regras novas
+- Fiz: contact sheets 1 frame/2 s, tiras dos 1.ºs 3 s (2 fps), capas e grelha, .tsv mapeados para o tempo do clip, limites de cada segmento contra o fim das palavras, QC whisper (work/qc.json). Fontes: Stern mediana 862 (n=2), Late Late 10 277; Colbert, Kimmel, Norton BBC e QI sem mediana.
+- Notas (ALCANCE / RETENÇÃO · faixa 48 h · veto):
+  01 Scorsese/De Niro "You talkin' to me?" 46 s: 8 / 8 · >3 k · não. Nome no ecrã e "Taxi Driver" aos 3,7 s; remate "wasn't in the script… came from him".
+  02 Culkin/Pesci 71 s: 9 / 5 · >3 k (Natal) · SIM, condicional: o seg. 1 corta "nine" (fim 170,65, palavra até 170,72; o whisper ouve "not") e o seg. 2 corta "old?" (177,2 vs 177,32), nos 1.ºs 4 s. Pergunta repetida (Culkin "nine" + Kimmel "nine years old"). Mordida só aos 35 s. Fim seco (0,01 s).
+  03 Dolly/Elvis/Whitney 77 s: 8 / 7 · 500–3 k · não. "Elvis Presley" aos 0,0 s; "NOVEMBER 15, 2023" gravado nos 1.ºs 3 s (o mesmo defeito do Joel R37); 39–51 s repete o Colonel Tom; fim seco 0,03 s.
+  04 Elton/Rod blimp 69 s: 8 / 7 · >3 k · não. "Rod Stewart" aos 0,1 s; dois remates ("you bastard" + faixa abaixo em 30 s). "me" cortado aos 7,4 s (54,85 vs 54,98); fim seco (o whisper ouve "memory").
+  05 Moody/QI (T-EXP) 82 s: 4 / 7 · 500–3 k · não. O gancho é o próprio anúncio ("small problem… all four engines") aos 2–7 s; "Jakarta" cortado aos 34 s (86,1 vs 86,22); 6,8 s de aplausos depois do "Absolutely".
+- Captions: 01 o "so" inventa causalidade (a improvisação foi durante as takes extra, não por causa dos produtores); 03 sem reviravolta: falta o Whitney; 02, 04 e 05 OK.
+- Capas: 5/5 pessoa certa, meio corpo, nítidas. 01 sem o De Niro no título (2 nomes ≈ ×3, opcional).
+- Ordem proposta: Scorsese > Elton > Culkin (depois do corte; antes de 25-12) > Dolly > Moody.
+- A fazer diferente: verificar SEMPRE os cortes de palavra nos limites dos segmentos (script de limites), não só a folga final: 3/5 clips tinham palavras cortadas e o QC só sinalizou como diferenças de transcrição. Calibrar estas 10 notas + 5 faixas a 28-12.
+
 ## 2026-12-21 — Calibração semanal (CAL, segunda)
 - Fiz: corri ledger.py (12 publicações, 5 ligadas); li ledger.csv, publicacoes.csv e hourly/2026-12-20T23Z.json (só leitura).
 - Resultado: a coluna nota_critico está VAZIA em todas as linhas. A única nota minha com vídeo publicado é Ferrell/Elf (R37_04, nota 7) = 4 750 views em ~6 h, 6% até ao fim, 20,7 s médios; 48 h ainda não chegaram. Os outros 4 da R37 (Springsteen 8, Ringo 8, Joel 7, May 6,5) não estão publicados. Spearman nota×views 48 h: n=1 → indefinido. Não há calibração formal possível esta semana.
