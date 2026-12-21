@@ -6,24 +6,26 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 ## Em vigor (resumo; o Maestro mantém ≤15 linhas; ler isto primeiro)
 1. **A história é o mais importante.** Lendas a contar bastidores de outras lendas, com pormenor concreto e remate (A8 [CONFIRMADO], A11, A12).
-2. **Dois nomes famosos** no clip/caption ≈ ×4 views; um ≈ ×2 (modelo v3, n=120, R² CV 0,42) [HIPÓTESE forte].
-3. **Histórias de rodagem/set e de desporto/futebol** são as que mais sobem no modelo; talk shows UK (Graham Norton, Jonathan Ross) acima dos US [HIPÓTESE].
-4. **≤60 s quando a história aguenta** (clips; originais = 75–90 s por pedido do utilizador 19-12, a medir); 90–120 s rende ~0,7× (Hardy/Bane 59 s = 292 k, 38% até ao fim).
+2. **Dois nomes famosos** no clip/caption ≈ ×3 views; um ≈ ×1,7 (modelo 21-12, n=130, R² CV 0,46; agrupado por história 0,45) [HIPÓTESE forte]. Semana 14–21-12: os 13 vídeos >5 k são todos lenda × lenda com momento concreto.
+3. **Histórias de rodagem/set/papel** são as que mais sobem no modelo (n=11); desporto não tem suporte (n=3, mesma história). Melhores programas (mediana): Jonathan Ross, Late Late RTÉ, Theroux, Stern; piores: Club Shay Shay, Rogan, Modern Wisdom, Armchair [HIPÓTESE].
+4. **≤60 s quando a história aguenta** (clips; originais = 75–90 s por pedido do utilizador 19-12, a medir); 90–120 s rende ~0,7× (Hardy/Bane 59 s = 351 k, 38% até ao fim; Ferrell 89 s = 9% até ao fim).
 5. **Abrir no acontecimento**, nunca em setup (A1, A2).
 6. **Caption** "[Lenda] fez X… [reviravolta]" (reticências ≈ ×2) e chip PESSOA × PROGRAMA.
 7. **Publicar 19:00–00:00 Luxemburgo** (pico 18–21 h UTC), espaçamento em teste (T-ESP), nunca <1 h.
-8. **Publicação via vidIQ não é penalizada** (Kiefer 9,2 k em <3 h) [HIPÓTESE forte].
+8. **Publicação via vidIQ não é penalizada** (resíduo mediano −0,12 vs +0,05 manual, n=11/9, 21-12; Kiefer, Ferrell entre os maiores) [HIPÓTESE forte; ler 23-12].
 9. Fora das lendas (DNA, lotaria, conselhos, natureza, AI Stories) ficou quase tudo <300 views (A10); o Pioneiro testa 1–2/ronda, nunca mais.
 10. Fontes: `data/fontes.csv` (mediana por programa); voltar às provadas quando há material, ~40% novas.
 11. Velocidade: um vídeo com >3 000 views nas primeiras 3 h é sinal de viral → preparar Parte 2 / história parecida para a noite seguinte.
+12. **Originais** (animação + voz): o 1.º publicado (noir do farol, 20-12) fez 83 views, 2,3 s de tempo médio [HIPÓTESE, n=1]; T-ORIG continua com Koepcke.
 
 ## Testes ativos
 | ID | O quê | Desde | Ler | Estado |
 |---|---|---|---|---|
-| T-ESP | Espaçamento 1 h / 1 h 30 / 2 h na janela 19–00 (ver secção no fim) | 20-12 | ≥6 vídeos/braço | ativo |
-| T-VIDIQ | Publicação via vidIQ vs manual | 19-12 | 23-12 | ativo (sinal bom) |
-| T-ORIG | Originais (animação + voz 14a), um género de cada vez: Cooper (mistério) 21-12 00:00, Koepcke (sobrevivência) 21-12 19:00; depois 2 partes de 60–75 s, 4 semanas vs clips | 21-12 | 48 h após cada | ativo |
-| T-YT | Cross-post para YouTube Shorts (@themicdrop_tv), público, 3/dia | 20-12 | 4 semanas | ativo |
+| T-ESP | Espaçamento 1 h / 1 h 30 / 2 h na janela 19–00 (ver secção no fim) | 20-12 | ≥6 vídeos/braço | ativo: 1 h = 1 noite (res. provisório −0,12, n=5); 1 h 30 começa 21-12 |
+| T-VIDIQ | Publicação via vidIQ vs manual | 19-12 | 23-12 | ativo (21-12: sem penalização visível) |
+| T-ORIG | Originais (animação + voz 14a), um género de cada vez: Cooper retirado (utilizador), noir do farol 20-12 18:04Z (83 views), Koepcke 21-12 18:00Z; depois 2 partes de 60–75 s, 4 semanas vs clips | 21-12 | 48 h após cada | ativo |
+| T-YT | Cross-post para YouTube Shorts (@themicdrop_tv), público, 3/dia | 20-12 | 4 semanas | ativo (sem leitura) |
+| T-CR | Mesma história ≤45 s vs ~60 s (% até ao fim, views 48 h), ≥5 pares | 20-12 | por par | à espera do 1.º par |
 | T9/T10/T12 | Reencontros; dois nomes vs um; hook escrito | 15-12 | 23-12 | ler |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 
@@ -61,6 +63,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 ### Registo de experiências
 
+- 21-12 revisão semanal (Oráculo): 755 seguidores (+371 na semana, +90 em 24 h). Mediana/vídeo 1 351 (n=40). T-ESP 1 h: 1 noite, resíduo provisório −0,12 (n=5), canibalização n=3 sem padrão; T-VIDIQ: −0,12 vs +0,05 (sem penalização); T-ORIG: farol 83 views (n=1); T-CR sem par; T1–T4 inconclusivos e T6/T7 rejeitados → Histórico. Relatório: reports/growth/semana_2026-12-21.md.
+
 - 19-12 leitura (ciclo automático): R33 com 1–3 dias. Rob Schneider/Dreyfuss 5,3 k; Caine/Hanks 1,25 k; McCarthy/Streisand 791; **T12 (hook escrito) Kevin Bridges 408 e Caine/Dietrich [PENDENTE, não apareceu na pág. 1]**; Stamos 241. R34 (publicados em parte): Sean Penn 9,2 k (+11 seg.), Stephanie Mills 81 (<1 dia). Seguidores 424 (16-12) → 488 (17-12) → 598 (19-12). Ler T9/T10/T12 a 23-12.
 
 - 16-12 R34 (8 clips, podcasts/talk shows novos: Armchair Expert, Club Shay Shay, Louis Theroux Podcast, Graham Bensinger + Jonathan Ross): sem teste de variável; comparação de fontes novas vs Graham Norton/Kimmel. Ler 7 dias após publicação.
@@ -72,18 +76,18 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 | ID | Hipótese | Variável única | Clips de teste (ficheiro) | Comparação | Métrica principal | Estado | Resultado |
 |---|---|---|---|---|---|---|---|
-| T1 | Famoso + mistério no início retém acima da média | Tipo de história | ver "Testes em curso" | Mediana das histórias | Ret. 3 s, seguidores/1 000 | [PENDENTE] leitura | — |
-| T2 | Abrir direto na frase-gancho sobe a ret. 3 s | Abertura | ver "Testes em curso" | 5 clips anteriores do mesmo tipo | Ret. 3 s | [PENDENTE] leitura | — |
-| T3 | Famoso + acontecimento > famoso sem acontecimento | Tipo de história | Ronda 12 | Entre si | Ret. 3 s, % visto, seguidores/1 000 | [PENDENTE] leitura | — |
-| T4 | Lote variado de histórias vs comédia | Categoria | Ronda 13 | Comédia do mesmo período | Views, ret. 3/10 s, seguidores/1 000 | [PENDENTE] (≥10 histórias publicadas) | — |
-| T5 | Hook com a frase do momento de maior impacto retém mais do que a frase da situação inicial | Tipo de frase do hook (A = impacto; B = situação inicial) | A: R18_01 (Rachel Elwell), R18_05 (Callie Rogers) | B: R18_04 (D-Day), R18_06 (Ali × Frazier); as partes R18_02/03 ficam fora do teste | Ret. 3 s, % visto | mantido [TESTE] (14-12) | A (frase de impacto) vs B (situação inicial), % visto: mediana 36% (n=5: Niven 33, Tom Jones 27, Harris 38, Callie Rogers 36, Rachel Elwell 40) vs 27% (n=4: Caine 27, Pollak 28, D-Day 11, Ali 27). Views: A 2 690–22 258 vs B 57–4 471. Ret. 3 s [PENDENTE] (a API não dá). Confusão: nomes diferentes |
-| T6 | Momentos reflexivos/emocionais de podcasts com música triste (adicionada pelo utilizador na app) atraem e retêm o público | Formato (reflexivo + música) | R23_01–05 (Garfield, Dench, Eubank & Watson, Huberman, Peterson) | Mediana das histórias da mesma semana | Ret. 3 s, % visto, partilhas, seguidores/1 000 | ler (14-12): resultado fraco, n incompleto | Publicado: Huberman 178 views, 8 s de tempo médio, 4% até ao fim (mediana da semana 479 views, 12%). Restantes R23 não encontrados na conta [PENDENTE] |
-| T7 | Categoria experimental **Powerful Conversations** (conselhos e reflexões de podcasts e entrevistas) atrai e retém tanto ou mais do que as histórias | Categoria (Powerful Conversations vs histórias). Variáveis secundárias: música (PC_01/02 com, PC_03 sem) e destaque seletivo de palavras (`ui.kw`) | PC_01 (Huberman), PC_02 (Sinek), PC_03 (Mel Robbins) | Mediana das histórias da mesma semana | Ret. 3 s e 10 s, tempo médio, % conclusão, partilhas + favoritos, seguidores/1 000 (nunca só views) | ler (14-12): rejeição provável, decisão do utilizador | Sinek 56 views (8 s, 1%), Mel Robbins 114 (9 s, 6%); Huberman PC_01 [PENDENTE]. Mediana das histórias da semana: 479 views, ~28 s, 12%. Seguidores 0. Proposta: parar a categoria (ver relatório 14-12) |
+| — | T1–T7 movidos para o Histórico a 21-12 (Oráculo) | | | | | | |
 
 ### Histórico de aprendizagens (ultrapassadas e rejeitadas; não se apaga)
 | # | Aprendizagem | Estado | Data | Motivo e evidência |
 |---|---|---|---|---|
-| — | (vazio) | | | |
+| T1 | Famoso + mistério no início retém acima da média | inconclusivo | 21-12 | Sem ret. 3 s na API e sem leitura >7 dias; arquivado 21-12 |
+| T2 | Abrir direto na frase-gancho sobe a ret. 3 s | inconclusivo | 21-12 | Sem ret. 3 s na API e sem leitura >7 dias; arquivado 21-12 |
+| T3 | Famoso + acontecimento > famoso sem acontecimento | inconclusivo | 21-12 | Sem ret. 3 s na API e sem leitura >7 dias; arquivado 21-12 |
+| T4 | Lote variado de histórias vs comédia | inconclusivo | 21-12 | Sem ret. 3 s na API e sem leitura >7 dias; arquivado 21-12 |
+| T5 | Hook com a frase do momento de maior impacto retém mais do que a frase da situação inicial | mantido | 21-12 | Teste lido 14-12: A (frase de impacto) vs B (situação inicial), % visto: mediana 36% (n=5: Niven 33, Tom Jones 27, Harris 38, Callie Rogers 36, Rachel Elwell 40) vs 27% (n=4: Caine 27, Pollak 28, D-Day 11, Ali 27). Views: A 2 690–22 258 vs B 57–4 471. Ret. 3 s [PENDENTE] (a API não dá). Confusão: nomes diferentes |
+| T6 | Momentos reflexivos/emocionais de podcasts com música triste (adicionada pelo utilizador na app) atraem e retêm o público | rejeitado | 21-12 | Lido 14-12: Publicado: Huberman 178 views, 8 s de tempo médio, 4% até ao fim (mediana da semana 479 views, 12%). Restantes R23 não encontrados na conta [PENDENTE] 21-12: rejeitado (todos <200 views, n=3/1) |
+| T7 | Categoria experimental **Powerful Conversations** (conselhos e reflexões de podcasts e entrevistas) atrai e retém tanto ou mais do que as histórias | rejeitado | 21-12 | Lido 14-12: Sinek 56 views (8 s, 1%), Mel Robbins 114 (9 s, 6%); Huberman PC_01 [PENDENTE]. Mediana das histórias da semana: 479 views, ~28 s, 12%. Seguidores 0. Proposta: parar a categoria (ver relatório 14-12) 21-12: rejeitado (todos <200 views, n=3/1) |
 
 ### Padrões de virais (escrito pela `estudo-virais`)
 *Cada padrão com: o que se viu, em quantos clips e contas, e o que podemos aprender (→ hipótese ou proposta de teste). **Um padrão de virais fica sempre [HIPÓTESE] até ser validado por um teste nos nossos clips.***

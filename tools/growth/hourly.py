@@ -49,6 +49,15 @@ def main():
             if v.get('create_time'):
                 created[i] = dt.datetime.fromtimestamp(int(v['create_time']), dt.timezone.utc)
             caption[i] = (v.get('caption') or v.get('title') or '')[:50]
+    # 21-12: as leituras horárias não trazem caption -> ir buscá-la às listas completas (social_video_list_*.json)
+    for p in glob.glob(os.path.join(ROOT, 'data', 'social_video_list_*.json')):
+        try:
+            for v in videos_in(json.load(open(p))):
+                i = str(v.get('item_id'))
+                if i in series and not caption.get(i) and v.get('caption'):
+                    caption[i] = v['caption'][:50]
+        except Exception:
+            continue
     order = sorted(created, key=created.get)
     lines = ['# T-ESP — velocidade e canibalização', '',
              f'Gerado {dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC; {len(series)} vídeos com leituras.', '',

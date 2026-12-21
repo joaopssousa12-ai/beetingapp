@@ -195,7 +195,7 @@
   "novo_programa": true,
   "confianca": "media",
   "faixa": "music",
-  "estado": "por fazer"
+  "estado": "em produção R37 (revisto pelo Crítico 20-12; Oráculo 21-12)"
  },
  {
   "pessoa": "Ringo Starr",
@@ -213,7 +213,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "music",
-  "estado": "por fazer"
+  "estado": "em produção R37 (revisto pelo Crítico 20-12; Oráculo 21-12)"
  },
  {
   "pessoa": "Dave Grohl",
@@ -249,7 +249,7 @@
   "novo_programa": false,
   "confianca": "media",
   "faixa": "music",
-  "estado": "por fazer"
+  "estado": "em produção R37 (revisto pelo Crítico 20-12; Oráculo 21-12)"
  },
  {
   "pessoa": "Rod Stewart",
@@ -736,7 +736,7 @@
   "confianca": "alta",
   "serie": "LEGENDS ON LEGENDS",
   "faixa": "podcasts",
-  "estado": "por fazer"
+  "estado": "em produção R37 (revisto pelo Crítico 20-12; Oráculo 21-12)"
  },
  {
   "pessoa": "Eric Idle (on George Harrison & David Bowie)",
@@ -812,7 +812,7 @@
   "confianca": "media",
   "serie": "ON SET",
   "faixa": "natal_exploracao",
-  "estado": "por fazer",
+  "estado": "feito R37 (publicado 20-12 17:06 UTC, 89 s; 9 288 views às 17 h)",
   "janela": "21-12 a 25-12",
   "hipotese": "Bastidores de filmes de Natal (sazonal) rendem acima da mediana das lendas na semana de Natal; medir views/1000 e seguidores/1000 às 48 h vs mediana das lendas."
  },
