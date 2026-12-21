@@ -27,6 +27,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T-YT | Cross-post para YouTube Shorts (@themicdrop_tv), público, 3/dia | 20-12 | 4 semanas | ativo (sem leitura) |
 | T-CR | Mesma história ≤45 s vs ~60 s (% até ao fim, views 48 h), ≥5 pares | 20-12 | por par | à espera do 1.º par |
 | T9/T10/T12 | Reencontros; dois nomes vs um; hook escrito | 15-12 | 23-12 | ler |
+| T-EXP | Exploração sobrevivência sem celebridade (R38_05 Captain Eric Moody × QI, 82 s) vs mediana da semana | 21-12 | 7 dias após publicação | ativo (à espera de publicação) |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 
 ## Pedidos do público (escrito pelo Anfitrião; usado pelos Caçadores e pelo Contador)

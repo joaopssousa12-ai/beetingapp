@@ -10625,5 +10625,371 @@
   },
   "test": "T-CR:curto",
   "hook": ""
+ },
+ "r38_scorsese": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R38_01_LateShow_Scorsese_YouTalkinToMe.mp4",
+  "src": "engine/src/r38_sffO4DPG0W0.mp4",
+  "segs": [
+   [
+    138.2,
+    174.4
+   ],
+   [
+    180.35,
+    190.35
+   ]
+  ],
+  "chip": "MARTIN SCORSESE × THE LATE SHOW",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 186,
+   "xs": 0.05,
+   "name": "Martin Scorsese",
+   "title": "IT WASN'T IN|THE SCRIPT"
+  },
+  "hook": ""
+ },
+ "r38_culkin": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R38_02_Kimmel_MacaulayCulkin_PesciBite.mp4",
+  "src": "engine/src/r38_DduqTiX_Aas.mp4",
+  "segs": [
+   [
+    168.7,
+    170.65
+   ],
+   [
+    175.1,
+    177.2
+   ],
+   [
+    188.75,
+    255.95
+   ]
+  ],
+  "chip": "MACAULAY CULKIN × JIMMY KIMMEL LIVE",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 228,
+   "xs": -0.33,
+   "name": "Macaulay Culkin",
+   "title": "JOE PESCI|BIT ME"
+  },
+  "hook": "",
+  "overrides": [
+   [
+    0.0,
+    4.05,
+    0.3
+   ]
+  ]
+ },
+ "r38_dolly": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R38_03_HowardStern_DollyParton_NoToElvis.mp4",
+  "src": "engine/src/r38_60zJqyDWVb0.mp4",
+  "segs": [
+   [
+    0.0,
+    11.7
+   ],
+   [
+    13.6,
+    22.05
+   ],
+   [
+    26.5,
+    83.25
+   ]
+  ],
+  "chip": "DOLLY PARTON × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 44,
+   "xs": 0.68,
+   "name": "Dolly Parton",
+   "title": "WHY I SAID|NO TO ELVIS"
+  },
+  "hook": ""
+ },
+ "r38_elton": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R38_04_GrahamNorton_EltonJohn_RodsBlimp.mp4",
+  "src": "engine/src/r38_fDt1mU3XX-4.mp4",
+  "segs": [
+   [
+    47.4,
+    54.85
+   ],
+   [
+    57.85,
+    60.7
+   ],
+   [
+    78.4,
+    81.7
+   ],
+   [
+    82.1,
+    137.2
+   ]
+  ],
+  "chip": "ELTON JOHN × GRAHAM NORTON",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 92,
+   "xs": -0.45,
+   "name": "Elton John",
+   "title": "I SHOT DOWN|ROD'S BLIMP"
+  },
+  "hook": "",
+  "overrides": [
+   [
+    0.0,
+    3.45,
+    0.2
+   ],
+   [
+    32.25,
+    42.2,
+    0.2
+   ],
+   [
+    52.8,
+    58.05,
+    0.2
+   ],
+   [
+    64.7,
+    68.9,
+    0.2
+   ]
+  ]
+ },
+ "r38_moody": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R38_05_QI_CaptainEricMoody_AllFourEngines.mp4",
+  "src": "engine/src/r38_doUuULVBNWw.mp4",
+  "segs": [
+   [
+    43.7,
+    57.4
+   ],
+   [
+    65.1,
+    86.1
+   ],
+   [
+    98.4,
+    112.0
+   ],
+   [
+    116.4,
+    126.0
+   ],
+   [
+    136.5,
+    141.3
+   ],
+   [
+    191.6,
+    196.3
+   ],
+   [
+    197.6,
+    212.3
+   ]
+  ],
+  "chip": "CAPTAIN ERIC MOODY × QI",
+  "test": "T-EXP:sobrevivencia",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 186,
+   "xs": -0.44,
+   "name": "Captain Eric Moody",
+   "title": "ALL 4 ENGINES|STOPPED"
+  },
+  "hook": ""
  }
 }
