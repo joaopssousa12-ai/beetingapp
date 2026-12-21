@@ -1,6 +1,13 @@
 # Diário — cacador
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-21 — Reabastecer backlog (4 faixas, para 22–23-12)
+- Fiz: 14 pesquisas YouTube API (Ross ×2, Theroux, Late Late ×2, Stern ×2, Rest Is Football, Craig Ferguson, WTF Maron, Bensinger, Stick to Football, Parkinson, Desert Island Discs) + 1 leitura de detalhes + oEmbed (16:9 confirmado em todos). Sem créditos vidIQ, sem downloads.
+- Acrescentei 12 candidatos ao backlog (7 de fontes provadas = 58%, 5 novas): Streisand×Dylan (Stern, 52 s), Anka×Sinatra "My Way" (Stern), Leno×Henry Ford II (Bensinger, 88 s), Denzel×Mandela×Stallone (J. Ross), Larry King×Sinatra×Gleason (Stern), Redknapp e o adepto (J. Ross), Take That×MacGowan (Late Late), Vinnie Jones (Theroux), Leno×Welles/Taylor/Brando (Bensinger), Winkler×Lennon (Bensinger), Ken Dodd (Parkinson), Sir Alex chamada furiosa (Overlap).
+- Reservas (não entregues): Paul Simon sobre o fim de Simon & Garfunkel (Stern, QUh64V1q5-0, 60 s); Merchant e o "fantasma" na casa do Sting (J. Ross, c0IUDHoNsdo); Kate Mulgrew×Patrick Stewart (Late Late, RdNRpVGG5C0, 71 s); Andy Cole sobre Keane/Ferguson (Late Late, oKKlr4OLt3s).
+- Funcionou: canal oficial Stern tem clips curtos de lenda×lenda com remate; Bensinger tem clips curtos com 1 M+ views (Leno). Falhou: Rest Is Football, WTF Maron e Desert Island Discs só dão shorts verticais ou reuploads; Craig Ferguson quase só SD/fã; "Late Late Christmas" só dá Toy Show (crianças).
+- Diferente na próxima: intervalos de clips >4 min continuam "desconhecido" — pedir ao Editor que procure a palavra-chave na transcrição (Mandela, Lennon, Brando).
+
 ## 2026-12-20 — Faixa TALK SHOWS US
 - Fiz: 13 pesquisas YouTube API (Willie Nelson, Bill Murray, Nicholson, Walken, Kelly Clarkson, Drew Barrymore, Carson, Off Camera, Actors Studio, Seth Meyers/Stones, Letterman/Sinatra, Colbert/Brando).
 - Encontrei 4 candidatos (backlog): Rickles×Sinatra (Letterman, 97 s, rank 603), Merchant×Jagger (Colbert, 603), Willie Nelson Casa Branca (Conan, 298), McCarthy×Liza×Sammy (Colbert, 298). Reserva: Walken×Ali (Colbert).
