@@ -58,3 +58,5 @@ tools/originais/3d/teste/*.jpg
 entrega_ronda37/
 tools/originais/**/*.mp4
 entrega_ronda38/
+tools/originais/**/*.wav
+tools/originais/**/capa_*.jpg
