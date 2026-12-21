@@ -56,3 +56,4 @@ tools/originais/3d/teste/*.mp4
 tools/originais/3d/teste/*.wav
 tools/originais/3d/teste/*.jpg
 entrega_ronda37/
+tools/originais/**/*.mp4
