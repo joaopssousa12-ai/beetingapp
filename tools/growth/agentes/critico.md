@@ -1,6 +1,17 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-21 — Calibração semanal (CAL, segunda)
+- Fiz: corri ledger.py (12 publicações, 5 ligadas); li ledger.csv, publicacoes.csv e hourly/2026-12-20T23Z.json (só leitura).
+- Resultado: a coluna nota_critico está VAZIA em todas as linhas. A única nota minha com vídeo publicado é Ferrell/Elf (R37_04, nota 7) = 4 750 views em ~6 h, 6% até ao fim, 20,7 s médios; 48 h ainda não chegaram. Os outros 4 da R37 (Springsteen 8, Ringo 8, Joel 7, May 6,5) não estão publicados. Spearman nota×views 48 h: n=1 → indefinido. Não há calibração formal possível esta semana.
+- Verificação dos meus critérios (não das notas), 19 vídeos de 18–20-12 lidos a 20-12 23 Z, Spearman com as views: duração +0,54; tempo médio visto +0,70; % até ao fim +0,42 (n=19, views <48 h, McCoist excluído com 18 views).
+- Acertei: (1) Ferrell era a história forte da R37 ("potencial 8,5"); foi o melhor do dia (4,75 k vs 75–882 dos outros de 20-12). (2) O gancho dos 3 s é o critério que mais pesa: o noir do farol (27 s) ficou nos 2,4 s médios e 75 views, apesar de curto. (3) Retenção é o motor dos grandes: Kiefer 41 s médios/25%, Dreyfuss 39 s/29%, contra 13–25 s nos restantes.
+- Errei: (1) Penalizei a duração: Ferrell 89 s ficou com 7 e pedi corte para 59 s, mas os 3 maiores da semana têm 89–94 s (Kiefer 11,2 k, Dreyfuss 10,7 k, Ferrell 4,75 k) e duração×views dá +0,54. Curto não salva um clip fraco (noir 27 s, Crowe 45 s = 169). (2) Uma só nota mistura alcance e retenção: Ferrell teve alcance (nome + Natal + James Caan) com 6% de conclusão; a minha nota não previa nenhuma das duas. (3) Não garanti que as notas chegavam ao publicacoes.csv: sem elas não há calibração.
+- Regras que mudo na próxima semana:
+  1. Duas notas por clip, 0–10: ALCANCE (nome(s) que um britânico 55+ reconhece, lenda × lenda, tema da época) e RETENÇÃO (gancho 3 s, tensão contínua, remate, folga final). Mais uma previsão de views às 48 h em faixa (<500 · 500–3 k · >3 k), para calibrar com n≥10 na segunda 28-12.
+  2. A duração deixa de descontar até 95 s. Só desconto acima de 95 s ou quando há palha mensurável (pausas/risos >1,5 s, repetições). Só peço corte se ele tira palha e mantém o remate, nunca só para chegar aos 60 s.
+  3. Gancho: RETENÇÃO máx. 4 se nos primeiros 3 s não houver um nome reconhecível OU o acontecimento a começar (pergunta do anfitrião, plano geral, data gravada, cena abstrata). Nos originais, máx. 4 se o 1.º plano não tiver uma pessoa/ação concreta.
+
 ## 2026-12-20 — Ronda 37 (5 clips)
 - Fiz: contact sheets 1 frame/2 s, primeiro frame vs capa, grelha, .tsv/.ass, LUFS (todos −18,0 ±0,1), folga áudio nos fins de segmento.
 - Notas: 01 Springsteen/Graceland 8 (117 s, longo) · 02 Ringo sai dos Beatles 8 (58 s, remate "I thought it was you three") · 03 Joel Murray×Chase 7 (61,5 s; data gravada nos 1.ºs 3 s; remate fraco: soco sem desfecho) · 04 Ferrell/Elf/James Caan 7 (89 s; potencial 8,5 a ~59 s) · 05 May/Freddie 6,5 (34 s, T-CR curto sem par). Vetos: 0.
