@@ -1,0 +1,86 @@
+[
+ {
+  "scene": "p2_01_recap",
+  "text": "Three days after Hiroshima, Tsutomu Yamaguchi was home in Nagasaki, wrapped in bandages.",
+  "start": 0.25,
+  "end": 4.943,
+  "silence": false
+ },
+ {
+  "scene": "p2_02_ghost",
+  "text": "His own mother said he looked like a ghost. But on the ninth of August, he went to work.",
+  "start": 5.293,
+  "end": 9.176,
+  "silence": false
+ },
+ {
+  "scene": "p2_03_meeting",
+  "text": "That morning, his director demanded a full report. So Yamaguchi told him. One plane. One bomb. A whole city, gone.",
+  "start": 9.526,
+  "end": 15.478,
+  "silence": false
+ },
+ {
+  "scene": "p2_04_mad",
+  "text": "His boss told him he must be mad. How could one bomb destroy an entire city?",
+  "start": 15.828,
+  "end": 19.625,
+  "silence": false
+ },
+ {
+  "scene": "p2_05_white",
+  "text": "And at that moment, the window turned white.",
+  "start": 19.975,
+  "end": 22.151,
+  "silence": true
+ },
+ {
+  "scene": "p2_06_floor",
+  "text": "Yamaguchi knew that light. He dropped to the floor, just before the glass blew in across the room.",
+  "start": 23.451,
+  "end": 27.825,
+  "silence": false
+ },
+ {
+  "scene": "p2_07_followed",
+  "text": "His bandages were torn off. Again, he was less than two miles away. Later he said: I thought the mushroom cloud had followed me from Hiroshima.",
+  "start": 28.175,
+  "end": 34.767,
+  "silence": false
+ },
+ {
+  "scene": "p2_08_house",
+  "text": "He ran for home. Part of the house had been destroyed. His wife and his baby son had been at home that morning.",
+  "start": 35.117,
+  "end": 40.151,
+  "silence": false
+ },
+ {
+  "scene": "p2_09_twist",
+  "text": "But they were alive. His wife had taken the baby out, to find ointment for his burns. When the flash came, they were sheltering in a tunnel.",
+  "start": 40.501,
+  "end": 46.56,
+  "silence": false
+ },
+ {
+  "scene": "p2_10_payoff",
+  "text": "The burns from the first bomb had saved his family from the second.",
+  "start": 46.91,
+  "end": 50.174,
+  "silence": false
+ },
+ {
+  "scene": "p2_11_record",
+  "text": "Around a hundred and sixty-five people may have lived through both bombs. Only one was ever officially recognised, in 2009. Tsutomu Yamaguchi.",
+  "start": 50.524,
+  "end": 58.119,
+  "silence": false
+ },
+ {
+  "scene": "p2_12_end",
+  "text": "He died the following year, aged ninety-three, after telling his story all the way to the United Nations. In his words: it is my destiny to talk about it.",
+  "start": 58.469,
+  "end": 65.893,
+  "silence": false
+ }
+]

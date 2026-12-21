@@ -1,0 +1,107 @@
+[
+ {
+  "scene": "p1_01_hook",
+  "text": "Tsutomu Yamaguchi had one day left. One more day of work, and he could go home to his wife and his baby son.",
+  "start": 0.25,
+  "end": 5.882,
+  "silence": false
+ },
+ {
+  "scene": "p1_02_city",
+  "text": "The city was Hiroshima. The date was the sixth of August, 1945.",
+  "start": 6.232,
+  "end": 10.605,
+  "silence": false
+ },
+ {
+  "scene": "p1_03_shipyard",
+  "text": "He was a ship engineer, at the end of a three-month business trip. At a quarter past eight, he was walking to the shipyard for the last time.",
+  "start": 10.955,
+  "end": 17.142,
+  "silence": false
+ },
+ {
+  "scene": "p1_04_plane",
+  "text": "He heard a plane. He looked up, and saw something drifting down beneath two small parachutes.",
+  "start": 17.492,
+  "end": 21.609,
+  "silence": false
+ },
+ {
+  "scene": "p1_05_flash",
+  "text": "Then the sky lit up, he said, like a giant magnesium flare.",
+  "start": 21.959,
+  "end": 25.159,
+  "silence": true
+ },
+ {
+  "scene": "p1_06_ditch",
+  "text": "He threw himself into a ditch. The blast lifted him off the ground, spun him round, and dropped him in a potato field.",
+  "start": 26.359,
+  "end": 31.927,
+  "silence": false
+ },
+ {
+  "scene": "p1_07_wake",
+  "text": "When he came to, his face and arms were burned. Both his eardrums had burst. He was less than two miles from the bomb.",
+  "start": 32.277,
+  "end": 37.568,
+  "silence": false
+ },
+ {
+  "scene": "p1_08_cloud",
+  "text": "Above the city stood a cloud shaped like a mushroom.",
+  "start": 37.918,
+  "end": 40.521,
+  "silence": false
+ },
+ {
+  "scene": "p1_09_night",
+  "text": "He found two colleagues still alive. They spent the night in a shelter.",
+  "start": 40.871,
+  "end": 44.199,
+  "silence": false
+ },
+ {
+  "scene": "p1_10_thought",
+  "text": "By morning, he had one thought. Get home. Find his wife. Hold his son.",
+  "start": 44.549,
+  "end": 48.047,
+  "silence": false
+ },
+ {
+  "scene": "p1_11_river",
+  "text": "The bridges were gone. At one river, he had to swim across, through the bodies.",
+  "start": 48.397,
+  "end": 51.96,
+  "silence": false
+ },
+ {
+  "scene": "p1_12_train",
+  "text": "Somehow, the trains were still running. He climbed aboard with the burned and the dying, and rode through the night.",
+  "start": 52.31,
+  "end": 57.259,
+  "silence": false
+ },
+ {
+  "scene": "p1_13_platform",
+  "text": "At dawn on the eighth of August, the train pulled into his home town.",
+  "start": 57.609,
+  "end": 60.809,
+  "silence": false
+ },
+ {
+  "scene": "p1_14_reveal",
+  "text": "His home town was Nagasaki.",
+  "start": 61.159,
+  "end": 63.101,
+  "silence": true
+ },
+ {
+  "scene": "p1_15_card",
+  "text": "Part two, tonight.",
+  "start": 64.201,
+  "end": 65.395,
+  "silence": false
+ }
+]
