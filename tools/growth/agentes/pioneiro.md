@@ -2,6 +2,9 @@
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
 
+## 2026-12-22 — R39: não corrido
+- Sem ferramenta para lançar o Pioneiro nesta sessão de produção; nenhum clip de exploração na R39 (as 5 vagas foram para o molde vencedor lenda × Elvis/rock, a pedido do Maestro). Pistas de sobrevivência continuam no backlog (Sully, TKAOgjhFzOA).
+
 ## 2026-12-21 — Exploração fora de lenda × lenda (sobrevivência / herói comum)
 - Fiz: 6 pesquisas YouTube API (BA Flight 9/Eric Moody, BA 5390, Touching the Void ×2, Beck Weathers, Sully) + detalhes/descrições (grátis). 2 candidatos no backlog com "linha": "exploração" (faixa exploracao_sobrevivencia); JSON em /tmp/claude-0/s/026715669720/scratchpad/pion2112/candidatos_exploracao.json. Sem créditos (transcrição do vidIQ custa 5 cr → intervalos aproximados).
 - Encontrei: (1) Eric Moody, "We have a small problem. All four engines have stopped", no QI (doUuULVBNWw, 248 s, HD, 1,74 M views; versão BBC uCnE5vymcqg 126 k; GB News 1.ª pessoa aY3YXgyQ_I4 358 s). (2) Sully no This Morning (TKAOgjhFzOA, 360 s, HD, 510 k) como controlo. Sinal de procura: shorts sobre BA 9 (s1k9tuBc0HA 7,3 M em 6 semanas) e Touching the Void (D2XxyxsNU_M 170 k em 3 semanas) a subir este mês, quase todos de canais "faceless" com IA.

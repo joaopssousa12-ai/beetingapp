@@ -1,6 +1,16 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-22 — Ronda 39 (5 clips C3; revisão feita pelo agente de produção, sem subagente Crítico disponível)
+- Fiz: tiras dos 1.ºs 3 s (2 fps), folhas 1 frame/5 s, QC whisper (qc.py) por clip, limites dos segmentos contra o fim das palavras e RMS (corrigidos: "I" do Martin, "The"/"And"/"Stones" do Robinson, "But" no fim do Martin, fim do seg. 1 do Russell).
+- Notas (ALCANCE / RETENÇÃO · faixa 48 h · veto):
+  01 Steve Martin × Elvis (Stern) 81 s: 9 / 8 · >3 k · não. Foto do Martin jovem + "I knew Elvis was coming" aos 0 s; remate "Elvis is holding 18 bullets". → reservado para 25-12 22:00.
+  02 Kurt Russell × Elvis (Norton) ~60 s: 8 / 7 · >3 k · não. Corrigido: abria em "It was the World's Fair" (Elvis só aos 5 s) → passa a abrir no Norton "one of your very first acting roles… with the real Elvis". Remate "this guy must really be famous".
+  03 Dana Carvey × Keith Richards (Conan) 54 s: 7 / 7 · 500–3 k · não. Keith aos 0,5 s; o remate "You're the horse" depende da mímica (funciona no vídeo). Retiradas legendas não ouvidas.
+  04 Chris Robinson × Dylan × Stones (Stern) ~83 s: 8 / 7 · >3 k · não. Corrigido: abria em "Montpellier"; passa a abrir em "Black Crowes, Bob Dylan and the Rolling Stones". 2 palavrões com bip e legenda mascarada.
+  05 Russell Crowe recusou LOTR (Stern) 74 s: 7 / 7 · 500–3 k · não. Abre na pergunta "Was it Lord of the Rings you turned down?" (0 s); remate "add s*** up for me".
+- Encontrado: o design3.py (C3) põe as legendas com o desvio só do 1.º segmento → em clips com vários segmentos as legendas ficam dessincronizadas (Martin: ~9 s de atraso no fim) e os palavrões não são mascarados. Contornado com um mapeamento para o tempo do clip (testes_design_v4/c3fix.py), sem mudar o design3.
+
 ## 2026-12-21 — Ronda 38 (5 clips), 1.ª ronda com as regras novas
 - Fiz: contact sheets 1 frame/2 s, tiras dos 1.ºs 3 s (2 fps), capas e grelha, .tsv mapeados para o tempo do clip, limites de cada segmento contra o fim das palavras, QC whisper (work/qc.json). Fontes: Stern mediana 862 (n=2), Late Late 10 277; Colbert, Kimmel, Norton BBC e QI sem mediana.
 - Notas (ALCANCE / RETENÇÃO · faixa 48 h · veto):

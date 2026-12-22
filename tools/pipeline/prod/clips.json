@@ -10987,5 +10987,337 @@
    "title": "ALL 4 ENGINES|STOPPED"
   },
   "hook": ""
+ },
+ "r39_martin": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R39_01_HowardStern_SteveMartin_ElvisGuns.mp4",
+  "src": "engine/src/r39_martin.mp4",
+  "segs": [
+   [
+    18.66,
+    31.3
+   ],
+   [
+    40.05,
+    70.05
+   ],
+   [
+    78.45,
+    116.6
+   ]
+  ],
+  "chip": "STEVE MARTIN × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 95,
+   "xs": 0.25,
+   "name": "Steve Martin",
+   "title": "ELVIS SHOWED|ME HIS GUNS"
+  },
+  "hook": ""
+ },
+ "r39_russell": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R39_02_GrahamNorton_KurtRussell_KickedElvis.mp4",
+  "src": "engine/src/r39_russell.mp4",
+  "segs": [
+   [
+    49.28,
+    85.12
+   ],
+   [
+    103.85,
+    128.6
+   ]
+  ],
+  "chip": "KURT RUSSELL × GRAHAM NORTON",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 105,
+   "xs": -0.85,
+   "name": "Kurt Russell",
+   "title": "I KICKED|ELVIS"
+  },
+  "hook": ""
+ },
+ "r39_carvey": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R39_03_Conan_DanaCarvey_KeithRichardsHorse.mp4",
+  "src": "engine/src/r39_carvey.mp4",
+  "segs": [
+   [
+    10.45,
+    13.5
+   ],
+   [
+    15.55,
+    66.5
+   ]
+  ],
+  "chip": "DANA CARVEY × CONAN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 18,
+   "xs": 0.0,
+   "name": "Dana Carvey",
+   "title": "KEITH RICHARDS|& THE HORSE"
+  },
+  "hook": ""
+ },
+ "r39_robinson": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R39_04_HowardStern_ChrisRobinson_DylanFlipsOffStones.mp4",
+  "src": "engine/src/r39_robinson.mp4",
+  "segs": [
+   [
+    9.96,
+    13.5
+   ],
+   [
+    22.44,
+    36.8
+   ],
+   [
+    47.82,
+    52.98
+   ],
+   [
+    53.55,
+    56.8
+   ],
+   [
+    63.35,
+    65.62
+   ],
+   [
+    72.3,
+    75.9
+   ],
+   [
+    82.28,
+    94.6
+   ],
+   [
+    100.68,
+    116.55
+   ],
+   [
+    117.0,
+    137.25
+   ],
+   [
+    142.2,
+    144.85
+   ]
+  ],
+  "chip": "CHRIS ROBINSON × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 25,
+   "xs": -0.3,
+   "name": "Chris Robinson",
+   "title": "DYLAN FLIPPED|OFF THE STONES"
+  },
+  "hook": ""
+ },
+ "r39_crowe": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R39_05_HowardStern_RussellCrowe_TurnedDownLOTR.mp4",
+  "src": "engine/src/r39_crowe.mp4",
+  "segs": [
+   [
+    5.15,
+    79.3
+   ]
+  ],
+  "chip": "RUSSELL CROWE × HOWARD STERN",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 22,
+   "xs": -0.38,
+   "name": "Russell Crowe",
+   "title": "I TURNED DOWN|$100 MILLION"
+  },
+  "hook": ""
  }
 }

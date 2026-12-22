@@ -1,6 +1,12 @@
 # Diário — cacador
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-22 — R39 (feito pelo agente de produção: sem ferramenta para lançar os 4 Caçadores em paralelo)
+- Fiz: 13 pesquisas YouTube API (Kurt Russell/Elvis, Plant/Elvis, Selleck/Indiana Jones ×2, Keith Richards ×3, Elvis no Late Late, Jagger no J. Ross, Oliver Stone, papéis recusados, Stern Stones). Sem créditos vidIQ.
+- Para a produção (todos HD 1080p, canais oficiais): Steve Martin × Elvis (Stern qsvsT7nOKvQ), Kurt Russell × Elvis (Norton 2jY-sS6rFDc), Dana Carvey × Keith Richards e o cavalo (Conan yc8_nwAXvxo), Chris Robinson × Dylan × Stones (Stern, já no backlog), Russell Crowe recusou LOTR/Wolverine (Stern E2vEmVWslQE).
+- Backlog +6 por fazer: Plant/Zeppelin × Elvis (Letterman HA1gytJDo_E, 13 min), Depp × Iggy Pop (Norton 2E6U281dpqc), Springsteen ensaiava o Jagger ao espelho (Norton nJcU5ibTixs, 60 s, confirmar horizontal), Palin × Zeppelin no Studio 54 (J. Ross sdL7U5jOyRc), Faithfull × Jagger/Richards (Letterman _XdJHS844-E), Burt Reynolds recusou Bond (TODAY C1axISP6_Bg). Estados R38 corrigidos no backlog.
+- Falhou: Selleck/Indiana Jones só existe em canais de fãs; Oliver Stone não dá clips de talk show com história. Funcionou: "<lenda> met Elvis" no canal oficial Stern/Norton/Letterman dá histórias curtas com remate.
+
 ## 2026-12-21 — Reabastecer backlog (4 faixas, para 22–23-12)
 - Fiz: 14 pesquisas YouTube API (Ross ×2, Theroux, Late Late ×2, Stern ×2, Rest Is Football, Craig Ferguson, WTF Maron, Bensinger, Stick to Football, Parkinson, Desert Island Discs) + 1 leitura de detalhes + oEmbed (16:9 confirmado em todos). Sem créditos vidIQ, sem downloads.
 - Acrescentei 12 candidatos ao backlog (7 de fontes provadas = 58%, 5 novas): Streisand×Dylan (Stern, 52 s), Anka×Sinatra "My Way" (Stern), Leno×Henry Ford II (Bensinger, 88 s), Denzel×Mandela×Stallone (J. Ross), Larry King×Sinatra×Gleason (Stern), Redknapp e o adepto (J. Ross), Take That×MacGowan (Late Late), Vinnie Jones (Theroux), Leno×Welles/Taylor/Brando (Bensinger), Winkler×Lennon (Bensinger), Ken Dodd (Parkinson), Sir Alex chamada furiosa (Overlap).
