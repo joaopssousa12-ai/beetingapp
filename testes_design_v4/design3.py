@@ -162,7 +162,7 @@ if L23 and kind == 'C3':
     txt = (c.get('chip') or f'{name} × {show}').upper(); hh = 56; ww = int(ft.getlength(txt)) + 50
     o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); pl = Image.new('RGBA', (ww, hh), (0, 0, 0, 0)); dp = ImageDraw.Draw(pl)
     dp.rounded_rectangle((0, 0, ww - 1, hh - 1), radius=hh // 2, fill='#FFD60A'); dp.text((ww // 2, hh // 2), txt, font=ft, fill='#111', anchor='mm')
-    o.alpha_composite(pl, ((W - ww) // 2, (H - 380) if FULL else by + BH + 36))
+    o.alpha_composite(pl, ((W - ww) // 2, (H - 380) if FULL else by + BH - hh // 2))  # encostada à imagem, metade por cima do rebordo (23-12)
     pillf = f'{HERE}/work/{cid}_pill{os.getpid()}.png'; o.save(pillf)
     FB, FM = '/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf', '/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf'
     t0 = max(0.0, total - 3.5); ser = c.get('series', '')

@@ -398,9 +398,10 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 ## Atualização 23-12 noite (utilizador APROVOU): novo layout C3 "L23" — padrão para todos os clips novos
 - Vídeo (automático em `testes_design_v4/design3.py`, kind C3; `LAYOUT=old` volta ao anterior):
   - selo MIC DROP **em cima à direita, dentro da imagem**;
-  - nome × programa numa **pílula amarela #FFD60A pequena, centrada, logo abaixo da imagem** (texto do campo `chip` do clips.json, ex. "RUSSELL CROWE × HOWARD STERN");
+  - nome × programa numa **pílula amarela #FFD60A pequena, centrada, encostada ao fundo da imagem (metade por cima do rebordo; ajuste do utilizador 23-12)** (texto do campo `chip` do clips.json, ex. "RUSSELL CROWE × HOWARD STERN");
   - **últimos 3,5 s**: "Which legend should we do next?" (branco) + "Tell us in the comments" (amarelo) na faixa preta de cima (`ENDQ=0` desliga);
   - **série** (só se o clip tiver `"series"` no clips.json): "SERIES" pequeno amarelo + nome da série em branco na faixa de cima, até à pergunta final.
 - Capa: com `"series"` no bloco `cover` do spec, etiqueta amarela com o nome da série **acima do nome** (opção B; visível na grelha do perfil). Capas antigas não mudam.
 - Série ativa: **"The Role They Turned Down"** (papel recusado / troca de ator). Caption: "THE ROLE THEY TURNED DOWN:" no início + "Which legend should we do next? 👇" + "Mic dropped. 🎤".
 - Clips já publicados/agendados não são re-renderizados.
+- Novo agente **Diretor de Arte** (`visual`, 23-12): estudo e propostas de visual e marketing digital; só propõe.
