@@ -1,4 +1,5 @@
 # Diário — embaixador
+- 2026-12-23 [Maestro → Embaixador] Decisão do utilizador: patrocínios começam aos ~5 000 seguidores (media kit + contactos + rascunhos no Gmail do utilizador, envio só com aprovação de cada email). Até lá, só preparar em silêncio a lista de marcas/agências e o modelo do media kit.
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
 ## 2026-12-21 (revisão semanal)

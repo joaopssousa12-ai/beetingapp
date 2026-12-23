@@ -382,3 +382,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - Teste do dia (T-DUR2): na R40, 1 clip de 30–45 s vs os restantes 55–80 s; métrica = tempo total visto por view e seguidores/1000 (pista do Radar, fonte fraca → [HIPÓTESE]).
 
 - **23-12 (utilizador): espaçamento e nº de clips/dia testam-se juntos (T-DENS)** na janela 17–23h Portugal: 4×2 h vs 5×1 h 30 (mínimo 4 clips/dia; 3×3 h só com evidência forte de muitas mais views). O vencedor passa a padrão (REGRAS §9).
+
+## Atualização 23-12 noite (utilizador): patrocínios aos 5 000 seguidores
+- Quando a conta chegar a **~5 000 seguidores**, o Embaixador prepara: media kit com números reais (seguidores, views/mês, top virais, público 45+ UK), lista de marcas/agências com contacto público e um email-modelo.
+- Envio pelo **Gmail do utilizador**: criar **rascunhos** (Gmail create_draft) para o utilizador rever; **enviar só com aprovação explícita de cada email**. Nunca contactar marcas antes disso nem sem aprovação.
+- O relatório semanal acompanha a distância aos 5 000 e avisa o utilizador quando lá chegarmos.
