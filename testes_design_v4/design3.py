@@ -88,6 +88,7 @@ if kind == 'C1':
     bars = f",drawbox=x=60:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
 elif kind in ('C2', 'C3'):
     ny = 200 if FULL else by + 44
+    if os.environ.get('CHIP_POS') == 'bl': ny = (H - 420) if FULL else by + BH - 150  # teste 23-12: nome/programa em baixo à esquerda
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nm,,0,0,0,,{{\\pos(86,{ny})}}{name.upper()}\n"
     ass += (f"Dialogue: 2,0:00:00.00,9:00:00.00,Sg,,0,0,0,,{{\\pos(86,{ny + 52})}}on {show}\n" if kind == 'C3' else
             f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n")
@@ -146,7 +147,7 @@ if NOBAR: vf = vf.split(';color=c=0xFFD60A')[0].replace('[v1]', '[m]')
 if BADGE:  # old MIC DROP badge (0.6x), centred in the black area just below the image
     from PIL import Image
     b = Image.open(P + '/brand/A_badge.png').convert('RGBA'); b = b.resize((int(b.width * 0.6), int(b.height * 0.6)), Image.LANCZOS)
-    o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); o.alpha_composite(b, ((W - b.width) // 2, by + BH + 28))
+    o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); o.alpha_composite(b, (W - b.width - 44, by + 34) if os.environ.get('BADGE_POS') == 'tr' else ((W - b.width) // 2, by + BH + 28))
     badgef = f'{HERE}/work/{cid}_badge_ov{os.getpid()}.png'; o.save(badgef)
     vf = vf.replace('[m]', '[m0]') + f";movie={badgef}[bd];[m0][bd]overlay=0:0:eof_action=repeat[m]"
 
