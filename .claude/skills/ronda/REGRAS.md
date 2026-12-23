@@ -381,4 +381,4 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **T-VIDIQ adotado:** publicar via vidIQ é o método normal (não penaliza: +0,12 vs +0,01, n=10/48, ≥48 h).
 - Teste do dia (T-DUR2): na R40, 1 clip de 30–45 s vs os restantes 55–80 s; métrica = tempo total visto por view e seguidores/1000 (pista do Radar, fonte fraca → [HIPÓTESE]).
 
-- **23-12 (utilizador): espaçamento e nº de clips/dia testam-se juntos (T-DENS)** na janela 17–23h Portugal: 3×3 h, 4×2 h, 5×1 h 30. O vencedor passa a padrão (REGRAS §9).
+- **23-12 (utilizador): espaçamento e nº de clips/dia testam-se juntos (T-DENS)** na janela 17–23h Portugal: 4×2 h vs 5×1 h 30 (mínimo 4 clips/dia; 3×3 h só com evidência forte de muitas mais views). O vencedor passa a padrão (REGRAS §9).
