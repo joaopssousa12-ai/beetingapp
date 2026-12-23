@@ -1,6 +1,14 @@
 # Diário — oraculo
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-23 (manhã)
+- Fiz: score.py train + rank; hourly.py (leituras 22-12 18–23Z); ledger.py; resíduos T-ESP e T-VIDIQ; backlog: 4 histórias R37 "em produção" → "feito R37"; estado de T-ESP/T-VIDIQ na tabela do LEARNINGS.
+- Encontrei: 972 seguidores (09:48Z; 755 a 21-12 → +217 em 2 dias). Springsteen×Elvis 71,8 k (+73 seg., 48 s médio, 30% completo), Joel SNL 38,2 k (+27 seg.), Scorsese 4,3 k em 11 h, Ringo 3,6 k/14 h, May 1,0 k/13 h, Cavill 509 (fraco), Koepcke 129 (8,3 s).
+- BUG corrigido no score.py: a leitura de 23-12 traz rótulos curtos ('Kiefer', 'Ferrell Elf') e nenhuma duração, e o dataset ficava com a última leitura → apagava as captions e durações completas. R² CV tinha caído para 0,35; com a correção (caption mais longa, 1.ª duração conhecida; resid usa o publicacoes.csv a ±20 min quando a caption é curta) volta a 0,42–0,43, top 20% 66%, n=146. Fatores: dois famosos ×2,6 (n=54), reticências ×2,1, set/rodagem ×8,2 (n=14), música ×2,4 (n=7), UK ×1,8.
+- T-ESP: 1 h +0,14 (n=5) vs 1 h 30 +1,01/−0,12 nas duas noites (n=3+3) → sem diferença consistente; a variância dentro do braço (±1) é maior que qualquer diferença entre braços. T-VIDIQ: 2.ª leitura sem penalização → proposto ADOTAR.
+- Falhou/limites: ledger.py liga só pela caption → as publicações de 21–22-12 ficam [PENDENTE] (a leitura de 23-12 só tem rótulos). Não editei o ledger.py (fora da minha licença): proposta ao Maestro.
+- Fazer diferente: verificar sempre se uma leitura nova tem captions completas antes de treinar (comparar o R² CV com o da véspera: uma queda de >0,05 é sinal de dados estragados, não de mudança real).
+
 ## 2026-12-21 (segunda: revisão semanal + manhã)
 - Fiz: leitura MCP (755 seguidores, 60 vídeos 12–21-12, audiência horária 14–19-12); ledger.py, hourly.py; score.py train/rank; relatório reports/growth/semana_2026-12-21.md; LEARNINGS (Em vigor 12 linhas, T-CR na tabela, T1–T7 → Histórico); backlog: Ferrell "feito R37", May/Ringo/Springsteen-Graceland/Joel "em produção R37".
 - Encontrei: +371 seguidores na semana (+90 em 24 h); mediana/vídeo 1 351 (n=40). Ferrell 9,3 k/17 h (res +1,31) e Sheen 7,7 k/10 h, ambos fora da janela e fora do publicacoes.csv. Farol (original) 83 views, 2,3 s. T-ESP 1 h: res. provisório −0,12 (n=5), canibalização n=3 sem padrão; T-VIDIQ −0,12 vs +0,05 (n=11/9). Programas: J. Ross/RTÉ/Theroux/Stern no topo; Club Shay Shay/Rogan/Modern Wisdom/Armchair em baixo; Graham Norton 700 (n=7).

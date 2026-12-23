@@ -21,8 +21,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 ## Testes ativos
 | ID | O quê | Desde | Ler | Estado |
 |---|---|---|---|---|
-| T-ESP | Espaçamento 1 h / 1 h 30 / 2 h na janela 19–00 (ver secção no fim) | 20-12 | ≥6 vídeos/braço | ativo: 1 h = 1 noite (res. provisório −0,12, n=5); 1 h 30 começa 21-12 |
-| T-VIDIQ | Publicação via vidIQ vs manual | 19-12 | 23-12 | ativo (21-12: sem penalização visível) |
+| T-ESP | Espaçamento 1 h / 1 h 30 / 2 h na janela 19–00 (ver secção no fim) | 20-12 | ≥6 vídeos/braço | ativo: 23-12 resíduo mediano 1 h = +0,14 (n=5 clips, ≥48 h) · 1 h 30 = +1,01 noite 1 (n=3, ~36 h) e −0,12 noite 2 (n=3, <15 h); canibalização mediana −5% vs −19%; seg./1000 views mediana 0,86 vs 0,86 → sem diferença; 2 h começa 23-12 |
+| T-VIDIQ | Publicação via vidIQ vs manual | 19-12 | 23-12 | 23-12: 2.ª leitura igual (resíduo vidIQ +0,12, n=10 vs manual +0,01, n=48, ≥48 h) → proposto ADOTAR |
 | T-ORIG | Originais (animação + voz 14a), um género de cada vez: Cooper retirado (utilizador), noir do farol 20-12 18:04Z (83 views), Koepcke 21-12 18:00Z; depois 2 partes de 60–75 s, 4 semanas vs clips | 21-12 | 48 h após cada | ativo |
 | T-YT | Cross-post para YouTube Shorts (@themicdrop_tv), público, 3/dia | 20-12 | 4 semanas | ativo (sem leitura) |
 | T-CR | Mesma história ≤45 s vs ~60 s (% até ao fim, views 48 h), ≥5 pares | 20-12 | por par | à espera do 1.º par |

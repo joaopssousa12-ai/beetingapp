@@ -99,12 +99,18 @@ def dataset():
                 continue
             key = r['id'] or r['title'][:40]
             o = rows.get(key)
-            if not o or r['views'] >= o['views']:
-                if o and not r['title']:
-                    r['title'] = o['title']
-                if o and not r.get('ts'):
-                    r['ts'] = o.get('ts')
+            if not o:
                 rows[key] = r
+                continue
+            # juntar leituras: views máximas; caption mais longa (leituras com rótulo curto, ex. 'Kiefer',
+            # não apagam a caption completa); duração e data da 1.ª leitura que as tiver
+            if r['views'] >= o['views']:
+                o['views'] = r['views']
+            if len(r['title'] or '') > len(o['title'] or ''):
+                o['title'] = r['title']
+            for k in ('dur', 'ts'):
+                if not o.get(k) and r.get(k):
+                    o[k] = r[k]
     import time as _t
     now = _t.time()
     # vídeos com menos de 48 h ainda não têm as views finais: ficam de fora do treino
@@ -126,13 +132,41 @@ def resid(since_hours=200):
         for x in v:
             if isinstance(x, dict) and x.get('create_time') and x.get('video_views') is not None:
                 o = rows.get(str(x['item_id']))
-                if not o or x['video_views'] >= o['video_views']:
-                    rows[str(x['item_id'])] = x
+                if not o:
+                    rows[str(x['item_id'])] = dict(x); continue
+                if x['video_views'] >= o['video_views']:
+                    o['video_views'] = x['video_views']
+                if len(x.get('caption') or '') > len(o.get('caption') or ''):
+                    o['caption'] = x['caption']
+                if not o.get('video_duration') and x.get('video_duration'):
+                    o['video_duration'] = x['video_duration']
+    # 23-12: algumas leituras só trazem um rótulo curto ('Kiefer') e nenhuma duração; nesses casos usar
+    # a linha do publicacoes.csv publicada a ±20 min (pessoa + início da caption + duração)
+    pubs = []
+    try:
+        import csv as _csv
+        for pr in _csv.DictReader(open(os.path.join(DATA, 'publicacoes.csv'))):
+            try:
+                t0 = _dt.datetime.fromisoformat(pr['data_hora_utc'].rstrip('Z')).replace(tzinfo=_dt.timezone.utc).timestamp()
+            except Exception:
+                continue
+            pubs.append((t0, pr))
+    except Exception:
+        pass
     now = _t.time(); out = []
     for x in rows.values():
         age = (now - int(x['create_time'])) / 3600
         if age > since_hours:
             continue
+        if len(x.get('caption') or '') < 30:
+            m_ = [pr for t0, pr in pubs if abs(t0 - int(x['create_time'])) <= 1200]
+            if m_:
+                pr = m_[0]
+                x['caption'] = f"{pr.get('pessoa', '')}: {pr.get('caption_inicio', '')}… [{x.get('caption', '')}]"
+                try:
+                    x['video_duration'] = x.get('video_duration') or float(pr.get('duracao_s') or 0) or None
+                except ValueError:
+                    pass
         p = feats(x.get('caption', ''), x.get('video_duration'), x['create_time'])
         r = math.log10(x['video_views'] + 1) - np.array(p) @ w
         out.append((int(x['create_time']), age, x['video_views'], r, x.get('caption', '')))
