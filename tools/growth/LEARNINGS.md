@@ -28,6 +28,9 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T-CR | Mesma história ≤45 s vs ~60 s (% até ao fim, views 48 h), ≥5 pares | 20-12 | por par | à espera do 1.º par |
 | T9/T10/T12 | Reencontros; dois nomes vs um; hook escrito | 15-12 | 23-12 | ler |
 | T-EXP | Exploração sobrevivência sem celebridade (R38_05 Captain Eric Moody × QI, 82 s) vs mediana da semana | 21-12 | 7 dias após publicação | ativo (à espera de publicação) |
+| T-VOL | Volume diário 3 vs 4 vs 5 clips (views totais do dia, seguidores do dia, mediana por clip) | 23-12 | domingo semanal | ativo: 23–24-12 e 26-12 = 4/dia; 25-12 = 3 (Natal); próxima semana alternar 3/4/5, ≥3 dias por braço |
+| T-HORA | Clip das 17h vs 19–23h (resíduo) | 23-12 | domingo | ativo |
+| ML | Re-treino diário do score.py na manhã; R² CV e acerto top 20% registados por dia (tem de subir) | 23-12 | diário | 23-12: R² CV 0,42, top 20% 66% (n=146) |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 
 ## Pedidos do público (escrito pelo Anfitrião; usado pelos Caçadores e pelo Contador)
