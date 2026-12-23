@@ -162,3 +162,4 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 - Desbloqueado: **TikTok Shop para Criadores** (a confirmar se funciona com conta do Luxemburgo; antes estava indisponível) e **Recompensas de LIVE** (elegível ✓). LIVE continua em standby até decisão do utilizador.
 - Aos 10 k: **Listas de reprodução** (usar para séries/Partes 1-2) e **Presentes de Vídeo**. Critérios extra: Verificação, Subscrição.
 - Próximo passo: utilizador corre "Check eligibility" no TikTok One (projetos de marca exigem ≥1 000). Embaixador atualiza o media kit com 1 000.
+- **TikTok One indisponível no Luxemburgo** (captura do utilizador 23-12: "TikTok One launched in your country or region" ✗). Junta-se a Creator Rewards e TikTok Shop. Monetização TikTok = só acordos diretos com marcas/agências (fora da plataforma, contacto feito pelo utilizador) e afiliados externos. Nunca contornar a região (VPN/morada falsa).
