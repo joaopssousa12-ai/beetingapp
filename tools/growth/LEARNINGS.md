@@ -157,3 +157,8 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 ## Atualização 23-12 tarde (utilizador)
 - **T-ESP braço 2 h passa a 4 clips/dia: 17:00, 19:00, 21:00, 23:00 (hora de Portugal = UTC).** Testa também se o horário das 17h vale a pena (comparar resíduo do clip das 17h vs 19–23h).
 - **Tributo Clint Eastwood (morreu 22-12):** R40_01 Burt Reynolds 23-12 19:00 (+YouTube), R40_03 Jeff Daniels/carro 24-12 19:00, R40_02 Jeff Daniels/Dumb and Dumber 26-12 19:00.
+
+## Marco 1 000 seguidores (23-12, captura do utilizador)
+- Desbloqueado: **TikTok Shop para Criadores** (a confirmar se funciona com conta do Luxemburgo; antes estava indisponível) e **Recompensas de LIVE** (elegível ✓). LIVE continua em standby até decisão do utilizador.
+- Aos 10 k: **Listas de reprodução** (usar para séries/Partes 1-2) e **Presentes de Vídeo**. Critérios extra: Verificação, Subscrição.
+- Próximo passo: utilizador corre "Check eligibility" no TikTok One (projetos de marca exigem ≥1 000). Embaixador atualiza o media kit com 1 000.
