@@ -1,6 +1,13 @@
 # Diário — radar
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-23 (manhã)
+- Fiz: 6 pesquisas YouTube API (nomes de programas: Graham Norton, Late Late Show, Howard Stern, Jonathan Ross; + "Elvis story", "Christmas talk show story"; ordem por views/dia no script; quota 6 search + 2 general). O filtro de data falhou (o parâmetro é `after=`, não `publishedAfter`) → vieram vídeos antigos misturados, filtrei por idade à mão. 1 WebSearch de verificação (Eastwood) + 3 de aprendizagem + 2 WebFetch.
+- Encontrei: Letterman oficial "Remembering Clint Eastwood… Rest in peace" 6 961 em ~2,5 h — mas SEM notícia de morte na WebSearch (só reforma jun-2026 e boato falso) → [PENDENTE]; Jack Black GN 61 k em 14 h; WILTY David Mitchell Natal 488 k em 2 dias; Tarantino/Stern 220 k em 4 dias. JSON: /tmp/claude-0/s/026715669720/scratchpad/radar_2026-12-23.json.
+- Aprendizagem: TikTok One exige 1 000+ seguidores para projetos (oficial) → marco ~27–30-12.
+- Funcionou: nomes de programas dão listas limpas. Falhou: "Late Late Show" mistura Corden/Ferguson (US) com RTÉ; "Elvis story" traz canais de IA/clickbait.
+- Diferente da próxima vez: usar `after=` (ISO) no search_ids; "Late Late Show RTÉ"; verificar mortes/notícias antes de propor tributo.
+
 ## 2026-12-21 (manhã)
 - Fiz: 6 pesquisas de virais (YouTube API 4 consultas curtas, últimos 5 dias, ordem viewCount + views/dia no script, quota 4 search; TikTok recommend "talk show story" = só devolveu a própria consulta; WebSearch notícias = nada desta semana). 2 WebSearch de aprendizagem (rótulo IA; horários).
 - Encontrei: Katherine Parkinson/Rivals no Graham Norton 852 k em 5 dias; maratona GN "Christmas Memories" 176 k em 1 dia; McConaughey mãe rígida 361 k em <1 dia (short); Dwayne Johnson GN 211 k em 2 dias; bastidores do Elf em 3 contas. JSON: scratchpad radar_2026-12-21.json (cópia das pistas no quadro).
