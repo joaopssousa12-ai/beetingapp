@@ -1,6 +1,15 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-22/23 (rotina da noite de 22-12; leitura às ~20:44 UTC de 22-12, respostas publicadas só às ~12:13 UTC de 23-12 porque a sessão parou ~15 h entre a leitura e a escrita)
+- Fiz: li os comentários de 5 vídeos e publiquei 8 respostas em inglês, todas diferentes.
+- Respondi a: Springsteen 7721896516092904231 (guia de Graceland conta a história), 7722182500921951009 (tocou à campainha do Bruce em NJ em 2014), 7721877961099952918 ("almost like Jerry Lee"), 7721957520877208351 ("Adorable Interview"); Keith 7721894043790525197 ("original bad boy"), 7722038491396047638 ("Keith is not Earthling"); Sheen 7721934007362208534 ("right call by Stone"), 7721913179135099670 ("Oliver made the correct decision").
+- Não respondi a: Billy Joel (3 comentários, todos críticas ao Chevy Chase/Bill Murray; 2 escondidos pelo TikTok, 1 em espanhol), "Norton is the WORST interviewer" (debate, já com 2 respostas de terceiros), "De Niro has no personality" (fora de contexto), "zero respect", "40 years to perfect this nonsense", "Bill Maher..." (Club Random), "What?", só emojis/imagens. Ringo: 0 comentários.
+- Números: Springsteen 23 top-level (+5 respostas de terceiros; 1 escondido pelo TikTok: "You can't sing"), Billy Joel 3 (2 escondidos), Keith 19, Sheen 8, Ringo 0.
+- Pedidos do público: nenhum explícito. Sinais: Springsteen puxa histórias pessoais de fãs (visita a Graceland, tocar à campainha do Bruce) e a ligação Jerry Lee Lewis × portões de Graceland (1976, apareceu armado) = história "lenda × Elvis" pedida indiretamente. Billy Joel/SNL: o público discute as pessoas (Chase "insufferable") e não a história.
+- Invulgar: a nossa resposta de 21-12 no Keith ("Ann Wilson clearly has a soft spot for him too", 7721731379461571367) aparece HIDDEN: o TikTok escondeu uma resposta nossa inofensiva (não fomos nós). Um viral de 21 k (Billy Joel) só tem 3 comentários, todos negativos.
+- Passo a fazer: se uma sessão parar a meio, reler os comentários antes de responder (fiz por ordem; os IDs eram os mesmos). Vigiar se mais respostas nossas ficam HIDDEN (possível filtro de spam por respostas seguidas).
+
 ## 2026-12-21 (segunda, ~22:20 Lux)
 - Fiz: li os comentários de 8 vídeos e publiquei 6 respostas em inglês, todas diferentes.
 - Respondi a: Keith/Ann Wilson 7721641940568556301 (testemunha do concerto de Boulder, George Thorogood), 7721606013603201822 ("Keith is a good guy"), 7721809884580840231 ("everyone loves keef"), 7721772278307980045 ("Keith is fine now"); Sheen 7721557719878697750 (Stone queria o Cruise como Bud Fox), 7721812285658202882 ("The Oliverisms").
