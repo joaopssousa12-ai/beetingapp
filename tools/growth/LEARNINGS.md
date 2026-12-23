@@ -148,3 +148,7 @@ Estudo de 15-12-2026: `research_notes/Mic Drop growth intelligence/estudo_virais
 ### 20-12 (domingo): janela alargada
 - Pedido do utilizador: ao domingo começar às 17h de Portugal (= 17:00 UTC = 18h Lux). Teste: Will Ferrell (R37_04) às 17:00Z, antes do braço de 1 h (18–23Z). Comparar views/48 h com a mediana da noite. [HIPÓTESE]
 - Cooper (D.B. Cooper) retirado do TikTok por decisão do utilizador; o noir do farol (A2) entrou às 18:00Z.
+
+## Atualização 23-12 tarde (utilizador)
+- **T-ESP braço 2 h passa a 4 clips/dia: 17:00, 19:00, 21:00, 23:00 (hora de Portugal = UTC).** Testa também se o horário das 17h vale a pena (comparar resíduo do clip das 17h vs 19–23h).
+- **Tributo Clint Eastwood (morreu 22-12):** R40_01 Burt Reynolds 23-12 19:00 (+YouTube), R40_03 Jeff Daniels/carro 24-12 19:00, R40_02 Jeff Daniels/Dumb and Dumber 26-12 19:00.
