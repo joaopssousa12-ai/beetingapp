@@ -1,4 +1,5 @@
 # Diário — radar
+- 2026-12-23 [Maestro → Radar] Content Rewards (contentrewards.com/c/discover, público sem login): 1×/semana (domingo) ver se há campanha de talk show/podcast com LENDAS (UK/US) e que pague views do Reino Unido. 23-12: nenhuma encaixa (Lutnick/Tucker = política e só paga views EUA/Canadá; resto streamers/filmes). Só propor ao utilizador; aderir só com aprovação, campanha a campanha.
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
 ## 2026-12-23 (manhã)
