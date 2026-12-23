@@ -30,3 +30,6 @@ data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_
 2026-12-23T19:00,e5b09344,R40_01,Burt Reynolds,Conan,sim,tributo,44.8,2h-4/dia,9,sim,Burt Reynolds and Clint Eastwood were fired
 2026-12-24T19:00,13d1da62,R40_03,Jeff Daniels,Tonight Show,nao,tributo,59.5,2h-4/dia,8,,Jeff Daniels was driving Clint Eastwood
 2026-12-26T19:00,5e6645df,R40_02,Jeff Daniels,Late Show,nao,tributo,57.3,,8,,The first time Jeff Daniels met Clint
+2026-12-26T17:00,bf266714,R41_02,Rod Stewart,Kelly Clarkson,sim,descobridor,40.9,2h-4/dia,7,,Rod Stewart went to see an unknown blues band
+2026-12-26T21:00,a0559ed6,R41_01,Eric Idle,Louis Theroux,nao,descobridor,46.2,2h-4/dia,7.5,,Eric Idle tried for years to get George Harrison
+2026-12-26T23:00,75f71b3e,R41_03,Michael Palin,Jonathan Ross,nao,descobridor,52.9,2h-4/dia,7,,Michael Palin walked into Studio 54
