@@ -7,6 +7,9 @@ C2 = same as C1 with name + show in the top-left corner of the image.
 E  = Chapters: chapter titles above the image, captions on the image, name top-right.
 """
 import sys, json, subprocess, re, os
+L23 = os.environ.get('LAYOUT', 'L23') == 'L23'  # layout aprovado 23-12: selo em cima à direita, pílula do nome ao centro, série e pergunta final
+if L23 and sys.argv[2] == 'C3':
+    os.environ.setdefault('NOCHIP', '1'); os.environ.setdefault('BADGE_POS', 'tr')
 P = '/home/user/beetingapp/tools/pipeline'
 HERE = P + '/prod'
 cid, kind, out, cx, cwq, name, show = sys.argv[1], sys.argv[2], sys.argv[3], float(sys.argv[4]), sys.argv[5], sys.argv[6], sys.argv[7]
@@ -152,6 +155,26 @@ if BADGE:  # old MIC DROP badge (0.6x), centred in the black area just below the
     o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); o.alpha_composite(b, (W - b.width - 44, by + 34) if os.environ.get('BADGE_POS') == 'tr' else ((W - b.width) // 2, by + BH + 28))
     badgef = f'{HERE}/work/{cid}_badge_ov{os.getpid()}.png'; o.save(badgef)
     vf = vf.replace('[m]', '[m0]') + f";movie={badgef}[bd];[m0][bd]overlay=0:0:eof_action=repeat[m]"
+
+if L23 and kind == 'C3':
+    from PIL import Image, ImageDraw, ImageFont
+    ft = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf', 27)
+    txt = (c.get('chip') or f'{name} × {show}').upper(); hh = 56; ww = int(ft.getlength(txt)) + 50
+    o = Image.new('RGBA', (W, H), (0, 0, 0, 0)); pl = Image.new('RGBA', (ww, hh), (0, 0, 0, 0)); dp = ImageDraw.Draw(pl)
+    dp.rounded_rectangle((0, 0, ww - 1, hh - 1), radius=hh // 2, fill='#FFD60A'); dp.text((ww // 2, hh // 2), txt, font=ft, fill='#111', anchor='mm')
+    o.alpha_composite(pl, ((W - ww) // 2, (H - 380) if FULL else by + BH + 36))
+    pillf = f'{HERE}/work/{cid}_pill{os.getpid()}.png'; o.save(pillf)
+    FB, FM = '/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf', '/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf'
+    t0 = max(0.0, total - 3.5); ser = c.get('series', '')
+    dt = ''
+    if ser and not FULL:
+        dt += (f",drawtext=fontfile={FM}:text='SERIES':fontsize=22:fontcolor=0xFFD60A:x=(w-text_w)/2:y={by - 114}:enable='lt(t\\,{t0:.2f})'"
+               f",drawtext=fontfile={FB}:text='{ser.upper()}':fontsize=34:fontcolor=white:x=(w-text_w)/2:y={by - 84}:enable='lt(t\\,{t0:.2f})'")
+    if os.environ.get('ENDQ', '1') == '1':
+        qy = 230 if FULL else by - 131
+        dt += (f",drawtext=fontfile={FB}:text='Which legend should we do next?':fontsize=50:fontcolor=white:x=(w-text_w)/2:y={qy}:enable='gte(t\\,{t0:.2f})'"
+               f",drawtext=fontfile={FM}:text='Tell us in the comments':fontsize=36:fontcolor=0xFFD60A:x=(w-text_w)/2:y={qy + 65}:enable='gte(t\\,{t0:.2f})'")
+    vf = vf.replace('[m]', '[m1]') + f";movie={pillf}[pl];[m1][pl]overlay=0:0:eof_action=repeat{dt}[m]"
 
 fc = (vf + ";[m]format=yuv420p,setsar=1[main];"
       f"[2:v]scale={W}:{H},setsar=1,fps={FPS},format=yuv420p[cov];"

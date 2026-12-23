@@ -64,6 +64,11 @@ for i, l in enumerate(title.upper().split('|')):
 d.rounded_rectangle((W // 2 - 240, y + 16, W // 2 + 240, y + 30), radius=7, fill=Y)
 lay = lay.rotate(S.get('rot', 3), center=(W // 2, 1290), resample=Image.BICUBIC); im.alpha_composite(lay)
 b = Image.open('brand/A_badge.png').convert('RGBA'); b = b.resize((int(b.width * 0.6), int(b.height * 0.6))); im.alpha_composite(b, (W - b.width - 40, 260))
+if S.get('series'):  # etiqueta da série acima do nome (aprovado 23-12, opção B); visível na grelha do perfil
+    fs = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf', 30); st_ = S['series'].upper()
+    tw_ = int(fs.getlength(st_)) + 48; tg = Image.new('RGBA', (tw_, 58), (0, 0, 0, 0)); dt_ = ImageDraw.Draw(tg)
+    dt_.rounded_rectangle((0, 0, tw_ - 1, 57), radius=12, fill=Y); dt_.text((tw_ // 2, 29), st_, font=fs, fill=(17, 17, 17, 255), anchor='mm')
+    im.alpha_composite(tg, ((W - tw_) // 2, S.get('y', 1270) - 220))
 im.convert('RGB').save(out, quality=92); print('frame', round(tpick, 2), round(best[0]))
 # nitidez (regra inegociável): avisa se o frame escolhido é muito menos nítido que o mais nítido do mesmo plano
 # ou se o plano tem poucos frames (transição / movimento). A decisão final é sempre a verificação manual.
