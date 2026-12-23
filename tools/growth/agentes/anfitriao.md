@@ -1,6 +1,15 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-23 (rotina da noite; leitura 20:43 UTC, respostas 20:58 UTC)
+- Fiz: li os comentários de 6 vídeos e publiquei 9 respostas em inglês, todas diferentes (sem falhas).
+- Respondi a: Crowe/LOTR 7722578197355578134 ("viggo is perfect but... russel"), 7722583756540674838 (Viggo plano B, Townsend), 7722564078972044054 ("brilliant Aragorn"); Ringo 7722586427411039007 ("Love ur New Music"), 7722442972231598879 (John Lennon/música para sempre); Springsteen 7722282131825410855 ("If Elvis had been home"), 7722240266480141078 ("not enough words"), 7722389533081322253 (amigo do sobrinho do Bruce), 7722454206796579623 ("My dead dad looked like Bruce").
+- Não respondi a: Crowe "Thanks God he turned down" (pode soar a troça do Crowe) e "🤣🤣🤣"; Ringo 2 escondidos pelo TikTok ("Totally Talentless", "Will this shit ever end?"); Scorsese 1 escondido ("liar"); Billy Joel (só ataques ao Chase/Murray, "Stern is toxic", espanhol, texto sem sentido); Springsteen "He makes my skin crawl", "zero respect", emojis, comentários só com imagem.
+- Números: Crowe 5 top-level (+3 respostas de terceiros; top 19 likes), Burt×Clint 0, Ringo 4 (2 escondidos), Scorsese 1 (escondido), Springsteen >30 (has_more; 7 novos desde 22-12), Billy Joel 7 (3 escondidos).
+- Pedidos do público: nenhum explícito. Sinal: fãs de LOTR acrescentam bastidores do recast (Viggo/Townsend/Cage) → recasts de franchise.
+- Invulgar: o tributo ao Clint ainda sem comentários ~2 h depois; o Crowe é o 1.º viral com comentários quase todos positivos e conversa entre fãs.
+- Passo a fazer: reler o tributo Burt×Clint amanhã (tom respeitoso só se houver condolências); evitar responder a "ainda bem que recusou" para não parecer troça da lenda.
+
 ## 2026-12-22/23 (rotina da noite de 22-12; leitura às ~20:44 UTC de 22-12, respostas publicadas só às ~12:13 UTC de 23-12 porque a sessão parou ~15 h entre a leitura e a escrita)
 - Fiz: li os comentários de 5 vídeos e publiquei 8 respostas em inglês, todas diferentes.
 - Respondi a: Springsteen 7721896516092904231 (guia de Graceland conta a história), 7722182500921951009 (tocou à campainha do Bruce em NJ em 2014), 7721877961099952918 ("almost like Jerry Lee"), 7721957520877208351 ("Adorable Interview"); Keith 7721894043790525197 ("original bad boy"), 7722038491396047638 ("Keith is not Earthling"); Sheen 7721934007362208534 ("right call by Stone"), 7721913179135099670 ("Oliver made the correct decision").
