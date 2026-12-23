@@ -31,6 +31,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T-DENS | Espaçamento e volume são a MESMA variável (utilizador 23-12): janela fixa 17–23h Portugal → 3 clips × 3 h (17/20/23), 4 × 2 h (17/19/21/23), 5 × 1 h 30 (17/18:30/20/21:30/23). Medir views totais do dia, seguidores do dia, resíduo mediano por clip e canibalização. Braço 4×2 h a correr 23, 24 e 26-12; depois alternar 4×2 h e 5×1 h 30 (≥3 dias cada). Utilizador 23-12: mínimo 4 clips/dia; 3×3 h só entra se houver evidência forte de muitas mais views (não testar por defeito) | 23-12 | domingo semanal | ativo; substitui T-VOL; leituras antigas do T-ESP (1 h / 1 h 30 em 19–00) ficam como contexto |
 | T-HORA | Clip das 17h vs 19–23h (resíduo) | 23-12 | domingo | ativo |
 | ML | Re-treino diário do score.py na manhã; R² CV e acerto top 20% registados por dia (tem de subir) | 23-12 | diário | 23-12: R² CV 0,42, top 20% 66% (n=146) |
+| T-SERIE | Série "THE ROLE THEY TURNED DOWN" (rótulo no vídeo + caption) vs clips sem série | 24-12 | 1 semana | ativo |
+| T-CTA | Pergunta fixa "Which legend should we do next?" + "You asked for it:" (comentários/1000) | 24-12 | 1 semana | ativo |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 
 ## Pedidos do público (escrito pelo Anfitrião; usado pelos Caçadores e pelo Contador)

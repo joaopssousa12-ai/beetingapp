@@ -387,3 +387,10 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **Sem limiar fixo (utilizador 23-12):** o Maestro e o Embaixador analisam (seguidores, views/mês, virais, envolvimento) e propõem ao utilizador quando estivermos prontos (referência ~5 000). Nessa altura o Embaixador prepara: media kit com números reais (seguidores, views/mês, top virais, público 45+ UK), lista de marcas/agências com contacto público e um email-modelo.
 - Envio pelo **Gmail do utilizador**: criar **rascunhos** (Gmail create_draft) para o utilizador rever; **enviar só com aprovação explícita de cada email**. Nunca contactar marcas antes disso nem sem aprovação.
 - O relatório semanal acompanha a distância aos 5 000 e avisa o utilizador quando lá chegarmos.
+
+## Atualização 23-12 noite (utilizador aprovou): marca e comunidade
+- **T-SERIE (1 semana, a partir da próxima produção):** clips de "papel recusado / troca de ator" levam a série **THE ROLE THEY TURNED DOWN** — rótulo curto no topo do vídeo C3 (estilo da marca, discreto) e no início da caption. Comparar com clips sem série (comentários, partilhas, seguidores/1000).
+- **T-CTA (1 semana):** todas as captions terminam com "Which legend should we do next? 👇". Quando fizermos um pedido do público, a caption começa com "You asked for it:". Medir comentários/1000 views vs semana anterior.
+- **Assinatura:** "Mic dropped. 🎤" no fim da caption (não no vídeo, para não cortar retenção).
+- Ideias aprovadas para depois do teste: "LEGENDS ON LEGENDS" e "BACKSTAGE" como séries; "Story of the Week" ao domingo; playlists aos 10 k.
+- **Novo agente Lojista (`lojista`)**: produtos próprios; só propõe, nunca compra nem cria lojas sem aprovação.
