@@ -375,3 +375,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 
 ## Atualização 21-12 noite: originais pausados
 - Por indicação do utilizador e confirmado pelos dados (tempo médio 2,7–9 s vs 18–41 s dos clips), os originais animados com voz IA ficam **pausados**. Não produzir nem publicar originais sem nova decisão do utilizador. The Report e Yamaguchi ficam em rascunho no vidIQ.
+
+## Atualização 23-12 (Maestro, REGRAS §9 — adoção por dados)
+- **T10 adotado:** cada clip tem 2 nomes reconhecíveis (lenda × lenda) no clip e na caption. Evidência: ×3,2/×3,7/×3/×2,6 em 4 retreinos (n=54); todos os virais >5 k da semana são lenda × lenda.
+- **T-VIDIQ adotado:** publicar via vidIQ é o método normal (não penaliza: +0,12 vs +0,01, n=10/48, ≥48 h).
+- Teste do dia (T-DUR2): na R40, 1 clip de 30–45 s vs os restantes 55–80 s; métrica = tempo total visto por view e seguidores/1000 (pista do Radar, fonte fraca → [HIPÓTESE]).

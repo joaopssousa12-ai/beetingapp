@@ -6,17 +6,17 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 ## Em vigor (resumo; o Maestro mantém ≤15 linhas; ler isto primeiro)
 1. **A história é o mais importante.** Lendas a contar bastidores de outras lendas, com pormenor concreto e remate (A8 [CONFIRMADO], A11, A12).
-2. **Dois nomes famosos** no clip/caption ≈ ×3 views; um ≈ ×1,7 (modelo 21-12, n=130, R² CV 0,46; agrupado por história 0,45) [HIPÓTESE forte]. Semana 14–21-12: os 13 vídeos >5 k são todos lenda × lenda com momento concreto.
+2. **Dois nomes famosos (lenda × lenda)** no clip/caption ≈ ×3 views; um ≈ ×1,7 [CONFIRMADO 23-12: positivo em 4 retreinos seguidos ×3,2/×3,7/×3/×2,6, n=54; todos os virais >5 k são lenda × lenda]. Regra: cada clip tem de ter 2 nomes reconhecíveis. Semana 14–21-12: os 13 vídeos >5 k são todos lenda × lenda com momento concreto.
 3. **Histórias de rodagem/set/papel** são as que mais sobem no modelo (n=11); desporto não tem suporte (n=3, mesma história). Melhores programas (mediana): Jonathan Ross, Late Late RTÉ, Theroux, Stern; piores: Club Shay Shay, Rogan, Modern Wisdom, Armchair [HIPÓTESE].
 4. **≤60 s quando a história aguenta** (clips; originais = 75–90 s por pedido do utilizador 19-12, a medir); 90–120 s rende ~0,7× (Hardy/Bane 59 s = 351 k, 38% até ao fim; Ferrell 89 s = 9% até ao fim).
 5. **Abrir no acontecimento**, nunca em setup (A1, A2).
 6. **Caption** "[Lenda] fez X… [reviravolta]" (reticências ≈ ×2) e chip PESSOA × PROGRAMA.
 7. **Publicar 19:00–00:00 Luxemburgo** (pico 18–21 h UTC), espaçamento em teste (T-ESP), nunca <1 h.
-8. **Publicação via vidIQ não é penalizada** (resíduo mediano −0,12 vs +0,05 manual, n=11/9, 21-12; Kiefer, Ferrell entre os maiores) [HIPÓTESE forte; ler 23-12].
+8. **Publicação via vidIQ não é penalizada** [CONFIRMADO 23-12: 2 leituras; 21-12 −0,12 vs +0,05; 23-12 +0,12 (n=10) vs +0,01 (n=48), ≥48 h]. Diz "não penaliza", não "é melhor". Springsteen 71,8 k e Joel 38,2 k saíram via vidIQ.
 9. Fora das lendas (DNA, lotaria, conselhos, natureza, AI Stories) ficou quase tudo <300 views (A10); o Pioneiro testa 1–2/ronda, nunca mais.
 10. Fontes: `data/fontes.csv` (mediana por programa); voltar às provadas quando há material, ~40% novas.
 11. Velocidade: um vídeo com >3 000 views nas primeiras 3 h é sinal de viral → preparar Parte 2 / história parecida para a noite seguinte.
-12. **Originais** (animação + voz): o 1.º publicado (noir do farol, 20-12) fez 83 views, 2,3 s de tempo médio [HIPÓTESE, n=1]; T-ORIG continua com Koepcke.
+12. **Originais PAUSADOS** (21-12): noir 117 views/2,9 s, Koepcke 129/8,3 s; não produzir sem nova decisão do utilizador.
 
 ## Testes ativos
 | ID | O quê | Desde | Ler | Estado |
