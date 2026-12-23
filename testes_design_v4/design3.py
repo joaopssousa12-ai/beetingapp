@@ -93,6 +93,8 @@ elif kind in ('C2', 'C3'):
     ass += (f"Dialogue: 2,0:00:00.00,9:00:00.00,Sg,,0,0,0,,{{\\pos(86,{ny + 52})}}on {show}\n" if kind == 'C3' else
             f"Dialogue: 2,0:00:00.00,9:00:00.00,Sh,,0,0,0,,{{\\pos(86,{ny + 52})}}{show.upper()}\n")
     bars = f",drawbox=x=50:y={ny + 4}:w=10:h=86:color=0xFFD60A:t=fill"
+    if os.environ.get('NOCHIP') == '1':  # teste 23-12: sem nome/programa (chip antigo sobreposto à parte)
+        ass = ass.rsplit('Dialogue: 2,0:00:00.00,9:00:00.00,Nm', 1)[0]; bars = ''
 else:
     ass += f"Dialogue: 2,0:00:00.00,9:00:00.00,Nr,,0,0,0,,{{\\pos({W - 60},70)}}{name.upper()} · {show.upper()}\n"
     for i, ch in enumerate(chapters):
