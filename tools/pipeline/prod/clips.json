@@ -11319,5 +11319,234 @@
    "title": "I TURNED DOWN|$100 MILLION"
   },
   "hook": ""
+ },
+ "r40_burt": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R40_01_Conan_BurtReynolds_FiredWithClint.mp4",
+  "src": "engine/src/r40_burt.mp4",
+  "segs": [
+   [
+    5.1,
+    7.85
+   ],
+   [
+    9.85,
+    16.7
+   ],
+   [
+    25.0,
+    37.1
+   ],
+   [
+    48.4,
+    52.3
+   ],
+   [
+    62.4,
+    76.8
+   ],
+   [
+    78.0,
+    80.75
+   ],
+   [
+    82.0,
+    83.9
+   ]
+  ],
+  "chip": "BURT REYNOLDS × CONAN",
+  "hook": "",
+  "test": "T-DUR2:curto",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 42,
+   "xs": 0.3,
+   "name": "Burt Reynolds",
+   "title": "FIRED WITH|CLINT EASTWOOD"
+  }
+ },
+ "r40_dumb": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R40_02_LateShow_JeffDaniels_ClintToiletScene.mp4",
+  "src": "engine/src/r40_dumb.mp4",
+  "segs": [
+   [
+    173.4,
+    177.85
+   ],
+   [
+    182.95,
+    187.5
+   ],
+   [
+    190.85,
+    219.7
+   ],
+   [
+    223.0,
+    226.8
+   ],
+   [
+    151.35,
+    166.9
+   ]
+  ],
+  "chip": "JEFF DANIELS × THE LATE SHOW",
+  "hook": "",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 210,
+   "xs": 0.0,
+   "name": "Jeff Daniels",
+   "title": "CLINT SAW|DUMB AND DUMBER"
+  }
+ },
+ "r40_semi": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "ui": {
+   "cap": 68,
+   "chip": 0.77,
+   "italic": 0,
+   "hl": false,
+   "capy": 0.7,
+   "fyoff": 0,
+   "capfont": {
+    "name": "Lora MD Bold",
+    "file": "brand/fonts/LoraMD-Bold.ttf",
+    "sp": 3,
+    "bord": 4,
+    "shad": 2,
+    "bold": "-1",
+    "pilk": 0.667
+   }
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "file": "R40_03_TonightShow_JeffDaniels_ClintSavedMyLife.mp4",
+  "src": "engine/src/r40_semi.mp4",
+  "segs": [
+   [
+    191.8,
+    195.0
+   ],
+   [
+    195.9,
+    199.2
+   ],
+   [
+    200.4,
+    202.2
+   ],
+   [
+    205.0,
+    222.3
+   ],
+   [
+    223.7,
+    225.95
+   ],
+   [
+    226.9,
+    258.4
+   ]
+  ],
+  "chip": "JEFF DANIELS × THE TONIGHT SHOW",
+  "hook": "",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 220,
+   "xs": 0.0,
+   "name": "Jeff Daniels",
+   "title": "CLINT SAVED|MY LIFE"
+  }
  }
 }

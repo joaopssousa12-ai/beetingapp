@@ -68,6 +68,8 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 
 ### Registo de experiências
 
+- **T-DUR2 (R40, 23-12, TRIBUTO Clint Eastwood)** — ativo. Curto (30–45 s): R40_01 Burt Reynolds/Conan (44,8 s). Comparação 55–80 s: R40_02 Jeff Daniels/Late Show (57,3 s), R40_03 Jeff Daniels/Tonight Show (59,5 s). Métrica: tempo total visto/view e seguidores/1000. Ler 7 dias após publicação. [TESTE]
+
 - 21-12 revisão semanal (Oráculo): 755 seguidores (+371 na semana, +90 em 24 h). Mediana/vídeo 1 351 (n=40). T-ESP 1 h: 1 noite, resíduo provisório −0,12 (n=5), canibalização n=3 sem padrão; T-VIDIQ: −0,12 vs +0,05 (sem penalização); T-ORIG: farol 83 views (n=1); T-CR sem par; T1–T4 inconclusivos e T6/T7 rejeitados → Histórico. Relatório: reports/growth/semana_2026-12-21.md.
 
 - 19-12 leitura (ciclo automático): R33 com 1–3 dias. Rob Schneider/Dreyfuss 5,3 k; Caine/Hanks 1,25 k; McCarthy/Streisand 791; **T12 (hook escrito) Kevin Bridges 408 e Caine/Dietrich [PENDENTE, não apareceu na pág. 1]**; Stamos 241. R34 (publicados em parte): Sean Penn 9,2 k (+11 seg.), Stephanie Mills 81 (<1 dia). Seguidores 424 (16-12) → 488 (17-12) → 598 (19-12). Ler T9/T10/T12 a 23-12.
