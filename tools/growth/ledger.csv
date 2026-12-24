@@ -33,3 +33,8 @@ data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_
 2026-12-26T17:00,bf266714,R41_02,Rod Stewart,Kelly Clarkson,sim,descobridor,40.9,2h-4/dia,7,,Rod Stewart went to see an unknown blues band,[PENDENTE],,,,,,
 2026-12-26T21:00,a0559ed6,R41_01,Eric Idle,Louis Theroux,nao,descobridor,46.2,2h-4/dia,7.5,,Eric Idle tried for years to get George Harrison,[PENDENTE],,,,,,
 2026-12-26T23:00,75f71b3e,R41_03,Michael Palin,Jonathan Ross,nao,descobridor,52.9,2h-4/dia,7,,Michael Palin walked into Studio 54,[PENDENTE],,,,,,
+2026-12-27T17:00,a0ae9813,R42_02,Tom Selleck,Rachael Ray Show,1,Caçador,38,5x1h30,6.5,0,THE ROLE THEY TURNED DOWN: Tom Selleck says,[PENDENTE],,,,,,
+2026-12-27T18:30,cb9897e5,R42_05,Ricky Gervais,The Graham Norton Show,0,Caçador,50,5x1h30,7,0,David Bowie had no idea who Ricky Gervais was,[PENDENTE],,,,,,
+2026-12-27T20:00,f210142e,R42_01,Christopher Plummer,Conan,0,Caçador,49,5x1h30,8.5,0,THE ROLE THEY TURNED DOWN: Christopher Plummer,[PENDENTE],,,,,,
+2026-12-27T21:30,c6d66a8b,R42_04,Paul Anka,The Howard Stern Show,0,Caçador,57,5x1h30,8,0,Paul Anka wrote 'My Way' in five hours,[PENDENTE],,,,,,
+2026-12-27T23:00,13f752f4,R42_03,Bill Murray,The Howard Stern Show,0,Caçador,54,5x1h30,7.5,0,THE ROLE THEY TURNED DOWN: Bill Murray,[PENDENTE],,,,,,
