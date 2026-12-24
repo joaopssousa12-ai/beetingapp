@@ -11759,12 +11759,16 @@
   "src": "engine/src/r42_RWmrjayz9Ec.mp4",
   "segs": [
    [
-    1.7,
+    4.45,
+    19.85
+   ],
+   [
+    21.55,
     51.0
    ],
    [
     61.0,
-    65.4
+    65.45
    ]
   ],
   "hook": "",
@@ -11806,12 +11810,12 @@
   "src": "engine/src/r42_HYItJopLKJI.mp4",
   "segs": [
    [
-    6.0,
-    8.8
+    28.85,
+    61.3
    ],
    [
-    22.4,
-    68.2
+    62.95,
+    68.15
    ]
   ],
   "hook": "",
@@ -11826,7 +11830,7 @@
    "t": 25,
    "xs": -0.6,
    "name": "Tom Selleck",
-   "title": "I DIDN'T TURN|IT DOWN",
+   "title": "I DIDN'T TURN DOWN|INDIANA JONES",
    "series": "The Role They Turned Down"
   },
   "part": 0,
@@ -11853,11 +11857,11 @@
   "segs": [
    [
     4.6,
-    45.15
+    45.35
    ],
    [
     57.2,
-    70.1
+    70.55
    ]
   ],
   "hook": "",
@@ -11873,7 +11877,7 @@
    "t": 33,
    "xs": 0.0,
    "name": "Bill Murray",
-   "title": "MY BIGGEST|REGRET",
+   "title": "HE SAID NO TO|CLINT EASTWOOD",
    "series": "The Role They Turned Down"
   },
   "part": 0,
@@ -11900,19 +11904,19 @@
   "segs": [
    [
     27.3,
-    65.5
+    64.6
    ],
    [
     66.65,
     67.2
    ],
    [
-    76.75,
+    77.5,
     92.7
    ],
    [
     96.85,
-    100.0
+    100.3
    ]
   ],
   "hook": "",
@@ -11952,12 +11956,12 @@
   "src": "engine/src/r42_-mXhiZS4YeY.mp4",
   "segs": [
    [
-    57.3,
-    84.6
+    75.05,
+    84.75
    ],
    [
     88.4,
-    127.6
+    128.15
    ]
   ],
   "hook": "",
