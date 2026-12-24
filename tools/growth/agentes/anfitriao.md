@@ -1,6 +1,15 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-24 (rotina da noite; leitura ~20:44 UTC, respostas ~21:22 UTC)
+- Fiz: li os comentários de 6 vídeos e publiquei 10 respostas em inglês, todas diferentes (sem falhas).
+- Respondi a: Crowe/LOTR 7722628947574457110 ("great Boromir", 450 likes), 7722771269041685270 ("real heroes know when to step back", 264), 7722825641326330676 (Mikel, 59), 7722833045888287527 (Damon/Avatar), 7722808864072762151 (Sam Worthington effect), 7722748170116350738 (SamanthaMcNabb), 7722676784886842151 (Viggo chegou com filmagens a decorrer), 7722797865559819030 (Gladiator), 7722972819193529094 ("I love this guy"); Dylan × Stones 7722893799580943135 (Black Crowes 40 anos).
+- Não respondi a: "I call bullshit"/"Bull." (correções agressivas sobre o Viggo, evitar discussão), "So....EGO", "Bad instinct", net worth/divórcio, "worst casting", conta "Russell IRA Fanpage" a pedir conversa privada (provável burla), Dylan "Overrated", "He's exhausting", "worst concerts", "white katt williams"; só emojis/imagens (Jeff Daniels, Springsteen).
+- Números: Crowe 37 top-level (+~25 respostas de terceiros; 3 escondidos pelo TikTok); Jeff Daniels × Clint 2 (emoji + imagem); Dylan × Stones 7 (2 escondidos); Burt × Clint 0; Moody/QI 0; Springsteen sem novos com texto desde 23-12.
+- Pedidos do público: indireto 2× = Matt Damon recusou 10% do Avatar. Sinal: "e se" de elenco (Crowe como Boromir) é o comentário com mais likes.
+- Invulgar: as nossas respostas de 23-12 no Crowe têm 50 e 30 likes (respostas da conta a funcionar como conteúdo). Uma conta falsa "Russell IRA Fanpage" responde a fãs a pedir conversa privada (burla típica; não interagir). O viral Jeff Daniels × Clint quase sem comentários (2 em ~1,5 h).
+- Passo a fazer: no Crowe, privilegiar os comentários com mais likes (as respostas lá ganham likes); vigiar contas de imitação.
+
 ## 2026-12-23 (rotina da noite; leitura 20:43 UTC, respostas 20:58 UTC)
 - Fiz: li os comentários de 6 vídeos e publiquei 9 respostas em inglês, todas diferentes (sem falhas).
 - Respondi a: Crowe/LOTR 7722578197355578134 ("viggo is perfect but... russel"), 7722583756540674838 (Viggo plano B, Townsend), 7722564078972044054 ("brilliant Aragorn"); Ringo 7722586427411039007 ("Love ur New Music"), 7722442972231598879 (John Lennon/música para sempre); Springsteen 7722282131825410855 ("If Elvis had been home"), 7722240266480141078 ("not enough words"), 7722389533081322253 (amigo do sobrinho do Bruce), 7722454206796579623 ("My dead dad looked like Bruce").
