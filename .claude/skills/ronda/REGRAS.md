@@ -405,3 +405,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - Série ativa: **"The Role They Turned Down"** (papel recusado / troca de ator). Caption: "THE ROLE THEY TURNED DOWN:" no início + "Which legend should we do next? 👇" + "Mic dropped. 🎤".
 - Clips já publicados/agendados não são re-renderizados.
 - Novo agente **Diretor de Arte** (`visual`, 23-12): estudo e propostas de visual e marketing digital; só propõe.
+
+## Atualização 24-12 (utilizador aprovou as propostas do Diretor de Arte)
+- **T12b, substitui a regra de 12-12 "sem hook escrito" só durante o teste:** em metade dos clips de cada ronda (alternar; registar em publicacoes.csv), `"hook3": "LINHA1|LINHA2"` no clips.json = título da capa escrito na faixa preta de cima nos primeiros 3 s (Anton; última linha amarela); depois volta a série/nada. Métrica: retenção 3 s e % visto (6 vs 6, todos lenda × lenda). Ler após ≥6 por braço.
+- **P2 (zona segura da pílula):** NÃO mudar às cegas — subir a imagem colide com os textos do topo e as abas "Following/For You". Confirmar primeiro com captura real do telemóvel (pedida ao utilizador); só depois ajustar.
+- **P3 (fixar 3 virais no perfil):** feito pelo utilizador na app (a ligação não permite fixar).

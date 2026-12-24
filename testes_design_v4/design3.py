@@ -167,9 +167,17 @@ if L23 and kind == 'C3':
     FB, FM = '/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf', '/usr/share/fonts/opentype/inter/InterDisplay-Medium.otf'
     t0 = max(0.0, total - 3.5); ser = c.get('series', '')
     dt = ''
+    h3 = c.get('hook3', '') if os.environ.get('HOOK3', '1') == '1' else ''  # T12b (aprovado 24-12): título da capa nos primeiros 3 s, faixa de cima
+    hs = 3.0 if h3 and not FULL else 0.0
+    if hs:
+        FA = P + '/brand/fonts/Anton.ttf'; ls_ = [x.upper().replace("'", "’").replace(':', '\\:').replace('%', '\\%') for x in h3.split('|')][:2]
+        y0 = by - 40 - 72 * len(ls_)
+        for i, l in enumerate(ls_):
+            col = '0xFFD60A' if i == len(ls_) - 1 and len(ls_) > 1 else 'white'
+            dt += f",drawtext=fontfile={FA}:text='{l}':fontsize=66:fontcolor={col}:x=(w-text_w)/2:y={y0 + 72 * i}:enable='lt(t\\,{hs:.2f})'"
     if ser and not FULL:
-        dt += (f",drawtext=fontfile={FM}:text='SERIES':fontsize=22:fontcolor=0xFFD60A:x=(w-text_w)/2:y={by - 114}:enable='lt(t\\,{t0:.2f})'"
-               f",drawtext=fontfile={FB}:text='{ser.upper()}':fontsize=34:fontcolor=white:x=(w-text_w)/2:y={by - 84}:enable='lt(t\\,{t0:.2f})'")
+        dt += (f",drawtext=fontfile={FM}:text='SERIES':fontsize=22:fontcolor=0xFFD60A:x=(w-text_w)/2:y={by - 114}:enable='between(t\\,{hs:.2f}\\,{t0:.2f})'"
+               f",drawtext=fontfile={FB}:text='{ser.upper()}':fontsize=34:fontcolor=white:x=(w-text_w)/2:y={by - 84}:enable='between(t\\,{hs:.2f}\\,{t0:.2f})'")
     if os.environ.get('ENDQ', '1') == '1':
         qy = 230 if FULL else by - 131
         dt += (f",drawtext=fontfile={FB}:text='Which legend should we do next?':fontsize=50:fontcolor=white:x=(w-text_w)/2:y={qy}:enable='gte(t\\,{t0:.2f})'"

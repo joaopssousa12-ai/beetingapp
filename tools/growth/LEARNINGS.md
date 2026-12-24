@@ -32,6 +32,7 @@ Etiquetas: [CONFIRMADO] dados reais com n suficiente · [HIPÓTESE] · [TESTE] e
 | T-HORA | Clip das 17h vs 19–23h (resíduo) | 23-12 | domingo | ativo |
 | ML | Re-treino diário do score.py na manhã; R² CV e acerto top 20% registados por dia (tem de subir) | 23-12 | diário | 23-12: R² CV 0,42, top 20% 66% (n=146) |
 | T-SERIE | Série "THE ROLE THEY TURNED DOWN" (rótulo no vídeo + caption) vs clips sem série | 24-12 | 1 semana | ativo |
+| T12b | Título da capa escrito nos primeiros 3 s (faixa de cima) vs sem; retenção 3 s e % visto | 24-12 | ≥6 por braço | ativo |
 | T-CTA | Pergunta fixa "Which legend should we do next?" + "You asked for it:" (comentários/1000) | 24-12 | 1 semana | ativo |
 | CAL | Calibração semanal do Crítico (nota vs views 48 h) | 21-12 | segundas | ativo |
 
