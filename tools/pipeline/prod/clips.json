@@ -11750,5 +11750,242 @@
    "name": "Michael Palin",
    "title": "NO THANKS,|MICK JAGGER"
   }
+ },
+ "r42_plummer": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_01_Conan_ChristopherPlummer_TurnedDownGandalf.mp4",
+  "src": "engine/src/r42_RWmrjayz9Ec.mp4",
+  "segs": [
+   [
+    1.7,
+    51.0
+   ],
+   [
+    61.0,
+    65.4
+   ]
+  ],
+  "hook": "",
+  "chip": "CHRISTOPHER PLUMMER × CONAN",
+  "series": "The Role They Turned Down",
+  "hook3": "He turned down|Gandalf",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.6,
+   "y0": 240,
+   "ac": "lum",
+   "t": 35,
+   "xs": -0.15,
+   "name": "Christopher Plummer",
+   "title": "HE TURNED DOWN|GANDALF",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r42_selleck": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_02_RachaelRay_TomSelleck_IndianaJones.mp4",
+  "src": "engine/src/r42_HYItJopLKJI.mp4",
+  "segs": [
+   [
+    6.0,
+    8.8
+   ],
+   [
+    22.4,
+    68.2
+   ]
+  ],
+  "hook": "",
+  "chip": "TOM SELLECK × RACHAEL RAY",
+  "series": "The Role They Turned Down",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 25,
+   "xs": -0.6,
+   "name": "Tom Selleck",
+   "title": "I DIDN'T TURN|IT DOWN",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r42_murray": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_03_HowardStern_BillMurray_SaidNoToClint.mp4",
+  "src": "engine/src/r42_icsyXWwO0DI.mp4",
+  "segs": [
+   [
+    4.6,
+    45.15
+   ],
+   [
+    57.2,
+    70.1
+   ]
+  ],
+  "hook": "",
+  "chip": "BILL MURRAY × HOWARD STERN",
+  "series": "The Role They Turned Down",
+  "hook3": "Bill Murray said no|to Clint Eastwood",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 33,
+   "xs": 0.0,
+   "name": "Bill Murray",
+   "title": "MY BIGGEST|REGRET",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r42_anka": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_04_HowardStern_PaulAnka_GaveSinatraMyWay.mp4",
+  "src": "engine/src/r42_FYuZd2dxGUo.mp4",
+  "segs": [
+   [
+    27.3,
+    65.5
+   ],
+   [
+    66.65,
+    67.2
+   ],
+   [
+    76.75,
+    92.7
+   ],
+   [
+    96.85,
+    100.0
+   ]
+  ],
+  "hook": "",
+  "chip": "PAUL ANKA × HOWARD STERN",
+  "hook3": "Paul Anka wrote|My Way for Sinatra",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 40,
+   "xs": 0.0,
+   "name": "Paul Anka",
+   "title": "HE GAVE SINATRA|MY WAY"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r42_gervais": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_05_GrahamNorton_RickyGervais_BowiesLastSong.mp4",
+  "src": "engine/src/r42_-mXhiZS4YeY.mp4",
+  "segs": [
+   [
+    57.3,
+    84.6
+   ],
+   [
+    88.4,
+    127.6
+   ]
+  ],
+  "hook": "",
+  "chip": "RICKY GERVAIS × GRAHAM NORTON",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 110,
+   "xs": 0.55,
+   "name": "Ricky Gervais",
+   "title": "BOWIE'S LAST|LIVE SONG"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
