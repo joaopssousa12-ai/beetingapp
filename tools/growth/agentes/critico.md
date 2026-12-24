@@ -1,6 +1,18 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-24 — Ronda 42 (5 clips L23 para 27-12; T12b e T-SERIE)
+- Fiz: folhas 1 frame/2 s, 1.º frame (capa) dos 5, limites de cada segmento contra o .tsv (fim da palavra vs fim do seg.), deteção de bip (banda 1 kHz) no "b*tch" do Plummer, captions vs REGRAS §T-CTA/assinatura/série.
+- Notas (global · ALCANCE/RETENÇÃO · faixa 48 h · veto):
+  01 Plummer/Gandalf (Conan) 53,7 s: 8,5 · 9/7 · >3 k · não. Gandalf aos 0,2 s + hook3; remate "I hate the son of a b*tch" (bip ok) + "spoken like a true actor". Palha: pergunta repetida do Conan (0–5,4 s) e "it's a big, it's a big" (17,4–20 s).
+  02 Selleck/Indiana Jones (Rachael Ray) 48,7 s: 6,5 · 8/5 · 500–3 k · não. 1.os 3 s sem nome nem acontecimento ("there's one everybody seems to know got away"), Wikipedia até aos 9,3 s; "Indiana Jones" nunca é dito; logótipo RACHAEL em todo o clip; ecos da Rachael (41,8–43,2 s).
+  03 Murray × Eastwood (Stern) 53,5 s: 7,5 · 8/7 · 500–3 k · SIM condicional: o remate "but I am." é cortado (palavra até 70,26, seg. até 70,1, mais fade 0,12 s). "it" do seg. 1 também (45,18 vs 45,15). Capa "MY BIGGEST REGRET" exagera ("one of the few regrets") e não tem o Clint.
+  04 Anka × Sinatra (Stern) 58 s: 8 · 8/8 · >3 k · não. Melhor arco da ronda (1 da manhã, "the end is near", "I started crying"). Seg. 1 corta "him up" (65,52 vs 65,5); fim seco (99,98 vs 100,0). Caption "for free" é falsa/arriscada (o Anka ficou com os direitos de edição).
+  05 Gervais × Bowie (Norton) 66,6 s: 7 (6 como está) · 8/5 · 500–3 k · SIM condicional: "appearance." final cortado (127,82 vs 127,6). Bowie só é nomeado aos 15,3 s (abre em "the first time I met him", BBC, Greg Dyke). "Bowie's last ever live performance" é afirmação do Gervais, não facto seguro.
+- Ordem proposta 27-12: 17:00 Selleck · 18:30 Gervais · 20:00 Plummer · 21:30 Anka · 23:00 Murray (série alterna com não-série).
+- Encontrado: 3/5 com a última ou penúltima palavra cortada no fim do segmento (o mesmo defeito da R38). As captions misturam o fim: série pede CTA + "Mic dropped." e só 0/5 têm os dois.
+- A fazer diferente: verificar sempre a afirmação factual da caption (o "for free" e o "last ever" passavam sem verificação). Calibrar estas 5 notas + faixas na segunda 28-12 (n R38–R42).
+
 ## 2026-12-22 — Ronda 39 (5 clips C3; revisão feita pelo agente de produção, sem subagente Crítico disponível)
 - Fiz: tiras dos 1.ºs 3 s (2 fps), folhas 1 frame/5 s, QC whisper (qc.py) por clip, limites dos segmentos contra o fim das palavras e RMS (corrigidos: "I" do Martin, "The"/"And"/"Stones" do Robinson, "But" no fim do Martin, fim do seg. 1 do Russell).
 - Notas (ALCANCE / RETENÇÃO · faixa 48 h · veto):
