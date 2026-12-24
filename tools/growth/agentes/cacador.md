@@ -1,6 +1,33 @@
 # Diário — cacador
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-24 — R42 faixa TALK SHOWS UK (série THE ROLE THEY TURNED DOWN)
+- Fiz: 12 pesquisas YouTube API (Viggo/LOTR, Connery/Gandalf, Selleck/Indiana Jones, Will Smith/Matrix, GN/J. Ross/Late Late/Parkinson "turned down", Travolta/Gump, Gibson/Gladiator, Connery entrevista, McIntyre). 8 importações vidIQ grátis (0 créditos), todas 1920x1080; transcrição local (words.py).
+- Validados (HD, 16:9, sem legendas gravadas, intervalo confirmado na transcrição): Plummer recusou o Gandalf e "odeia" o McKellen (Conan RWmrjayz9Ec, 00:02-00:50); Selleck "não recusei o Indiana Jones" (Rachael Ray HYItJopLKJI, 00:06-01:08, fonte nova); Freeman teve de recusar o Hobbit e o Jackson esperou 5 meses (J. Ross 0Z4BLt1Vf4w, 01:14-02:15). Reserva: McConaughey recusou 14,5 M (GN TlQ9rPpFfN8, cortes ~67 s).
+- O McKellen/Dumbledore (BBC 1hNkGkqGBR4) já tinha sido validado por outro Caçador nesta ronda (backlog): não dupliquei.
+- Rejeitados: Modine/Regresso ao Futuro (J. Ross aTvgCaZ7e08) tem legendas gravadas; Corbett/Kubrick (GN wLMwHF3LMjc) caótico, sem história limpa; Jackman/Bond com a Dench (GN _fVek1uhqOs) sem remate. Connery/Gandalf, Will Smith/Matrix, Travolta/Gump, Gibson/Gladiator: só shorts/compilações de fãs, sem fonte oficial com a lenda a contar.
+- Funcionou: "<programa> turned down the role" nos canais oficiais GN/J. Ross; "<lenda> turned down <papel>" acha talk shows US oficiais (Conan, Rachael Ray). Falhou: Late Late/Parkinson/McIntyre sem clips de papéis recusados.
+- Diferente: outros agentes usam a mesma pasta r42/ do scratchpad (o meu s1.py foi sobrescrito a meio); passo a usar uma pasta própria por agente.
+
+## 2026-12-24 — R42 faixa TALK SHOWS US (série THE ROLE THEY TURNED DOWN)
+- Fiz: 14 pesquisas YouTube API (Winkler/Grease, Stallone/Beverly Hills Cop, Pacino/Han Solo, Murphy/Ghostbusters, Letterman/Conan/Kimmel/Colbert "turned down", Will Smith/Matrix, Travolta/Gump, McConaughey/Titanic, Walken/Han Solo, Stern e Fallon "turned down") + 2 leituras de detalhes; 6 importações vidIQ grátis (0 créditos), ffprobe, transcrição local (faster-whisper, via wav).
+- Validados 1080p horizontais, sem legendas gravadas: Eddie Murphy × Ghostbusters/Roger Rabbit-Hoskins (Fallon CABVnXoe9gw 02:16-02:55), Jake Gyllenhaal × Peter Jackson/LOTR (Fallon nIVU6W3EDcU), Al Pacino × Coppola/Padrinho quase despedido (Letterman J_GAJKmn3kc 06:04-07:14). Reserva: Murphy × Brando a imitar 48 Hrs (mesmo vídeo 02:55-03:51, tem a palavra N).
+- Duplicado: Murray×Eastwood e Winkler×Grease (Stern) também os importei, mas o Caçador de podcasts já os tinha validado antes → não os conto. Costner/Platoon (Stern uh6aHYUdcmI) é vertical → rejeitado.
+- Funcionou: os segmentos "Confirms Rumors" do Fallon e os clips "turned down" do Stern têm vários papéis recusados num só vídeo. Falhou: pesquisas genéricas "<programa> turned down role" no Letterman/Conan/Kimmel/Colbert dão ruído (4 pesquisas quase perdidas); Will Smith/Travolta/Walken só canais de factos/shorts.
+- Diferente: ler o backlog JUSTO antes de importar (outros Caçadores escrevem em paralelo); faster-whisper aqui precisa de wav (av.open falha com mp4).
+
+## 2026-12-24 — R42 faixa PODCASTS / THE ROLE THEY TURNED DOWN
+- Fiz: 8 pesquisas YouTube API (Stern turned down, Winkler/Grease, McKellen/Dumbledore, Club Random, SmartLess, Hot Ones, WTF Maron, Diary of a CEO) + 1 leitura de descrições; 4 importações vidIQ grátis (0 créditos), ffprobe, transcrição local.
+- Validados (1080p horizontal, sem legendas gravadas): Henry Winkler × Travolta/Grease (Stern DSp1LNcumHI), Bill Murray × Clint Eastwood (Stern icsyXWwO0DI), Ian McKellen × Richard Harris/Dumbledore (BBC HARDtalk 1hNkGkqGBR4, fonte nova). Rejeitado: Tim Allen × Carson (Club Random) é vertical.
+- Funcionou: "<programa> turned down role" no canal Stern dá uma lista inteira de papéis recusados em HD. Falhou: SmartLess, Hot Ones, WTF e DOAC não têm clips curtos de papéis recusados (só episódios longos/shorts/reuploads).
+- Diferente: usar a lista Stern 'turned down' como reserva da série (ver quadro) e verificar sempre a orientação com ffprobe antes de transcrever (#Shorts na descrição = provável vertical).
+
+## 2026-12-24 — R42 faixa MÚSICA E DESPORTO
+- Fiz: 10 pesquisas YouTube API (Bruno×Ali, Botham×Richards, Fleetwood, Collins×Zeppelin, Rod×Ronnie Wood, Grohl×Bowie, Noel×McCartney, Lennox×Tyson, Seve/golfe, Sting) + oEmbed. 7 importações vidIQ grátis (0 créditos), transcrição local faster-whisper (decodificar com ffmpeg → numpy; o av.open do faster_whisper falha aqui).
+- Entreguei 3 validados (1080p, horizontais, sem legendas gravadas): Gervais × Bowie (GN -mXhiZS4YeY, 00:57.5-02:08.1, ~71 s), Anka × Sinatra "My Way" (Stern FYuZd2dxGUo, ~65 s em 2 cortes), Redknapp e o adepto que joga pelo West Ham (J. Ross 6wwxfsZmQKc, ~78 s em 4 cortes). Ficheiro: data/cacador_r42_musica_2026-12-24.json.
+- Falhou: as 2 fontes novas com melhores histórias não passam no formato — Noel × McCartney (BBC Radio 6 "The First Time…", é cartoon animado) e Billy Foster × Tiger Woods papel higiénico (DP World Tour, legendas gravadas). Ferry × Dalí tem remate fraco. Resultado: 0/3 fontes novas (abaixo dos 40%).
+- Diferente na próxima: antes de importar, ver 1 frame do thumbnail (i.ytimg.com/vi/<id>/hqdefault.jpg, grátis) para apanhar animações e legendas gravadas; procurar a versão em vídeo do podcast DP World Tour (sem legendas).
+
 ## 2026-12-22 — R39 (feito pelo agente de produção: sem ferramenta para lançar os 4 Caçadores em paralelo)
 - Fiz: 13 pesquisas YouTube API (Kurt Russell/Elvis, Plant/Elvis, Selleck/Indiana Jones ×2, Keith Richards ×3, Elvis no Late Late, Jagger no J. Ross, Oliver Stone, papéis recusados, Stern Stones). Sem créditos vidIQ.
 - Para a produção (todos HD 1080p, canais oficiais): Steve Martin × Elvis (Stern qsvsT7nOKvQ), Kurt Russell × Elvis (Norton 2jY-sS6rFDc), Dana Carvey × Keith Richards e o cavalo (Conan yc8_nwAXvxo), Chris Robinson × Dylan × Stones (Stern, já no backlog), Russell Crowe recusou LOTR/Wolverine (Stern E2vEmVWslQE).

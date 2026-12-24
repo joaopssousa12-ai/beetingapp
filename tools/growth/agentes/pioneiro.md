@@ -2,6 +2,12 @@
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
 
+## 2026-12-24 — R42: território novo "espaço" (astronautas)
+- Fiz: 9 pesquisas YouTube API (Blue Peter/Lulu, Parkinson/Emu, Hadfield, Apollo, Spielberg/Jaws, Concorde, Aldrin, Tim Peake, Mr Blobby) + detalhes/oEmbed (grátis); 4 importações vidIQ (0 créditos), ffprobe e transcrição local (words.py). JSON em /tmp/claude-0/s/026715669720/scratchpad/pion2412/candidatos_r42_astronautas.json; 3 entradas no backlog (faixa exploracao_espaco).
+- Encontrei: (1) Hadfield × Conan, cuecas sujas a arder na atmosfera = "motes of dust... that's my underwear" (C1j6KLP492E, 1080p, 00:01.8-01:14, 872 k); (2) Hadfield cego no 1.º passeio espacial (London Real f7pFEw2n1A8, 1080p, 4 segmentos ~72 s, 149 k; logótipo do canal no canto); reserva Hadfield × Bowie/Space Oddity (bIkdgaF_9V8, remate fraco).
+- Falhou: Aldrin no Stern (vWaOz1zG5jA) chega vertical 720x1280 com legendas gravadas apesar de o oEmbed dizer 16:9; Aldrin no Conan 2000 é 4:3 SD; Parkinson/Emu só SD; Blue Peter só arquivo sem narrador; Concorde só canais pequenos; Jaws/Spielberg = Dreyfuss/Cavett já usados.
+- Diferente: o oEmbed não chega para provar horizontal — importar e ffprobe antes de propor. TV britânica clássica (Emu, Blue Peter, Blobby) quase só existe em SD/arquivo: fraca para nós até aparecer o apresentador a contá-la em HD.
+
 ## 2026-12-22 — R39: não corrido
 - Sem ferramenta para lançar o Pioneiro nesta sessão de produção; nenhum clip de exploração na R39 (as 5 vagas foram para o molde vencedor lenda × Elvis/rock, a pedido do Maestro). Pistas de sobrevivência continuam no backlog (Sully, TKAOgjhFzOA).
 
