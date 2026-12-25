@@ -50,7 +50,11 @@
    1015,
    171012
   ],
-  "2026-12-24": "[PENDENTE: latência 24-48 h]"
+  "2026-12-24": [
+   1184,
+   356721
+  ]
  },
- "nota": "daily = [followers_count no fim do dia UTC, video_views do dia (todas as publicações)]"
+ "nota": "daily = [followers_count no fim do dia UTC, video_views do dia (todas as publicações)]",
+ "read_at_2": "2026-12-25T22:00:56Z (24-12 preenchido; followers_count agora 1269)"
 }

@@ -321,7 +321,8 @@
   "novo_programa": true,
   "confianca": "alta",
   "faixa": "sport",
-  "estado": "por fazer"
+  "estado": "por fazer",
+  "prioridade_oraculo": "TOP10 29-12 #10 (score.py v4, 25-12) Ferguson × Beckham (desporto n<5: confiança baixa)"
  },
  {
   "pessoa": "Roy Keane",
@@ -465,7 +466,8 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "uk",
-  "estado": "por fazer"
+  "estado": "por fazer",
+  "prioridade_oraculo": "TOP10 29-12 #2 (score.py v4, 25-12) O'Toole"
  },
  {
   "pessoa": "Hugh Grant",
@@ -793,7 +795,8 @@
   "confianca": "baixa",
   "serie": "LEGENDS ON LEGENDS",
   "faixa": "podcasts",
-  "estado": "por fazer"
+  "estado": "por fazer",
+  "prioridade_oraculo": "TOP10 29-12 #4 (score.py v4, 25-12) McEnroe × Madonna/Penn (confiança baixa da fonte)"
  },
  {
   "pessoa": "Will Ferrell (on James Caan)",
@@ -1018,7 +1021,8 @@
   "confianca": "media",
   "faixa": "talk_shows_uk_ie",
   "serie": "LEGENDS ON LEGENDS",
-  "estado": "por fazer"
+  "estado": "por fazer",
+  "prioridade_oraculo": "TOP10 29-12 #6 (score.py v4, 25-12) Bacall × Kidman"
  },
  {
   "pessoa": "Robbie Williams' dad (Pete Conway) & Joe Dolan",
@@ -1251,7 +1255,8 @@
   "faixa": "talk_shows_uk_ie",
   "serie": "LEGENDS ON LEGENDS",
   "estado": "por fazer",
-  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)"
+  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)",
+  "prioridade_oraculo": "TOP10 29-12 #1 (score.py v4, 25-12) Denzel × Mandela × Stallone"
  },
  {
   "pessoa": "Larry King (on Frank Sinatra & Jackie Gleason)",
@@ -1271,7 +1276,8 @@
   "faixa": "podcasts",
   "serie": "LEGENDS ON LEGENDS",
   "estado": "por fazer",
-  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)"
+  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)",
+  "prioridade_oraculo": "TOP10 29-12 #8 (score.py v4, 25-12) Larry King × Sinatra"
  },
  {
   "pessoa": "Harry Redknapp",
@@ -1290,7 +1296,7 @@
   "confianca": "alta",
   "faixa": "musica_desporto",
   "serie": "exploração (desporto UK)",
-  "estado": "por fazer",
+  "estado": "feito R43 (agendado 28-12 18:30)",
   "adicionado": "2026-12-21 Caçador (backlog 22–23-12)",
   "link": "https://www.youtube.com/watch?v=6wwxfsZmQKc",
   "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r42_6wwxfsZmQKc.mp4",
@@ -1357,7 +1363,8 @@
   "faixa": "talk_shows_us",
   "serie": "LEGENDS ON LEGENDS",
   "estado": "por fazer",
-  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)"
+  "adicionado": "2026-12-21 Caçador (backlog 22–23-12)",
+  "prioridade_oraculo": "TOP10 29-12 #5 (score.py v4, 25-12) Leno × Welles/Taylor/Brando"
  },
  {
   "pessoa": "Henry Winkler (on John Lennon)",
@@ -1507,7 +1514,8 @@
   "novo_programa": false,
   "confianca": "media",
   "estado": "por fazer",
-  "encontrado": "Maestro R39 22-12"
+  "encontrado": "Maestro R39 22-12",
+  "prioridade_oraculo": "TOP10 29-12 #7 (score.py v4, 25-12) Plant: Led Zeppelin × Elvis"
  },
  {
   "pessoa": "Johnny Depp (on Iggy Pop)",
@@ -1579,7 +1587,8 @@
   "novo_programa": false,
   "confianca": "media",
   "estado": "por fazer",
-  "encontrado": "Maestro R39 22-12"
+  "encontrado": "Maestro R39 22-12",
+  "prioridade_oraculo": "TOP10 29-12 #9 (score.py v4, 25-12) Faithfull × Jagger/Richards"
  },
  {
   "pessoa": "Burt Reynolds (turned down James Bond)",
@@ -1615,7 +1624,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "faixa": "podcasts R42 / THE ROLE THEY TURNED DOWN",
-  "estado": "validado R42 (1080p, transcrito)"
+  "estado": "feito R43 (agendado 28-12 23:00)"
  },
  {
   "pessoa": "Bill Murray (on Clint Eastwood)",
@@ -1651,7 +1660,7 @@
   "novo_programa": true,
   "confianca": "media",
   "faixa": "podcasts R42 / THE ROLE THEY TURNED DOWN",
-  "estado": "validado R42 (1080p, transcrito)"
+  "estado": "feito R43 (agendado 28-12 21:30)"
  },
  {
   "pessoa": "Al Pacino (on Francis Ford Coppola / The Godfather)",
@@ -1859,7 +1868,7 @@
   "confianca": "media",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador talk shows UK 24-12 (R42)",
-  "estado": "reserva"
+  "estado": "feito R43 (agendado 28-12 17:00)"
  },
  {
   "pessoa": "Ricky Gervais (on David Bowie)",
@@ -1968,7 +1977,7 @@
   "confianca": "media",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador talk shows UK 24-12 (R42)",
-  "estado": "por fazer"
+  "estado": "reserva R43 (editado, nota Crítico 6,5)"
  },
  {
   "pessoa": "Donald Sutherland (on Clint Eastwood)",
@@ -1996,7 +2005,7 @@
   "confianca": "alta",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador 25-12 (R43, backlog 29-12)",
-  "estado": "por fazer"
+  "estado": "feito R43 (agendado 28-12 20:00)"
  },
  {
   "pessoa": "Wayne Gretzky (on Gordie Howe)",
@@ -2052,7 +2061,8 @@
   "confianca": "media",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador 25-12 (R43, backlog 29-12)",
-  "estado": "por fazer"
+  "estado": "por fazer",
+  "prioridade_oraculo": "TOP10 29-12 #3 (score.py v4, 25-12) Daniels × Carrey (não no dia do Dumb and Dumber; usar a OPÇÃO B se for história)"
  },
  {
   "pessoa": "Bill Paxton (sobre James Cameron / elenco do Titanic)",

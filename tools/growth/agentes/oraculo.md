@@ -1,6 +1,12 @@
 # Diário — oraculo
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (noite, sessão de melhoria)
+- Fiz: leitura MCP grátis (40 vídeos, 1 269 seguidores, contas diárias até 24-12) → data/social_video_list_2026-12-25b.json e 24-12 no social_account; experiências de features com validação temporal (treino só com o passado, prever os 10 seguintes); score.py v4 (pessoas em vez de palavras, −7 features, λ=3, validação temporal no train, histórico de quem conta no rank); análise T-DENS/T-VOL; alavancas de seguidores; backlog: R43 feito, top 10 para 29-12 (prioridade_oraculo).
+- Encontrei: a validação honesta (temporal) do v3 era R² 0,29 (não 0,44). Bug: a contagem de famosos usava palavras → "Robin Williams" = 2 famosos, "Costner's"/"#kevincostner" = 0. v4: temporal 0,44, top 20% 60%; LOO 0,48. Conflito/recusa, "mega-lenda", nome no início, pergunta, seguidores, hashtags: sem ganho temporal (não adotados). Seguidores: top 3 clips = 63%. 3 clips/dia não sobem o resíduo (22-12 +0,02). 24-12: 356 721 views, +169 seguidores (melhor dia).
+- Falhou/limites: top 20% LOO desceu 65% → 52% (ruído; AUC igual); o ajuste de histórico no rank não foi validado; a lista de pessoas é manual (acrescentar nomes novos em L2 no score.py). Steve Martin (25-12 22:00Z) não estava na leitura.
+- Fazer diferente: reportar sempre o R² TEMPORAL como número principal; ao acrescentar uma pessoa nova, pô-la em L2 (e em L1 se não for lenda para o público 55+); ler o Natal e o T-DENS às 48 h (27-12 22Z e 31-12).
+
 ## 2026-12-25 (manhã, Natal)
 - Fiz: leitura MCP só de leitura (20 vídeos + contas diárias 12–23-12) guardada em data/social_video_list_2026-12-25.json e data/social_account_2026-12-25.json; score.py train + rank; hourly.py; resíduos; T-HORA, T-DENS, T-VOL; backlog: 5 histórias R42 → "feito R42 (agendado 27-12)"; LEARNINGS (linhas ML, T-HORA, T-DENS).
 - Encontrei: 1 258 seguidores. ML R² CV 0,44 / top 20% 70% (n=153), sobe face a 0,42/66%. Com a leitura de 24-12 (rótulos curtos) dava 0,42/63% → o aviso do diário de 23-12 funcionou: a queda era dados. T-HORA 17h +0,67 (n=4) vs 19–23h −0,03 (n=27). T-DENS 4×2 h: +0,31 e −0,10; sem canibalização. T-VOL: taxa de clips ≥5 k 24% (≥7 clips/dia, n=41) vs 53% (≤5/dia, n=34); views diárias da conta seguem a tendência, não o nº de clips.
