@@ -11991,5 +11991,284 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r43_winkler": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_01_HowardStern_HenryWinkler_TurnedDownGrease.mp4",
+  "src": "engine/src/r43_winkler.mp4",
+  "segs": [
+   [
+    44.05,
+    76.65
+   ]
+  ],
+  "hook": "",
+  "chip": "HENRY WINKLER × HOWARD STERN",
+  "series": "The Role They Turned Down",
+  "hook3": "The Fonz turned down|GREASE",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 65,
+   "xs": 0.55,
+   "name": "Henry Winkler",
+   "title": "HE TURNED DOWN|GREASE",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r43_mckellen": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_02_HARDtalk_IanMcKellen_SaidNoToDumbledore.mp4",
+  "src": "engine/src/r43_mckellen.mp4",
+  "segs": [
+   [
+    5.5,
+    19.6
+   ],
+   [
+    24.5,
+    65.4
+   ]
+  ],
+  "hook": "",
+  "chip": "IAN McKELLEN × HARDTALK",
+  "series": "The Role They Turned Down",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 50,
+   "xs": -1,
+   "name": "Ian McKellen",
+   "title": "HE SAID NO TO|DUMBLEDORE",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r43_freeman": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_03_JonathanRoss_MartinFreeman_NearlyLostTheHobbit.mp4",
+  "src": "engine/src/r43_freeman.mp4",
+  "segs": [
+   [
+    67.4,
+    138.55
+   ]
+  ],
+  "hook": "",
+  "chip": "MARTIN FREEMAN × JONATHAN ROSS",
+  "series": "The Role They Turned Down",
+  "hook3": "He had to say no|TO THE HOBBIT",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 125,
+   "xs": -0.15,
+   "name": "Martin Freeman",
+   "title": "HE HAD TO SAY NO|TO THE HOBBIT",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r43_mcconaughey": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_04_GrahamNorton_MatthewMcConaughey_SaidNoTo14Million.mp4",
+  "src": "engine/src/r43_mcconaughey.mp4",
+  "segs": [
+   [
+    15.9,
+    34.9
+   ],
+   [
+    48.0,
+    58.45
+   ],
+   [
+    65.8,
+    98.9
+   ],
+   [
+    118.4,
+    129.5
+   ]
+  ],
+  "hook": "",
+  "chip": "MATTHEW McCONAUGHEY × GRAHAM NORTON",
+  "series": "The Role They Turned Down",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 95,
+   "xs": -0.15,
+   "name": "Matthew McConaughey",
+   "title": "HE SAID NO TO|$14.5 MILLION",
+   "series": "The Role They Turned Down"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r43_redknapp": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_05_JonathanRoss_HarryRedknapp_PutTheHecklerOn.mp4",
+  "src": "engine/src/r43_redknapp.mp4",
+  "segs": [
+   [
+    16.75,
+    88.85
+   ],
+   [
+    116.6,
+    121.3
+   ]
+  ],
+  "hook": "",
+  "chip": "HARRY REDKNAPP × JONATHAN ROSS",
+  "hook3": "He put the heckler|ON THE PITCH",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 50,
+   "xs": 0,
+   "name": "Harry Redknapp",
+   "title": "HE PUT THE HECKLER|ON THE PITCH"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r43_sutherland": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R43_06_Conan_DonaldSutherland_ClintRollerCoaster.mp4",
+  "src": "engine/src/r43_fT2Ybkre-cY.mp4",
+  "segs": [
+   [
+    150.8,
+    166.0
+   ],
+   [
+    183.15,
+    219.4
+   ],
+   [
+    233.1,
+    242.15
+   ]
+  ],
+  "hook": "",
+  "chip": "DONALD SUTHERLAND × CONAN",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 200,
+   "xs": 0,
+   "name": "Donald Sutherland",
+   "title": "CLINT SAID|JUST SHOOT IT"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }
