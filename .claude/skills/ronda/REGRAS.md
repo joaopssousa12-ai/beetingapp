@@ -430,3 +430,10 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **Content Rewards:** já falado. Ir vendo a página e só trazer campanhas que façam sentido para nós (cada campanha precisa de aprovação).
 - **Aprovado explorar:** afiliados Amazon UK (autobiografias das lendas) e a lista de 20 marcas. Contas, links na bio e contactos continuam a precisar de aprovação.
 - **Instagram Reels: aprovado** publicar os mesmos clips do TikTok (a conta pode estar meio restrita: testar e ver se funciona).
+
+## Atualização 25-12 noite: filtros obrigatórios antes de agendar (aplicar o que aprendemos)
+1. **Abertura:** seguir `tools/growth/guia_abertura.md`. Nos primeiros 3–5 s ouve-se o nome e a premissa; procurar a pergunta do anfitrião até 30 s antes do segmento. Cortar datas, locais e "Right."/"Yeah.". Acabar no remate.
+2. **Porteiro:** correr `tools/growth/porteiro.py` em cada clip. "Rejeitar" (P(<500) ≥ 0,4) não sai; "melhorar" corrige-se antes. É um filtro de flops, não uma garantia de viral.
+3. **Caption:** nome completo de todas as lendas da história, com #nomeapelido.
+4. **Formato:** `check_c3.py` OK e um frame a meio visto.
+5. **Escolha:** ter 2–3 candidatos validados por vaga e publicar o melhor.

@@ -11718,6 +11718,10 @@
   "src": "engine/src/r41_sdL7U5jOyRc.mp4",
   "segs": [
    [
+    0.0,
+    1.95
+   ],
+   [
     5.55,
     7.45
    ],
@@ -11903,6 +11907,10 @@
   "src": "engine/src/r42_FYuZd2dxGUo.mp4",
   "segs": [
    [
+    0.0,
+    3.05
+   ],
+   [
     27.3,
     64.6
    ],
@@ -12042,6 +12050,10 @@
   "file": "R43_02_HARDtalk_IanMcKellen_SaidNoToDumbledore.mp4",
   "src": "engine/src/r43_mckellen.mp4",
   "segs": [
+   [
+    53.68,
+    54.98
+   ],
    [
     5.5,
     19.6
@@ -12186,7 +12198,7 @@
   "src": "engine/src/r43_redknapp.mp4",
   "segs": [
    [
-    16.75,
+    11.0,
     88.85
    ],
    [

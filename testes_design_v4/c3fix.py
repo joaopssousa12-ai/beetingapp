@@ -17,14 +17,14 @@ for ln in open(f'{P}/caps/{cid}.tsv'):
     if not ln or ln.startswith('#'): continue
     a,b,t=ln.split('\t'); a=float(a); b=float(b)
     if t=='//' or t.startswith('~'): continue
-    oa,ob=to_out(a),to_out(min(b,a+3))
-    if oa is None:
+    # uma linha por cada segmento que contém a palavra (permite repetir um excerto, ex. teaser no início)
+    hits=[(o+(a-sa),o+(min(b,a+3,sb-0.01)-sa)) for sa,sb,o in sm if sa-1e-6<=a<sb-1e-6]
+    if not hits:
         for sa,sb,so in sm:
-            if sa-0.3<=a<sa and b>sa: oa=so; ob=to_out(min(b,sb-0.01)); break
-    if oa is None: continue
-    if ob is None: ob=oa+0.3
+            if sa-0.3<=a<sa and b>sa: hits=[(so,so+min(b,sb-0.01)-sa)]; break
     if any(p.search(t) for p in pat): t=mask(t)
-    rows.append(f'{oa:.3f}\t{ob:.3f}\t{t}')
+    for oa,ob in hits: rows.append((oa,f'{oa:.3f}\t{max(ob,oa+0.05):.3f}\t{t}'))
+rows=[r for _,r in sorted(rows,key=lambda r:r[0])]
 x=cid+'_x'
 open(f'{P}/caps/{x}.tsv','w').write('\n'.join(rows)+'\n')
 for src,dst in [(f'{P}/work/{cid}_cut.mkv',f'{P}/work/{x}_cut.mkv'),(f'{P}/work/img/{cid}_cover.jpg',f'{P}/work/img/{x}_cover.jpg')]:
