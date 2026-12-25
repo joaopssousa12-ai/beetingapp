@@ -1,5 +1,11 @@
 # Diário do Lojista
 
+## 2026-12-25 (noite, 2.ª vaga) — rascunho do quiz + marca
+- Fiz: 34 pesquisas web para verificar 40 respostas (≥2 fontes cada, links no ficheiro). Ficheiro: produtos/quiz_role_turned_down.md. 10 perguntas [FREE] e 12 [CLIP] passadas aos Caçadores no quadro.
+- Encontrei: 4 "mitos" úteis como perguntas (Selleck diz que não recusou o Indy; Cameron contesta o Damon/Avatar; Nichols é que recusou o Redford; Scott nega que o Gibson fosse a 1.ª escolha). Retirados: Ringwald/Ghost (fonte fraca), Paltrow/Boogie Nights (não confirmado), a frase "Englishman" do Eastwood (não confirmada).
+- Marca: EUIPO/TMview "Request Rejected", UKIPO CAPTCHA, USPTO SPA → [PENDENTE] manual. Secundárias: MIC DROP 97056930 pendente (cl. 41), 87299745 morto, UNIVERSAL MIC DROP registado, vários DROP THE MIC.
+- Passo a fazer: antes de lançar, reconfirmar as 10 grátis (prazo de validade dos links) e pedir ao utilizador a pesquisa manual da marca.
+
 ## 2026-12-25 (noite) — 1.º estudo: o que vender, onde, quando
 - **Fiz:** li a skill contexto, OBJETIVOS, quadro, "Em vigor" e "Pedidos do público" do LEARNINGS, o diário do Anfitrião e as REGRAS (série, assinatura). 13 pesquisas web. Não criei contas nem comprei nada.
 - **Sinais de marca (honesto):** o público AINDA NÃO repete frases nossas. "Mic dropped. 🎤" é a nossa assinatura de caption desde 23-12 e não aparece em comentários. O que o público repete: o "e se" de elenco (Crowe como Boromir, 450 likes, o comentário com mais likes da conta), Damon/Avatar pedido 3×, correções de recast (Viggo/Townsend), Jeff Daniels × SNL. Ou seja, o ativo é o **formato THE ROLE THEY TURNED DOWN**, não um slogan [HIPÓTESE, n≈100 comentários em 3 dias].
