@@ -1,34 +1,34 @@
 data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_tesp,nota_critico,youtube,caption_inicio,item_id,v1h,v24h,v48h,v7d,views_ultima,seguidores
-2026-12-19T18:15,vidiq,R36_03,Kiefer Sutherland,The Late Late Show,0,Caçador,,,,0,Kiefer Sutherland fought Shane MacGowan,7721080291720219943,,11097,11438,,11589,12
-2026-12-19T19:17,vidiq,R36,Jason Statham,,0,Caçador,,,,0,Jason Statham nearly died filming,7721096317547580711,178,274,292,,292,0
-2026-12-19T20:03,vidiq,R36,Tom Hardy,,0,Caçador,,,,0,Tom Hardy was asked how many cars,7721108087557344545,513,1398,1452,,1452,2
-2026-12-19T22:00,49ed5042,R36,Michael Douglas,,0,Caçador,,,,0,Michael Douglas,7721138838302625057,85,142,159,,159,0
-2026-12-20T23:00,6983a9cf,R36,Gazza / Ally McCoist,,0,Caçador,,1h,,1,Gazza hid two fish,7721525283886550311,18,1096,1156,,1164,1
-2026-12-20T19:00,defc8d78,R36,Roger Daltrey / Keith Moon,Howard Stern,0,Caçador,,1h,,1,Keith Moon blew up his drum kit,7721463611511639329,416,2069,2740,,2850,2
-2026-12-20T20:00,2c8ddac9,R36,Hugh Jackman,Jimmy Fallon,0,Caçador,,1h,,1,Hugh Jackman tried to lie to customs,7721478886533467425,145,1577,1630,,1643,3
-2026-12-20T21:00,b57035ad,R36,Ann Wilson / Keith Richards,Club Random,1,Caçador,,1h,,1,The night nobody could find Keith Richards,7721494259454446887,129,9281,11135,,11478,16
-2026-12-20T22:00,99b30c09,R36,Russell Crowe,Howard Stern,0,Caçador,,1h,,1,Russell Crowe let his 4-year-old,7721509775732739361,169,515,590,,598,0
-2026-12-21T18:00,ecbd3484,ORIG_01,Juliane Koepcke,Original (animação),1,Contador,49.6,piloto,,1,She fell 2 miles from the sky,[PENDENTE],,,,,,
-2026-12-21T19:30,5ebfb08f,R36,Henry Cavill / Tom Cruise,Graham Norton,0,Caçador,,1h30,,1,Henry Cavill's dad,[PENDENTE],,,,,,
-2026-12-20T17:00,4b065df3,R37_04,Will Ferrell / James Caan,The Late Late Show,0,Caçador,89.3,1h,7,0,Will Ferrell thought Elf would end his career,7721433627451608359,37,13404,23003,,27365,19
-2026-12-20T18:00,34592b54,ORIG_03,Noir do farol (enigma),Original (animação),1,Contador,27.0,1h,,0,The lighthouse keeper was found,7721448756209585441,26,95,112,,117,0
+2026-12-19T18:15,vidiq,R36_03,Kiefer Sutherland,The Late Late Show,0,Caçador,,,,0,Kiefer Sutherland fought Shane MacGowan,7721080291720219943,,11097,11438,12534,12534,13
+2026-12-19T19:17,vidiq,R36,Jason Statham,,0,Caçador,,,,0,Jason Statham nearly died filming,7721096317547580711,178,274,292,347,347,1
+2026-12-19T20:03,vidiq,R36,Tom Hardy,,0,Caçador,,,,0,Tom Hardy was asked how many cars,7721108087557344545,513,1398,1452,1730,1730,2
+2026-12-19T22:00,49ed5042,R36,Michael Douglas,,0,Caçador,,,,0,Michael Douglas,7721138838302625057,85,142,159,207,207,0
+2026-12-20T23:00,6983a9cf,R36,Gazza / Ally McCoist,,0,Caçador,,1h,,1,Gazza hid two fish,7721525283886550311,18,1096,1156,,1226,1
+2026-12-20T19:00,defc8d78,R36,Roger Daltrey / Keith Moon,Howard Stern,0,Caçador,,1h,,1,Keith Moon blew up his drum kit,7721463611511639329,416,2069,2740,,3154,3
+2026-12-20T20:00,2c8ddac9,R36,Hugh Jackman,Jimmy Fallon,0,Caçador,,1h,,1,Hugh Jackman tried to lie to customs,7721478886533467425,145,1577,1630,,1701,3
+2026-12-20T21:00,b57035ad,R36,Ann Wilson / Keith Richards,Club Random,1,Caçador,,1h,,1,The night nobody could find Keith Richards,7721494259454446887,129,9281,11135,,11638,16
+2026-12-20T22:00,99b30c09,R36,Russell Crowe,Howard Stern,0,Caçador,,1h,,1,Russell Crowe let his 4-year-old,7721509775732739361,169,515,590,,654,0
+2026-12-21T18:00,ecbd3484,ORIG_01,Juliane Koepcke,Original (animação),1,Contador,49.6,piloto,,1,She fell 2 miles from the sky,7721819302319410471,36,116,,,191,1
+2026-12-21T19:30,5ebfb08f,R36,Henry Cavill / Tom Cruise,Graham Norton,0,Caçador,,1h30,,1,Henry Cavill's dad,7721841929138359585,284,496,,,674,2
+2026-12-20T17:00,4b065df3,R37_04,Will Ferrell / James Caan,The Late Late Show,0,Caçador,89.3,1h,7,0,Will Ferrell thought Elf would end his career,7721433627451608359,37,13404,23003,,28905,20
+2026-12-20T18:00,34592b54,ORIG_03,Noir do farol (enigma),Original (animação),1,Contador,27.0,1h,,0,The lighthouse keeper was found,7721448756209585441,26,95,112,,147,0
 2026-12-21T21:00,2fd74a7e,R37_01,Bruce Springsteen,Graham Norton,1,Caçador,116.8,1h30,8,0,Bruce Springsteen jumped Elvis' wall,[PENDENTE],,,,,,
 2026-12-21T22:30,039255d2,R37_03,Billy Joel / Bill Murray,Howard Stern,0,Caçador,61.5,1h30,7,0,Billy Joel watched Bill Murray,[PENDENTE],,,,,,
-2026-12-22T19:30,906a9643,R37_02,Ringo Starr,Howard Stern,0,Caçador,58.3,1h30,8,0,Ringo Starr quit the Beatles,[PENDENTE],,,,,,
+2026-12-22T19:30,906a9643,R37_02,Ringo Starr,Howard Stern,0,Caçador,58.3,1h30,8,0,Ringo Starr quit the Beatles,7722213022898343201,448,,6662,,7414,9
 2026-12-22T21:00,25a48dca,R37_05,Brian May / Freddie Mercury,The Late Late Show,1,Caçador,34.8,1h30,6.5,0,Brian May on meeting Freddie,[PENDENTE],,,,,,
 2026-12-21T00:15,manual,R36,Charlie Sheen / Tom Cruise,,0,utilizador,,fora-janela,,0,(publicado à mão pelo utilizador a partir dos rascunhos),[PENDENTE],,,,,,
-2026-12-22T22:30,52a63911,R38_01,Martin Scorsese / De Niro,The Late Show,0,Caçador,46.2,1h30,8,0,Martin Scorsese had producers banging,[PENDENTE],,,,,,
-2026-12-25T20:00,7add747c,R38_04,Elton John / Rod Stewart,Graham Norton,0,Caçador,69.3,natal,8,0,Elton John saw Rod Stewart's giant blimp,[PENDENTE],,,,,,
-2026-12-25T18:00,9830ef74,R38_02,Macaulay Culkin / Joe Pesci,Jimmy Kimmel Live,0,Caçador,69.7,natal,7.5,0,Macaulay Culkin was 9 when Joe Pesci,[PENDENTE],,,,,,
-2026-12-23T23:00,37a60e3e,R38_03,Dolly Parton / Elvis,Howard Stern,0,Caçador,77.3,2h-4/dia,7.5,0,Elvis wanted to record Dolly Parton's,[PENDENTE],,,,,,
-2026-12-24T17:00,d0446828,R38_05,Capitão Eric Moody,QI,1,Pioneiro,77.6,2h-4/dia,5.5,0,All four engines stopped at 37000 ft,[PENDENTE],,,,,,
-2026-12-23T17:00,419da95d,R39_05,Russell Crowe,Howard Stern,nao,descobridor,74.2,2h-4/dia,7/7,pendente,Russell Crowe turned down Lord of the Rings,[PENDENTE],,,,,,
-2026-12-23T21:00,76a538e3,R39_04,Chris Robinson,Howard Stern,nao,descobridor,83.5,2h-4/dia,8/7,pendente,Bob Dylan joined the Rolling Stones,[PENDENTE],,,,,,
-2026-12-24T21:00,1e1ae426,R39_02,Kurt Russell,Graham Norton,nao,descobridor,60.6,2h-4/dia,8/7,pendente,Kurt Russell's first movie job at 10,[PENDENTE],,,,,,
-2026-12-24T23:00,b3490d11,R39_03,Dana Carvey,Conan,nao,descobridor,54.1,2h-4/dia,7/7,pendente,Dana Carvey caught Keith Richards,[PENDENTE],,,,,,
+2026-12-22T22:30,52a63911,R38_01,Martin Scorsese / De Niro,The Late Show,0,Caçador,46.2,1h30,8,0,Martin Scorsese had producers banging,7722259299547794727,265,,,,5338,1
+2026-12-25T20:00,7add747c,R38_04,Elton John / Rod Stewart,Graham Norton,0,Caçador,69.3,natal,8,0,Elton John saw Rod Stewart's giant blimp,7723334008695819553,,,,,419,0
+2026-12-25T18:00,9830ef74,R38_02,Macaulay Culkin / Joe Pesci,Jimmy Kimmel Live,0,Caçador,69.7,natal,7.5,0,Macaulay Culkin was 9 when Joe Pesci,7723303424099405095,,,,,266,0
+2026-12-23T23:00,37a60e3e,R38_03,Dolly Parton / Elvis,Howard Stern,0,Caçador,77.3,2h-4/dia,7.5,0,Elvis wanted to record Dolly Parton's,7722638929991585063,,,2753,,2753,6
+2026-12-24T17:00,d0446828,R38_05,Capitão Eric Moody,QI,1,Pioneiro,77.6,2h-4/dia,5.5,0,All four engines stopped at 37000 ft,7722917689248795943,,,,,350,0
+2026-12-23T17:00,419da95d,R39_05,Russell Crowe,Howard Stern,nao,descobridor,74.2,2h-4/dia,7/7,pendente,Russell Crowe turned down Lord of the Rings,7722547379223678241,,,230668,,230668,125
+2026-12-23T21:00,76a538e3,R39_04,Chris Robinson,Howard Stern,nao,descobridor,83.5,2h-4/dia,8/7,pendente,Bob Dylan joined the Rolling Stones,7722607806695640353,,,9447,,9447,12
+2026-12-24T21:00,1e1ae426,R39_02,Kurt Russell,Graham Norton,nao,descobridor,60.6,2h-4/dia,8/7,pendente,Kurt Russell's first movie job at 10,7722978668556881185,,6406,,,6406,6
+2026-12-24T23:00,b3490d11,R39_03,Dana Carvey,Conan,nao,descobridor,54.1,2h-4/dia,7/7,pendente,Dana Carvey caught Keith Richards,7723009618426776871,,441,,,441,0
 2026-12-25T22:00Z,94fb0672,R39_01,Steve Martin,Howard Stern,nao,descobridor,80.9,natal,9/8,pendente,Elvis walked into Steve Martin's dressing room,[PENDENTE],,,,,,
-2026-12-23T19:00,e5b09344,R40_01,Burt Reynolds,Conan,sim,tributo,44.8,2h-4/dia,9,sim,Burt Reynolds and Clint Eastwood were fired,[PENDENTE],,,,,,
-2026-12-24T19:00,13d1da62,R40_03,Jeff Daniels,Tonight Show,nao,tributo,59.5,2h-4/dia,8,,Jeff Daniels was driving Clint Eastwood,[PENDENTE],,,,,,
+2026-12-23T19:00,e5b09344,R40_01,Burt Reynolds,Conan,sim,tributo,44.8,2h-4/dia,9,sim,Burt Reynolds and Clint Eastwood were fired,7722577186846313761,,,11461,,11461,9
+2026-12-24T19:00,13d1da62,R40_03,Jeff Daniels,Tonight Show,nao,tributo,59.5,2h-4/dia,8,,Jeff Daniels was driving Clint Eastwood,7722948029333982497,,123225,,,123225,114
 2026-12-26T19:00,5e6645df,R40_02,Jeff Daniels,Late Show,nao,tributo,57.3,,8,,The first time Jeff Daniels met Clint,[PENDENTE],,,,,,
 2026-12-26T17:00,bf266714,R41_02,Rod Stewart,Kelly Clarkson,sim,descobridor,40.9,2h-4/dia,7,,Rod Stewart went to see an unknown blues band,[PENDENTE],,,,,,
 2026-12-26T21:00,a0559ed6,R41_01,Eric Idle,Louis Theroux,nao,descobridor,46.2,2h-4/dia,7.5,,Eric Idle tried for years to get George Harrison,[PENDENTE],,,,,,
@@ -38,3 +38,8 @@ data_hora_utc,post_id,clip_id,pessoa,programa,fonte_nova,agente,duracao_s,braco_
 2026-12-27T20:00,f210142e,R42_01,Christopher Plummer,Conan,0,Caçador,49,5x1h30,8.5,0,THE ROLE THEY TURNED DOWN: Christopher Plummer,[PENDENTE],,,,,,
 2026-12-27T21:30,c6d66a8b,R42_04,Paul Anka,The Howard Stern Show,0,Caçador,57,5x1h30,8,0,Paul Anka wrote 'My Way' in five hours,[PENDENTE],,,,,,
 2026-12-27T23:00,13f752f4,R42_03,Bill Murray,The Howard Stern Show,0,Caçador,54,5x1h30,7.5,0,THE ROLE THEY TURNED DOWN: Bill Murray,[PENDENTE],,,,,,
+2026-12-28T17:00,06a811fc,R43_04,Matthew McConaughey,The Graham Norton Show,0,Caçador,73,5x1h30,8,0,THE ROLE THEY TURNED DOWN: Matthew McConaughey quit rom-coms,[PENDENTE],,,,,,
+2026-12-28T18:30,59138187,R43_05,Harry Redknapp,The Jonathan Ross Show,0,Caçador,77,5x1h30,7,0,Harry Redknapp was heckled for a whole half (hook3),[PENDENTE],,,,,,
+2026-12-28T20:00,6aadc588,R43_06,Donald Sutherland,Late Night with Conan O'Brien,0,Caçador,60,5x1h30,8,1,Remembering Clint Eastwood: Clint told Donald Sutherland,[PENDENTE],,,,,,
+2026-12-28T21:30,dabb12e5,R43_02,Ian McKellen,HARDtalk (BBC),1,Caçador,55,5x1h30,8,1,THE ROLE THEY TURNED DOWN: Ian McKellen was asked to be Dumbledore,[PENDENTE],,,,,,
+2026-12-28T23:00,ad974b68,R43_01,Henry Winkler,The Howard Stern Show,0,Caçador,33,5x1h30,7.5,1,THE ROLE THEY TURNED DOWN: Henry Winkler was offered Grease (hook3),[PENDENTE],,,,,,

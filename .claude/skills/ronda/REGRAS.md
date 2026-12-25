@@ -437,3 +437,5 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 3. **Caption:** nome completo de todas as lendas da história, com #nomeapelido.
 4. **Formato:** `check_c3.py` OK e um frame a meio visto.
 5. **Escolha:** ter 2–3 candidatos validados por vaga e publicar o melhor.
+- **Instagram ligado (25-12, 23:00 UTC):** canPublish true. Primeiro UM Reel de teste (conta pode estar restrita); se correr bem, seguir o calendário do TikTok. Começar a caption por "Nome × Programa" é só proposta.
+- **Guia de abertura, casos vistos:** se o início escolhido tiver data ou lower-third grande da fonte, usar outra imagem do mesmo programa por cima do áudio (ex.: Anka, foto com o Sinatra).

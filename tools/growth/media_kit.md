@@ -248,3 +248,7 @@ Notas: não guardei emails pessoais. A Goalhanger publica emails de parcerias no
 - Facebook monetização (LU não confirmado): https://multilogin.com/blog/facebook-content-monetization/
 - UK fair dealing: https://www.gov.uk/guidance/exceptions-to-copyright · https://channel4.com/4compliance/legal-considerations/fair-dealing-and-copyright-guidelines
 - Agências/público 50+: https://lbbonline.com/news/the-social-partners-launches-the-uks-first-social-agency-aimed-at-50-audience · https://digiday.com/marketing/more-brands-choose-older-influencers-as-older-audiences-can-be-just-as-impactful-as-young-ones
+
+## Nota Amazon (Maestro, 25-12 23:45 UTC)
+- **Critério de redes sociais:** a ajuda oficial (affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM) pede perfil público, URL exato e, "in most cases", ≥500 seguidores orgânicos. Temos ~1 272: cumpre. O perfil não pode estar privado nem esconder posts/seguidores.
+- As 3 vendas em 180 dias continuam por confirmar numa página oficial do Reino Unido.

@@ -1,6 +1,6 @@
 # T-ESP — velocidade e canibalização
 
-Gerado 2026-12-25 13:15 UTC; 36 vídeos com leituras.
+Gerado 2026-12-25 23:43 UTC; 36 vídeos com leituras.
 
 | Vídeo | Publicado (UTC) | Próximo após | v/h antes | v/h depois | Variação |
 |---|---|---|---|---|---|
