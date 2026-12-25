@@ -1,6 +1,14 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (tarefa nova e permanente: quem é o nosso público; leitura ~22:50 UTC)
+- Fiz: li seguidores, atividade por hora (17 a 24-12), 60 vídeos com países e 196 comentários do público (23 a 25-12). Criei `publico.md` e `data/publico_2026-12-25.json`. Só leitura, 0 respostas, 0 créditos.
+- Encontrei: seguidores dos EUA ~8 → ~188 entre 21 e 25-12 (35% dos novos); nas views os EUA (28,7%) já passam o Reino Unido (23,2%). Rock/SNL em programa americano = mediana 52% EUA; programa americano sozinho não chega.
+- Contas falsas: nenhuma nova; nada ocultado agora (a "Russell IRA Fanpage", 7722872809852420916, já tinha sido ocultada).
+- Elogios: histórias, humor do Jeff Daniels, Clint, Ringo e Elvis. Queixas: exatidão no Crowe/LOTR (o ator antes do Viggo era o Stuart Townsend, 27 likes), Dylan "worst concerts" ×2, "Stern is toxic" (6 likes).
+- Limites: idade por vídeo não existe na API; a demografia dos seguidores pode vir com atraso; o tema rock/SNL foi definido depois de ver os números.
+- Passo a fazer: leitura semanal (próxima 01-01-2027) e verificar as 6 previsões de % EUA dos clips de 27 e 28-12.
+
 ## 2026-12-25 (rotina da noite de Natal; leitura ~20:44 UTC, respostas ~21:05 UTC)
 - Fiz: li os comentários de 7 vídeos e publiquei 10 respostas em inglês, todas diferentes (sem falhas).
 - Respondi a: Jeff Daniels × Clint 7723036951033234206 ("delivery on point", 14 likes), 7723064564527317774 ("Clint is so cool"), 7723022436548281110 ("I'll drive shotgun"), 7723056726099182350 (pedido: história do Jeff no SNL), 7723105947909030664 (Clint e os cavalos), 7723216649003844358 (espanhol, "último tipo duro"); Kurt Russell 7723033046539191062 (Elvis de 1979), 7723000792551441182 ("GREAT STORY LOVE ELVIS"); Crowe/LOTR 7723023079778304782 ("soft quiet masculinity", 13 likes), 7723129421763232543 ("e se fosse o Frodo?").
