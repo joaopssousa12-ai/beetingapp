@@ -1,6 +1,13 @@
 # Diário — cacador
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 — R43 TRIBUTO CLINT EASTWOOD + pistas do Radar (backlog 29-12)
+- Fiz: 14 pesquisas YouTube API (Schwarzenegger/Freeman/Hackman/Costner/MacLaine/Tommy Lee Jones × Clint, Arnold no Conan ×2, Gretzky × Howe, Daniels × Carrey, Richard Harris, Freeman/Letterman). 4 importações vidIQ grátis (0 créditos), ffprobe, transcrição local (words.py).
+- Validados: Donald Sutherland × Clint, montanha-russa e banana em Space Cowboys, "projectile vomited bananas for 40 feet" (Late Night Conan fT2Ybkre-cY, 02:21-03:39, ~62 s com 1 corte; 1440x1080 4:3); Gretzky × Gordie Howe "Kid, don't ever take the puck from me again" (CONAN pqJVEOGYVhA, 01:05-01:55, ~50 s, 1080p); Daniels × Carrey (CONAN kxMC7g_sKjw, 1080p): A = Carrey entra de surpresa (~70 s), B = telefonema do Dustin Hoffman (04:29-05:21, ~51 s).
+- Rejeitados: Hilary Swank × Clint (WWHL J4OtXI85Epw) sem história; Schwarzenegger × Clint só existe em shorts/reações de fãs (o original Team Coco não apareceu); Costner × Clint só via Scott Eastwood (já usado r34); Damon × Clint já feito (r32); Hanks "cavalos" (Kimmel) provavelmente = r22; MacLaine/Hackman/Tommy Lee Jones/Freeman: só canais de factos e IA.
+- Funcionou: o canal oficial "Conan O'Brien" (Late Night antigo) tem clips de lendas que não aparecem no Team Coco. Falhou: 0/3 fontes novas (todas Conan) — a procura do tributo puxa para fontes provadas; na faixa Clint a pesquisa está inundada de vídeos de IA/"breaks his silence" pós-morte.
+- Diferente: para tributos, pesquisar "<lenda> Late Night with Conan/Letterman <filme com o Clint>" (pelo filme, não pelo nome do Clint) para fugir ao lixo pós-morte.
+
 ## 2026-12-24 — R42 faixa TALK SHOWS UK (série THE ROLE THEY TURNED DOWN)
 - Fiz: 12 pesquisas YouTube API (Viggo/LOTR, Connery/Gandalf, Selleck/Indiana Jones, Will Smith/Matrix, GN/J. Ross/Late Late/Parkinson "turned down", Travolta/Gump, Gibson/Gladiator, Connery entrevista, McIntyre). 8 importações vidIQ grátis (0 créditos), todas 1920x1080; transcrição local (words.py).
 - Validados (HD, 16:9, sem legendas gravadas, intervalo confirmado na transcrição): Plummer recusou o Gandalf e "odeia" o McKellen (Conan RWmrjayz9Ec, 00:02-00:50); Selleck "não recusei o Indiana Jones" (Rachael Ray HYItJopLKJI, 00:06-01:08, fonte nova); Freeman teve de recusar o Hobbit e o Jackson esperou 5 meses (J. Ross 0Z4BLt1Vf4w, 01:14-02:15). Reserva: McConaughey recusou 14,5 M (GN TlQ9rPpFfN8, cortes ~67 s).
