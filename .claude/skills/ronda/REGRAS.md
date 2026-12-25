@@ -415,3 +415,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - Todos os clips saem no formato novo C3/L23 (legendas brancas dentro da imagem, série/hook em cima, chip amarelo em baixo). **Nunca** entregar nem carregar um clip com as legendas antigas amarelas.
 - O `prod.py` sozinho gera o formato antigo; o `c3fix.py` é obrigatório depois de cada `prod.py` (incluindo `final`).
 - **Antes de qualquer upload:** `python3 tools/pipeline/scripts/check_c3.py <IDs>` tem de dar OK em todos, e ver um frame a meio de cada clip. Se o c3fix falhar, o clip não sai.
+
+## Atualização 25-12 noite (utilizador)
+- **Contas falsas/burla nos comentários** (ex. "Russell IRA Fanpage" a pedir conversa privada): o utilizador autorizou eliminá-las. A API não apaga comentários de terceiros, só **oculta** (`comment_visibility_update HIDE`) — usar isso, só nos nossos vídeos, só para contas falsas/burla. Feito a 25-12 (comentário 7722872809852420916, vídeo Crowe).
+- **T-DENS/T-VOL:** observação do utilizador — publicar só 3 não parece dar mais views a cada clip; hipótese dele: 5 × 1 h 30 é provavelmente o melhor. Decisão fica para o fim dos testes (Oráculo decide com dados).
+- vidIQ: autorizado gastar créditos em pesquisa de virais (25-12). Saldo 154 (renova 19-01) → orçamento desta ronda de pesquisa ≤ 60.
