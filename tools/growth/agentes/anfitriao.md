@@ -1,6 +1,15 @@
 # Diário — anfitriao
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (rotina da noite de Natal; leitura ~20:44 UTC, respostas ~21:05 UTC)
+- Fiz: li os comentários de 7 vídeos e publiquei 10 respostas em inglês, todas diferentes (sem falhas).
+- Respondi a: Jeff Daniels × Clint 7723036951033234206 ("delivery on point", 14 likes), 7723064564527317774 ("Clint is so cool"), 7723022436548281110 ("I'll drive shotgun"), 7723056726099182350 (pedido: história do Jeff no SNL), 7723105947909030664 (Clint e os cavalos), 7723216649003844358 (espanhol, "último tipo duro"); Kurt Russell 7723033046539191062 (Elvis de 1979), 7723000792551441182 ("GREAT STORY LOVE ELVIS"); Crowe/LOTR 7723023079778304782 ("soft quiet masculinity", 13 likes), 7723129421763232543 ("e se fosse o Frodo?").
+- Não respondi a: Daniels "Not funny", "yah right", "Probably why he killed you" (piada sobre a morte, sensível no tributo), ADN do Clint, francês sem sentido, ~25 só emojis/imagens; Crowe "I call bullshit"/"Bull." (correções), "worst casting", "Thank GOD", "So....EGO", net worth, Matt Damon/Avatar (já anotado 24-12); Dylan "worst concerts"/"Overrated"; Burt × Clint 1 comentário escondido pelo TikTok ("eyebrows").
+- Números: Elton × Rod 0 e Macaulay Culkin 0 comentários (saíram hoje); Jeff Daniels >30 top-level (has_more; ~80% só emojis; top 20 likes em espanhol "El americano impasible"); Kurt Russell 2; Crowe >30 (has_more; ~20 novos desde 24-12); Dylan 8 (nada novo útil); Burt × Clint 1 (escondido).
+- Pedidos do público: explícito 1× = Jeff Daniels e o Saturday Night Live (um seguidor acrescenta "a máscara colada à cara"). Indireto: Kurt Russell como Elvis (filme de 1979) preferido pelo público; Damon/Avatar repetido (3.ª vez).
+- Invulgar: o viral Jeff Daniels é quase todo emojis (riso) e espanhol: alcance fora do UK/EUA. Os 2 clips de hoje (Elton, Culkin) com 0 comentários na noite de Natal. A conta falsa "Russell IRA Fanpage" continua visível no Crowe (não interagir).
+- Passo a fazer: nos tributos ao Clint, não responder a piadas sobre a morte; manter respostas sem promessas aos pedidos ("great suggestion").
+
 ## 2026-12-24 (rotina da noite; leitura ~20:44 UTC, respostas ~21:22 UTC)
 - Fiz: li os comentários de 6 vídeos e publiquei 10 respostas em inglês, todas diferentes (sem falhas).
 - Respondi a: Crowe/LOTR 7722628947574457110 ("great Boromir", 450 likes), 7722771269041685270 ("real heroes know when to step back", 264), 7722825641326330676 (Mikel, 59), 7722833045888287527 (Damon/Avatar), 7722808864072762151 (Sam Worthington effect), 7722748170116350738 (SamanthaMcNabb), 7722676784886842151 (Viggo chegou com filmagens a decorrer), 7722797865559819030 (Gladiator), 7722972819193529094 ("I love this guy"); Dylan × Stones 7722893799580943135 (Black Crowes 40 anos).
