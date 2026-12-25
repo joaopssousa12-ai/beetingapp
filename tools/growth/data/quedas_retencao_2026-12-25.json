@@ -1,0 +1,824 @@
+{
+ "gerado": "2026-12-25 23h UTC",
+ "autor": "Diretor de Arte",
+ "fonte": "TikTok post_list (só leitura), video_view_retention por segundo; legendas .ass de tools/pipeline/prod/work; frames de entrega_ronda35-41 (versão publicada)",
+ "metodo": "Para cada segundo s>=2 (sem os 2 últimos): excesso = queda do clip em s menos a mediana da queda nesse segundo nos 26 clips. Guardam-se os 2 maiores excessos por clip. Excesso <0,02 = ruído (métrica arredondada a 0,01). Clips de 25-12 (Culkin, Elton) com <24 h.",
+ "resumo": {
+  "n_clips": 26,
+  "perda_mediana_1a3s": {
+   ">=10k (n=8)": 0.19,
+   "<3k (n=13)": 0.25
+  },
+  "perda_mediana_3a10s": {
+   ">=10k": 0.19,
+   "<3k": 0.25
+  },
+  "perda_mediana_10a30s": {
+   ">=10k": 0.135,
+   "<3k": 0.12
+  },
+  "leitura": "A diferença está nos primeiros 10 s; depois dos 10 s os fracos perdem o mesmo que os vencedores. As quedas acima da média concentram-se em s2-s8 nos fracos; nos vencedores são ≤0,02 e a meio da história.",
+  "causas_total": {
+   "PREAMBULO_SEM_NOME": 5,
+   "CONFIRMACAO_CURTA": 6,
+   "PLANO_ABERTO": 1,
+   "REMATE_ARRASTADO": 3,
+   "CONTEXTO_LOCAL_DATA": 8,
+   "ANFITRIAO_A_CONTAR": 4,
+   "PREAMBULO_ANFITRIAO_LONGO": 3,
+   "PAUSA_MEIO": 4,
+   "HESITACAO": 2,
+   "INTERRUPCAO_ANFITRIAO": 2
+  },
+  "causas_ate_11s": {
+   "PREAMBULO_SEM_NOME": 5,
+   "CONFIRMACAO_CURTA": 6,
+   "CONTEXTO_LOCAL_DATA": 7,
+   "ANFITRIAO_A_CONTAR": 4,
+   "PREAMBULO_ANFITRIAO_LONGO": 3,
+   "HESITACAO": 2
+  }
+ },
+ "clips": [
+  {
+   "clip": "R39_05",
+   "key": "r39_crowe",
+   "views": 230668,
+   "dur": 74,
+   "r1": 0.88,
+   "r3": 0.75,
+   "r10": 0.64,
+   "quedas": [
+    {
+     "segundo": 51,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "CAUGHT A VIBE / THAT THE STUDIO / WAS MAYBE FORCING",
+     "causa": "PAUSA_MEIO",
+     "no_ecra": "Stern em plano largo do estúdio a meio da explicação"
+    },
+    {
+     "segundo": 72,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "LIKE INTERVIEWS WHERE / PEOPLE ARE POLITE / AND KIND ENOUGH",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.13,
+   "perda_3_10": 0.11,
+   "perda_10_30": 0.12
+  },
+  {
+   "clip": "R40_03",
+   "key": "r40_semi",
+   "views": 123225,
+   "dur": 59,
+   "r1": 0.93,
+   "r3": 0.72,
+   "r10": 0.54,
+   "quedas": [
+    {
+     "segundo": 52,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "WHEEL LIKE THAT. / I LOOK OVER",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    },
+    {
+     "segundo": 47,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "AND ALL OF / A SUDDEN, A / HAND GRABS THE",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.21,
+   "perda_3_10": 0.18,
+   "perda_10_30": 0.12
+  },
+  {
+   "clip": "R37_01",
+   "key": "r37_springsteen",
+   "views": 95300,
+   "dur": 116,
+   "r1": 0.92,
+   "r3": 0.75,
+   "r10": 0.51,
+   "quedas": [
+    {
+     "segundo": 11,
+     "queda": 0.03,
+     "excesso": 0.02,
+     "audio": "AND WE WERE",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "idem"
+    },
+    {
+     "segundo": 10,
+     "queda": 0.04,
+     "excesso": 0.02,
+     "audio": "IT WAS 1975,",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "\"It was 1975, and we were...\" (vencedor: a premissa já estava dita, perda pequena)"
+    }
+   ],
+   "perda_1_3": 0.17,
+   "perda_3_10": 0.24,
+   "perda_10_30": 0.14
+  },
+  {
+   "clip": "R37_03",
+   "key": "r37_joel",
+   "views": 49788,
+   "dur": 61,
+   "r1": 0.88,
+   "r3": 0.72,
+   "r10": 0.53,
+   "quedas": [
+    {
+     "segundo": 58,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "BEFORE THEY'RE GOING / ON. / WE'RE LIKE, THESE / GUYS ARE CRAZY.",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    },
+    {
+     "segundo": 55,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "IN THREE SECONDS. / OH, THIS IS / RIGHT BEFORE WE'RE",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.16,
+   "perda_3_10": 0.19,
+   "perda_10_30": 0.13
+  },
+  {
+   "clip": "R37_04",
+   "key": "r37_ferrell",
+   "views": 28905,
+   "dur": 89,
+   "r1": 0.93,
+   "r3": 0.73,
+   "r10": 0.48,
+   "quedas": [
+    {
+     "segundo": 11,
+     "queda": 0.03,
+     "excesso": 0.02,
+     "audio": "MOMENTS WHERE... / REALLY? / SO I'M, YOU",
+     "causa": "HESITACAO",
+     "no_ecra": "idem"
+    },
+    {
+     "segundo": 10,
+     "queda": 0.04,
+     "excesso": 0.02,
+     "audio": "YEAH, THERE WERE / MOMENTS WHERE... / REALLY? / SO I'M, YOU",
+     "causa": "HESITACAO",
+     "no_ecra": "Ferrell: \"Yeah, there were moments where... Really? So I’m, you...\" — frase partida"
+    }
+   ],
+   "perda_1_3": 0.2,
+   "perda_3_10": 0.25,
+   "perda_10_30": 0.21
+  },
+  {
+   "clip": "R36_03",
+   "key": "r36_kiefer",
+   "views": 12534,
+   "dur": 94,
+   "r1": 0.93,
+   "r3": 0.71,
+   "r10": 0.52,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.15,
+     "excesso": 0.02,
+     "audio": " / AND IN THE / BACK OF THE / BAR, THERE WAS / A TABLE SET",
+     "causa": "PREAMBULO_SEM_NOME",
+     "no_ecra": "Kiefer em grande plano; começa a descrever o bar (\"and in the back of the bar\") sem dizer quem lá estava (MacGowan só depois)"
+    },
+    {
+     "segundo": 89,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "GOT THIS LETTER / TO THIS DAY / BECAUSE IT CHANGED / MY PERSPECTIVE.",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.22,
+   "perda_3_10": 0.19,
+   "perda_10_30": 0.11
+  },
+  {
+   "clip": "R36_04",
+   "key": "r36_wilson",
+   "views": 11638,
+   "dur": 83,
+   "r1": 0.91,
+   "r3": 0.73,
+   "r10": 0.52,
+   "quedas": [
+    {
+     "segundo": 8,
+     "queda": 0.05,
+     "excesso": 0.03,
+     "audio": "A GUN UNDER / HIS PILLOW.",
+     "causa": "ANFITRIAO_A_CONTAR",
+     "no_ecra": "Bill Maher no ecrã a falar (\"a gun under his pillow\") em vez da Ann Wilson"
+    },
+    {
+     "segundo": 33,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "I THOUGHT, WELL, / IN 1980, I",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "\"I thought, well, in 1980, I...\" — salto de época a meio"
+    }
+   ],
+   "perda_1_3": 0.18,
+   "perda_3_10": 0.21,
+   "perda_10_30": 0.26
+  },
+  {
+   "clip": "R40_01",
+   "key": "r40_burt",
+   "views": 11461,
+   "dur": 44,
+   "r1": 0.94,
+   "r3": 0.72,
+   "r10": 0.55,
+   "quedas": [
+    {
+     "segundo": 40,
+     "queda": 0.03,
+     "excesso": 0.03,
+     "audio": "AND YOU CAN",
+     "causa": "PAUSA_MEIO",
+     "no_ecra": "\"and you can...\" — frase de ligação"
+    },
+    {
+     "segundo": 28,
+     "queda": 0.03,
+     "excesso": 0.03,
+     "audio": "WE'RE WALKING TO / HIS TRUCK, YOU / KNOW, AFTERWARDS.",
+     "causa": "PAUSA_MEIO",
+     "no_ecra": "\"We’re walking to his truck, you know, afterwards\" — transição, plano a dois"
+    }
+   ],
+   "perda_1_3": 0.22,
+   "perda_3_10": 0.17,
+   "perda_10_30": 0.16
+  },
+  {
+   "clip": "R39_04",
+   "key": "r39_robinson",
+   "views": 9447,
+   "dur": 83,
+   "r1": 0.92,
+   "r3": 0.71,
+   "r10": 0.5,
+   "quedas": [
+    {
+     "segundo": 77,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "AND HE TURNS / AROUND, AND HE / LOOKS AT THEM,",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    },
+    {
+     "segundo": 68,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "AND THEY'RE WALKING / OFF STAGE. / WE'RE STANDING THERE.",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.21,
+   "perda_3_10": 0.21,
+   "perda_10_30": 0.1
+  },
+  {
+   "clip": "R37_02",
+   "key": "r37_ringo",
+   "views": 7414,
+   "dur": 58,
+   "r1": 0.89,
+   "r3": 0.61,
+   "r10": 0.43,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.17,
+     "excesso": 0.04,
+     "audio": " / THAT WAS THE / WHITE ALBUM. / RIGHT.",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "anfitrião \"That was the White Album.\" + \"Right.\" — sem pergunta nem promessa"
+    },
+    {
+     "segundo": 3,
+     "queda": 0.11,
+     "excesso": 0.025,
+     "audio": "RIGHT. / THAT'S WHERE YOU",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "\"Right. That’s where you...\" continua o preâmbulo"
+    }
+   ],
+   "perda_1_3": 0.28,
+   "perda_3_10": 0.18,
+   "perda_10_30": 0.12
+  },
+  {
+   "clip": "R39_02",
+   "key": "r39_russell",
+   "views": 6406,
+   "dur": 60,
+   "r1": 0.9,
+   "r3": 0.73,
+   "r10": 0.36,
+   "quedas": [
+    {
+     "segundo": 5,
+     "queda": 0.09,
+     "excesso": 0.045,
+     "audio": "THE REAL ELVIS. / YEAH, IT WAS / '62, SOMETHING LIKE",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "\"It was ’62, something like that\" em plano aberto (Norton + convidados)"
+    },
+    {
+     "segundo": 8,
+     "queda": 0.04,
+     "excesso": 0.02,
+     "audio": "WORLD'S FAIR AND / I WAS 10 / YEARS OLD, AND",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "\"World’s Fair and I was 10 years old\""
+    }
+   ],
+   "perda_1_3": 0.17,
+   "perda_3_10": 0.37,
+   "perda_10_30": 0.15
+  },
+  {
+   "clip": "R38_01",
+   "key": "r38_scorsese",
+   "views": 5338,
+   "dur": 46,
+   "r1": 0.9,
+   "r3": 0.71,
+   "r10": 0.47,
+   "quedas": [
+    {
+     "segundo": 43,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "THAT WASN'T IN",
+     "causa": "REMATE_ARRASTADO",
+     "no_ecra": "\"That wasn’t in...\" — explicação depois do remate"
+    },
+    {
+     "segundo": 17,
+     "queda": 0.03,
+     "excesso": 0.02,
+     "audio": "WE WERE IN / SUCH TROUBLE.",
+     "causa": "PAUSA_MEIO",
+     "no_ecra": "\"We were in such trouble.\" frase de transição"
+    }
+   ],
+   "perda_1_3": 0.19,
+   "perda_3_10": 0.24,
+   "perda_10_30": 0.2
+  },
+  {
+   "clip": "R36_02",
+   "key": "r36_daltrey",
+   "views": 3154,
+   "dur": 94,
+   "r1": 0.9,
+   "r3": 0.72,
+   "r10": 0.39,
+   "quedas": [
+    {
+     "segundo": 5,
+     "queda": 0.1,
+     "excesso": 0.055,
+     "audio": "DONE BY A / PYROTECHNIC GUY. / RIGHT. / AND WHEN WE",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "idem, \"Right. And when we...\""
+    },
+    {
+     "segundo": 4,
+     "queda": 0.11,
+     "excesso": 0.05,
+     "audio": "THE BASS DRUM? / IT WAS ALL / DONE BY A / PYROTECHNIC GUY. / RIGHT.",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "\"it was all done by a pyrotechnic guy.\" \"Right.\" — pormenor técnico + aceno"
+    }
+   ],
+   "perda_1_3": 0.18,
+   "perda_3_10": 0.33,
+   "perda_10_30": 0.08
+  },
+  {
+   "clip": "R38_03",
+   "key": "r38_dolly",
+   "views": 2753,
+   "dur": 77,
+   "r1": 0.91,
+   "r3": 0.61,
+   "r10": 0.39,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.19,
+     "excesso": 0.06,
+     "audio": " / ELVIS PRESLEY, WHO, / OF COURSE, YOU",
+     "causa": "PREAMBULO_ANFITRIAO_LONGO",
+     "no_ecra": "Stern: \"Elvis Presley, who, of course, you idolized, I’m sure\" + lower-third \"NOVEMBER 15, 2023\" da fonte"
+    },
+    {
+     "segundo": 3,
+     "queda": 0.11,
+     "excesso": 0.025,
+     "audio": "ELVIS PRESLEY, WHO, / OF COURSE, YOU / IDOLIZED, I'M SURE.",
+     "causa": "PREAMBULO_ANFITRIAO_LONGO",
+     "no_ecra": "idem + data da fonte no ecrã"
+    }
+   ],
+   "perda_1_3": 0.3,
+   "perda_3_10": 0.22,
+   "perda_10_30": 0.15
+  },
+  {
+   "clip": "R35_01",
+   "key": "r35_hardy",
+   "views": 1730,
+   "dur": 50,
+   "r1": 0.9,
+   "r3": 0.67,
+   "r10": 0.47,
+   "quedas": [
+    {
+     "segundo": 38,
+     "queda": 0.05,
+     "excesso": 0.05,
+     "audio": "HOW LONG AGO / WAS THAT YOU / HAD? / THE CARS WERE...",
+     "causa": "INTERRUPCAO_ANFITRIAO",
+     "no_ecra": "Ross interrompe: \"How long ago was that you had? The cars were...\" — sobreposição confusa"
+    },
+    {
+     "segundo": 39,
+     "queda": 0.03,
+     "excesso": 0.03,
+     "audio": "HOW LONG AGO / WAS THAT YOU / HAD? / THE CARS WERE... / THAT WAS ONE",
+     "causa": "INTERRUPCAO_ANFITRIAO",
+     "no_ecra": "idem"
+    }
+   ],
+   "perda_1_3": 0.23,
+   "perda_3_10": 0.2,
+   "perda_10_30": 0.2
+  },
+  {
+   "clip": "R35_03",
+   "key": "r35_jackman",
+   "views": 1701,
+   "dur": 93,
+   "r1": 0.93,
+   "r3": 0.74,
+   "r10": 0.44,
+   "quedas": [
+    {
+     "segundo": 5,
+     "queda": 0.09,
+     "excesso": 0.045,
+     "audio": "ROLE OF WOLVERINE.",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "Jackman: \"role of Wolverine... auditioned, I got the part\" — história de fundo antes da alfândega; plano aberto com Fallon"
+    },
+    {
+     "segundo": 6,
+     "queda": 0.07,
+     "excesso": 0.03,
+     "audio": "AUDITIONED I GOT / THE PART.",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "idem"
+    }
+   ],
+   "perda_1_3": 0.19,
+   "perda_3_10": 0.3,
+   "perda_10_30": 0.1
+  },
+  {
+   "clip": "R37_05",
+   "key": "r37_may",
+   "views": 1568,
+   "dur": 34,
+   "r1": 0.9,
+   "r3": 0.68,
+   "r10": 0.42,
+   "quedas": [
+    {
+     "segundo": 5,
+     "queda": 0.07,
+     "excesso": 0.025,
+     "audio": "OH, YEAH. / DO YOU RECALL / THE FIRST ENCOUNTERS",
+     "causa": "PREAMBULO_ANFITRIAO_LONGO",
+     "no_ecra": "anfitrião: \"Oh yeah. Do you recall the first encounters...\" — 2.ª pergunta antes da história"
+    },
+    {
+     "segundo": 24,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "ENOUGH, IT HAPPENED. / AND DID HE / HAVE A DISTINCTIVE / LOOK ABOUT HIM?",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.22,
+   "perda_3_10": 0.26,
+   "perda_10_30": 0.16
+  },
+  {
+   "clip": "R36_01",
+   "key": "r36_mccoist",
+   "views": 1226,
+   "dur": 103,
+   "r1": 0.93,
+   "r3": 0.68,
+   "r10": 0.43,
+   "quedas": [
+    {
+     "segundo": 3,
+     "queda": 0.11,
+     "excesso": 0.025,
+     "audio": "MORNING BANG ON / 9 O'CLOCK FOR / TRAINING AT 10",
+     "causa": "PREAMBULO_SEM_NOME",
+     "no_ecra": "McCoist: \"he used to be in every morning at 9\" — o \"he\" (Gazza) não é nomeado"
+    },
+    {
+     "segundo": 79,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "CAR I CAN'T / EVEN GET RID / OF IT. / HE SAYS I'M",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.25,
+   "perda_3_10": 0.25,
+   "perda_10_30": 0.15
+  },
+  {
+   "clip": "R35_05",
+   "key": "r35_cavill",
+   "views": 674,
+   "dur": 88,
+   "r1": 0.91,
+   "r3": 0.67,
+   "r10": 0.38,
+   "quedas": [
+    {
+     "segundo": 83,
+     "queda": 0.03,
+     "excesso": 0.03,
+     "audio": "EDUCATION. / AND THE NEXT / ONE I BOUGHT / MY OTHER SISTER",
+     "causa": "REMATE_ARRASTADO",
+     "no_ecra": "lista \"and the next one I bought my other sister...\" — clip de 88 s sem remate novo"
+    },
+    {
+     "segundo": 5,
+     "queda": 0.07,
+     "excesso": 0.025,
+     "audio": "YOU GOT YOUR / FIRST KIND OF / BIG PAYCHECK WITH / YOUR DAD OH,",
+     "causa": "ANFITRIAO_A_CONTAR",
+     "no_ecra": "Graham Norton no ecrã a explicar a história do Cavill (\"kind of big paycheck with your dad\")"
+    }
+   ],
+   "perda_1_3": 0.24,
+   "perda_3_10": 0.29,
+   "perda_10_30": 0.12
+  },
+  {
+   "clip": "R35_04",
+   "key": "r35_crowe",
+   "views": 654,
+   "dur": 44,
+   "r1": 0.93,
+   "r3": 0.68,
+   "r10": 0.45,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.16,
+     "excesso": 0.03,
+     "audio": " / IT STARTED WITH / THE LITTLE ONE / SAYING ALL HIS",
+     "causa": "PREAMBULO_SEM_NOME",
+     "no_ecra": "foto de família de arquivo; \"it started with the little one...\" sem gancho"
+    },
+    {
+     "segundo": 40,
+     "queda": 0.01,
+     "excesso": 0.01,
+     "audio": "HE WAS YELLING, / AND THEN HE / LOST A DOG,",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.25,
+   "perda_3_10": 0.23,
+   "perda_10_30": 0.08
+  },
+  {
+   "clip": "R39_03",
+   "key": "r39_carvey",
+   "views": 441,
+   "dur": 54,
+   "r1": 0.93,
+   "r3": 0.73,
+   "r10": 0.43,
+   "quedas": [
+    {
+     "segundo": 42,
+     "queda": 0.03,
+     "excesso": 0.03,
+     "audio": "AND HE JUST / WALKED UP.",
+     "causa": "PLANO_ABERTO",
+     "no_ecra": "plano muito aberto do Carvey a andar no palco (encenação), sem cara"
+    },
+    {
+     "segundo": 45,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "IT WAS JUST / SO GREAT.",
+     "causa": "REMATE_ARRASTADO",
+     "no_ecra": "\"It was just so great.\" depois do remate"
+    }
+   ],
+   "perda_1_3": 0.2,
+   "perda_3_10": 0.3,
+   "perda_10_30": 0.14
+  },
+  {
+   "clip": "R38_04",
+   "key": "r38_elton",
+   "views": 419,
+   "dur": 69,
+   "r1": 0.94,
+   "r3": 0.68,
+   "r10": 0.43,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.17,
+     "excesso": 0.04,
+     "audio": " / ROD STEWART AND / I WERE ALWAYS / SO MUCH FUN",
+     "causa": "PREAMBULO_SEM_NOME",
+     "no_ecra": "Elton em plano aberto: \"Rod Stewart and I were always so much fun together\" = relação, sem acontecimento; logótipo BBC"
+    },
+    {
+     "segundo": 67,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "AND 30 SECONDS.",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.26,
+   "perda_3_10": 0.25,
+   "perda_10_30": 0.12
+  },
+  {
+   "clip": "R38_05",
+   "key": "r38_moody",
+   "views": 350,
+   "dur": 77,
+   "r1": 0.9,
+   "r3": 0.53,
+   "r10": 0.37,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.24,
+     "excesso": 0.11,
+     "audio": " / SO CAPTAIN MOODY / CAME ONTO THE / PA SYSTEM AND / HE ANNOUNCED: GOOD / EVENING, LADIES AND",
+     "causa": "ANFITRIAO_A_CONTAR",
+     "no_ecra": "Sandi Toksvig (não a lenda) a ler o anúncio do PA; o protagonista só aparece mais tarde"
+    },
+    {
+     "segundo": 3,
+     "queda": 0.13,
+     "excesso": 0.045,
+     "audio": "CAME ONTO THE / PA SYSTEM AND / HE ANNOUNCED: GOOD / EVENING, LADIES AND / GENTLEMEN.",
+     "causa": "ANFITRIAO_A_CONTAR",
+     "no_ecra": "continua a anfitriã a ler \"good evening ladies and gentlemen\""
+    }
+   ],
+   "perda_1_3": 0.37,
+   "perda_3_10": 0.16,
+   "perda_10_30": 0.1
+  },
+  {
+   "clip": "R35_02",
+   "key": "r35_statham",
+   "views": 347,
+   "dur": 78,
+   "r1": 0.9,
+   "r3": 0.63,
+   "r10": 0.33,
+   "quedas": [
+    {
+     "segundo": 3,
+     "queda": 0.16,
+     "excesso": 0.075,
+     "audio": "DIED IN THIS / FILM. / YEAH, I GOT / A CLOSE SHAVE. / I MEAN, WE / WAS FILMING ON",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "\"Yeah, I got a close shave. I mean, we was filming on...\" — resposta morna à pergunta"
+    },
+    {
+     "segundo": 7,
+     "queda": 0.07,
+     "excesso": 0.04,
+     "audio": "THE EDGE OF / THE DOCK ON / THE EDGE OF / THE BLACK SEA / IN BULGARIA,",
+     "causa": "CONTEXTO_LOCAL_DATA",
+     "no_ecra": "\"the edge of the dock on the edge of the Black Sea in Bulgaria\" — geografia antes da ação"
+    }
+   ],
+   "perda_1_3": 0.27,
+   "perda_3_10": 0.3,
+   "perda_10_30": 0.09
+  },
+  {
+   "clip": "R38_02",
+   "key": "r38_culkin",
+   "views": 266,
+   "dur": 69,
+   "r1": 0.86,
+   "r3": 0.64,
+   "r10": 0.4,
+   "quedas": [
+    {
+     "segundo": 3,
+     "queda": 0.12,
+     "excesso": 0.035,
+     "audio": "SHOT HOME ALONE? / I WAS NINE. / IT WAS LIKE / THE LAST DAY",
+     "causa": "CONFIRMACAO_CURTA",
+     "no_ecra": "\"I was nine. It was like the last day of work\" — plano aberto com Kimmel; resposta factual"
+    },
+    {
+     "segundo": 59,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "THERE. / OH, FOR REAL? / IS THAT REALLY / A JOE PESCI",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.22,
+   "perda_3_10": 0.24,
+   "perda_10_30": 0.07
+  },
+  {
+   "clip": "R36_05",
+   "key": "r36_douglas",
+   "views": 207,
+   "dur": 67,
+   "r1": 0.9,
+   "r3": 0.63,
+   "r10": 0.41,
+   "quedas": [
+    {
+     "segundo": 2,
+     "queda": 0.17,
+     "excesso": 0.04,
+     "audio": " / I REMEMBER SNEAKING / INTO A STUDIO / WHEN I NEEDED",
+     "causa": "PREAMBULO_SEM_NOME",
+     "no_ecra": "Douglas a meio de frase \"I remember sneaking into a studio\" sem nome nem acontecimento"
+    },
+    {
+     "segundo": 58,
+     "queda": 0.02,
+     "excesso": 0.02,
+     "audio": "IT'S DISTRACTING OF / COURSE YOU'RE TRYING / TO EITHER GET",
+     "causa": "RUIDO",
+     "no_ecra": "queda ≤1-2 p.p. (métrica arredondada a 0,01), sem significado"
+    }
+   ],
+   "perda_1_3": 0.27,
+   "perda_3_10": 0.22,
+   "perda_10_30": 0.12
+  }
+ ]
+}
