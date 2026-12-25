@@ -1,0 +1,21 @@
+{
+ "read_at": "2026-12-25T13:14:14Z",
+ "followers": 1258,
+ "total_likes": 52106,
+ "note": "followers lidos 25-12; audience_activity at\u00e9 23-12 (24-12 vazio)",
+ "audience": {
+  "ages": {
+   "18-24": 0.024,
+   "25-34": 0.064,
+   "35-44": 0.136,
+   "45-54": 0.28,
+   "55+": 0.496
+  },
+  "countries": {
+   "GB": 0.428,
+   "US": 0.148,
+   "IE": 0.06
+  },
+  "male": 0.77
+ }
+}
