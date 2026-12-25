@@ -2,6 +2,13 @@
 - 2026-12-23 [Maestro → Radar] Content Rewards (contentrewards.com/c/discover, público sem login): 1×/semana (domingo) ver se há campanha de talk show/podcast com LENDAS (UK/US) e que pague views do Reino Unido. 23-12: nenhuma encaixa (Lutnick/Tucker = política e só paga views EUA/Canadá; resto streamers/filmes). Só propor ao utilizador; aderir só com aprovação, campanha a campanha.
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (manhã)
+- Fiz: 5 pesquisas YouTube API (Graham Norton, Howard Stern, Conan O'Brien, Late Late Show RTÉ, Jonathan Ross; `after=` 5 dias, viewCount, views/dia; precisa de YT_API_STATE no env, como no contexto) + 1 WebSearch (Eastwood). Aprendizagem: 2 WebSearch.
+- Encontrei: Eastwood morreu 22-12 (AP/ABC) → o [PENDENTE] de 23-12 era real; shorts de reação Schwarzenegger 121 k / Costner 53 k. Gordie Howe × Gretzky 380 k em 2 d; Daniels × Carrey 125 k em 0,8 d; Jack Black GN 3,39 M em 2,7 d (era 61 k a 23-12). JSON: /tmp/claude-0/s/026715669720/scratchpad/radar_2026-12-25.json.
+- Funcionou: nomes de programas dão os shorts de fãs que estão a explodir com clips desses programas (bom sinal do tema, a fonte original procura-se depois). Falhou: 'Late Late Show RTÉ' quase vazio na semana de Natal; 'Jonathan Ross' traz Catchphrase e homónimos.
+- Aprendizagem: peso da pesquisa no FYP (terceiros) → T-BUSCA proposto; 55–64 MAU UK +16% num ano (Fast Company, via resumo) — confirma o público.
+- Diferente da próxima vez: ao ver um 'Remembering X / RIP' oficial, verificar de novo 24 h depois (a 23-12 a notícia ainda não tinha saído); trocar 'Late Late Show RTÉ' por 'SmartLess' ou 'Club Random'.
+
 ## 2026-12-23 (manhã)
 - Fiz: 6 pesquisas YouTube API (nomes de programas: Graham Norton, Late Late Show, Howard Stern, Jonathan Ross; + "Elvis story", "Christmas talk show story"; ordem por views/dia no script; quota 6 search + 2 general). O filtro de data falhou (o parâmetro é `after=`, não `publishedAfter`) → vieram vídeos antigos misturados, filtrei por idade à mão. 1 WebSearch de verificação (Eastwood) + 3 de aprendizagem + 2 WebFetch.
 - Encontrei: Letterman oficial "Remembering Clint Eastwood… Rest in peace" 6 961 em ~2,5 h — mas SEM notícia de morte na WebSearch (só reforma jun-2026 e boato falso) → [PENDENTE]; Jack Black GN 61 k em 14 h; WILTY David Mitchell Natal 488 k em 2 dias; Tarantino/Stern 220 k em 4 dias. JSON: /tmp/claude-0/s/026715669720/scratchpad/radar_2026-12-23.json.
