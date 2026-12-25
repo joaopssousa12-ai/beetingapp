@@ -2,6 +2,14 @@
 - 2026-12-23 [Maestro → Embaixador] Decisão do utilizador: patrocínios começam aos ~5 000 seguidores (media kit + contactos + rascunhos no Gmail do utilizador, envio só com aprovação de cada email). Até lá, só preparar em silêncio a lista de marcas/agências e o modelo do media kit.
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (noite, 2.ª vaga: Amazon UK, livros, Content Rewards, marcas)
+- **Fiz:** li as fontes oficiais da Amazon UK (acordo, políticas, comissões), a ASA/CMA, as páginas públicas do Content Rewards e 8 marcas; confirmei 13 livros na web. Media kit §5–§9 com a análise Amazon, 25 livros, o rascunho da página de links, as campanhas, as 8 marcas e o email modelo.
+- **Números:** visitas ao perfil 18–24-12 = 3 662 (~520/dia); bio_link_clicks 0 (sem link). Amazon UK: livros/Kindle/Audible 5%. Cenários: ~€11 / €33 / €88 por mês (+ ~€110 com Audible se o bónus for ~£5).
+- **Funcionou:** o acordo UK prevê associados estabelecidos no LU (IVA) e aceita redes sociais como "Site". Content Rewards abre sem login.
+- **Falhou:** a regra dos 3 em 180 dias só apareceu em texto da Amazon EUA; Content Rewards: 0 campanhas compatíveis; sem página de parcerias encontrada para Christopher Ward, Talking Pictures TV e PRH UK.
+- **Corrigi:** livros na Amazon UK estão a 5%, não a 3,5–4,5%. TikTok One retirado: não existe para nós, não voltar a propor.
+- **Próxima vez:** se o utilizador aprovar a conta Associates e a página de links, montar a página com os ASIN e medir cliques; rever o Content Rewards uma vez por semana.
+
 ## 2026-12-25 (noite, pesquisa de monetização)
 - **Fiz:** 14 pesquisas web + leitura da API (só leitura, 22:00 UTC). Media kit passou a v1 e ganhou o "Plano de monetização" (fontes de receita, marcos, 20 alvos, direitos) em `tools/growth/media_kit.md`.
 - **Números:** 1 269 seg., 186 vídeos, 52 513 gostos; 1 903 953 views/30 d; 1 259 572 em 18–24-12; mediana 6 910 (16 vídeos ≥24 h; era ~970 a 21-12); envolvimento 3,3% (era 1,4%). Público 78% 45+, 77% homens, UK 42,8%, US 14,8%, IE 6,0%.
