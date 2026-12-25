@@ -420,3 +420,13 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **Contas falsas/burla nos comentários** (ex. "Russell IRA Fanpage" a pedir conversa privada): o utilizador autorizou eliminá-las. A API não apaga comentários de terceiros, só **oculta** (`comment_visibility_update HIDE`) — usar isso, só nos nossos vídeos, só para contas falsas/burla. Feito a 25-12 (comentário 7722872809852420916, vídeo Crowe).
 - **T-DENS/T-VOL:** observação do utilizador — publicar só 3 não parece dar mais views a cada clip; hipótese dele: 5 × 1 h 30 é provavelmente o melhor. Decisão fica para o fim dos testes (Oráculo decide com dados).
 - vidIQ: autorizado gastar créditos em pesquisa de virais (25-12). Saldo 154 (renova 19-01) → orçamento desta ronda de pesquisa ≤ 60.
+
+## Atualização 25-12 (utilizador, 22:50 UTC): decisões depois da pesquisa da equipa
+- **5 clips** nas noites em que houver 5 histórias boas; se não houver, os Caçadores continuam a pesquisar até as encontrar. O número por defeito (4 ou 5) e o espaçamento só se fecham **no fim dos testes** (T-DENS).
+- **Meta de qualidade:** cada clip deve apontar para ≥5k/10k views; reduzir ao máximo os clips de 200–300 views. Analisar sempre porquê os virais funcionaram e aplicar o que se aprende.
+- **Pesquisa muito mais larga:** todas as plataformas, talk shows e podcasts possíveis (sem scraping nem yt-dlp), não só as fontes habituais.
+- **Público (idade e país):** um agente acompanha sempre a evolução. Responsável: Anfitrião, com leitura semanal; o Oráculo usa o resultado.
+- **TikTok One: NÃO temos acesso no Luxemburgo. Não voltar a propor nem pedir "Check eligibility".**
+- **Content Rewards:** já falado. Ir vendo a página e só trazer campanhas que façam sentido para nós (cada campanha precisa de aprovação).
+- **Aprovado explorar:** afiliados Amazon UK (autobiografias das lendas) e a lista de 20 marcas. Contas, links na bio e contactos continuam a precisar de aprovação.
+- **Instagram Reels: aprovado** publicar os mesmos clips do TikTok (a conta pode estar meio restrita: testar e ver se funciona).
