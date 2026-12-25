@@ -1,6 +1,12 @@
 # Diário — oraculo
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (manhã, Natal)
+- Fiz: leitura MCP só de leitura (20 vídeos + contas diárias 12–23-12) guardada em data/social_video_list_2026-12-25.json e data/social_account_2026-12-25.json; score.py train + rank; hourly.py; resíduos; T-HORA, T-DENS, T-VOL; backlog: 5 histórias R42 → "feito R42 (agendado 27-12)"; LEARNINGS (linhas ML, T-HORA, T-DENS).
+- Encontrei: 1 258 seguidores. ML R² CV 0,44 / top 20% 70% (n=153), sobe face a 0,42/66%. Com a leitura de 24-12 (rótulos curtos) dava 0,42/63% → o aviso do diário de 23-12 funcionou: a queda era dados. T-HORA 17h +0,67 (n=4) vs 19–23h −0,03 (n=27). T-DENS 4×2 h: +0,31 e −0,10; sem canibalização. T-VOL: taxa de clips ≥5 k 24% (≥7 clips/dia, n=41) vs 53% (≤5/dia, n=34); views diárias da conta seguem a tendência, não o nº de clips.
+- Falhou/limites: contas diárias de 24-12 sem dados (latência TikTok) [PENDENTE]; o T-VOL compara períodos diferentes (as histórias melhoraram ao mesmo tempo que o volume desceu) → não é causal. O rank continua a pôr a 2.ª Douglas/Club Random no topo (o modelo não sabe que a 1.ª falhou).
+- Fazer diferente: antes de treinar, se a leitura mais recente tiver rótulos curtos, fazer uma leitura MCP nova com captions completas (é grátis e só leitura). Ler o Selleck (17h) às 48 h (29-12 17:00Z) para fechar o T-HORA com n=5.
+
 ## 2026-12-23 (manhã)
 - Fiz: score.py train + rank; hourly.py (leituras 22-12 18–23Z); ledger.py; resíduos T-ESP e T-VIDIQ; backlog: 4 histórias R37 "em produção" → "feito R37"; estado de T-ESP/T-VIDIQ na tabela do LEARNINGS.
 - Encontrei: 972 seguidores (09:48Z; 755 a 21-12 → +217 em 2 dias). Springsteen×Elvis 71,8 k (+73 seg., 48 s médio, 30% completo), Joel SNL 38,2 k (+27 seg.), Scorsese 4,3 k em 11 h, Ringo 3,6 k/14 h, May 1,0 k/13 h, Cavill 509 (fraco), Koepcke 129 (8,3 s).

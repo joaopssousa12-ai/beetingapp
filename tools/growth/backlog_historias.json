@@ -1204,7 +1204,7 @@
   "confianca": "alta",
   "faixa": "musica_desporto",
   "serie": "ROCK & ROLL TALES",
-  "estado": "por fazer",
+  "estado": "feito R42 (agendado 27-12 21:30 PT)",
   "adicionado": "2026-12-21 Caçador (backlog 22–23-12)",
   "link": "https://www.youtube.com/watch?v=FYuZd2dxGUo",
   "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r42_FYuZd2dxGUo.mp4",
@@ -1633,7 +1633,7 @@
   "novo_programa": false,
   "confianca": "media-alta",
   "faixa": "podcasts R42 / THE ROLE THEY TURNED DOWN",
-  "estado": "validado R42 (1080p, transcrito)"
+  "estado": "feito R42 (agendado 27-12 23:00 PT)"
  },
  {
   "pessoa": "Ian McKellen (on Richard Harris / Dumbledore)",
@@ -1807,7 +1807,7 @@
   "confianca": "alta",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador talk shows UK 24-12 (R42)",
-  "estado": "por fazer"
+  "estado": "feito R42 (agendado 27-12 20:00 PT)"
  },
  {
   "pessoa": "Tom Selleck (Indiana Jones / Harrison Ford)",
@@ -1833,7 +1833,7 @@
   "confianca": "alta",
   "direitos": "DIREITOS POR VERIFICAR",
   "fonte": "Caçador talk shows UK 24-12 (R42)",
-  "estado": "por fazer"
+  "estado": "feito R42 (agendado 27-12 17:00 PT)"
  },
  {
   "pessoa": "Matthew McConaughey (turned down $14.5M)",
@@ -1882,7 +1882,7 @@
   "novo_programa": false,
   "confianca": "alta",
   "direitos": "DIREITOS POR VERIFICAR",
-  "estado": "por fazer",
+  "estado": "feito R42 (agendado 27-12 18:30 PT)",
   "validado": "HD 1080p, horizontal, sem legendas gravadas, logo BBC pequeno"
  },
  {
