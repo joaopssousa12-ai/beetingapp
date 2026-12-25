@@ -1,3 +1,41 @@
+# Porquê dos virais + público EUA, 25-12-2026 (Radar, 2.ª vaga)
+
+**Método:** 12 virais. Os 6 nossos com ≥49 k têm o texto dos primeiros e dos últimos 8 s tirado das legendas (`tools/pipeline/prod/caps/*.tsv`) e os comentários mais votados (TikTok API, grátis). Dos 6 de fora, 2 foram vistos com o vidIQ watch_shortform (20 cr), 2 tiveram os comentários lidos (10 cr) e 2 usam os dados de gancho do outlier_search de 25-12. Comparei com 6 flops nossos (<400 views) que também eram lenda × lenda. **30 créditos** (saldo 104 → 74).
+
+## Os 12 virais, segundo a segundo
+| Clip | Views | 1.ª frase (0–3 s) | Quando entra o nome | Tensão | Remate (fim) | Comentário mais votado |
+|---|---|---|---|---|---|---|
+| Hardy × Bale (Bane) | 351 k, 59 s, 38% até ao fim | "But when I saw him first time... trying on the Bane outfit" | Bane aos 3 s, Bale aos ~40 s | Ele sente-se imparável no fato | "...Christian Bale or Batman." (última palavra) | "Christian Bale best Batman no argument." 781 likes, 16 respostas |
+| Crowe × LOTR (Stern) | 231 k, 74 s, 32% | "Was it Lord of the Rings you turned down?" | LOTR ao 1 s | 10% da receita = 100 M$ | "...polite enough to add shit up for me." | "real heroes know when to step back" 774; "he would have been a great Boromir" 631 |
+| Daniels × Eastwood (camião) | 123 k, 59 s, 35% | "Can you tell me a story about Clint Eastwood?" | Clint ao 1 s | Camião vem direto a eles | "Clint... he says, That was close." | Riso/espanhol (alcance global), 20 likes |
+| Springsteen × Elvis (Graceland) | 95 k, 117 s, 30% | "Is the story about Graceland true?... when Elvis was still alive" | Elvis aos 0–5 s | Salta o muro às 3 da manhã | "That's as close as I ever got to Elvis Presley." | "the guide told us this story at Graceland, we didn't believe him" 44 |
+| Hoskins × De Niro (Capone) | 59 k, 72 s, 31% | "I got sent the script of The Untouchables..." | Untouchables/De Palma aos 3 s | Perde o papel para o De Niro | Cheque de 200 mil $: "any films you don't want me to be in, I'm there for you" | "The Long Good Friday is proof he would have made a great Capone. RIP" 86 |
+| Joel × Murray/Chase (SNL) | 50 k, 62 s, 30% | "...when Chevy Chase and Bill Murray got into a fight. Yes. A physical fist fight." | 2 nomes aos 3 s | Murro segundos antes do direto | "These people are nuts." | "Bill knew back then Chevy was an A-hole" |
+| Foxx × Waltz (IG contextclub, JRE #1708) | 4,6 M, 27 s | "Sometimes he wouldn't even know his lines." | Waltz na imagem ao 1 s, Leo aos 6 s, Tarantino aos 17 s | "Is he high?" - Leo: "Watch." | "I don't need all of the lines... I need THE line." Corta logo a seguir (0:26) | — |
+| Billy Boyd × Bloom (IG, Awesome Con) | 4,4 M, 55 s | Cena do filme: "Lembas. Elvish waybread." | Bloom aos 20 s | Bloom: "parece um anúncio" | Imitação de infomercial aos 41–49 s; corta a meio da frase | — |
+| Campbell × Rooney 14 anos (TikTok Scarfside) | 659 k, 275 s | Texto: "KEVIN CAMPBELL ON 14-YEAR-OLD ROONEY, WHAT THE F***" | Os 2 nomes no texto ao 0 s | Pensou que era filho de um funcionário | Desafio da barra | Debate: "Wazza underrated as an England icon" 1,4 k likes, 18 resp.; "Rayne Wooney?" 1,3 k; "If Rooney was more selfish... Messi and Ronaldo" 664, 36 resp. |
+| Caine, nome artístico (TikTok C4 News) | 2,7 M, 61 s | Texto: "Sir Michael Caine on inventing his stage name" | Nome ao 0 s | Precisa de um nome em 5 min | "I looked around the room... and I saw it": The Caine Mutiny (+ piada final com 101 Dálmatas) | Factos e debate: "93 is a great age but I'm gutted" 14,5 k; "Mickelwhites na Muppet Christmas Carol" 11,8 k; "David Tennant também" 5 k, 42 resp. |
+| Paxton × sopa do Titanic (IG) | 2,8 M | Larry King: "Did you eat any of the... clam chowder..." | Titanic no texto ao 0 s | Equipa drogada | Ninguém sabe quem foi + pergunta na caption "Who do you think spiked...?" | — |
+| Caine × O'Toole (IG) | 231 k, 935× | Caine já a meio da história | Caine ao 0 s | Acordam sem saber onde | — | — |
+
+## O que os virais têm e os flops não
+Comparação com 6 flops lenda × lenda: Clooney × Pitt 273 views (94 s, 10,7 s vistos em média, 2,4% até ao fim), Stamos × Sinatra 289 (100 s, 7%), Culkin × Pesci 266 (70 s), Statham × Stallone 347 (78 s), Moody 350, Hopkins 371.
+1. **A premissa extraordinária com um nome ou objeto icónico está nos primeiros 3–5 s** em 12/12 virais (Bane, LOTR, Clint, Graceland, Untouchables, "fist fight"). Nos flops, a abertura é preâmbulo ou emoção ("My father was my hero" - Stamos), uma pergunta sem risco ("How old were you?" - Culkin) ou uma frase vaga ("I've done some terrible things to Brad" - Clooney). **O sinal disto: tempo médio visto de 31–48 s nos virais vs 10–26 s nos flops.**
+2. **O remate é a última frase**, uma citação curta e repetível ("That was close", "I need THE line", "Christian Bale or Batman"). Em 4 dos 6 flops o fim arrasta-se com conversa do apresentador ("We are so privileged...", "How...").
+3. **O tema dá ao público um veredicto para escrever** ("best Batman", "great Boromir", "Long Good Friday prova", "Rooney underrated", "Chevy was an A-hole"). Os comentários mais votados são OPINIÕES sobre o filme ou o jogador, não sobre a história. Os flops têm temas sem debate (comoção, curiosidade).
+4. **Um papel ou obra icónica no centro** (Batman, LOTR, Dirty Harry, Untouchables, SNL, Titanic, Django). Nos flops, a obra é secundária ou não existe (bumper sticker, festa, voo).
+5. **Duração:** os virais com 117 s (Springsteen) e 275 s (Campbell) existem, mas só com a premissa nos 3 s. Os flops têm 70–100 s e perdem 70–90% antes dos 25 s. O problema é a abertura, não a duração (confirma o Crítico).
+6. **Nos clips de fora, o texto no ecrã nomeia os 2 e diz a premissa** ("KEVIN CAMPBELL ON 14-YEAR-OLD ROONEY") e o corte acontece logo depois do remate (Foxx 0:26).
+
+**Regra proposta [HIPÓTESE] (checklist de pré-publicação, para o Crítico/Oráculo):** (a) nos 3 s iniciais tem de se ouvir ou ler o nome + a obra icónica + a coisa invulgar; (b) a última palavra do clip é o remate (cortar tudo o que vem a seguir); (c) a caption pede um veredicto ("Best Batman ever?", "Would you have said no?"). Um clip que falha (a) não sai, mesmo sendo lenda × lenda.
+
+## Público EUA (dados de hoje)
+- Países dos seguidores (API, 22–24-12): **GB 42,8%** (era 52,3% a 21-12 e 53,8% a 15-12), **US 14,8%** (era 1,1% a 21-12), IE 6,0%, NL 1,7%, DE 1,5%, FR 1,5%, CA 0,9%, outros 27%. Idades: 55+ 49,6% (era 56%), 45–54 28%, 35–44 13,6%. **O utilizador tem razão: os EUA passaram de 1% para 15% numa semana.** É compatível com os virais americanos (Crowe/LOTR no Stern, Daniels × Eastwood, Springsteen × Elvis, Joel × SNL).
+- **Temas que rendem nos dois países** (os nossos virais + outliers de 30 dias): Elvis, Eastwood/westerns, Batman, LOTR, Titanic, SNL/comédia americana dos 70–80, Stern, Sinatra/Rat Pack, Beatles/Stones/Springsteen, Tarantino. Os temas só UK (futebol inglês, Only Fools, WILTY) rendem muito no UK mas não nos EUA. Desporto americano (Gretzky, Howe) rende nos EUA/Canadá.
+- **Proposta [HIPÓTESE]:** ~60% lendas transatlânticas (Hollywood/rock), ~30% UK puro (TV, futebol), ~10% US puro. Medir as views UK vs US por clip (o Anfitrião, na leitura semanal) antes de mudar a mistura. Horas: o pico 19–00 Lux = 13–18 h na costa leste dos EUA, por isso a última publicação (23:00 Lux = 17 h ET) apanha os dois países.
+
+---
+
 # Estudo de virais, 25-12-2026 (Radar, sessão da noite)
 
 **Método:** 6 pesquisas de tema com o vidIQ `instagram_tiktok_outlier_search` (30 créditos), com IG + TikTok, publicações de 25-11 a 25-12, ordenadas pela relação com a mediana da conta, com filtro de público UK/US 45+. Mais 1 pesquisa por `creatorHandles` (10 contas, 5 cr) e 3 `tiktok_profile_videos` (15 cr). **Total: 50 créditos** (saldo 154 → 104). Também 15 pesquisas na YouTube API (originais) e 4 WebSearch (algoritmo).
