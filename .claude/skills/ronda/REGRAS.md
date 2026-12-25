@@ -439,3 +439,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 5. **Escolha:** ter 2–3 candidatos validados por vaga e publicar o melhor.
 - **Instagram ligado (25-12, 23:00 UTC):** canPublish true. Primeiro UM Reel de teste (conta pode estar restrita); se correr bem, seguir o calendário do TikTok. Começar a caption por "Nome × Programa" é só proposta.
 - **Guia de abertura, casos vistos:** se o início escolhido tiver data ou lower-third grande da fonte, usar outra imagem do mesmo programa por cima do áudio (ex.: Anka, foto com o Sinatra).
+
+## Atualização 25-12, 23:55 UTC (utilizador): melhorias autorizadas
+- "Sim autorizo tudo o que achas que faz sentido, estamos sempre a melhorar portanto há sempre alterações a serem feitas autorizo" (resposta à troca do Palin e do Redknapp e ao 1.º Reel).
+- **Leitura do Maestro:** posso trocar um clip já agendado por uma versão melhor (começo, cortes, legendas, erros), sem perguntar, depois do QC completo, e digo-lhe o que mudou.
+- **Continua a precisar de aprovação própria:** gastar dinheiro ou créditos pagos, criar contas, contactar marcas, mudar bio, nome ou identidade visual, apagar vídeos publicados.
