@@ -410,3 +410,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **T12b, substitui a regra de 12-12 "sem hook escrito" só durante o teste:** em metade dos clips de cada ronda (alternar; registar em publicacoes.csv), `"hook3": "LINHA1|LINHA2"` no clips.json = título da capa escrito na faixa preta de cima nos primeiros 3 s (Anton; última linha amarela); depois volta a série/nada. Métrica: retenção 3 s e % visto (6 vs 6, todos lenda × lenda). Ler após ≥6 por braço.
 - **P2 (zona segura da pílula):** NÃO mudar às cegas — subir a imagem colide com os textos do topo e as abas "Following/For You". Confirmar primeiro com captura real do telemóvel (pedida ao utilizador); só depois ajustar.
 - **P3 (fixar 3 virais no perfil):** feito pelo utilizador na app (a ligação não permite fixar).
+
+## Atualização 25-12 (utilizador): formato novo SEMPRE
+- Todos os clips saem no formato novo C3/L23 (legendas brancas dentro da imagem, série/hook em cima, chip amarelo em baixo). **Nunca** entregar nem carregar um clip com as legendas antigas amarelas.
+- O `prod.py` sozinho gera o formato antigo; o `c3fix.py` é obrigatório depois de cada `prod.py` (incluindo `final`).
+- **Antes de qualquer upload:** `python3 tools/pipeline/scripts/check_c3.py <IDs>` tem de dar OK em todos, e ver um frame a meio de cada clip. Se o c3fix falhar, o clip não sai.

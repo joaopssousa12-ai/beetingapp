@@ -57,7 +57,7 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
    - Os `fix` regex podem afetar outras palavras: confirmar.
    - Montantes: juntar as linhas que começam por ",000" ao token anterior.
    - **Edições manuais ao tsv:** fazê-las depois do `mk.py`. Voltar a correr o `mk.py` apaga-as.
-5. **Render:** `cd $P/prod && python3 prod.py <ID> all` (em background para clips longos).
+5. **Render (OBRIGATÓRIO a seguir: c3fix.py + check_c3.py, formato novo C3/L23; nunca entregar legendas antigas amarelas):** `cd $P/prod && python3 prod.py <ID> all` (em background para clips longos).
    - `final` refaz só o final, incluindo a capa no primeiro frame, **e reaproveita o corte `work/<ID>_cut.mkv`**. Se os segmentos mudaram, usar `all`: um corte antigo deixa áudio a mais depois do último frame (aconteceu no R17_03 entregue).
    - Saída em `prod/final/<file>`; capa em `prod/work/img/<ID>_cover.jpg`.
 
