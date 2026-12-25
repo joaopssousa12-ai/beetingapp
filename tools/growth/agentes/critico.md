@@ -1,6 +1,26 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 — Ronda 43 (6 clips C3/L23 para 28-12; T-SERIE, T12b)
+- Fiz: folhas 1 frame/2 s, tiras dos 1.ºs 3 s, 1.º frame (capa), limites de cada segmento contra o .tsv, e whisper large-v3-turbo nos limites duvidosos e nas legendas suspeitas (só leitura das fontes).
+- Notas (global · ALCANCE/RETENÇÃO · faixa 48 h · veto):
+  01 Winkler/Grease (Stern) 32,3 s: 7,5 · 9/7 · >3 k · SIM cond.: "character" final cortado (76,54 vs seg. 76,3; o Stern volta a falar a 76,72) → fim 76,65. Remate fraco (o "Perrier" vem aos 8 s).
+  02 McKellen/Dumbledore (HARDtalk) 63,9 s: 5,5 como está, 8 corrigido · 9/5 · >3 k · SIM cond.: a fonte NÃO termina em "I think sometimes…": continua "it is me." (63,5–65,0; fonte tem 67,1 s) → fim 65,4. Também: 1.ºs 8 s no Sackur com lower third "ephensackur", Dumbledore só aos 26 s, 5 s de silêncio/plateia (19,6–24,5) → cortar; proposta segs [5,5–19,6]+[24,5–65,4] ≈ 55 s. Legenda "Me Interesting." junta duas vozes. Capa com logótipo BBC NEWS.
+  03 Freeman/Hobbit (Ross) 71,2 s: 6,5 · 7/6 · 500–3 k · não. 1 lenda só; muitos planos gerais; palha 22–35 s (Sherlock "not gonna move… other gig"); fim seco ("yeah." 138,56 vs 138,55) → acabar no Ross "and of course you delivered magnificently" (~140,8).
+  04 McConaughey/$14,5 M (Norton) 73,2 s: 8 · 8/8 · >3 k · SIM cond.: "Hollywood." cortado no seg. 2 (58,32 vs 58,2) → 58,45; fim seco "Mike." (129,2 = 129,2) → 129,5. Legenda "Same words as Dave Mendel offered" = "the $8 million offer" (corrigido no .tsv, confirmar de ouvido). Capa com "THE G" (logótipo) no canto.
+  05 Redknapp/heckler (Ross) 79,4 s: 7 · 7/7 · 500–3 k · SIM cond.: legendas erradas aos 40–45 s ("I went oh it I said… it's on better than than that Chapman I won't come in") → corrigidas no .tsv (redknapp e redknapp_x). Seg. 2 repete "he came on, played up front" → começar a 116,6. Fonte mole, capa aceitável.
+  06 Sutherland × Clint (Conan, 2000, 4:3) 60,5 s: 8 · 9/8 · >3 k · não. Clint aos 3 s, remate "projectile vomited bananas for about 40 feet". Seg. 1 corta "thing." (165,94 vs 165,85) → 166,0; fim 0,09 s → opcional esticar até ao "jumbo bowl of chili" do Conan (~245,9).
+- Captions propostas (todas terminam em "Which legend should we do next? 👇 Mic dropped. 🎤"):
+  01 THE ROLE THEY TURNED DOWN: Henry Winkler was offered the lead in Grease… he said no, John Travolta bought a plane, and the Fonz stayed home drinking Perrier. 🕶️ #henrywinkler #grease #johntravolta #thefonz #happydays #howardstern #fyp
+  02 THE ROLE THEY TURNED DOWN: Ian McKellen was asked to be Dumbledore after Richard Harris died… but Harris had called him "passionless", so he said no. When he sees Michael Gambon on the posters, he thinks: "Sometimes it is me." 🧙 #ianmckellen #dumbledore #harrypotter #gandalf #richardharris #michaelgambon #hardtalk #fyp (sem re-render: tirar a última frase)
+  03 THE ROLE THEY TURNED DOWN: Martin Freeman had to say no to The Hobbit because of Sherlock… then Peter Jackson rearranged the whole shoot and waited five months for him. 💍 #martinfreeman #thehobbit #sherlock #peterjackson #bilbo #jonathanross #fyp
+  04 THE ROLE THEY TURNED DOWN: Matthew McConaughey quit rom-coms and went almost two years without work… then Hollywood offered him $8M, $10M, $12M and $14.5M for one more. He still said no, and Mud, True Detective, Dallas Buyers Club and Magic Mike followed. 💸 #matthewmcconaughey #mcconaissance #grahamnorton #truedetective #dallasbuyersclub #fyp
+  05 Harry Redknapp was heckled for a whole half by a West Ham fan moaning about Lee Chapman… so he gave him boots and put him up front. He scored. ⚽ #harryredknapp #westham #leechapman #football #jonathanross #fyp
+  06 Remembering Clint Eastwood (1930–2026): Clint told Donald Sutherland not to bother rehearsing the roller coaster on Space Cowboys… four bananas later, Sutherland projectile vomited 40 feet. Two legends, both gone now. 🎢 #clinteastwood #donaldsutherland #spacecowboys #ripclinteastwood #conanobrien #fyp
+- Ordem 28-12: 17:00 McConaughey · 18:30 Redknapp · 20:00 Sutherland (tributo) · 21:30 McKellen · 23:00 Winkler. Fica de fora: Freeman (reserva; entra se o McKellen não for re-renderizado).
+- Encontrado: 4/6 com a última palavra (ou a de um corte) comida; 0/6 com ≥0,3 s de folga em todos os fins de segmento. A premissa "a fonte termina aí" (McKellen) estava errada: o .tsv acabava antes da fonte. 2 legendas com erro de sentido (Redknapp, McConaughey).
+- A fazer diferente: quando um .tsv acaba antes do fim da fonte, transcrever o resto (o remate pode estar lá). Calibrar R38–R43 na segunda 28-12.
+
 ## 2026-12-24 — Ronda 42 (5 clips L23 para 27-12; T12b e T-SERIE)
 - Fiz: folhas 1 frame/2 s, 1.º frame (capa) dos 5, limites de cada segmento contra o .tsv (fim da palavra vs fim do seg.), deteção de bip (banda 1 kHz) no "b*tch" do Plummer, captions vs REGRAS §T-CTA/assinatura/série.
 - Notas (global · ALCANCE/RETENÇÃO · faixa 48 h · veto):
