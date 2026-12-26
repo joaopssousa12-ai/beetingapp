@@ -39,7 +39,7 @@ def ts(x):
 def chunks(maxw, maxgap):
     out, cur = [], []
     for w in words:
-        if cur and (len(cur) >= maxw or w[0] - cur[-1][1] > maxgap or cur[-1][2][-1:] in '.?!,'):
+        if cur and (len(cur) >= maxw or w[0] - cur[-1][1] > maxgap or cur[-1][2].rstrip('"')[-1:] in '.?!,'):
             out.append(cur); cur = []
         cur.append(w)
     if cur: out.append(cur)
@@ -63,6 +63,13 @@ if FULL:  # full-screen: fill the 9:16 frame, keep text out of TikTok's top/bott
     BH, by = H, 0
     cw = int(round(sh * W / H / 2)) * 2
     x0 = max(0, min(sw - cw, int(cx * sw - cw / 2)))
+# "cxk" in clips.json (optional): [[t_cut, cx], ...] = framing per shot, on the cut timeline
+XK = [(t, max(0, min(sw - cw, int(k * sw - cw / 2)))) for t, k in c.get('cxk', [])]
+XE = str(x0)
+if XK:
+    XE = str(XK[-1][1])
+    for (t0, x_), (t1, _) in reversed(list(zip(XK, XK[1:]))): XE = f"if(lt(t,{t1:.3f}),{x_},{XE})"
+    XE = "'" + XE + "'"
 
 head = f"""[Script Info]
 ScriptType: v4.00+
@@ -144,7 +151,7 @@ open(assf, 'w').write(ass)
 bgf = (f"color=c=0x0A0A0A:s={W}x{H}:r={FPS}:d={total:.3f}[bg];[0:v]null[b];" if kind == 'C3' else
        f"[0:v]split[a][b];[a]scale=-2:{H},crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];")
 vf = (bgf +
-      f"[b]crop={cw}:{sh}:{x0}:0,scale={W}:{BH}:flags=lanczos,unsharp=5:5:0.4:5:5:0,"
+      f"[b]crop={cw}:{sh}:{XE}:0,scale={W}:{BH}:flags=lanczos,unsharp=5:5:0.4:5:5:0,"
       f"null[fg];"
       f"[bg][fg]overlay=0:{by}{bars}[v0];[v0]ass={assf}:fontsdir={P}/brand/fonts[v1];"
       f"color=c=0xFFD60A:s={W}x6:r={FPS}:d={total + 1:.3f}[bar];[v1][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={pbar_y}:shortest=1[m]")

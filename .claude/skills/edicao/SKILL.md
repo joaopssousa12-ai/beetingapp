@@ -79,3 +79,9 @@ Clips em `$P/prod/final/`, com QC "OK" ou problemas objetivos. Depois segue-se a
 - Usar narração ou voz de IA em clips de terceiros.
 - Acrescentar elementos visuais novos.
 - Alterar o `prod.py` ou outras peças do pipeline sem autorização.
+
+## Enquadramento por plano e capa exata (26-12)
+- `"cxk": [[t_corte, cx], ...]` no spec: centro horizontal por plano (tempo já no corte). Usar sempre que a fonte alterna close-ups e planos de dois. Sem `cxk`, vale o CX único.
+- `"exact": 1` no bloco `cover`: usa o frame `t` tal como pedido (sem procurar o mais nítido em ±2 s). Confirmar a olho os olhos abertos e a nitidez.
+- Uma foto da lenda que a fonte mostre por instantes pode ficar no ecrã enquanto se diz o nome (retocar `work/ID_cut.mkv` e render com `--keep-cut`).
+- Confirmar a sincronia dos cortes antes do render: nunca correr dois cortes do mesmo clip ao mesmo tempo.

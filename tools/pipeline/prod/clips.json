@@ -12566,5 +12566,533 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r45_graham": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R45_01_JonathanRoss_StephenGraham_AlmostKilledDiCaprio.mp4",
+  "src": "engine/src/r45a_zLpeAcwRshM.mp4",
+  "segs": [
+   [
+    248.24,
+    250.35
+   ],
+   [
+    250.36,
+    252.7
+   ],
+   [
+    253.46,
+    254.86
+   ],
+   [
+    262.66,
+    269.76
+   ],
+   [
+    314.96,
+    350.25
+   ],
+   [
+    351.46,
+    354.94
+   ]
+  ],
+  "hook": "",
+  "chip": "STEPHEN GRAHAM × THE JONATHAN ROSS SHOW",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 341.28,
+   "xs": -0.27,
+   "name": "Stephen Graham",
+   "title": "I ALMOST KILLED|DICAPRIO",
+   "exact": 1
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cxk": [
+   [
+    0,
+    0.62
+   ],
+   [
+    0.832,
+    0.62
+   ],
+   [
+    2.109,
+    0.74
+   ],
+   [
+    4.449,
+    0.62
+   ],
+   [
+    5.849,
+    0.52
+   ],
+   [
+    7.732,
+    0.77
+   ],
+   [
+    9.832,
+    0.5
+   ],
+   [
+    12.949,
+    0.5
+   ],
+   [
+    13.432,
+    0.6
+   ],
+   [
+    18.266,
+    0.74
+   ],
+   [
+    24.132,
+    0.74
+   ],
+   [
+    25.932,
+    0.74
+   ],
+   [
+    29.866,
+    0.5
+   ],
+   [
+    34.766,
+    0.54
+   ],
+   [
+    42.066,
+    0.74
+   ],
+   [
+    48.239,
+    0.74
+   ]
+  ]
+ },
+ "r45_dreyfuss": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R45_02_RachaelRay_RichardDreyfuss_JawsBoatSinking.mp4",
+  "src": "engine/src/r45b_-VIobpnU1DI.mp4",
+  "segs": [
+   [
+    31.0,
+    38.96
+   ],
+   [
+    54.79,
+    67.1
+   ],
+   [
+    76.63,
+    84.83
+   ],
+   [
+    95.26,
+    97.58
+   ],
+   [
+    109.45,
+    148.06
+   ]
+  ],
+  "hook": "",
+  "chip": "RICHARD DREYFUSS × RACHAEL RAY SHOW",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 55,
+   "xs": -0.1,
+   "name": "Richard Dreyfuss",
+   "title": "THE JAWS BOAT|WAS SINKING"
+  },
+  "hook3": "THE JAWS BOAT|WAS REALLY SINKING",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cxk": [
+   [
+    0,
+    0.53
+   ],
+   [
+    7.959,
+    0.5
+   ],
+   [
+    8.332,
+    0.27
+   ],
+   [
+    10.366,
+    0.53
+   ],
+   [
+    17.866,
+    0.27
+   ],
+   [
+    20.269,
+    0.27
+   ],
+   [
+    22.099,
+    0.52
+   ],
+   [
+    28.469,
+    0.27
+   ],
+   [
+    30.789,
+    0.5
+   ],
+   [
+    46.466,
+    0.27
+   ],
+   [
+    48.599,
+    0.52
+   ],
+   [
+    55.532,
+    0.27
+   ],
+   [
+    57.499,
+    0.48
+   ],
+   [
+    65.766,
+    0.27
+   ],
+   [
+    67.399,
+    0.48
+   ]
+  ]
+ },
+ "r45_howard": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R45_03_GrahamBensinger_RonHoward_JohnWayneSizedMeUp.mp4",
+  "src": "engine/src/r44_AS2ZUCqZX9E.mp4",
+  "segs": [
+   [
+    208.72,
+    210.95
+   ],
+   [
+    8.1,
+    9.7
+   ],
+   [
+    17.9,
+    23.95
+   ],
+   [
+    42.22,
+    56.36
+   ],
+   [
+    57.02,
+    60.99
+   ],
+   [
+    62.64,
+    64.26
+   ],
+   [
+    69.4,
+    75.3
+   ],
+   [
+    93.42,
+    112.98
+   ],
+   [
+    126.95,
+    132.4
+   ],
+   [
+    132.96,
+    135.05
+   ],
+   [
+    168.7,
+    174.62
+   ],
+   [
+    184.78,
+    191.4
+   ]
+  ],
+  "hook": "",
+  "chip": "RON HOWARD × GRAHAM BENSINGER",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 95,
+   "xs": -0.3,
+   "name": "Ron Howard",
+   "title": "JOHN WAYNE|SIZED ME UP"
+  },
+  "hook3": "THE DAY HE MET|JOHN WAYNE",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cxk": [
+   [
+    0,
+    0.47
+   ],
+   [
+    0.266,
+    0.5
+   ],
+   [
+    2.229,
+    0.45
+   ],
+   [
+    3.829,
+    0.62
+   ],
+   [
+    6.532,
+    0.5
+   ],
+   [
+    9.879,
+    0.48
+   ],
+   [
+    14.666,
+    0.52
+   ],
+   [
+    19.099,
+    0.6
+   ],
+   [
+    21.899,
+    0.48
+   ],
+   [
+    24.019,
+    0.5
+   ],
+   [
+    27.989,
+    0.27
+   ],
+   [
+    29.609,
+    0.27
+   ],
+   [
+    30.732,
+    0.48
+   ],
+   [
+    35.509,
+    0.6
+   ],
+   [
+    36.632,
+    0.5
+   ],
+   [
+    44.466,
+    0.27
+   ],
+   [
+    49.366,
+    0.5
+   ],
+   [
+    52.332,
+    0.74
+   ],
+   [
+    55.069,
+    0.52
+   ],
+   [
+    56.932,
+    0.48
+   ],
+   [
+    60.519,
+    0.47
+   ],
+   [
+    62.609,
+    0.48
+   ],
+   [
+    62.732,
+    0.27
+   ],
+   [
+    65.432,
+    0.62
+   ],
+   [
+    68.529,
+    0.62
+   ],
+   [
+    68.666,
+    0.47
+   ],
+   [
+    74.866,
+    0.7
+   ]
+  ]
+ },
+ "r45_johnson": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R45_04_HowardStern_BrianJohnson_ChuckBerryAutograph.mp4",
+  "src": "engine/src/r45c_Mj5Y7TIem9M.mp4",
+  "segs": [
+   [
+    22.04,
+    25.55
+   ],
+   [
+    27.36,
+    32.36
+   ],
+   [
+    34.62,
+    47.88
+   ],
+   [
+    51.14,
+    65.2
+   ],
+   [
+    66.95,
+    69.2
+   ]
+  ],
+  "hook": "",
+  "chip": "BRIAN JOHNSON × HOWARD STERN",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 68.93,
+   "xs": -0.44,
+   "name": "Brian Johnson",
+   "title": "CHUCK BERRY|SAID NO",
+   "exact": 1
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12,
+  "cxk": [
+   [
+    0,
+    0.45
+   ],
+   [
+    5.599,
+    0.45
+   ],
+   [
+    8.509,
+    0.47
+   ],
+   [
+    16.766,
+    0.7
+   ],
+   [
+    19.499,
+    0.43
+   ],
+   [
+    21.769,
+    0.45
+   ],
+   [
+    35.829,
+    0.48
+   ]
+  ]
  }
 }

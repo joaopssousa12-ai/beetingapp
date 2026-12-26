@@ -246,7 +246,7 @@ def stage_final(cid, c):
         endf = f'{HERE}/work/img/{cid}_end.png'; end.save(endf)
     cv = c['cover']; coverf = f'{HERE}/work/img/{cid}_cover.jpg'
     style = {'name': 'PermanentMarker.ttf', 'tf': 'Anton.ttf', 'ts': 190}
-    for k in ('z', 'y0', 'y', 'ns', 'ts', 'zoom', 'fx', 'fy', 'ac', 'cool', 'sat', 'series'):
+    for k in ('z', 'y0', 'y', 'ns', 'ts', 'zoom', 'fx', 'fy', 'ac', 'cool', 'sat', 'series', 'exact'):
         if k in cv: style[k] = cv[k]
     style['v'] = cv.get('v', 2)   # v2 = capa refinada (R13); clips antigos têm v=1 no clips.json
     run([sys.executable, '-I', f'{SCR}/tools/cover2.py', os.path.join(SCR, c['src']), str(cv['t']), str(cv['xs']), coverf,

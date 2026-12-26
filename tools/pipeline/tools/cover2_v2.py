@@ -9,7 +9,7 @@ def grab(tt):
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{max(0, tt):.2f}', '-i', src, '-frames:v', '1', '-f', 'image2pipe', '-vcodec', 'png', '-'], capture_output=True).stdout
     return Image.open(io.BytesIO(raw)).convert('RGB') if raw else None
 best = None; ref = None; shots = []; cands = []
-for dt in np.arange(-2.0, 2.01, 0.25):
+for dt in ([0.0] if S.get('exact') else np.arange(-2.0, 2.01, 0.25)):   # "exact": usa o frame T tal como pedido
     im = grab(t + dt)
     if im is None: continue
     g = cv2.cvtColor(np.array(im), cv2.COLOR_RGB2GRAY)
