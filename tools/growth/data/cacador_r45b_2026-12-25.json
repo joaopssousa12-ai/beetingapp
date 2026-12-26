@@ -1,0 +1,385 @@
+[
+ {
+  "ordem": 1,
+  "vaga": "[a decidir pelo Maestro]",
+  "estado": "por fazer (validado R45b, transcrito)",
+  "pessoa": "Kevin Costner (on Gene Hackman)",
+  "programa": "SAG-AFTRA Foundation Conversations",
+  "novo_programa": true,
+  "titulo_video": "Kevin Costner on Working with Gene Hackman | Conversations at the SAG-AFTRA Foundation",
+  "youtube_id": "qTpvhG9bTWU",
+  "link": "https://www.youtube.com/watch?v=qTpvhG9bTWU",
+  "canal": "SAG-AFTRA Foundation",
+  "duracao_s": 275,
+  "views_origem": 565014,
+  "resolucao": "1920x1080 (ffprobe)",
+  "hd_provavel": true,
+  "historia": "Em No Way Out, Costner recusou fazer a cena à secretária como o realizador queria, à frente do Gene Hackman. No fim do dia o Hackman chamou-o no parque de estacionamento e o Costner pensou que ia ser ameaçado. O Hackman confessou que estava divorciado, a fazer filmes maus para o pagar e que já não sentia aquilo há muito tempo.",
+  "remate": "\"I used to feel like that. I was really happy to see you do that.\"",
+  "inicio_exato": "I'll tell you a story about Gene Hackman. I was making no (texto dos primeiros 4 s do corte)",
+  "segmentos": [
+   [
+    26.81,
+    29.84
+   ],
+   [
+    32.73,
+    34.5
+   ],
+   [
+    46.39,
+    50.12
+   ],
+   [
+    82.25,
+    83.54
+   ],
+   [
+    151.89,
+    155.84
+   ],
+   [
+    158.89,
+    162.86
+   ],
+   [
+    169.01,
+    189.98
+   ],
+   [
+    192.15,
+    195.76
+   ],
+   [
+    198.83,
+    235.66
+   ]
+  ],
+  "intervalo_aprox": "26.81-235.66",
+  "duracao_alvo_s": 79.2,
+  "porque_vai_resultar": "Confronto esperado que vira confissão, com 2 lendas de Hollywood e bastidores de rodagem; 565 k no original. Hackman morreu em fev. 2025 (tributo).",
+  "appeal": "40+/Broad",
+  "serie": "LEGENDS ON LEGENDS",
+  "caption_en": "Kevin Costner thought Gene Hackman was about to threaten him on the set of No Way Out.",
+  "porteiro": {
+   "p5": 0.71,
+   "p500": 0.03,
+   "previsao": 12324,
+   "n_pessoas": 2,
+   "n_lendas": 2,
+   "decisao": "publicar",
+   "razoes": [
+    "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+   ],
+   "indice_teto": 0.198,
+   "marcas_teto": [
+    "rodagem/set"
+   ]
+  },
+  "faixa": "cacador_r45b_25-12",
+  "confianca": "alta",
+  "ficheiro_local": "tools/pipeline/engine/src/r45b_qTpvhG9bTWU.mp4",
+  "words": "tools/pipeline/engine/src/r45b_qTpvhG9bTWU.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "dono_clip": "SAG-AFTRA Foundation",
+  "obs": "Palavrões a tapar (187,0 e 189,2 s; \"shitty\" 213,9 s). Pausas longas do Costner em 199,8-211 e 228-231: não apertar demais, são a emoção. Gravado a 1-12-2014. A whisper escreve \"jeans\" onde ele diz \"Gene's\": corrigir na legenda.",
+  "data": "2026-12-26",
+  "agente": "Caçador B"
+ },
+ {
+  "ordem": 2,
+  "vaga": "[a decidir pelo Maestro]",
+  "estado": "por fazer (validado R45b, transcrito)",
+  "pessoa": "Richard Dreyfuss (on Steven Spielberg and Robert Shaw)",
+  "programa": "Rachael Ray Show",
+  "novo_programa": false,
+  "titulo_video": "Richard Dreyfuss Tells a Hilarious Story About the Filming of \"Jaws\"",
+  "youtube_id": "-VIobpnU1DI",
+  "link": "https://www.youtube.com/watch?v=-VIobpnU1DI",
+  "canal": "Rachael Ray Show",
+  "duracao_s": 155,
+  "views_origem": 1110937,
+  "resolucao": "1280x720 (ffprobe)",
+  "hd_provavel": true,
+  "historia": "No Tubarão (Jaws) o tubarão mecânico nunca funcionava. No dia em que funcionou, o barco começou mesmo a afundar no Atlântico com Dreyfuss, Roy Scheider e Robert Shaw a bordo. O Shaw decidiu morrer elegante, de punhos dobrados e chapéu na proa, enquanto o Spielberg gritava para tirarem os atores.",
+  "remate": "\"I said, Steven, he's 70 years old.\" / \"Blank him, get the actors off the boat.\"",
+  "inicio_exato": "the shark never worked and Steven Spielberg had to reconceive (texto dos primeiros 4 s do corte)",
+  "segmentos": [
+   [
+    30.97,
+    38.96
+   ],
+   [
+    54.79,
+    67.1
+   ],
+   [
+    76.63,
+    97.58
+   ],
+   [
+    109.45,
+    150.58
+   ]
+  ],
+  "intervalo_aprox": "30.97-150.58",
+  "duracao_alvo_s": 82.4,
+  "porque_vai_resultar": "Filmagens + perigo real + 2 lendas no filme mais conhecido do Spielberg; 1,11 M de views no original (API, 25-12). Dreyfuss já fez 6,1 k na página com outra história.",
+  "appeal": "40+/Broad",
+  "serie": "LEGENDS ON LEGENDS",
+  "caption_en": "Richard Dreyfuss and Robert Shaw were filming Jaws when the boat really started sinking.",
+  "porteiro": {
+   "p5": 0.71,
+   "p500": 0.03,
+   "previsao": 12324,
+   "n_pessoas": 2,
+   "n_lendas": 2,
+   "decisao": "publicar",
+   "razoes": [
+    "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+   ],
+   "indice_teto": 0.198,
+   "marcas_teto": [
+    "rodagem/set",
+    "personagem/filme icónico"
+   ]
+  },
+  "faixa": "cacador_r45b_25-12",
+  "confianca": "alta",
+  "ficheiro_local": "tools/pipeline/engine/src/r45b_-VIobpnU1DI.mp4",
+  "words": "tools/pipeline/engine/src/r45b_-VIobpnU1DI.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "dono_clip": "Rachael Ray Show (produtora/distribuidora [PENDENTE])",
+  "obs": "Fonte já usada 1x (Selleck). Início nomeia \"the shark\" e \"Steven Spielberg\"; \"Jaws\" não é dito, tem de estar no hook. Logótipo RACHAEL em baixo à esquerda. \"Blank him\" é o que a transcrição ouve: confirmar de ouvido se tem bleep.",
+  "data": "2026-12-26",
+  "agente": "Caçador B"
+ },
+ {
+  "ordem": 3,
+  "vaga": "[a decidir pelo Maestro]",
+  "estado": "por fazer (validado R45b, transcrito)",
+  "pessoa": "Robert Redford (on Paul Newman)",
+  "programa": "SAG-AFTRA Foundation Conversations",
+  "novo_programa": true,
+  "titulo_video": "Robert Redford on his friendship with Paul Newman",
+  "youtube_id": "4M2npjQBRtc",
+  "link": "https://www.youtube.com/watch?v=4M2npjQBRtc",
+  "canal": "SAG-AFTRA Foundation",
+  "duracao_s": 407,
+  "views_origem": 1004530,
+  "resolucao": "1920x1080 (ffprobe)",
+  "hd_provavel": true,
+  "historia": "Redford mandou embrulhar um Porsche esmagado por um autocarro, com fita, e deixou-o no alpendre do Paul Newman. Uma semana depois tinha o carro na sua entrada, derretido num bloco de metal. Mandou fazer uma escultura e pô-la no jardim do Newman.",
+  "remate": "\"To this day, we never spoke about it.\"",
+  "inicio_exato": "what did you learn from working with Paul Newman? we had a lot of (texto dos primeiros 4 s do corte)",
+  "segmentos": [
+   [
+    0.81,
+    2.98
+   ],
+   [
+    160.27,
+    167.6
+   ],
+   [
+    246.29,
+    255.74
+   ],
+   [
+    259.35,
+    265.62
+   ],
+   [
+    273.93,
+    282.06
+   ],
+   [
+    300.21,
+    319.26
+   ],
+   [
+    324.53,
+    332.82
+   ],
+   [
+    335.81,
+    340.28
+   ],
+   [
+    367.17,
+    372.82
+   ],
+   [
+    379.15,
+    383.18
+   ]
+  ],
+  "intervalo_aprox": "0.81-383.18",
+  "duracao_alvo_s": 74.8,
+  "porque_vai_resultar": "Partida em escalada entre 2 lendas mundiais, imagem absurda e remate seco; 1,0 M no original. Redford morreu em set. 2025 (tributo).",
+  "appeal": "40+/Broad",
+  "serie": "LEGENDS ON LEGENDS",
+  "caption_en": "Robert Redford sent Paul Newman a crushed Porsche as a joke. What came back was worse.",
+  "porteiro": {
+   "p5": 0.16,
+   "p500": 0.35,
+   "previsao": 935,
+   "n_pessoas": 1,
+   "n_lendas": 1,
+   "decisao": "melhorar",
+   "razoes": [
+    "só 1 pessoa(s) famosa(s) reconhecida(s) na caption/hashtags (molde = lenda × lenda; nome completo + #nomeapelido)"
+   ],
+   "indice_teto": 0.008,
+   "marcas_teto": []
+  },
+  "faixa": "cacador_r45b_25-12",
+  "confianca": "média-alta",
+  "ficheiro_local": "tools/pipeline/engine/src/r45b_4M2npjQBRtc.mp4",
+  "words": "tools/pipeline/engine/src/r45b_4M2npjQBRtc.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "dono_clip": "SAG-AFTRA Foundation",
+  "obs": "Precisa de 9 cortes (ele conta devagar). O início é a pergunta da moderadora com o nome do Newman; o Porsche tem de estar no hook. Remate: a whisper ouve \"to this Today\", confirmar de ouvido se é \"to this day\". Gravado a 5-10-2015. Nota do porteiro subavaliada: \"Redford\" não consta da lista de nomes do score.py (só conta o Newman).",
+  "data": "2026-12-26",
+  "agente": "Caçador B"
+ },
+ {
+  "ordem": 4,
+  "vaga": "[a decidir pelo Maestro]",
+  "estado": "por fazer (validado R45b, transcrito)",
+  "pessoa": "Jeff Daniels (on Jim Carrey)",
+  "programa": "Off Camera with Sam Jones",
+  "novo_programa": true,
+  "titulo_video": "Why Jim Carrey Fought to Cast Jeff Daniels in 'Dumb and Dumber'",
+  "youtube_id": "dIPu12KHIDo",
+  "link": "https://www.youtube.com/watch?v=dIPu12KHIDo",
+  "canal": "The Off Camera Show",
+  "duracao_s": 163,
+  "views_origem": 1730541,
+  "resolucao": "1280x720 (ffprobe)",
+  "hd_provavel": true,
+  "historia": "O estúdio queria um comediante em Dumb and Dumber; o Jim Carrey exigiu um ator. Filmaram a primeira semana quase só com o Jeff Daniels, com substitutos de prevenção, e ele ficou à espera de saber se era despedido na segunda-feira.",
+  "remate": "Jim Carrey entra na maquilhagem, põe-lhe a mão no ombro: \"They love what you're doing. Keep it up.\" E segue.",
+  "inicio_exato": "when you think of Dumb and Dumber. And Jim had said, I want an actor in that. I (texto dos primeiros 4 s do corte)",
+  "segmentos": [
+   [
+    1.31,
+    2.84
+   ],
+   [
+    45.53,
+    51.02
+   ],
+   [
+    59.31,
+    67.38
+   ],
+   [
+    68.05,
+    82.28
+   ],
+   [
+    84.49,
+    88.1
+   ],
+   [
+    105.85,
+    120.1
+   ],
+   [
+    135.03,
+    147.32
+   ]
+  ],
+  "intervalo_aprox": "1.31-147.32",
+  "duracao_alvo_s": 59.5,
+  "porque_vai_resultar": "Papel quase trocado + rodagem + 2 nomes; Jeff Daniels já rebentou na página (Clint, 118 k). 1,73 M no original.",
+  "appeal": "40+/Broad",
+  "serie": "THE ROLE THEY TURNED DOWN",
+  "caption_en": "The studio didn't want Jeff Daniels in Dumb and Dumber. Jim Carrey did.",
+  "porteiro": {
+   "p5": 0.39,
+   "p500": 0.14,
+   "previsao": 3093,
+   "n_pessoas": 2,
+   "n_lendas": 2,
+   "decisao": "publicar",
+   "razoes": [
+    "ninguém famoso é nomeado nos primeiros 10 s",
+    "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+   ],
+   "indice_teto": 0.046,
+   "marcas_teto": []
+  },
+  "faixa": "cacador_r45b_25-12",
+  "confianca": "alta",
+  "ficheiro_local": "tools/pipeline/engine/src/r45b_dIPu12KHIDo.mp4",
+  "words": "tools/pipeline/engine/src/r45b_dIPu12KHIDo.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "dono_clip": "Off Camera / Sam Jones",
+  "obs": "Imagem a PRETO E BRANCO na origem (estilo do programa). Outra história que a r40_dumb (cena da casa de banho, 26-12) e que o CONAN kxMC7g_sKjw do backlog: afastar pelo menos uma semana.",
+  "data": "2026-12-26",
+  "agente": "Caçador B"
+ },
+ {
+  "ordem": 5,
+  "vaga": "[a decidir pelo Maestro]",
+  "estado": "por fazer (validado R45b, transcrito)",
+  "pessoa": "Alan Cumming (on Stanley Kubrick and Tom Cruise)",
+  "programa": "George Stroumboulopoulos Tonight (CBC)",
+  "novo_programa": true,
+  "titulo_video": "Alan Cumming on the First Time He Met Stanley Kubrick",
+  "youtube_id": "I_KA0gB13KU",
+  "link": "https://www.youtube.com/watch?v=I_KA0gB13KU",
+  "canal": "Strombo",
+  "duracao_s": 179,
+  "views_origem": 216892,
+  "resolucao": "1280x720 (ffprobe)",
+  "hd_provavel": true,
+  "historia": "Primeiro dia em Eyes Wide Shut, com o Tom Cruise ao lado: o Kubrick acusa o Alan Cumming de não ser americano, como parecia na cassete da audição, e ele responde-lhe torto às 6 da manhã.",
+  "remate": "\"That's because I'm an actor, Stanley.\" / \"Screw you, old man.\"",
+  "inicio_exato": "there was Tom Cruise and Stanley Kubrick, and I'd met Tom before, and he was very nice. (texto dos primeiros 4 s do corte)",
+  "segmentos": [
+   [
+    72.51,
+    90.6
+   ],
+   [
+    90.99,
+    96.26
+   ],
+   [
+    105.03,
+    113.72
+   ]
+  ],
+  "intervalo_aprox": "72.51-113.72",
+  "duracao_alvo_s": 32.0,
+  "porque_vai_resultar": "Confronto com um ícone, curto (32 s), 2 nomes gigantes no 1.º segundo. O narrador é o menos famoso dos cinco, por isso fica em 5.º.",
+  "appeal": "40+/Broad",
+  "serie": "LEGENDS ON LEGENDS",
+  "caption_en": "Alan Cumming talked back to Stanley Kubrick on day one, in front of Tom Cruise.",
+  "porteiro": {
+   "p5": 0.39,
+   "p500": 0.14,
+   "previsao": 3093,
+   "n_pessoas": 2,
+   "n_lendas": 2,
+   "decisao": "publicar",
+   "razoes": [
+    "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+   ],
+   "indice_teto": 0.046,
+   "marcas_teto": []
+  },
+  "faixa": "cacador_r45b_25-12",
+  "confianca": "média",
+  "ficheiro_local": "tools/pipeline/engine/src/r45b_I_KA0gB13KU.mp4",
+  "words": "tools/pipeline/engine/src/r45b_I_KA0gB13KU.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "dono_clip": "CBC / Strombo",
+  "obs": "Eyes Wide Shut não é dito no corte: pôr no hook. Bom para uma vaga de clip curto.",
+  "data": "2026-12-26",
+  "agente": "Caçador B"
+ }
+]

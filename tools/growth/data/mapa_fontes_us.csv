@@ -1,0 +1,71 @@
+nome,canal_oficial,tipo,convidados,video_horizontal_HD,ja_usado,como_procurar_nota,prioridade
+Off Camera with Sam Jones,theoffcamerashow (@theoffcamerashow) 445 k,entrevista longa EUA,"actores e cómicos (Ferrell, Downey Jr., Hader, Jeff Daniels, Bardem, Goodman)","sim 720p-1080p (ffprobe), preto e branco",não,1 349 vídeos; clips de 2-4 min já cortados por história; dezenas sobre SNL,alta
+Conversations at the SAG-AFTRA Foundation,SAG-AFTRA Foundation (@SAGAFTRAFoundation) 211 k,palco EUA,"lendas do cinema (Redford, Costner, Eddie Murphy)",sim 1080p (ffprobe),não,4 390 vídeos; excertos de 3-7 min + retrospectivas completas,alta
+Larry King Now,Larry King (@LarryKing) 591 k,talk show EUA,"cinema, SNL, lendas 40+","sim 1080p (ffprobe), logos LKN+Ora",não,6 812 vídeos; clips de 1-3 min; Larry diz a premissa na 1.ª frase (bom gancho); cortar o cartão final,alta
+George Stroumboulopoulos Tonight / The Hour,Strombo (@strombo) 180 k,talk show Canadá (CBC),"cinema e rock (Eckhart, Cumming, Aykroyd, Steve-O)",sim 720p-1080p (ffprobe),não,2 786 vídeos; série BEST STORY EVER = histórias de 1-2 min já fechadas,alta
+The View,"The View (@TheView) 1,74 M",talk show EUA (ABC),"lendas 50+ (Billy Crystal, De Niro, Murray)",sim 720p (ffprobe),não,5 172 vídeos; só entrevistas; evitar segmentos políticos,alta
+The Drew Barrymore Show,"The Drew Barrymore Show (@TheDrewBarrymoreShow) 1,51 M",talk show EUA (CBS),"cinema (Bill Murray, Tony Danza, Demi Moore)",sim 1080p (ffprobe); há clips verticais,não,7 125 vídeos; segmentos 'Behind the scenes with...' com 1 filme por minuto,alta
+60 Minutes / 60 Minutes Overtime,"60 Minutes (@60minutes) 4,31 M",reportagem/entrevista EUA (CBS),"lendas da música e cinema (McCartney, equipa do Prince)",sim 1080p (ffprobe),"sim (1 clip, Selbee)",5 859 vídeos; excertos de 1-2 min; CBS costuma ser rigorosa em direitos [HIPÓTESE],alta
+Charlie Rose,Charlie Rose (@CharlieRose) 329 k,entrevista EUA (PBS),"realizadores e actores (Aiello, Bill Murray, Lorne Michaels)",sim 1080p em clips de 2014 (ffprobe); arquivo antigo SD,não,3 083 vídeos; ATENÇÃO reputação do apresentador (acusações de 2017): usar só planos do convidado,média
+Vanity Fair,"Vanity Fair (@VanityFair) 4,95 M",revista EUA,actores em entrevista e bastidores de capa,sim 720p-1080p (ffprobe),não,3 705 vídeos; pérolas curtas de 1 min em 2013-2016,média
+"Variety (estúdio, Actors on Actors)","Variety (@Variety) 1,97 M",revista EUA,actor × actor,sim 1080p (ffprobe),não,4 937 vídeos; Actors on Actors é longo: marcar minutos,alta
+Rachael Ray Show,Rachael Ray Show (@RachaelRayShow) 941 k,talk show EUA,"TV clássica (Dreyfuss, Regis, Selleck)",sim 720p (ffprobe),sim (Selleck),"9 265 vídeos; filtrar por nome de lenda, muito conteúdo de cozinha",alta
+The Hollywood Reporter Roundtables,"The Hollywood Reporter (@HollywoodReporter) 1,37 M",mesa-redonda EUA,5-6 actores/realizadores na mesma mesa,sim [ficheiro não testado],não,13 969 vídeos; 2+ lendas na mesma história por defeito,alta
+The Tonight Show Starring Johnny Carson,"Johnny Carson (@johnnycarson) 1,33 M",talk show EUA (arquivo),lendas mundiais 1962-1992,parcial (4:3 SD ampliado),sim,872 vídeos,alta
+The Dick Cavett Show,The Dick Cavett Show (@TheDickCavettShow) 396 k,talk show EUA (arquivo),lendas 1968-1995,parcial (4:3 SD),sim,1 233 vídeos; William Holden/Bogart (0y5Mk_FV6Vs) por validar,alta
+Late Show / Late Night with David Letterman,Letterman (@Letterman) 992 k,talk show EUA (arquivo),lendas 1982-2015,parcial (HD só 2005+),sim,"2 973 vídeos; muitos títulos com SNL (Murray, Macdonald, Murphy)",alta
+The Tonight Show with Jay Leno,sem canal oficial encontrado ([PENDENTE]),talk show EUA,cinema,[PENDENTE],não,usar Jay Leno's Garage como alternativa,baixa
+Jay Leno's Garage,Jay Leno's Garage (@jaylenosgarage) 4 M,carros com famosos EUA,lendas e os seus carros,sim [ficheiro não testado],não,"1 574 vídeos; episódios longos, procurar convidados",média
+The Merv Griffin Show,The Official Merv Griffin Show (@mervgriffinshow) 46 k,talk show EUA (arquivo),lendas anos 60-80,parcial (4:3 SD),não,só 34 vídeos,baixa
+The Mike Douglas Show,sem canal oficial encontrado ([PENDENTE]),talk show EUA (arquivo),lendas anos 60-80,[PENDENTE],não,só arquivos de fãs: não usar,baixa
+The Late Late Show with Craig Ferguson,sem canal oficial encontrado (só arquivo de fã),talk show EUA,"actores, muitos britânicos",[PENDENTE],não,não usar sem canal oficial,baixa
+The Arsenio Hall Show,sem canal oficial encontrado ([PENDENTE]),talk show EUA,"música, desporto, cinema anos 90",[PENDENTE],não,,baixa
+Tavis Smiley (PBS),sem canal oficial encontrado ([PENDENTE]),entrevista EUA,cinema e música,[PENDENTE],não,reputação do apresentador (2017),baixa
+Inside the Actors Studio,sem canal oficial encontrado ([PENDENTE]),palco EUA (Bravo),lendas do cinema,[PENDENTE],não,excertos só em canais de terceiros,baixa
+CBS Sunday Morning,"CBS Sunday Morning (@CBSSundayMorning) 1,9 M",reportagem EUA,lendas 50+,sim [já usado em R42],sim (Alda),10 471 vídeos; há 'extended interviews' de 20-60 min,alta
+SmartLess,SmartLess (@SmartLess) 219 k,podcast EUA,cinema e comédia,sim [ficheiro não testado],não,"414 vídeos; só episódios completos, sem clips: descobrir o minuto pelas notas",média
+WTF with Marc Maron,canal oficial não encontrado ([PENDENTE]),podcast EUA (áudio),"cinema, comédia",não (sobretudo áudio),não,descobrir histórias aqui e procurar versão filmada,baixa
+Fly on the Wall (Carvey & Spade),Fly on the Wall (@flyonthewallpod) 306 k,podcast SNL EUA,elenco e convidados do SNL,NÃO nos clips: imagem fixa com texto gravado (5 de 5 testados),"sim (1 clip, McCartney)",807 vídeos; só servem os episódios filmados recentes; óptimo para DESCOBRIR histórias SNL,baixa
+Literally! with Rob Lowe,Literally! (@LiterallyWithRobLowe) 41 k; também Team Coco,podcast EUA,"cinema (McConaughey, Belushi)",parcial (Zoom em ecrã dividido com moldura azul),não,152 vídeos; qualidade fraca para nós,baixa
+Where Everybody Knows Your Name (Ted Danson),"Team Coco (@TeamCoco) 9,23 M",podcast EUA,TV clássica (Cheers),sim [ficheiro não testado],não,dentro do canal Team Coco; filtrar 'Ted Danson',alta
+Conan (Late Night / TBS / Needs a Friend),Team Coco (@TeamCoco),talk show e podcast EUA,"comédia, SNL, cinema",sim 1080p (TBS); Late Night SD,sim,12 507 vídeos,alta
+Armchair Expert (Dax Shepard),canal certo por confirmar ([PENDENTE]),podcast EUA,cinema,sim,sim,,média
+Club Random (Bill Maher),Club Random Podcast (@ClubRandomPodcast) 898 k,podcast EUA,"lendas (Chevy Chase, Stamos)",sim 1080p (ffprobe); há clips verticais,"sim (mediana 11,1 k)",2 087 vídeos; fonte provada,alta
+Hot Ones,"First We Feast (@FirstWeFeast) 15,9 M",entrevista EUA,estrelas actuais e lendas,sim [ficheiro não testado],não,3 747 vídeos; episódios de 25 min,média
+The Rich Eisen Show,"The Rich Eisen Show (@RichEisenShow) 1,18 M",rádio filmada EUA,"cinema e desporto (Costner, Pollak)",sim 1080p,sim,50 220 vídeos; secção 'Celebrity True or False' dá premissa na 1.ª frase,alta
+The Dan Patrick Show,canal certo por confirmar ([PENDENTE]),rádio filmada EUA,desporto e comédia,[PENDENTE],não,,média
+The Sage Steele Show,canal certo por confirmar ([PENDENTE]),podcast EUA,cinema e TV,[PENDENTE],não,,baixa
+Television Academy Interviews,FoundationINTERVIEWS (@FoundationINTERVIEWS) 339 k,história oral EUA,"criadores e elenco de TV, equipa inteira do SNL",parcial (SD ampliado; clips novos são verticais com legendas),não,13 615 vídeos; tellers pouco conhecidos; boa para descobrir factos,média
+AFI (Life Achievement / Archive),American Film Institute (@AFI) 390 k,homenagens EUA,lendas do cinema,parcial (muitos SD),sim (Garcia),3 577 vídeos,média
+92NY (92nd Street Y),"The 92nd Street Y, New York (@92ndStreetY) 484 k",palco EUA,"cinema, Broadway, comédia",sim 720p (ffprobe); clips recentes verticais,não,4 663 vídeos; escolher anteriores a 2022,média
+Paley Center (PaleyFest),The Paley Center for Media (@paleycenter) 232 k,painel de elenco EUA,elencos de TV,sim [ficheiro não testado],não,3 158 vídeos; 2+ actores por defeito,média
+The Talk,The Talk (@TheTalkCBS) 166 k,talk show EUA (CBS),TV e música,sim [ficheiro não testado],não,1 818 vídeos,média
+Sherri,Sherri (@SherriShowTV) 805 k,talk show EUA,TV e comédia,sim; muitos shorts,não,5 751 vídeos,baixa
+Tamron Hall Show,Tamron Hall Show (@TamronHallShow) 750 k,talk show EUA,histórias reais e TV,sim,"sim (2, sem famosos)",8 367 vídeos,média
+TODAY,"TODAY (@TODAY) 5,14 M",manhã EUA (NBC),cinema e música,sim,sim,57 951 vídeos; filtrar por nome,média
+Good Morning America,"Good Morning America (@GMA) 5,52 M",manhã EUA (ABC),cinema e música,sim,sim,55 529 vídeos; filtrar por nome,média
+Entertainment Tonight,"Entertainment Tonight (@EntertainmentTonight) 7,83 M",magazine EUA,bastidores e arquivo dos anos 80-90,parcial (muita narração e imagens de filmes),não,62 001 vídeos,baixa
+Access Hollywood,"Access Hollywood (@accesshollywood) 2,33 M",magazine EUA,passadeira vermelha,sim [ficheiro não testado],não,47 081 vídeos; respostas curtas,baixa
+OWN / Oprah,"OWN (@OWN) 5,97 M",entrevista EUA,"lendas (Master Class, Super Soul)",sim [ficheiro não testado],não,17 403 vídeos,média
+The Big Interview (Dan Rather),AXS TV (@axstv) 491 k,entrevista EUA,"rock e SNL (Aykroyd, Paul Shaffer)",sim 1080p (ffprobe); fotos de arquivo inseridas,sim (Plant),1 829 vídeos; 5 clips do Aykroyd sobre Belushi,alta
+SiriusXM,"SiriusXM (@SiriusXM) 1,92 M",rádio filmada EUA,cinema e música,sim [ficheiro não testado],não,10 649 vídeos,média
+TIFF,TIFF (@TIFF) 353 k,palco Canadá,realizadores e actores,sim [ficheiro não testado],não,8 700 vídeos; masterclasses longas,média
+Film Independent,Film Independent (@FilmIndependent) 95 k,palco EUA,actores e realizadores,sim [ficheiro não testado],não,2 955 vídeos,média
+Film at Lincoln Center (NYFF),Film at Lincoln Center (@filmlinc) 205 k,palco EUA,"Scorsese, De Niro, Pacino",sim [ficheiro não testado],não,4 714 vídeos; Q&A longos,média
+Oscars / Academy,"Oscars (@Oscars) 3,5 M",discursos e conversas EUA,lendas do cinema,parcial,não,6 057 vídeos; Academia reclama muito [HIPÓTESE],baixa
+Criterion (Closet Picks e entrevistas),CRITERION (@criterioncollection) 965 k,entrevista EUA,realizadores e actores,sim [ficheiro não testado],não,2 013 vídeos; histórias curtas junto à estante,média
+The Moth,The Moth (@TheMoth) 197 k,histórias em palco EUA,pessoas reais e actores,sim [ficheiro não testado],não,1 170 vídeos; histórias de 5-12 min,baixa
+Inside of You (Michael Rosenbaum),Inside of You (@insideofyoupodcast) 437 k,podcast EUA,TV e cinema 90s/2000s,sim [ficheiro não testado],não,"361 vídeos; episódios completos (Armisen/Prince, Segal/Farley)",média
+Still Here Hollywood (Steve Kmetko),Still Here Hollywood (@StillHereHollywood) 468 k,podcast EUA,elencos dos anos 70-90 (Matheson/Belushi),parcial: clips verticais com legendas (1 testado); episódios completos horizontais por confirmar,não,1 327 vídeos,média
+Bertcast (Bert Kreischer),"Bert Kreischer (@bertkreischer) 1,52 M",podcast EUA,comédia (Koechner/Farley),"sim 1080p (ffprobe), logo no canto",não,2 068 vídeos,média
+David Spade,David Spade (@DavidSpade) 97 k,comédia EUA,SNL,parcial,não,278 vídeos,baixa
+Rolling Stone,"Rolling Stone (@RollingStone) 1,17 M",revista EUA,música,sim [ficheiro não testado],não,4 665 vídeos,média
+"Kennedy Center (Honors, Mark Twain Prize)",The Kennedy Center (@kennedycenter) 997 k,homenagens EUA,SNL e lendas,sim [ficheiro não testado],não,7 548 vídeos; Mark Twain Prize = lendas a contar histórias de outras lendas,alta
+American Masters (PBS),American Masters PBS (@americanmasters) 281 k,documentário EUA,lendas,parcial (narração e arquivo),não,789 vídeos,média
+AARP,AARP (@AARP) 439 k,entrevista EUA,lendas 50+,sim [ficheiro não testado],não,1 105 vídeos; público igual ao nosso,média
+BAFTA Guru,BAFTA Guru (@BAFTAGuru) 158 k,palco,lendas do cinema,sim [ficheiro não testado],não,"1 597 vídeos; canal parado, arquivo mantém-se",média
+Lopez Tonight,"Lopez Tonight (@LopezTonight) 1,5 k",talk show EUA,"comédia, música",[PENDENTE],não,67 vídeos,baixa
+Mostly Sheenius (Charlie Sheen),Mostly Sheenius (@mostlysheenius) 88 k,podcast EUA,amigos dos anos 80-90,sim,sim,57 vídeos,média
+Happy Sad Confused (Josh Horowitz),canal existe (handle [PENDENTE]),podcast EUA,cinema,sim,sim (R44),,alta
+In Depth with Graham Bensinger,Graham Bensinger,entrevista EUA,cinema e desporto,sim 1080p,sim (7),quota gasta: não repetir para já,baixa
+The Tim Ferriss Show,"Tim Ferriss (@timferriss) 1,79 M",podcast EUA,"cinema (Schwarzenegger, Foxx)",sim [ficheiro não testado],não,1 848 vídeos,média

@@ -3463,7 +3463,7 @@
   "words": "tools/pipeline/engine/src/r45b_4M2npjQBRtc.words.json",
   "direitos": "DIREITOS POR VERIFICAR",
   "dono_clip": "SAG-AFTRA Foundation",
-  "obs": "Precisa de 9 cortes (ele conta devagar). O início é a pergunta da moderadora com o nome do Newman; o Porsche tem de estar no hook. Remate: a whisper ouve \"to this Today\", confirmar de ouvido se é \"to this day\". Gravado a 5-10-2015.",
+  "obs": "Precisa de 9 cortes (ele conta devagar). O início é a pergunta da moderadora com o nome do Newman; o Porsche tem de estar no hook. Remate: a whisper ouve \"to this Today\", confirmar de ouvido se é \"to this day\". Gravado a 5-10-2015. Nota do porteiro subavaliada: \"Redford\" não consta da lista de nomes do score.py (só conta o Newman).",
   "data": "2026-12-26",
   "agente": "Caçador B"
  },
