@@ -36,6 +36,7 @@ description: Lê os números da conta TikTok do Mic Drop (só leitura), analisa 
 - **Amostras pequenas** (a conta é pequena): marcar as conclusões como **[HIPÓTESE]**. Só é **[CONFIRMADO]** um padrão que se repete em várias semanas.
 
 ## Análise (Diretrizes §8)
+0. **Os 3 números da página, sempre no topo do relatório (utilizador, 26-12):** `python3 tools/growth/porteiro.py kpis [FIM]` → seguidores ganhos na semana, nº de clips ≥50k e % ≥5k às 48 h, comparados com a semana anterior. Mostrar também quantos clips ficaram fracos (<500). Se o comando der um intervalo ou [PENDENTE], mostrar assim, nunca arredondar para uma taxa certa.
 1. **Por clip:**
    - views;
    - retenção aos 3 s e aos 10 s, quando houver;
