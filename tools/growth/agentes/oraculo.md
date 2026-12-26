@@ -1,6 +1,12 @@
 # Diário — oraculo
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-26 (manhã)
+- Fiz: score.py train + rank; porteiro validar; hourly.py; resíduos; leitura da conta (25-12 ainda a 0 = latência); análise dos 3 clips do Natal com as views às 12 h e a retenção.
+- Encontrei: ML estável (LOO 0,48; temporal 0,43; top 20% 52%/53%). Natal: Elton na mediana às 12 h; Culkin e Steve Martin abaixo; retenção normal (10 s 0,40–0,43) → não é o formato. Elvis em queda (4.º em 5 dias). 23h UTC é a pior vaga (n=3). Seguidores 1 275 (+6 em 12 h).
+- Limites: n muito pequeno; as views diárias de 25-12 só chegam amanhã.
+- Fazer diferente: comparar sempre os clips novos com a mesma idade (views às 12 h), não com o total; reler o Natal às 48 h.
+
 ## 2026-12-26 (teto ≥50k e KPIs semanais)
 - Fiz: porteiro.py + `teto` (índice de cauda >50k e marcas do molde ≥50k) e `kpis` (seguidores/semana, clips ≥50k, % ≥5k às 48 h com limites seguros); testes; ordem por teto da seleção R44 e dos agendados 26–28-12; LEARNINGS e quadro. Cálculos leves (máquina carregada).
 - Encontrei: só 5–7 casos ≥50k → não há probabilidade validável; o índice põe 3 dos 5 no top 19% (validação temporal). Os ≥50k distinguem-se pelo tipo de história (papel recusado, set, perigo com um ícone, custo em $), não pelo nº de nomes. Semana 18–24-12: +696 seguidores, 3 ≥50k, 41% ≥5k às 48 h.
