@@ -444,3 +444,9 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - "Sim autorizo tudo o que achas que faz sentido, estamos sempre a melhorar portanto há sempre alterações a serem feitas autorizo" (resposta à troca do Palin e do Redknapp e ao 1.º Reel).
 - **Leitura do Maestro:** posso trocar um clip já agendado por uma versão melhor (começo, cortes, legendas, erros), sem perguntar, depois do QC completo, e digo-lhe o que mudou.
 - **Continua a precisar de aprovação própria:** gastar dinheiro ou créditos pagos, criar contas, contactar marcas, mudar bio, nome ou identidade visual, apagar vídeos publicados.
+
+## Atualização 26-12 (utilizador): FOCO PRINCIPAL
+- "Nunca te esqueças uma das coisas mais importantes é melhorar cada vez mais a seleção de clips virais ao ponto de só termos clips acima de 5k/10k pelo menos 90% depois 10k/20k. Isto será sempre o foco principal."
+- **Métrica-mãe da página:** % de clips com ≥5k views às 48 h (média móvel dos últimos 20). Ponto de partida a 25-12: 45% (n=44; 23% <500).
+- **Degraus:** 60% ≥5k → 75% → 90%; depois o mesmo com ≥10k e ≥20k. O Oráculo reporta esta percentagem em cada relatório semanal, com o que a fez subir ou descer.
+- **Como se sobe:** mais candidatos por vaga (2–3), porteiro, abertura forte, e o Pioneiro sempre à procura de um tipo novo que bata (1 clip de teste de cada vez, porque um teste falhado custa pouco e um formato novo pode valer muito).
