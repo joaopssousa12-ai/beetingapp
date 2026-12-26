@@ -12295,7 +12295,7 @@
     19.75
    ],
    [
-    83.42,
+    83.49,
     89.55
    ],
    [
@@ -12394,7 +12394,7 @@
   "src": "engine/src/r44_R55cF-kA-zY.mp4",
   "segs": [
    [
-    28.1,
+    28.6,
     30.42
    ],
    [
@@ -12455,7 +12455,7 @@
    ],
    [
     84.08,
-    91.9
+    91.66
    ],
    [
     93.4,
@@ -12463,7 +12463,7 @@
    ],
    [
     131.55,
-    147.35
+    147.2
    ]
   ],
   "hook": "",
@@ -12511,15 +12511,15 @@
    ],
    [
     136.68,
-    142.1
+    141.78
    ],
    [
     155.35,
-    162.95
+    162.78
    ],
    [
     104.98,
-    111.58
+    111.54
    ],
    [
     114.66,
@@ -12530,8 +12530,8 @@
     181.9
    ],
    [
-    190.6,
-    194.46
+    190.98,
+    194.42
    ],
    [
     202.5,
@@ -12552,47 +12552,6 @@
    "title": "NICHOLSON'S|PERFECT COMEBACK"
   },
   "hook3": "He taught Nicholson|HOW TO ACT",
-  "part": 0,
-  "bleep": [
-   "^nigg",
-   "fuck",
-   "^motherf",
-   "^fag$",
-   "^faggot",
-   "^retard",
-   "^cunt",
-   "^bitch",
-   "^pussy",
-   "^shit"
-  ],
-  "fadeout": 0.12
- },
- "r42_anka_x": {
-  "mode": "crop",
-  "cropw": 1200,
-  "notrack": true,
-  "file": "R42_04_HowardStern_PaulAnka_GaveSinatraMyWay.mp4",
-  "src": "engine/src/r42_FYuZd2dxGUo.mp4",
-  "segs": [
-   [
-    0.0,
-    59.55
-   ]
-  ],
-  "hook": "",
-  "chip": "PAUL ANKA × HOWARD STERN",
-  "hook3": "Paul Anka wrote|My Way for Sinatra",
-  "test": "T12b:hook3",
-  "cover": {
-   "v": 2,
-   "z": 0.5,
-   "y0": 240,
-   "ac": "lum",
-   "t": 40,
-   "xs": 0.0,
-   "name": "Paul Anka",
-   "title": "HE GAVE SINATRA|MY WAY"
-  },
   "part": 0,
   "bleep": [
    "^nigg",

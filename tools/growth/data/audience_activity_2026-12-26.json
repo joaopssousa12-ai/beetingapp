@@ -1,0 +1,714 @@
+{
+ "read_at": "2026-12-26T09:48:48Z",
+ "total_likes": 52827,
+ "videos_count": 187,
+ "audience_ages": [
+  {
+   "age": "18-24",
+   "percentage": 0.023
+  },
+  {
+   "age": "25-34",
+   "percentage": 0.065
+  },
+  {
+   "age": "35-44",
+   "percentage": 0.139
+  },
+  {
+   "age": "45-54",
+   "percentage": 0.276
+  },
+  {
+   "age": "55+",
+   "percentage": 0.497
+  }
+ ],
+ "audience_countries": [
+  {
+   "country": "AU",
+   "percentage": 0.011
+  },
+  {
+   "country": "FR",
+   "percentage": 0.013
+  },
+  {
+   "country": "IT",
+   "percentage": 0.009
+  },
+  {
+   "percentage": 0.013,
+   "country": "CA"
+  },
+  {
+   "country": "ES",
+   "percentage": 0.017
+  },
+  {
+   "country": "IE",
+   "percentage": 0.053
+  },
+  {
+   "country": "NL",
+   "percentage": 0.015
+  },
+  {
+   "country": "DE",
+   "percentage": 0.013
+  },
+  {
+   "percentage": 0.377,
+   "country": "GB"
+  },
+  {
+   "country": "Others",
+   "percentage": 0.334
+  },
+  {
+   "country": "US",
+   "percentage": 0.145
+  }
+ ],
+ "audience_genders": [
+  {
+   "gender": "Female",
+   "percentage": 0.23
+  },
+  {
+   "gender": "Male",
+   "percentage": 0.77
+  },
+  {
+   "gender": "Other",
+   "percentage": 0
+  }
+ ],
+ "followers_count": 1275,
+ "metrics": [
+  {
+   "audience_activity": [
+    {
+     "count": 274,
+     "hour": "18"
+    },
+    {
+     "count": 304,
+     "hour": "21"
+    },
+    {
+     "count": 243,
+     "hour": "16"
+    },
+    {
+     "count": 88,
+     "hour": "3"
+    },
+    {
+     "count": 167,
+     "hour": "7"
+    },
+    {
+     "count": 297,
+     "hour": "19"
+    },
+    {
+     "count": 286,
+     "hour": "22"
+    },
+    {
+     "hour": "4",
+     "count": 87
+    },
+    {
+     "hour": "5",
+     "count": 99
+    },
+    {
+     "count": 242,
+     "hour": "13"
+    },
+    {
+     "count": 236,
+     "hour": "23"
+    },
+    {
+     "count": 142,
+     "hour": "0"
+    },
+    {
+     "count": 201,
+     "hour": "10"
+    },
+    {
+     "count": 111,
+     "hour": "1"
+    },
+    {
+     "count": 192,
+     "hour": "9"
+    },
+    {
+     "count": 207,
+     "hour": "11"
+    },
+    {
+     "count": 231,
+     "hour": "14"
+    },
+    {
+     "count": 236,
+     "hour": "15"
+    },
+    {
+     "hour": "2",
+     "count": 91
+    },
+    {
+     "count": 302,
+     "hour": "20"
+    },
+    {
+     "count": 126,
+     "hour": "6"
+    },
+    {
+     "count": 183,
+     "hour": "8"
+    },
+    {
+     "hour": "12",
+     "count": 203
+    },
+    {
+     "count": 256,
+     "hour": "17"
+    }
+   ],
+   "date": "2026-12-21",
+   "followers_count": 815,
+   "video_views": 155008
+  },
+  {
+   "audience_activity": [
+    {
+     "count": 279,
+     "hour": "20"
+    },
+    {
+     "count": 224,
+     "hour": "11"
+    },
+    {
+     "count": 269,
+     "hour": "13"
+    },
+    {
+     "count": 139,
+     "hour": "6"
+    },
+    {
+     "count": 158,
+     "hour": "0"
+    },
+    {
+     "count": 281,
+     "hour": "18"
+    },
+    {
+     "count": 292,
+     "hour": "22"
+    },
+    {
+     "count": 258,
+     "hour": "16"
+    },
+    {
+     "count": 228,
+     "hour": "23"
+    },
+    {
+     "count": 104,
+     "hour": "2"
+    },
+    {
+     "count": 275,
+     "hour": "19"
+    },
+    {
+     "count": 264,
+     "hour": "14"
+    },
+    {
+     "count": 278,
+     "hour": "17"
+    },
+    {
+     "count": 284,
+     "hour": "21"
+    },
+    {
+     "count": 107,
+     "hour": "5"
+    },
+    {
+     "count": 220,
+     "hour": "12"
+    },
+    {
+     "count": 230,
+     "hour": "9"
+    },
+    {
+     "count": 98,
+     "hour": "4"
+    },
+    {
+     "count": 229,
+     "hour": "10"
+    },
+    {
+     "count": 252,
+     "hour": "15"
+    },
+    {
+     "count": 101,
+     "hour": "3"
+    },
+    {
+     "count": 203,
+     "hour": "7"
+    },
+    {
+     "count": 216,
+     "hour": "8"
+    },
+    {
+     "count": 124,
+     "hour": "1"
+    }
+   ],
+   "date": "2026-12-22",
+   "followers_count": 931,
+   "video_views": 217439
+  },
+  {
+   "followers_count": 1015,
+   "video_views": 171012,
+   "audience_activity": [
+    {
+     "count": 159,
+     "hour": "1"
+    },
+    {
+     "count": 313,
+     "hour": "22"
+    },
+    {
+     "count": 311,
+     "hour": "18"
+    },
+    {
+     "count": 304,
+     "hour": "21"
+    },
+    {
+     "count": 250,
+     "hour": "10"
+    },
+    {
+     "count": 260,
+     "hour": "14"
+    },
+    {
+     "count": 124,
+     "hour": "5"
+    },
+    {
+     "count": 324,
+     "hour": "19"
+    },
+    {
+     "count": 112,
+     "hour": "3"
+    },
+    {
+     "count": 144,
+     "hour": "6"
+    },
+    {
+     "count": 286,
+     "hour": "15"
+    },
+    {
+     "count": 298,
+     "hour": "16"
+    },
+    {
+     "count": 191,
+     "hour": "0"
+    },
+    {
+     "hour": "12",
+     "count": 245
+    },
+    {
+     "count": 318,
+     "hour": "17"
+    },
+    {
+     "count": 118,
+     "hour": "4"
+    },
+    {
+     "hour": "20",
+     "count": 323
+    },
+    {
+     "count": 132,
+     "hour": "2"
+    },
+    {
+     "count": 258,
+     "hour": "9"
+    },
+    {
+     "count": 252,
+     "hour": "23"
+    },
+    {
+     "count": 233,
+     "hour": "11"
+    },
+    {
+     "hour": "13",
+     "count": 272
+    },
+    {
+     "count": 238,
+     "hour": "8"
+    },
+    {
+     "count": 211,
+     "hour": "7"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "audience_activity": [
+    {
+     "count": 269,
+     "hour": "0"
+    },
+    {
+     "count": 327,
+     "hour": "15"
+    },
+    {
+     "count": 356,
+     "hour": "17"
+    },
+    {
+     "count": 370,
+     "hour": "19"
+    },
+    {
+     "count": 333,
+     "hour": "23"
+    },
+    {
+     "count": 157,
+     "hour": "3"
+    },
+    {
+     "count": 329,
+     "hour": "12"
+    },
+    {
+     "count": 210,
+     "hour": "1"
+    },
+    {
+     "count": 356,
+     "hour": "20"
+    },
+    {
+     "hour": "4",
+     "count": 169
+    },
+    {
+     "count": 277,
+     "hour": "9"
+    },
+    {
+     "hour": "6",
+     "count": 184
+    },
+    {
+     "count": 363,
+     "hour": "14"
+    },
+    {
+     "count": 357,
+     "hour": "16"
+    },
+    {
+     "count": 385,
+     "hour": "22"
+    },
+    {
+     "count": 268,
+     "hour": "8"
+    },
+    {
+     "count": 300,
+     "hour": "10"
+    },
+    {
+     "count": 313,
+     "hour": "11"
+    },
+    {
+     "count": 146,
+     "hour": "5"
+    },
+    {
+     "count": 240,
+     "hour": "7"
+    },
+    {
+     "count": 333,
+     "hour": "18"
+    },
+    {
+     "count": 365,
+     "hour": "13"
+    },
+    {
+     "count": 182,
+     "hour": "2"
+    },
+    {
+     "count": 380,
+     "hour": "21"
+    }
+   ],
+   "date": "2026-12-24",
+   "followers_count": 1184,
+   "video_views": 356721
+  },
+  {
+   "date": "2026-12-25",
+   "followers_count": 0,
+   "video_views": 0,
+   "audience_activity": []
+  },
+  {
+   "audience_activity": [
+    {
+     "count": 100,
+     "hour": "6"
+    },
+    {
+     "count": 138,
+     "hour": "7"
+    },
+    {
+     "count": 206,
+     "hour": "18"
+    },
+    {
+     "count": 169,
+     "hour": "13"
+    },
+    {
+     "count": 191,
+     "hour": "11"
+    },
+    {
+     "count": 224,
+     "hour": "21"
+    },
+    {
+     "count": 191,
+     "hour": "10"
+    },
+    {
+     "count": 119,
+     "hour": "0"
+    },
+    {
+     "count": 57,
+     "hour": "4"
+    },
+    {
+     "count": 202,
+     "hour": "12"
+    },
+    {
+     "count": 69,
+     "hour": "5"
+    },
+    {
+     "count": 223,
+     "hour": "17"
+    },
+    {
+     "count": 196,
+     "hour": "19"
+    },
+    {
+     "count": 75,
+     "hour": "2"
+    },
+    {
+     "count": 223,
+     "hour": "20"
+    },
+    {
+     "count": 80,
+     "hour": "1"
+    },
+    {
+     "count": 192,
+     "hour": "15"
+    },
+    {
+     "count": 182,
+     "hour": "23"
+    },
+    {
+     "count": 69,
+     "hour": "3"
+    },
+    {
+     "count": 171,
+     "hour": "9"
+    },
+    {
+     "count": 193,
+     "hour": "14"
+    },
+    {
+     "count": 202,
+     "hour": "16"
+    },
+    {
+     "count": 217,
+     "hour": "22"
+    },
+    {
+     "count": 160,
+     "hour": "8"
+    }
+   ],
+   "date": "2026-12-19",
+   "followers_count": 643,
+   "video_views": 135328
+  },
+  {
+   "audience_activity": [
+    {
+     "count": 165,
+     "hour": "23"
+    },
+    {
+     "count": 127,
+     "hour": "7"
+    },
+    {
+     "hour": "0",
+     "count": 143
+    },
+    {
+     "hour": "11",
+     "count": 191
+    },
+    {
+     "count": 188,
+     "hour": "12"
+    },
+    {
+     "hour": "20",
+     "count": 239
+    },
+    {
+     "hour": "6",
+     "count": 67
+    },
+    {
+     "count": 199,
+     "hour": "15"
+    },
+    {
+     "count": 211,
+     "hour": "18"
+    },
+    {
+     "hour": "22",
+     "count": 207
+    },
+    {
+     "hour": "4",
+     "count": 64
+    },
+    {
+     "count": 58,
+     "hour": "3"
+    },
+    {
+     "count": 184,
+     "hour": "9"
+    },
+    {
+     "count": 195,
+     "hour": "13"
+    },
+    {
+     "count": 216,
+     "hour": "17"
+    },
+    {
+     "count": 239,
+     "hour": "19"
+    },
+    {
+     "count": 161,
+     "hour": "8"
+    },
+    {
+     "count": 67,
+     "hour": "2"
+    },
+    {
+     "count": 208,
+     "hour": "14"
+    },
+    {
+     "count": 225,
+     "hour": "21"
+    },
+    {
+     "hour": "1",
+     "count": 87
+    },
+    {
+     "count": 75,
+     "hour": "5"
+    },
+    {
+     "count": 195,
+     "hour": "10"
+    },
+    {
+     "count": 205,
+     "hour": "16"
+    }
+   ],
+   "date": "2026-12-20",
+   "followers_count": 720,
+   "video_views": 94413
+  }
+ ]
+}
