@@ -12282,5 +12282,330 @@
    "^shit"
   ],
   "fadeout": 0.12
+ },
+ "r44_damon": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R44_01_HappySadConfused_MattDamon_10PercentOfAvatar.mp4",
+  "src": "engine/src/r44_TcHRxUZn6v8.mp4",
+  "segs": [
+   [
+    13.92,
+    19.75
+   ],
+   [
+    83.42,
+    89.55
+   ],
+   [
+    115.1,
+    143.15
+   ]
+  ],
+  "hook": "",
+  "chip": "MATT DAMON × HAPPY SAD CONFUSED",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 118,
+   "xs": 0.27,
+   "name": "Matt Damon",
+   "title": "HE SAID NO TO|10% OF AVATAR",
+   "series": "The Role They Turned Down"
+  },
+  "series": "The Role They Turned Down",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r44_whoopi": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R44_02_KellyClarkson_WhoopiGoldberg_BrandoInMyHouse.mp4",
+  "src": "engine/src/r44_9pId6scA6fY.mp4",
+  "segs": [
+   [
+    28.75,
+    32.75
+   ],
+   [
+    5.25,
+    14.15
+   ],
+   [
+    21.25,
+    24.15
+   ],
+   [
+    32.9,
+    66.55
+   ]
+  ],
+  "hook": "",
+  "chip": "WHOOPI GOLDBERG × THE KELLY CLARKSON SHOW",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 41.3,
+   "xs": -0.54,
+   "name": "Whoopi Goldberg",
+   "title": "BRANDO BROKE|INTO MY HOUSE"
+  },
+  "hook3": "Marlon Brando was|IN HER HOUSE",
+  "fadeout": 0.05,
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ]
+ },
+ "r44_russell": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R44_03_JimmyKimmel_KurtRussell_BronsonsBirthdayGift.mp4",
+  "src": "engine/src/r44_R55cF-kA-zY.mp4",
+  "segs": [
+   [
+    28.1,
+    30.42
+   ],
+   [
+    40.85,
+    45.84
+   ],
+   [
+    55.56,
+    104.65
+   ],
+   [
+    108.42,
+    110.75
+   ]
+  ],
+  "hook": "",
+  "chip": "KURT RUSSELL × JIMMY KIMMEL LIVE",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 78,
+   "xs": 0,
+   "name": "Kurt Russell",
+   "title": "THE GIFT I GAVE|CHARLES BRONSON"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r44_brolin": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R44_04_GrahamBensinger_JoshBrolin_ITouchedDenzel.mp4",
+  "src": "engine/src/r44_ejDnfNrNhZk.mp4",
+  "segs": [
+   [
+    2.7,
+    9.95
+   ],
+   [
+    16.55,
+    17.95
+   ],
+   [
+    84.08,
+    91.9
+   ],
+   [
+    93.4,
+    120.9
+   ],
+   [
+    131.55,
+    147.35
+   ]
+  ],
+  "hook": "",
+  "chip": "JOSH BROLIN × GRAHAM BENSINGER",
+  "test": "T12b:sem",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 141.4,
+   "xs": -0.5,
+   "name": "Josh Brolin",
+   "title": "I TOUCHED DENZEL|MID-SCENE"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r44_pollak": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R44_05_RichEisen_KevinPollak_NicholsonComeback.mp4",
+  "src": "engine/src/r44_uQnp9WeBz5s.mp4",
+  "segs": [
+   [
+    2.95,
+    8.08
+   ],
+   [
+    35.82,
+    40.52
+   ],
+   [
+    136.68,
+    142.1
+   ],
+   [
+    155.35,
+    162.95
+   ],
+   [
+    104.98,
+    111.58
+   ],
+   [
+    114.66,
+    116.86
+   ],
+   [
+    170.3,
+    181.9
+   ],
+   [
+    190.6,
+    194.46
+   ],
+   [
+    202.5,
+    224.9
+   ]
+  ],
+  "hook": "",
+  "chip": "KEVIN POLLAK × THE RICH EISEN SHOW",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 159,
+   "xs": 0,
+   "name": "Kevin Pollak",
+   "title": "NICHOLSON'S|PERFECT COMEBACK"
+  },
+  "hook3": "He taught Nicholson|HOW TO ACT",
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
+ },
+ "r42_anka_x": {
+  "mode": "crop",
+  "cropw": 1200,
+  "notrack": true,
+  "file": "R42_04_HowardStern_PaulAnka_GaveSinatraMyWay.mp4",
+  "src": "engine/src/r42_FYuZd2dxGUo.mp4",
+  "segs": [
+   [
+    0.0,
+    59.55
+   ]
+  ],
+  "hook": "",
+  "chip": "PAUL ANKA × HOWARD STERN",
+  "hook3": "Paul Anka wrote|My Way for Sinatra",
+  "test": "T12b:hook3",
+  "cover": {
+   "v": 2,
+   "z": 0.5,
+   "y0": 240,
+   "ac": "lum",
+   "t": 40,
+   "xs": 0.0,
+   "name": "Paul Anka",
+   "title": "HE GAVE SINATRA|MY WAY"
+  },
+  "part": 0,
+  "bleep": [
+   "^nigg",
+   "fuck",
+   "^motherf",
+   "^fag$",
+   "^faggot",
+   "^retard",
+   "^cunt",
+   "^bitch",
+   "^pussy",
+   "^shit"
+  ],
+  "fadeout": 0.12
  }
 }

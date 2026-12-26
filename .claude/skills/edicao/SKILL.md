@@ -61,6 +61,8 @@ description: Produz os clips do Mic Drop a partir de candidatos validados - tran
    - `final` refaz só o final, incluindo a capa no primeiro frame, **e reaproveita o corte `work/<ID>_cut.mkv`**. Se os segmentos mudaram, usar `all`: um corte antigo deixa áudio a mais depois do último frame (aconteceu no R17_03 entregue).
    - Saída em `prod/final/<file>`; capa em `prod/work/img/<ID>_cover.jpg`.
 
+   - **Desde 26-12, usar o render direto no formato aprovado:** `cd $P && python3 scripts/render_l23.py ID CX "Nome" "Programa"`. Faz corte, áudio, capa e C3/L23 de uma vez e nunca deixa em `final/` um clip com as legendas antigas. Com o corte retocado à mão, juntar `--keep-cut`. Depois: `python3 scripts/check_c3.py ID`.
+
 ## QC técnico (obrigatório, por clip)
 - **Folha de frames:** `bash $P/scripts/qc.sh FILE OUT.jpg` (a linha de loudness deste script não imprime: medir com o comando abaixo ou com `cd $P/prod && python3 qc.py <ID>`). Ver o enquadramento, as legendas, o chip, o hook e se não há logótipo ou legendas da fonte a colidir.
 - **Loudness:** `ffmpeg -nostats -i f -af ebur128 -f null - 2>&1 | grep ' I:' | tail -n 1` → alvo **−18 LUFS** (±0,5).
