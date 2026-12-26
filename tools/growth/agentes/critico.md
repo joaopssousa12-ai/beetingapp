@@ -1,6 +1,15 @@
 # Diário — critico
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-25 (noite) — Seleção R44 ANTES da edição (29-12 e 30-12)
+- Fiz: 24 histórias lidas no .words.json (14 R44 + 4 Pioneiro + Gretzky, Daniels × Carrey A/B, Freeman + alternativas da mesma fonte), 4 frames de cada, 2.ª transcrição large-v3-turbo nas finalistas, e as colagens dos segmentos ouvidas pelo whisper em 8 dos 9 escolhidos (o Garrett ficou a meio). Porteiro com a caption EN final. Tudo em data/selecao_r44.json.
+- Resultado: 8 com nota ≥8, 1 provisório (7,5), 6 reservas, 9 vetos.
+- 29-12 (5): 17:00 Damon/Avatar 40 s (8) · 18:30 Whoopi × Brando 49 s (8) · 20:00 Kurt Russell × Bronson 59 s (8,5) · 21:30 Brolin × Denzel 60 s (8,5) · 23:00 Pollak × Nicholson/Reiner 70 s (8).
+- 30-12 (4): 17:00 Garrett × Sinatra 64 s (7,5, provisório) · 19:00 Harrison Ford 59 s (8) · 21:00 Ron Howard × John Wayne 75 s (8) · 23:00 Daniels × Carrey 55 s (8). Falta 1 clip ≥8.
+- Encontrado: (1) o Pollak/Huston proposto como novo já saiu (R19_03, 3 827 views); (2) o Lundgren/Michael Jackson assenta num erro (Motown 25 é de 1983, o Thriller de 1982); (3) em 7 dos 9 o intervalo do Caçador abria sem nome nem premissa: mudou-se a abertura (ex.: Whoopi dizia "Brando" só aos 29 s, agora no 1.º segundo).
+- Falhou: não há rock nem programas UK/IE nas duas noites. As notas são minhas, sem calibração a 48 h.
+- A fazer diferente: antes de dar nota, procurar o ID do YouTube no clips.json (repetições) e confirmar o facto em que o remate assenta. Calibrar estas notas contra o porteiro quando houver 48 h (01-01).
+
 ## 2026-12-25 — Ronda 43 (6 clips C3/L23 para 28-12; T-SERIE, T12b)
 - Fiz: folhas 1 frame/2 s, tiras dos 1.ºs 3 s, 1.º frame (capa), limites de cada segmento contra o .tsv, e whisper large-v3-turbo nos limites duvidosos e nas legendas suspeitas (só leitura das fontes).
 - Notas (global · ALCANCE/RETENÇÃO · faixa 48 h · veto):

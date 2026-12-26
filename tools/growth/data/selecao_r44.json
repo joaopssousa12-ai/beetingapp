@@ -1,0 +1,1385 @@
+{
+ "agente": "Crítico",
+ "data": "2026-12-25",
+ "estado": "proposta de seleção; nada editado nem agendado",
+ "resumo": {
+  "avaliados": 24,
+  "nota_8_ou_mais": 8,
+  "provisorios": 1,
+  "reservas": 6,
+  "vetos": 9
+ },
+ "noite_29_12": [
+  {
+   "hora": "17:00",
+   "id": "R44_04",
+   "pessoa": "Matt Damon × John Krasinski (Avatar)",
+   "nota": 8.0,
+   "duracao_s": 40.0,
+   "p5": 0.74,
+   "p500": 0.02,
+   "porteiro": "publicar",
+   "caption": "THE ROLE THEY TURNED DOWN: Matt Damon says he passed on 10% of Avatar… then he told John Krasinski. Which legend should we do next? 👇 Mic dropped. 🎤 #mattdamon #avatar #jamescameron #johnkrasinski #movie #fyp"
+  },
+  {
+   "hora": "18:30",
+   "id": "R44_05",
+   "pessoa": "Whoopi Goldberg × Marlon Brando",
+   "nota": 8.0,
+   "duracao_s": 49.4,
+   "p5": 0.5,
+   "p500": 0.08,
+   "porteiro": "publicar",
+   "caption": "Whoopi Goldberg heard someone playing the piano in her empty house… she grabbed a baseball bat, and found Marlon Brando. Which legend should we do next? 👇 Mic dropped. 🎤 #whoopigoldberg #marlonbrando #kellyclarkson #hollywood #behindthescenes #fyp"
+  },
+  {
+   "hora": "20:00",
+   "id": "R44_02",
+   "pessoa": "Kurt Russell × Charles Bronson",
+   "nota": 8.5,
+   "duracao_s": 58.7,
+   "p5": 0.83,
+   "p500": 0.01,
+   "porteiro": "publicar",
+   "caption": "Kurt Russell gave Charles Bronson a birthday present on set… then the assistant director said: \"Charlie wants to see you in his room.\" Which legend should we do next? 👇 Mic dropped. 🎤 #kurtrussell #charlesbronson #jimmykimmel #behindthescenes #fyp"
+  },
+  {
+   "hora": "21:30",
+   "id": "R44_01",
+   "pessoa": "Josh Brolin × Denzel Washington",
+   "nota": 8.5,
+   "duracao_s": 59.8,
+   "p5": 0.72,
+   "p500": 0.02,
+   "porteiro": "publicar",
+   "caption": "Josh Brolin forgot his line on American Gangster and put his hand on Denzel Washington's shoulder… and it almost became a real fight. Which legend should we do next? 👇 Mic dropped. 🎤 #joshbrolin #denzelwashington #russellcrowe #americangangster #behindthescenes #fyp"
+  },
+  {
+   "hora": "23:00",
+   "id": "R44_03",
+   "pessoa": "Kevin Pollak × Jack Nicholson, Rob Reiner, Tom Cruise, Demi Moore",
+   "nota": 8.0,
+   "duracao_s": 69.5,
+   "p5": 0.78,
+   "p500": 0.02,
+   "porteiro": "publicar",
+   "caption": "Jack Nicholson was word perfect in the first rehearsal of A Few Good Men… then Rob Reiner started acting the scene for him. Which legend should we do next? 👇 Mic dropped. 🎤 #jacknicholson #robreiner #tomcruise #demimoore #afewgoodmen #fyp"
+  }
+ ],
+ "noite_30_12": [
+  {
+   "hora": "17:00",
+   "id": "R44_09",
+   "pessoa": "Brad Garrett × Frank Sinatra",
+   "nota": 7.5,
+   "duracao_s": 64.2,
+   "p5": 0.35,
+   "p500": 0.16,
+   "porteiro": "publicar",
+   "caption": "Brad Garrett was bombing as Frank Sinatra's opening act… so he told the crowd to stick around for Frank, and somebody misheard him. Which legend should we do next? 👇 Mic dropped. 🎤 #bradgarrett #franksinatra #lizaminnelli #conan #standup #fyp"
+  },
+  {
+   "hora": "19:00",
+   "id": "R44_08",
+   "pessoa": "Harrison Ford × Ellen DeGeneres",
+   "nota": 8.0,
+   "duracao_s": 58.5,
+   "p5": 0.81,
+   "p500": 0.01,
+   "porteiro": "publicar",
+   "caption": "Harrison Ford crash-landed his plane on a golf course… then Ellen asked him about his injuries. Which legend should we do next? 👇 Mic dropped. 🎤 #harrisonford #ellendegeneres #indianajones #starwars #behindthescenes #fyp"
+  },
+  {
+   "hora": "21:00",
+   "id": "R44_06",
+   "pessoa": "Ron Howard × John Wayne",
+   "nota": 8.0,
+   "duracao_s": 75.0,
+   "p5": 0.93,
+   "p500": 0.0,
+   "porteiro": "publicar",
+   "caption": "Ron Howard was 21 when he met John Wayne on his last movie… and somebody handed Wayne the TV Guide with Ron and Henry Winkler on the cover. Which legend should we do next? 👇 Mic dropped. 🎤 #ronhoward #johnwayne #henrywinkler #happydays #theshootist #fyp"
+  },
+  {
+   "hora": "23:00",
+   "id": "R44_07",
+   "pessoa": "Jeff Daniels × Jim Carrey",
+   "nota": 8.0,
+   "duracao_s": 55.1,
+   "p5": 0.37,
+   "p500": 0.15,
+   "porteiro": "publicar",
+   "caption": "Jeff Daniels was talking about Dumb and Dumber on TV… he had no idea Jim Carrey was backstage. Which legend should we do next? 👇 Mic dropped. 🎤 #jeffdaniels #jimcarrey #dumbanddumber #conan #reunion #fyp"
+  }
+ ],
+ "falta_30_12": "1 clip com nota ≥8 (o Garrett × Sinatra entra a 7,5 só se nada melhor aparecer). Pedido: rock ou programa UK/IE; as duas noites não têm nenhum.",
+ "horas": "hora de Portugal (= UTC)",
+ "nota_tecnica": "Segmentos em segundos da fonte, confirmados no .words.json e (nos 10 principais + Carrey e Hanks) numa 2.ª transcrição large-v3-turbo. São tempos de transcrição: ouvir os cortes antes do render. p5/p500 = porteiro.py com a caption EN 1, a duração e a hora da vaga; primeiros_10s inclui o texto realmente ouvido.",
+ "candidatos": [
+  {
+   "id": "R44_01",
+   "fonte": "r44_ejDnfNrNhZk",
+   "pessoa": "Josh Brolin × Denzel Washington",
+   "programa": "In Depth with Graham Bensinger",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 8,
+    "premissa_4s": 9,
+    "tensao": 9,
+    "remate": 7,
+    "sem_contexto": 9,
+    "imagem": 9
+   },
+   "nota": 8.5,
+   "captions": [
+    "Josh Brolin forgot his line on American Gangster and put his hand on Denzel Washington's shoulder… and it almost became a real fight. Which legend should we do next? 👇 Mic dropped. 🎤 #joshbrolin #denzelwashington #russellcrowe #americangangster #behindthescenes #fyp",
+    "Josh Brolin put his hand on Denzel Washington's shoulder to ask for a line on the set of American Gangster… a year later they met again. Which legend should we do next? 👇 Mic dropped. 🎤 #joshbrolin #denzelwashington #russellcrowe #americangangster #behindthescenes #fyp"
+   ],
+   "hook3": "HE TOUCHED DENZEL|MID-SCENE",
+   "obs": "Abre na pergunta do Bensinger (premissa + Denzel até aos 9 s). A 2.ª transcrição ouviu 'holy shit' aos ~104,5–104,9 s da fonte: ouvir e pôr bip + legenda mascarada. Cortar 18–84 s (Grazer, Russell Crowe, estrutura da cena).",
+   "vaga": "2026-12-29 21:30",
+   "duracao_s": 59.8,
+   "folga_final_s": 0.67,
+   "ultima_palavra": "uh-oh.",
+   "primeiros_10s": "You're on the set of American Gangster, and you forget your line, and you put your hand on Denzel's shoulder. We almost got into a fight. Denzel Washington man",
+   "porteiro": [
+    {
+     "p5": 0.72,
+     "p500": 0.02,
+     "previsao": 13293,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.72
+    },
+    {
+     "p5": 0.83,
+     "p500": 0.01,
+     "previsao": 24434,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.83
+    }
+   ],
+   "texto_segmentos": [
+    "You're on the set of American Gangster, and you forget your line, and you put your hand on Denzel's shoulder.",
+    "We almost got into a fight.",
+    "Denzel Washington man it's like not easy you're just some this actor they're trying out seeing if he's the real thing or not",
+    "I forgot a line when I put my hand on his shoulder and I said what's the line and he hit my hand off and he said don't ever put your hand on me and I was like holy I'm gonna scrap with Denzel Washington this is crazy we're not actors anymore we're not at least in my mind in his mind he was just doing his job he was that guy he was he was frank lucas period but i didn't know",
+    "yeah can i get my line i said go for it it's like he'd said what he needed to say and then i saw him like maybe a year later at some something and he saw me he goes Josh I was like oh I've"
+   ],
+   "titulo_capa": "I TOUCHED DENZEL|MID-SCENE",
+   "ficheiro": "tools/pipeline/engine/src/r44_ejDnfNrNhZk.mp4",
+   "segmentos": [
+    [
+     2.7,
+     9.95
+    ],
+    [
+     16.55,
+     17.95
+    ],
+    [
+     84.08,
+     91.9
+    ],
+    [
+     93.4,
+     120.9
+    ],
+    [
+     131.55,
+     147.35
+    ]
+   ]
+  },
+  {
+   "id": "R44_02",
+   "fonte": "r44_R55cF-kA-zY",
+   "pessoa": "Kurt Russell × Charles Bronson",
+   "programa": "Jimmy Kimmel Live",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 8,
+    "tensao": 7,
+    "remate": 9,
+    "sem_contexto": 8,
+    "imagem": 8
+   },
+   "nota": 8.5,
+   "captions": [
+    "Kurt Russell gave Charles Bronson a birthday present on set… then the assistant director said: \"Charlie wants to see you in his room.\" Which legend should we do next? 👇 Mic dropped. 🎤 #kurtrussell #charlesbronson #jimmykimmel #behindthescenes #fyp",
+    "Kurt Russell was 12 when he bought Charles Bronson a birthday present… Bronson looked at it and walked away without a word. Which legend should we do next? 👇 Mic dropped. 🎤 #kurtrussell #charlesbronson #jimmykimmel #behindthescenes #fyp"
+   ],
+   "hook3": "A BIRTHDAY GIFT FOR|CHARLES BRONSON",
+   "obs": "Bronson é dito aos ~3 s. Saltou-se 'Travels of Jaimie McPheeters' e 'What year was this? 64' (30,4–40,9 e 45,8–55,5). Último segmento = Kimmel 'That's the saddest thing I've ever heard'. Parte 2 (skates na MGM, 116,8–164,95) fica reservada: só fazer se passar 5 k.",
+   "vaga": "2026-12-29 20:00",
+   "duracao_s": 58.7,
+   "folga_final_s": 0.55,
+   "ultima_palavra": "heard.",
+   "primeiros_10s": "what's What's the best gift you ever gave anybody, and Charlie Bronson had joined the show. And at that time, Charlie kind of had a notorious reputation And so I was 12, and I, you know, it was his I heard",
+   "porteiro": [
+    {
+     "p5": 0.83,
+     "p500": 0.01,
+     "previsao": 24434,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [],
+     "p5_sem_hashtag_movie": 0.83
+    },
+    {
+     "p5": 0.5,
+     "p500": 0.08,
+     "previsao": 5056,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [],
+     "p5_sem_hashtag_movie": 0.5
+    }
+   ],
+   "texto_segmentos": [
+    "what's What's the best gift you ever gave anybody,",
+    "and Charlie Bronson had joined the show. And at that time, Charlie kind of had a notorious reputation",
+    "And so I was 12, and I, you know, it was his I heard it was his birthday uh -huh so I went out I was thinking what could I get him so I think I got him a remote -controlled airplane and I really the set with it and I gave it to him and he just kind of looked at me and looked at the ground and then he walked away and I was like okay you know and the crew was like act hurt don't worry you know Charlie he's kind of you know and then just a few minutes later assistant director said Charlie wants to see you in his room. So I knocked on the door, and he opened the door, and he looked at me. And he just said, he looked at me. He couldn't really look at me. He said, nobody ever really got me a present before for my birthday. Oh, wow. And I realized this was, and he said, thanks. He closed the door.",
+    "that's the saddest thing I ever heard."
+   ],
+   "titulo_capa": "THE GIFT I GAVE|CHARLES BRONSON",
+   "ficheiro": "tools/pipeline/engine/src/r44_R55cF-kA-zY.mp4",
+   "segmentos": [
+    [
+     28.1,
+     30.42
+    ],
+    [
+     40.85,
+     45.84
+    ],
+    [
+     55.56,
+     104.65
+    ],
+    [
+     108.42,
+     110.75
+    ]
+   ]
+  },
+  {
+   "id": "R44_03",
+   "fonte": "r44_uQnp9WeBz5s",
+   "pessoa": "Kevin Pollak × Jack Nicholson, Rob Reiner, Tom Cruise, Demi Moore",
+   "programa": "The Rich Eisen Show",
+   "decisao": "PASSA (só a alternativa B; a história A já foi publicada)",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 8,
+    "tensao": 7,
+    "remate": 9,
+    "sem_contexto": 7,
+    "imagem": 8
+   },
+   "nota": 8.0,
+   "captions": [
+    "Jack Nicholson was word perfect in the first rehearsal of A Few Good Men… then Rob Reiner started acting the scene for him. Which legend should we do next? 👇 Mic dropped. 🎤 #jacknicholson #robreiner #tomcruise #demimoore #afewgoodmen #fyp",
+    "Jack Nicholson had just delivered the speech from A Few Good Men in front of Tom Cruise and Demi Moore… then the director showed him how to do it. Which legend should we do next? 👇 Mic dropped. 🎤 #jacknicholson #robreiner #tomcruise #demimoore #afewgoodmen #fyp"
+   ],
+   "hook3": "HE TAUGHT NICHOLSON|HOW TO ACT",
+   "obs": "Os segmentos 5–6 (104,98–116,86) entram fora da ordem da fonte para explicar 'line readings' antes do Reiner falar; não muda o sentido. Se o c3fix não aceitar segmentos fora de ordem, pô-los logo a seguir ao 2.º. Pausa 214–218 s é o olhar do Nicholson: manter. Rob Reiner morreu em dez-2025: tom de respeito, sem piadas na caption nem nas respostas. Corrigir legenda: 'Tom to me and I' = 'Tom, Demi and I'; 'eat all' = 'we all'. Capa: Pollak é o narrador (chip com o nome dele).",
+   "vaga": "2026-12-29 23:00",
+   "duracao_s": 69.5,
+   "folga_final_s": 1.56,
+   "ultima_palavra": "yet",
+   "primeiros_10s": "the big scene that finished A Few Good Men, obviously from the Nicholson point of view. we rehearsed for weeks and it started with tom cruise to me more and myself jack",
+   "porteiro": [
+    {
+     "p5": 0.78,
+     "p500": 0.02,
+     "previsao": 17782,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "hora 23h UTC fora do pico 17–22",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.78
+    },
+    {
+     "p5": 0.78,
+     "p500": 0.02,
+     "previsao": 17782,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "hora 23h UTC fora do pico 17–22",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.78
+    }
+   ],
+   "texto_segmentos": [
+    "the big scene that finished A Few Good Men, obviously from the Nicholson point of view.",
+    "we rehearsed for weeks and it started with tom cruise to me more and myself",
+    "jack nicholson joins us to rehearse that soliloquy on the stand",
+    "and he is letter perfect it's redonkulous he's 92 percent of what we're going to see in the film",
+    "directors should not give line readings but rob has always been a great actor so he just gets caught up in the emotion",
+    "and he starts acting out the moments",
+    "so rob says that was great that was incredible oh my god jack i can't believe i mean i knew you were going to be great but that was even better i don't even you know the thing where you say about",
+    "would see rob hovering hovering over jack who's seated in a chair",
+    "rob is giving line readings to jack and he finishes acting out because he can't stop and rob ends up doing like the whole second half of the soliloquy jack's just staring at him the whole time and rob finishes and jack says yes well i guess i'm not there yet"
+   ],
+   "titulo_capa": "NICHOLSON'S|PERFECT COMEBACK",
+   "ficheiro": "tools/pipeline/engine/src/r44_uQnp9WeBz5s.mp4",
+   "segmentos": [
+    [
+     2.95,
+     8.08
+    ],
+    [
+     35.82,
+     40.52
+    ],
+    [
+     136.68,
+     142.1
+    ],
+    [
+     155.35,
+     162.95
+    ],
+    [
+     104.98,
+     111.58
+    ],
+    [
+     114.66,
+     116.86
+    ],
+    [
+     170.3,
+     181.9
+    ],
+    [
+     190.6,
+     194.46
+    ],
+    [
+     202.5,
+     224.9
+    ]
+   ]
+  },
+  {
+   "id": "R44_04",
+   "fonte": "r44_TcHRxUZn6v8",
+   "pessoa": "Matt Damon × John Krasinski (Avatar)",
+   "programa": "Happy Sad Confused",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 8,
+    "premissa_4s": 9,
+    "tensao": 6,
+    "remate": 9,
+    "sem_contexto": 8,
+    "imagem": 6
+   },
+   "nota": 8.0,
+   "serie": "THE ROLE THEY TURNED DOWN",
+   "captions": [
+    "THE ROLE THEY TURNED DOWN: Matt Damon says he passed on 10% of Avatar… then he told John Krasinski. Which legend should we do next? 👇 Mic dropped. 🎤 #mattdamon #avatar #jamescameron #johnkrasinski #movie #fyp",
+    "THE ROLE THEY TURNED DOWN: Matt Damon calls it the biggest payday in history… and he said no to Avatar. Which legend should we do next? 👇 Mic dropped. 🎤 #mattdamon #avatar #jamescameron #johnkrasinski #movie #fyp"
+   ],
+   "hook3": "10% OF AVATAR.|HE SAID NO.",
+   "obs": "Pedido do público 3×. Avatar dito aos ~2 s pela pergunta do Horowitz. Manter 'says' na caption (o Cameron contesta a oferta). Cortar 89,6–115,1 (tem 'fuck up'). Ponto fraco: videochamada, 2 planos; por isso ≤41 s e 17:00.",
+   "vaga": "2026-12-29 17:00",
+   "duracao_s": 40.0,
+   "folga_final_s": 0.63,
+   "ultima_palavra": "space.",
+   "primeiros_10s": "do you have a tough time watching Avatar or Dark Knight knowing, like, oh, wait, I could have been part of that? at this point i passed on the biggest payday in the history of",
+   "porteiro": [
+    {
+     "p5": 0.74,
+     "p500": 0.02,
+     "previsao": 14223,
+     "n_pessoas": 2,
+     "n_lendas": 1,
+     "decisao": "publicar",
+     "razoes": [
+      "ninguém famoso é nomeado nos primeiros 10 s",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.74
+    },
+    {
+     "p5": 0.74,
+     "p500": 0.02,
+     "previsao": 14223,
+     "n_pessoas": 2,
+     "n_lendas": 1,
+     "decisao": "publicar",
+     "razoes": [
+      "ninguém famoso é nomeado nos primeiros 10 s",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.82
+    }
+   ],
+   "texto_segmentos": [
+    "do you have a tough time watching Avatar or Dark Knight knowing, like, oh, wait, I could have been part of that?",
+    "at this point i passed on the biggest payday in the history of right i mean accidentally",
+    "It's like my favorite John Krasinski story, like when we were writing Promise Land together and I told John that I passed on 10 percent of Avatar. John jumped up and he starts walking around the kitchen and he's like, OK, OK, OK, OK, OK, because nothing in your life would be different. Nothing, Matt, nothing in your life would be different if you had done Avatar, except you and I would be having this conversation in space."
+   ],
+   "titulo_capa": "I SAID NO TO|10% OF AVATAR",
+   "ficheiro": "tools/pipeline/engine/src/r44_TcHRxUZn6v8.mp4",
+   "segmentos": [
+    [
+     13.92,
+     19.75
+    ],
+    [
+     83.42,
+     89.55
+    ],
+    [
+     115.1,
+     143.15
+    ]
+   ]
+  },
+  {
+   "id": "R44_05",
+   "fonte": "r44_9pId6scA6fY",
+   "pessoa": "Whoopi Goldberg × Marlon Brando",
+   "programa": "The Kelly Clarkson Show",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 8,
+    "tensao": 8,
+    "remate": 7,
+    "sem_contexto": 9,
+    "imagem": 9
+   },
+   "nota": 8.0,
+   "captions": [
+    "Whoopi Goldberg heard someone playing the piano in her empty house… she grabbed a baseball bat, and found Marlon Brando. Which legend should we do next? 👇 Mic dropped. 🎤 #whoopigoldberg #marlonbrando #kellyclarkson #hollywood #behindthescenes #fyp",
+    "Whoopi Goldberg walked into her own house with a baseball bat… and Marlon Brando was sitting at her piano. Which legend should we do next? 👇 Mic dropped. 🎤 #whoopigoldberg #marlonbrando #kellyclarkson #hollywood #behindthescenes #fyp"
+   ],
+   "hook3": "MARLON BRANDO WAS|IN HER HOUSE",
+   "obs": "Na ordem da fonte o Brando só aparece aos 29 s = flop. Abrir em 'and Marlon Brando is sitting' + Kelly 'He broke into your house?!' e só depois voltar ao piano; nada se repete. Fim: 'over.' acaba a 66,48 e o 'So he rolled over' começa a 66,58: não há 0,3 s de folga → fim 66,55, fade ≤0,05 s e, se possível, segurar a última imagem 0,3 s.",
+   "vaga": "2026-12-29 18:30",
+   "duracao_s": 49.4,
+   "folga_final_s": 0.07,
+   "ultima_palavra": "over.",
+   "primeiros_10s": "and Marlon Brando is sitting. He broke into your house and playing piano? and I hear a piano playing in my house. Now, I know my mom's not home, my brother's not home.",
+   "porteiro": [
+    {
+     "p5": 0.5,
+     "p500": 0.08,
+     "previsao": 5056,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [],
+     "p5_sem_hashtag_movie": 0.5
+    },
+    {
+     "p5": 0.5,
+     "p500": 0.08,
+     "previsao": 5056,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [],
+     "p5_sem_hashtag_movie": 0.5
+    }
+   ],
+   "texto_segmentos": [
+    "and Marlon Brando is sitting. He broke into your house and playing piano?",
+    "and I hear a piano playing in my house. Now, I know my mom's not home, my brother's not home. The cleaning lady I know can't play the piano.",
+    "I get a little baseball bat, little Louisville slugger.",
+    "He was sitting at the piano, playing something. And I said, Marlon Brando. He said, Whoopi Goldberg. I said, how did you get in? He said the gate was open. And I said, I thought we were meeting later. Like Thursday. Remember that time that we said Thursday? And he said, yes, but then I thought about it and I thought I'd like to talk to you today. So I just popped over."
+   ],
+   "titulo_capa": "BRANDO BROKE|INTO MY HOUSE",
+   "ficheiro": "tools/pipeline/engine/src/r44_9pId6scA6fY.mp4",
+   "segmentos": [
+    [
+     28.75,
+     32.75
+    ],
+    [
+     5.25,
+     14.15
+    ],
+    [
+     21.25,
+     24.15
+    ],
+    [
+     32.9,
+     66.55
+    ]
+   ]
+  },
+  {
+   "id": "R44_06",
+   "fonte": "r44_AS2ZUCqZX9E",
+   "pessoa": "Ron Howard × John Wayne",
+   "programa": "In Depth with Graham Bensinger",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 8,
+    "tensao": 7,
+    "remate": 8,
+    "sem_contexto": 8,
+    "imagem": 9
+   },
+   "nota": 8.0,
+   "captions": [
+    "Ron Howard was 21 when he met John Wayne on his last movie… and somebody handed Wayne the TV Guide with Ron and Henry Winkler on the cover. Which legend should we do next? 👇 Mic dropped. 🎤 #ronhoward #johnwayne #henrywinkler #happydays #theshootist #fyp",
+    "Ron Howard was 21 when he walked into John Wayne's room… then the director showed Wayne his Happy Days picture. Which legend should we do next? 👇 Mic dropped. 🎤 #ronhoward #johnwayne #happydays #theshootist #behindthescenes #fyp"
+   ],
+   "hook3": "THE DAY HE MET|JOHN WAYNE",
+   "obs": "Na ordem da fonte abre em Carson City/hotel (data+local). Abertura nova: 'I worked with John Wayne' (208,7) + 'the very first time that I met him' + 'let's take you up and meet Duke'. O último 'it's you or me or it's nobody' é o remate emotivo. A frase do anfitrião 'six months after filming wrapped…' (168,7) é precisa: sem ela o salto para o livro não se percebe. Muitos cortes (12): esconder com os planos do anfitrião; se ficar aos saltos, acabar em 113,0 ('I'm screwed now').",
+   "vaga": "2026-12-30 21:00",
+   "duracao_s": 75.0,
+   "folga_final_s": 0.44,
+   "ultima_palavra": "nobody.",
+   "primeiros_10s": "I worked with John Wayne. the very first time that I met him, And Siegel says, let's take you up and meet Duke. And, you know, this was his last movie, The Shootist. right",
+   "porteiro": [
+    {
+     "p5": 0.93,
+     "p500": 0.0,
+     "previsao": 54858,
+     "n_pessoas": 3,
+     "n_lendas": 3,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.93
+    },
+    {
+     "p5": 0.87,
+     "p500": 0.01,
+     "previsao": 31712,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.87
+    }
+   ],
+   "texto_segmentos": [
+    "I worked with John Wayne.",
+    "the very first time that I met him,",
+    "And Siegel says, let's take you up and meet Duke. And, you know, this was his last movie, The Shootist.",
+    "right there is is a tv guide and that week henry winkler and i happened to be posing in our happy days costumes on the cover and he said oh this is great i'm gonna buy this and and and show duke",
+    "i was like well i don't know are you sure you want to show the happy days thing",
+    "he said oh no he'll love it",
+    "opened the door meet john wayne he's giant he doesn't have his hairpiece on those he's a giant bald man",
+    "then Don Siegel says hey look Duke uh look at this and he hands him the hands him the TV guide John Wayne sort of squints at it looks at me looks back down and looks at me he says ah big shot huh and I thought oh man I'm screwed now",
+    "I said you want to run lines and he said yeah we went to his trailer and started running the lines.",
+    "And he loved it.",
+    "six months after filming wrapped he was interested in working with you again",
+    "i saw him and he said i found a book. I want to make it into a movie and it's you or me or it's nobody."
+   ],
+   "titulo_capa": "JOHN WAYNE|SIZED ME UP",
+   "ficheiro": "tools/pipeline/engine/src/r44_AS2ZUCqZX9E.mp4",
+   "segmentos": [
+    [
+     208.72,
+     210.95
+    ],
+    [
+     8.1,
+     9.7
+    ],
+    [
+     17.9,
+     23.95
+    ],
+    [
+     42.22,
+     56.42
+    ],
+    [
+     57.05,
+     61.0
+    ],
+    [
+     62.66,
+     64.28
+    ],
+    [
+     69.44,
+     75.45
+    ],
+    [
+     93.55,
+     113.0
+    ],
+    [
+     126.95,
+     132.25
+    ],
+    [
+     133.0,
+     135.05
+    ],
+    [
+     168.7,
+     174.62
+    ],
+    [
+     184.8,
+     191.4
+    ]
+   ]
+  },
+  {
+   "id": "R44_07",
+   "fonte": "r43_kxMC7g_sKjw",
+   "pessoa": "Jeff Daniels × Jim Carrey",
+   "programa": "CONAN",
+   "decisao": "PASSA (história A, reencontro; a B do Hoffman fica fora)",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 8,
+    "tensao": 8,
+    "remate": 7,
+    "sem_contexto": 9,
+    "imagem": 8
+   },
+   "nota": 8.0,
+   "captions": [
+    "Jeff Daniels was talking about Dumb and Dumber on TV… he had no idea Jim Carrey was backstage. Which legend should we do next? 👇 Mic dropped. 🎤 #jeffdaniels #jimcarrey #dumbanddumber #conan #reunion #fyp",
+    "Jeff Daniels said Dumb and Dumber was just a comedy with Jim Carrey… then the studio doors opened. Which legend should we do next? 👇 Mic dropped. 🎤 #jeffdaniels #jimcarrey #dumbanddumber #conan #reunion #fyp"
+   ],
+   "hook3": "JIM CARREY WAS|BACKSTAGE",
+   "obs": "É visual: Daniels foge a correr pelo estúdio e abraça o Carrey. Remate: 'You're in town and you don't call me?'. Cortar as palmas 72–112 s. 4 dias depois do Dumb and Dumber de 26-12: ler esse antes; se fizer <1 k, adiar.",
+   "vaga": "2026-12-30 23:00",
+   "duracao_s": 55.1,
+   "folga_final_s": 1.22,
+   "ultima_palavra": "me.",
+   "primeiros_10s": "You made Dumb and Dumber, Did you know what you were making at the time? I was making a comedy with Jim Carrey. That's what I knew. But I wasn't prepared for the guys in their, you know, 70s",
+   "porteiro": [
+    {
+     "p5": 0.37,
+     "p500": 0.15,
+     "previsao": 2835,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "hora 23h UTC fora do pico 17–22"
+     ],
+     "p5_sem_hashtag_movie": 0.37
+    },
+    {
+     "p5": 0.37,
+     "p500": 0.15,
+     "previsao": 2835,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "hora 23h UTC fora do pico 17–22"
+     ],
+     "p5_sem_hashtag_movie": 0.37
+    }
+   ],
+   "texto_segmentos": [
+    "You made Dumb and Dumber,",
+    "Did you know what you were making at the time?",
+    "I was making a comedy with Jim Carrey. That's what I knew.",
+    "But I wasn't prepared for the guys in their, you know, 70s with the tuxedo and the martini and the portfolio coming up and going, you know, Dumb and Dumber might be the best movie I know of.",
+    "",
+    "Oh, no!",
+    "Oh, no!",
+    "Jeff had no idea that you were coming out. I thought for sure they'd tell him. No!",
+    "and because I wanted to come out here and say it in front of the world. You're in town, and you don't call me."
+   ],
+   "titulo_capa": "HE HAD NO IDEA|JIM CARREY WAS HERE",
+   "ficheiro": "tools/pipeline/engine/src/r43_kxMC7g_sKjw.mp4",
+   "segmentos": [
+    [
+     0.0,
+     1.15
+    ],
+    [
+     9.5,
+     11.3
+    ],
+    [
+     12.2,
+     15.62
+    ],
+    [
+     25.15,
+     37.7
+    ],
+    [
+     41.5,
+     47.0
+    ],
+    [
+     52.0,
+     61.5
+    ],
+    [
+     63.5,
+     72.0
+    ],
+    [
+     112.8,
+     116.85
+    ],
+    [
+     118.35,
+     127.0
+    ]
+   ]
+  },
+  {
+   "id": "R44_08",
+   "fonte": "r44x_dlAdz5AeuRc",
+   "pessoa": "Harrison Ford × Ellen DeGeneres",
+   "programa": "The Ellen Show",
+   "decisao": "PASSA",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 9,
+    "tensao": 8,
+    "remate": 8,
+    "sem_contexto": 9,
+    "imagem": 8
+   },
+   "nota": 8.0,
+   "captions": [
+    "Harrison Ford crash-landed his plane on a golf course… then Ellen asked him about his injuries. Which legend should we do next? 👇 Mic dropped. 🎤 #harrisonford #ellendegeneres #indianajones #starwars #behindthescenes #fyp",
+    "Harrison Ford's plane broke down in mid-air and the nearest golf course was full of doctors… then Ellen asked about his injuries. Which legend should we do next? 👇 Mic dropped. 🎤 #harrisonford #ellendegeneres #indianajones #starwars #behindthescenes #fyp"
+   ],
+   "hook3": "HARRISON FORD|CRASHED HIS PLANE",
+   "obs": "Abre em 'You crashed a plane' com o Ford no ecrã. Remate 'Other than that, nothing.' (96,2). Pausas do Ford na lista de ferimentos: manter, são o humor. Cenário de Natal da Ellen: publicar até 31-12. Marca 'ellentube' ao centro em baixo: confirmar que o crop a tapa. 1 lenda só; o Ellen não é um nome forte no UK → não pôr às 20:00/21:30.",
+   "vaga": "2026-12-30 19:00",
+   "duracao_s": 58.5,
+   "folga_final_s": 0.15,
+   "ultima_palavra": "good.",
+   "primeiros_10s": "You crashed a plane, and it was a - A plane crashed. I was aboard the plane, and it crashed. The plane had a mechanical malfunction.",
+   "porteiro": [
+    {
+     "p5": 0.81,
+     "p500": 0.01,
+     "previsao": 20930,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "ninguém famoso é nomeado nos primeiros 10 s",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.81
+    },
+    {
+     "p5": 0.81,
+     "p500": 0.01,
+     "previsao": 20930,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "ninguém famoso é nomeado nos primeiros 10 s",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.81
+    }
+   ],
+   "texto_segmentos": [
+    "You crashed a plane, and it was a - A plane crashed. I was aboard the plane, and it crashed.",
+    "The plane had a mechanical malfunction.",
+    "So you chose a golf course because doctors are there usually, so that would be a good place to land.",
+    "wasn't... I didn't construct such a complete understanding of the situation.",
+    "I just landed on the golf course, And there were doctors who probably should have been at work.",
+    "And then what happened? What were the injuries?",
+    "They were a dislocated right ankle, and a shattered pelvis, and a broken back and a serious bump on the head with a major laceration. Wow. So were you conscious? Other than that, nothing. Okay. Other than that, you were good."
+   ],
+   "titulo_capa": "I CRASHED|MY PLANE",
+   "ficheiro": "tools/pipeline/engine/src/r44x_dlAdz5AeuRc.mp4",
+   "segmentos": [
+    [
+     0.0,
+     7.52
+    ],
+    [
+     15.95,
+     18.9
+    ],
+    [
+     41.15,
+     46.05
+    ],
+    [
+     48.05,
+     55.1
+    ],
+    [
+     55.2,
+     62.52
+    ],
+    [
+     66.8,
+     68.55
+    ],
+    [
+     71.7,
+     98.75
+    ]
+   ]
+  },
+  {
+   "id": "R44_09",
+   "fonte": "r44_OENHuflnQ4M",
+   "pessoa": "Brad Garrett × Frank Sinatra",
+   "programa": "CONAN",
+   "decisao": "RESERVA/PROVISÓRIO",
+   "notas": {
+    "nomes": 7,
+    "premissa_4s": 8,
+    "tensao": 8,
+    "remate": 8,
+    "sem_contexto": 8,
+    "imagem": 8
+   },
+   "nota": 7.5,
+   "captions": [
+    "Brad Garrett was bombing as Frank Sinatra's opening act… so he told the crowd to stick around for Frank, and somebody misheard him. Which legend should we do next? 👇 Mic dropped. 🎤 #bradgarrett #franksinatra #lizaminnelli #conan #standup #fyp",
+    "Brad Garrett made one joke about Frank Sinatra on stage in Atlantic City… then Sinatra's men knocked on his dressing room door. Which legend should we do next? 👇 Mic dropped. 🎤 #bradgarrett #franksinatra #lizaminnelli #conan #standup #fyp"
+   ],
+   "hook3": "SINATRA'S MEN KNOCKED|ON HIS DOOR",
+   "obs": "Boa história, nome fraco no UK. Sinatra outra vez 3 dias depois do Anka (27-12): se o Anka fizer <1 k, não publicar. Corrigir legenda: 'Jillian Hank' = 'Jilly and Hank'.",
+   "vaga": "2026-12-30 17:00",
+   "duracao_s": 64.2,
+   "folga_final_s": 0.3,
+   "ultima_palavra": "punishment,",
+   "primeiros_10s": "like. I would think that was huge pressure, opening for Frank Sinatra, that's big. And I go, well, I kind of have to know before I go, when Frank wants to come on, he'll give the cord a little yank and you say goodnight.",
+   "porteiro": [
+    {
+     "p5": 0.35,
+     "p500": 0.16,
+     "previsao": 2647,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.35
+    },
+    {
+     "p5": 0.51,
+     "p500": 0.08,
+     "previsao": 5184,
+     "n_pessoas": 2,
+     "n_lendas": 2,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.51
+    }
+   ],
+   "texto_segmentos": [
+    "like. I would think that was huge pressure, opening for Frank Sinatra, that's big.",
+    "And I go, well, I kind of have to know before I go, when Frank wants to come on, he'll give the cord a little yank and you say goodnight.",
+    "and one night I'm out there in Atlantic City and I'm like you know 26 years old and I'm just I mean a bombing",
+    "and I see Frank in the wings and he goes and he tugs and I you know I'm in the middle of bombing I mean I want to close right And so I say out of nerves, I go what a crowd stick around for Frank",
+    "Go back to the dressing room. I'm in the flop sweat Jillian Hank knock on the door.",
+    "what does it mean stick around for Frank",
+    "I said well I was making fun of myself",
+    "And Jilly looks at Hank and says, Hank, how did you take it? And Hank says, well, I thought he said stick it to Frank. Oh no.",
+    "they went, we're gonna give you a couple days off.",
+    "We're gonna give you a ticket. You're gonna go to Reno and you're gonna open for Liza.",
+    "And it's gonna give you time to think about it.",
+    "- That's your punishment? That's my punishment,"
+   ],
+   "titulo_capa": "ONE JOKE ABOUT|FRANK SINATRA",
+   "ficheiro": "tools/pipeline/engine/src/r44_OENHuflnQ4M.mp4",
+   "segmentos": [
+    [
+     25.68,
+     28.3
+    ],
+    [
+     83.65,
+     91.35
+    ],
+    [
+     114.92,
+     122.2
+    ],
+    [
+     134.5,
+     149.55
+    ],
+    [
+     158.4,
+     163.15
+    ],
+    [
+     170.5,
+     174.0
+    ],
+    [
+     175.52,
+     177.92
+    ],
+    [
+     217.25,
+     225.4
+    ],
+    [
+     234.5,
+     236.8
+    ],
+    [
+     238.0,
+     243.78
+    ],
+    [
+     245.6,
+     248.5
+    ],
+    [
+     250.2,
+     251.94
+    ]
+   ]
+  },
+  {
+   "id": "R44_10",
+   "fonte": "r44_r3eR-Q0uXBc",
+   "pessoa": "Kevin Nealon × Jeff Daniels (Jay Leno, SNL)",
+   "programa": "Your Mom's House",
+   "decisao": "RESERVA",
+   "notas": {
+    "nomes": 6,
+    "premissa_4s": 9,
+    "tensao": 9,
+    "remate": 7,
+    "sem_contexto": 8,
+    "imagem": 5
+   },
+   "nota": 7.5,
+   "captions": [
+    "Jeff Daniels was having a mask made to play Jay Leno on Saturday Night Live… and they couldn't get it off his face. Which legend should we do next? 👇 Mic dropped. 🎤 #jeffdaniels #jayleno #kevinnealon #snl #behindthescenes #fyp",
+    "Jeff Daniels sat down for a face mask at Saturday Night Live… then somebody called two plastic surgeons. Which legend should we do next? 👇 Mic dropped. 🎤 #jeffdaniels #jayleno #kevinnealon #snl #behindthescenes #fyp"
+   ],
+   "hook3": "JEFF DANIELS WAS|STUCK IN THIS MASK",
+   "obs": "Pedido do público e a melhor tensão da lista, mas: quem conta é pouco conhecido, 1 plano escuro, lower thirds '@kevin_nealon'/'@TomSegura' de 11 a ~20 s, porteiro P(≥5k) 0,24. Guardar para depois de ler o Daniels de 26-12 e o Carrey de 30-12; ideal: encontrar o próprio Daniels a contar.",
+   "duracao_s": 67.2,
+   "folga_final_s": 1.08,
+   "ultima_palavra": "happened.",
+   "primeiros_10s": "When Jeff Daniels hosted a Saturday Night Live, they were doing a life mask of him in the makeup room because he had to play Jay Leno with a big fake chin. they cover everything except for your nostrils.",
+   "porteiro": [
+    {
+     "p5": 0.24,
+     "p500": 0.25,
+     "previsao": 1530,
+     "n_pessoas": 1,
+     "n_lendas": 1,
+     "decisao": "melhorar",
+     "razoes": [
+      "só 1 pessoa(s) famosa(s) reconhecida(s) na caption/hashtags (molde = lenda × lenda; nome completo + #nomeapelido)",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.24
+    },
+    {
+     "p5": 0.24,
+     "p500": 0.25,
+     "previsao": 1530,
+     "n_pessoas": 1,
+     "n_lendas": 1,
+     "decisao": "melhorar",
+     "razoes": [
+      "só 1 pessoa(s) famosa(s) reconhecida(s) na caption/hashtags (molde = lenda × lenda; nome completo + #nomeapelido)",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.24
+    }
+   ],
+   "texto_segmentos": [
+    "When Jeff Daniels hosted a Saturday Night Live, they were doing a life mask of him in the makeup room because he had to play Jay Leno with a big fake chin.",
+    "they cover everything except for your nostrils. So you can't hear, you can't see, your hands are under the plastic.",
+    "he goes, somebody sabotaged the mixture, the cement mixture of the death mask and they can't get it off his face.",
+    "and they couldn't pull it away from his eyebrows because it grabbed onto everything. And all that was open was his nostrils.",
+    "And they tried to pull it back and pull water down and they put straws in his nose, but that only caused a nosebleed.",
+    "they couldn't get it off of him and if he threw up he would have drowned in his own vomit because he couldn't get it off",
+    "lauren michaels the producer knew a couple of plastic surgeons",
+    "So they came with X -Acto knives. They pulled the mask back a little bit, enough to get the X -Acto knife down there and cut his eyebrows off, each one. And they got that part off, and then they got down to the eyelashes, and they had to gingerly cut each eyelash off.",
+    "And then he comes up the next day, his face is all blotchy red, no eyebrows, no eyelashes. He goes, did you hear what happened to me? She didn't know what happened."
+   ],
+   "titulo_capa": "THEY COULDN'T GET|THE MASK OFF",
+   "ficheiro": "tools/pipeline/engine/src/r44_r3eR-Q0uXBc.mp4",
+   "segmentos": [
+    [
+     11.46,
+     19.95
+    ],
+    [
+     24.3,
+     29.72
+    ],
+    [
+     50.1,
+     57.92
+    ],
+    [
+     60.95,
+     66.72
+    ],
+    [
+     69.42,
+     76.05
+    ],
+    [
+     81.7,
+     87.06
+    ],
+    [
+     94.44,
+     98.42
+    ],
+    [
+     106.92,
+     121.45
+    ],
+    [
+     136.15,
+     145.3
+    ]
+   ]
+  },
+  {
+   "id": "R44_11",
+   "fonte": "r44_vjr27Dsh-6E",
+   "pessoa": "Dolph Lundgren × Grace Jones × Stallone",
+   "programa": "In Depth with Graham Bensinger",
+   "decisao": "RESERVA (31-12 ou 01-01)",
+   "notas": {
+    "nomes": 8,
+    "premissa_4s": 8,
+    "tensao": 7,
+    "remate": 6,
+    "sem_contexto": 8,
+    "imagem": 8
+   },
+   "nota": 7.5,
+   "captions": [
+    "Dolph Lundgren was training with Sylvester Stallone for Rocky IV and moved into his house… Grace Jones was not happy. Which legend should we do next? 👇 Mic dropped. 🎤 #dolphlundgren #gracejones #sylvesterstallone #rockyiv #movie #fyp",
+    "Dolph Lundgren left Grace Jones at home to train with Sylvester Stallone… then the maid called. Which legend should we do next? 👇 Mic dropped. 🎤 #dolphlundgren #gracejones #sylvesterstallone #rockyiv #movie #fyp"
+   ],
+   "hook3": "GRACE JONES vs|STALLONE",
+   "obs": "História diferente da proposta do Caçador (a do Michael Jackson leva VETO). A pergunta do anfitrião já revela as roupas: remate previsível.",
+   "duracao_s": 47.3,
+   "folga_final_s": 0.3,
+   "ultima_palavra": "ashes.",
+   "primeiros_10s": "You brought up Grace Jones, Explain what she was doing with your clothes Well, she was a temperamental girlfriend, a lot of late -night parties, and I had to get up and train with Stallone",
+   "porteiro": [
+    {
+     "p5": 0.69,
+     "p500": 0.03,
+     "previsao": 11158,
+     "n_pessoas": 1,
+     "n_lendas": 1,
+     "decisao": "melhorar",
+     "razoes": [
+      "só 1 pessoa(s) famosa(s) reconhecida(s) na caption/hashtags (molde = lenda × lenda; nome completo + #nomeapelido)",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.32
+    },
+    {
+     "p5": 0.69,
+     "p500": 0.03,
+     "previsao": 11158,
+     "n_pessoas": 1,
+     "n_lendas": 1,
+     "decisao": "melhorar",
+     "razoes": [
+      "só 1 pessoa(s) famosa(s) reconhecida(s) na caption/hashtags (molde = lenda × lenda; nome completo + #nomeapelido)",
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.32
+    }
+   ],
+   "texto_segmentos": [
+    "You brought up Grace Jones,",
+    "Explain what she was doing with your clothes",
+    "Well, she was a temperamental girlfriend,",
+    "a lot of late -night parties, and I had to get up and train with Stallone her every morning at 7 o 'clock, twice a day for six months.",
+    "And I started looking a bit tired, and he was like, oh, you can stay at my place. He moved his sister out of the guest house, and I was staying up at his house,",
+    "And then Grace got upset.",
+    "So one day the maid calls me and says, oh, sir, you have to come back. I'm like, why? Oh, ma 'am is burning all your clothes.",
+    "Well, it turned out I had all these, you know, fashion clothes from New York.",
+    "Johnny Versace made me like a special leather jacket when he first came to America",
+    "it was all burnt. It was all in the fireplace, like ashes."
+   ],
+   "titulo_capa": "GRACE JONES|WAS FURIOUS",
+   "ficheiro": "tools/pipeline/engine/src/r44_vjr27Dsh-6E.mp4",
+   "segmentos": [
+    [
+     0.0,
+     1.86
+    ],
+    [
+     141.25,
+     143.5
+    ],
+    [
+     147.38,
+     149.85
+    ],
+    [
+     152.4,
+     160.35
+    ],
+    [
+     160.5,
+     168.55
+    ],
+    [
+     171.46,
+     173.15
+    ],
+    [
+     173.36,
+     181.45
+    ],
+    [
+     181.95,
+     187.4
+    ],
+    [
+     188.05,
+     192.8
+    ],
+    [
+     193.9,
+     198.62
+    ]
+   ]
+  },
+  {
+   "id": "R44_12",
+   "fonte": "r44_QFL1ousTtf4",
+   "pessoa": "Henry Winkler × Tom Hanks",
+   "programa": "In Depth with Graham Bensinger",
+   "decisao": "RESERVA (não antes de 02-01)",
+   "notas": {
+    "nomes": 9,
+    "premissa_4s": 7,
+    "tensao": 7,
+    "remate": 7,
+    "sem_contexto": 7,
+    "imagem": 8
+   },
+   "nota": 7.0,
+   "captions": [
+    "Henry Winkler was directing Tom Hanks in Turner & Hooch… 13 days in, the studio boss called him into his office. Which legend should we do next? 👇 Mic dropped. 🎤 #henrywinkler #tomhanks #turnerandhooch #happydays #behindthescenes #fyp"
+   ],
+   "hook3": "13 DAYS WITH|TOM HANKS",
+   "obs": "Conflito real e nomes enormes, mas ritmo lento (pausas) e só a versão do Winkler: não escrever que o Hanks o despediu. Winkler já sai a 28-12.",
+   "duracao_s": 49.6,
+   "folga_final_s": 0.08,
+   "ultima_palavra": "devastated.",
+   "primeiros_10s": "he said I'd like you to direct Turner and Hooch I now meet the puppies, I meet with Tom, Tom Hanks, And I",
+   "porteiro": [
+    {
+     "p5": 0.73,
+     "p500": 0.02,
+     "previsao": 13773,
+     "n_pessoas": 3,
+     "n_lendas": 3,
+     "decisao": "publicar",
+     "razoes": [
+      "sem premissa nos primeiros 10 s (o anfitrião não diz qual é a história)"
+     ],
+     "p5_sem_hashtag_movie": 0.73
+    }
+   ],
+   "texto_segmentos": [
+    "he said I'd like you to direct Turner and Hooch",
+    "I now meet the puppies,",
+    "I meet with Tom,",
+    "Tom Hanks,",
+    "And I guess, at that time, being insecure, I talked too much. And I gave them direction, what I thought was my job.",
+    "And apparently that pissed them off. And in 13 days of filming, I'm called into Jeff Katzenberg's office, and he said, it's not in the dailies.",
+    "I then go to the set, I get my things, I drive home, I'm fired as a director.",
+    "How do you handle it? I don't handle it well. I'm devastated."
+   ],
+   "titulo_capa": "13 DAYS WITH|TOM HANKS",
+   "ficheiro": "tools/pipeline/engine/src/r44_QFL1ousTtf4.mp4",
+   "segmentos": [
+    [
+     83.86,
+     85.98
+    ],
+    [
+     130.26,
+     132.9
+    ],
+    [
+     133.6,
+     137.2
+    ],
+    [
+     140.8,
+     141.6
+    ],
+    [
+     160.86,
+     173.15
+    ],
+    [
+     178.7,
+     193.55
+    ],
+    [
+     194.16,
+     203.1
+    ],
+    [
+     204.95,
+     209.3
+    ]
+   ]
+  },
+  {
+   "id": "R44_13",
+   "fonte": "r43_freeman",
+   "pessoa": "Martin Freeman × Peter Jackson",
+   "programa": "The Jonathan Ross Show",
+   "decisao": "RESERVA (03-01, dia do Tolkien no calendário do Radar)",
+   "notas": {
+    "nomes": 7,
+    "premissa_4s": 7,
+    "tensao": 6,
+    "remate": 6,
+    "sem_contexto": 7,
+    "imagem": 9
+   },
+   "nota": 7.0,
+   "obs": "Mantém a nota da R43. Encaixa a 03-01 (Tolkien/LOTR). Rever segmentos nessa altura (fim no Ross 'you delivered magnificently', 140,8).",
+   "texto_segmentos": null,
+   "titulo_capa": null,
+   "ficheiro": "tools/pipeline/engine/src/r43_freeman.mp4",
+   "segmentos": null
+  },
+  {
+   "id": "R44_14",
+   "fonte": "r43_pqJVEOGYVhA",
+   "pessoa": "Wayne Gretzky × Gordie Howe",
+   "programa": "CONAN",
+   "decisao": "RESERVA (teste EUA)",
+   "notas": {
+    "nomes": 5,
+    "premissa_4s": 7,
+    "tensao": 8,
+    "remate": 9,
+    "sem_contexto": 8,
+    "imagem": 8
+   },
+   "nota": 7.0,
+   "obs": "Remate excelente em 42 s, mas nomes desconhecidos no UK (Gretzky de Natal: 191 views). Só quando houver vaga de teste para EUA, às 23:00.",
+   "texto_segmentos": null,
+   "titulo_capa": null,
+   "ficheiro": "tools/pipeline/engine/src/r43_pqJVEOGYVhA.mp4",
+   "segmentos": null
+  },
+  {
+   "id": "R44_15",
+   "fonte": "r44x_BKVFYCr5Z9w",
+   "pessoa": "Jimmy Tarbuck × Laurel & Hardy",
+   "programa": "This Morning",
+   "decisao": "RESERVA (exploração UK)",
+   "notas": {
+    "nomes": 7,
+    "premissa_4s": 6,
+    "tensao": 4,
+    "remate": 7,
+    "sem_contexto": 8,
+    "imagem": 6
+   },
+   "nota": 6.5,
+   "obs": "Nostalgia 55+ UK, sem tensão. Faixa verde 'Back on tour' no terço inferior.",
+   "texto_segmentos": null,
+   "titulo_capa": null,
+   "ficheiro": "tools/pipeline/engine/src/r44x_BKVFYCr5Z9w.mp4",
+   "segmentos": null
+  }
+ ],
+ "vetos": [
+  {
+   "fonte": "r44_uQnp9WeBz5s",
+   "historia": "Pollak × Nicholson/Huston \"you want to know surreal?\"",
+   "razao": "JÁ PUBLICADO: é o R19_03 (clips.json r19_jack, 350,6–496,2 s da mesma fonte; 3 827 views). Repetição da mesma história."
+  },
+  {
+   "fonte": "r44_vjr27Dsh-6E",
+   "historia": "Lundgren × Michael Jackson",
+   "razao": "Erro de facto: diz que o moonwalk do Motown 25 (1983) foi 'before Thriller'; o álbum é de nov-1982. O remate assenta nisso e os comentários iam corrigir."
+  },
+  {
+   "fonte": "r44_FtzuHSOW-NQ",
+   "historia": "Winkler × Mick Jagger",
+   "razao": "O Jagger só diz 'Henry'. Sem remate, pausas longas, Winkler já a 28-12."
+  },
+  {
+   "fonte": "r44_PyWCR-rzmXw",
+   "historia": "Joe Namath × Johnny Carson",
+   "razao": "Namath e Carson são desconhecidos no UK; o fim é 'Johnny was a little sad'."
+  },
+  {
+   "fonte": "r44_qlLpaD4FEKQ",
+   "historia": "Shaq × Starbucks",
+   "razao": "História de negócios sem 2.ª lenda e piada racial fácil de ler mal; molde Barkley/Bird = 168 views."
+  },
+  {
+   "fonte": "r44_yTmdirvwI9U",
+   "historia": "Brolin recusou o Avatar",
+   "razao": "Diz 'I'm not gonna tell you'; o remate é 'I heard he was angry'. Porteiro: rejeitar."
+  },
+  {
+   "fonte": "r44x_v6NYThe9p4w",
+   "historia": "Tarbuck × Parkinson × Andy Williams",
+   "razao": "Imagem: ecrã dividido + faixa e ticker GMB em todo o clip; não há crop limpo."
+  },
+  {
+   "fonte": "r44x_yrH76aKA564",
+   "historia": "Steve Davis × Brunei (WILTY)",
+   "razao": "Porteiro 'rejeitar' às 23 h e P(≥5k) 0,17; 1 só nome, 0 lendas, e a fonte é reupload de fã. A abertura é ótima: se aparecer a versão oficial da BBC, reavaliar como exploração."
+  },
+  {
+   "fonte": "r43_kxMC7g_sKjw",
+   "historia": "Daniels × Carrey, história B (Dustin Hoffman ao telefone)",
+   "razao": "Precisa do contexto do 'groin'; remate fraco. Usar a história A."
+  }
+ ]
+}
