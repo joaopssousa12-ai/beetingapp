@@ -452,3 +452,8 @@ Nada muda nas regras editoriais (história primeiro, chip PESSOA × PROGRAMA, le
 - **Como se sobe:** mais candidatos por vaga (2–3), porteiro, abertura forte, e o Pioneiro sempre à procura de um tipo novo que bata (1 clip de teste de cada vez, porque um teste falhado custa pouco e um formato novo pode valer muito).
 - **Análise do Maestro (26-12), os 3 objetivos lado a lado:** (1) seguidores ganhos por semana (resultado final); (2) % de clips ≥5k às 48 h (consistência); (3) nº de êxitos ≥50k por mês (é daí que vem a maior parte dos seguidores). Regra prática: o porteiro trava os fracos, mas não se recusa uma história com potencial de êxito só por ser menos segura; ≥1 aposta por noite. Dinheiro: acompanhar no media kit, sem mandar na escolha dos clips.
 - **Confirmado pelo utilizador (26-12):** os 90%/5k não são para levar à letra; o que quer são clips que deem **o máximo de views possível**. Ordem aprovada: (1) seguidores por semana, (2) clips que podem rebentar (≥50k), (3) consistência (% ≥5k). Entre dois candidatos aprovados, escolher o de maior teto de views, não o mais seguro.
+
+## Decisões do Maestro 26-12 (dados do Oráculo e do Radar)
+- **Elvis em pausa até 02-01** (4 clips em 5 dias: 95k → 2,8k → 6,5k → 331) [HIPÓTESE de cansaço]; volta a 08-01. Regra geral: não repetir a mesma lenda mais de 2 vezes por semana, salvo tributo.
+- **A vaga das 23h leva o clip com menor teto** (resíduo −0,46, n=3) [HIPÓTESE], até o T-DENS o confirmar ou desmentir.
+- **T-DENS lê-se também** pelo nº de clips ≥5k e pelo percentil 90 do dia.
