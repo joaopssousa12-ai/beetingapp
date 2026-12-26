@@ -2,6 +2,12 @@
 - 2026-12-23 [Maestro → Radar] Content Rewards (contentrewards.com/c/discover, público sem login): 1×/semana (domingo) ver se há campanha de talk show/podcast com LENDAS (UK/US) e que pague views do Reino Unido. 23-12: nenhuma encaixa (Lutnick/Tucker = política e só paga views EUA/Canadá; resto streamers/filmes). Só propor ao utilizador; aderir só com aprovação, campanha a campanha.
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-26 (manhã)
+- Fiz: 6 pesquisas YouTube API (5 de virais dos últimos 4 dias por views/dia + 1 de original Eastwood × Wayne); 2 WebSearch de aprendizagem (Buffer frequência; ganchos 3 s). 0 créditos.
+- Encontrei: a onda Eastwood está no pico nos shorts (Wayne 4,5 M, cerveja/Reynolds 2,6 M, Rickles 2,8 M, Hanks 270 k em 0,8 d); original oficial do Hanks × Eastwood = Kimmel 96dvyy2PQMY. Papéis recusados: Mifune/Bond, Munro/Superman, Dirty Harry. JSON: /tmp/claude-0/s/026715669720/scratchpad/radar_2026-12-26.json.
+- Funcionou: "Clint Eastwood story" e "turned down the role" com `order=viewCount` + `after=` 4 dias. Falhou: "SmartLess" devolve lixo (smart home, smart meter) e "Club Random" traz política → não usar nomes de podcasts ambíguos; usar "SmartLess podcast Will Arnett".
+- Diferente da próxima vez: ler a descrição dos shorts virais (muitas vezes cita a fonte original, como o Hanks/Kimmel) antes de gastar uma pesquisa no original.
+
 ## 2026-12-25 (noite, 2.ª vaga)
 - Fiz: o porquê de 12 virais (6 nossos ≥49 k com legendas + comentários grátis; 6 de fora: 2 watch_shortform 20 cr, 2 comment_list 10 cr) vs 6 flops lenda × lenda; o calendário de ondas 27-12 → 10-01 (tools/growth/calendario_ondas.md); o público EUA (API); 6 pesquisas YouTube para as 5 pistas sem original. **30 créditos** (saldo 104 → 74). 4 WebSearch (mortes, Globos, Honours, Stewart).
 - Encontrei: os 12 virais metem nome + obra icónica + coisa invulgar nos primeiros 3–5 s e acabam no remate. Os flops abrem com preâmbulo (tempo médio visto 10–26 s vs 31–48 s). O comentário mais votado é sempre um veredicto ("best Batman"). EUA nos seguidores: 1,1% → 14,8% numa semana; GB 52% → 43%. Globos de Ouro a 10-01; Elvis 92 e Bowie 80 a 08-01; Patti Smith 80 a 30-12. Foxx × Waltz = JRE #1708 (alternativa Stern tvbL6APlIH8); Boyd/LOTR, Hanks/Disney e Hagar sem fonte oficial (rejeitados por agora); Flemyng não está no YouTube.
