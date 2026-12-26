@@ -1,6 +1,13 @@
 # Diário — cacador
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-26 — R45c música e rock 60–90 (Caçador C)
+- Fiz: mapa de 81 fontes (data/mapa_fontes_musica.csv: 63 nunca usadas; 65 canais confirmados na API, 16 por verificar) e 33 vídeos transcritos; 5 finalistas em data/cacador_r45c_2026-12-25.json e no backlog, +10 reservas sem segmentos finais.
+- Finalistas: 30-12 Brian Johnson × Chuck Berry (Stern, 41 s) e McCormack × Ozzy/Sharon (Strombo, 51 s, 720p); 08-01 Alice Cooper × Elvis (Strombo, 52 s), Frampton × Bowie (Stern, 50 s), Joan Rivers × Elvis (Stern, 29 s, reserva).
+- Funcionou: a série "BEST STORY EVER" do Strombo (CBC) = histórias de 60–100 s já fechadas, sem anfitrião por cima; fonte nova. Juntar os segmentos em áudio e voltar a transcrever antes de entregar apanha maus cortes.
+- Falhou: Springfield × Elvis, Tyler/Zeppelin, Page sessões e Zeppelin × Elvis no Letterman não têm remate. 2 pesquisas YouTube no mesmo comando: a 2.ª deu 0.
+- Diferente: ver o frame do início exato (o Stern mostra a data nos primeiros segundos) e nunca abrir em 0,0 nessa fonte.
+
 ## 2026-12-25 (noite) — R44 backlog 29-12 → 03-01 (pedidos do público + fontes novas)
 - Fiz: 15 pesquisas YouTube API (Daniels/SNL, Damon/Avatar, Will Smith/Matrix, Neeson/Bond, Kurt Russell/Han Solo, Bensinger "turned down", Actors Studio, Daltrey/Moon, SmartLess/Nicholson, Jerry Lee/Graceland, Streep/Clint, Hot Ones/Brando, Bensinger lendas, Kelly Clarkson lendas, Seth Meyers rock). 21 importações vidIQ grátis (0 créditos, sem trim), ffprobe, transcrição local words.py.
 - Validados 14 (13 + 1 reserva) em tools/growth/data/cacador_r44_2026-12-25.json e no backlog: Kurt Russell × Bronson (Kimmel), Nealon × Jeff Daniels máscara SNL (YMH, pedido do público), Pollak × Nicholson/Huston "you want to know surreal?" (Rich Eisen), Whoopi × Brando ao piano (Kelly Clarkson), Damon × Krasinski "conversation in space" (Happy Sad Confused, pedido 3×), Ron Howard × John Wayne "big shot, huh?", Brad Garrett × Sinatra "stick it to Frank", Lundgren × Michael Jackson/Grace Jones, Brolin × Denzel, Winkler × Jagger, Winkler × Hanks, Namath × Carson, Shaq × Starbucks; reserva Brolin recusou Avatar/Jurassic World.

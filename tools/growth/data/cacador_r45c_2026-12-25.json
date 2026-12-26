@@ -1,0 +1,367 @@
+{
+ "data": "2026-12-26",
+ "ronda": "R45c",
+ "agente": "Caçador C (música e rock 60–90)",
+ "candidatos": [
+  {
+   "ordem": 1,
+   "vaga": "30-12 (substitui Garrett × Sinatra)",
+   "estado": "por fazer (validado R45c, transcrito)",
+   "pessoa": "Brian Johnson (on Chuck Berry)",
+   "programa": "The Howard Stern Show",
+   "novo_programa": false,
+   "titulo_video": "Brian Johnson on Chuck Berry and Paul Newman [título aproximado]",
+   "youtube_id": "Mj5Y7TIem9M",
+   "link": "https://www.youtube.com/watch?v=Mj5Y7TIem9M",
+   "canal": "The Howard Stern Show",
+   "duracao_s": 144.9,
+   "resolucao": "1920x1080 (ffprobe)",
+   "hd_provavel": true,
+   "historia": "O futuro vocalista dos AC/DC, ainda nos Geordie, abre uma semana para o Chuck Berry na Alemanha. A banda empresta-lhe o equipamento todo de graça. No fim pede um autógrafo.",
+   "remate": "\"I did one autograph a day and I've already done it\"; e depois \"If I say you're from Scotland, you're from Scotland\".",
+   "inicio_exato": "When you were a young man, and you got to open up for Chuck Berry, for example. (nome aos 2,5 s)",
+   "segmentos": [
+    [
+     22.04,
+     25.55
+    ],
+    [
+     27.36,
+     32.4
+    ],
+    [
+     34.2,
+     48.2
+    ],
+    [
+     51.16,
+     69.2
+    ]
+   ],
+   "intervalo_aprox": "22.04-69.20",
+   "duracao_alvo_s": 40.6,
+   "porque_vai_resultar": "Rock, lenda × lenda, programa americano; ídolo a portar-se mal e dois remates. Nome e premissa ditos pelo anfitrião em 3 s.",
+   "appeal": "40+/Broad",
+   "serie": "ROCK & ROLL TALES",
+   "caption_en": "Brian Johnson lent Chuck Berry his band's gear for a week, then asked for one autograph",
+   "porteiro": {
+    "p5": 0.44,
+    "p500": 0.11,
+    "decisao": "publicar"
+   },
+   "faixa": "cacador_r45c_25-12",
+   "confianca": "alta",
+   "ficheiro_local": "tools/pipeline/engine/src/r45c_Mj5Y7TIem9M.mp4",
+   "words": "tools/pipeline/engine/src/r45c_Mj5Y7TIem9M.words.json",
+   "direitos": "DIREITOS POR VERIFICAR",
+   "obs": "Cortar \"Yes. Like, that was insane, right?\" (25,80–27,38) e a repetição do anfitrião (48,76–51,16). O fim deixa a gargalhada (66,76–69,20); a palavra \"so\" começa aos 69,46. A mesma fonte dá um 2.º clip: Paul Newman toma-o por mecânico (97,0–142,0, \"I don't work for you\").",
+   "data": "2026-12-26",
+   "qc_juncoes": "ouvido por whisper small.en em 26-12: junções compreensíveis; falta o QC do render"
+  },
+  {
+   "ordem": 2,
+   "vaga": "30-12 (alternativa)",
+   "estado": "por fazer (validado R45c, transcrito)",
+   "pessoa": "Eric McCormack (on Ozzy & Sharon Osbourne)",
+   "programa": "George Stroumboulopoulos Tonight (CBC), série Best Story Ever",
+   "novo_programa": true,
+   "titulo_video": "BEST STORY EVER: Eric McCormack Auctions Off Sharon Osbourne... To Ozzy",
+   "youtube_id": "2zWo3wcbmUk",
+   "link": "https://www.youtube.com/watch?v=2zWo3wcbmUk",
+   "canal": "Strombo",
+   "duracao_s": 72.7,
+   "resolucao": "1280x720 (ffprobe; não é 1080p)",
+   "hd_provavel": true,
+   "historia": "Leilão de caridade em casa dos Osbourne, com o Elton John e o George Lucas presentes. Ninguém licita a Harley do Ozzy. A Sharon levanta-se, manda retirá-la e diz que por $20 000 podem ficar com ela.",
+   "remate": "McCormack leiloa a Sharon por $20 000 e o Ozzy levanta a mão: \"Twenty thousand!\"",
+   "inicio_exato": "in the backyard of the Osbournes' house, like Ozzy and Sharon Osbourne (nome aos 1,3 s)",
+   "segmentos": [
+    [
+     6.28,
+     17.6
+    ],
+    [
+     22.42,
+     24.7
+    ],
+    [
+     24.96,
+     33.2
+    ],
+    [
+     33.5,
+     62.7
+    ]
+   ],
+   "intervalo_aprox": "6.28-62.70",
+   "duracao_alvo_s": 51.0,
+   "porque_vai_resultar": "4 nomes em 20 s (Ozzy, Sharon, Elton, George Lucas), escalada clara e remate no último segundo.",
+   "appeal": "Broad",
+   "serie": "ROCK & ROLL TALES",
+   "caption_en": "Sharon Osbourne stormed a charity auction, and Ozzy made the only bid that mattered",
+   "porteiro": {
+    "p5": 0.62,
+    "p500": 0.04,
+    "decisao": "publicar"
+   },
+   "faixa": "cacador_r45c_25-12",
+   "confianca": "alta",
+   "ficheiro_local": "tools/pipeline/engine/src/r45c_2zWo3wcbmUk.mp4",
+   "words": "tools/pipeline/engine/src/r45c_2zWo3wcbmUk.words.json",
+   "direitos": "DIREITOS POR VERIFICAR",
+   "obs": "Três palavrões já com bip de 1 kHz na fonte (45,08; 50,48; 55,96): usar *** nas legendas; tem piada sexual. Acabar aos 62,70, antes de \"I'm Eric McCormack\" (65,4). 720p. Sem música no corpo.",
+   "data": "2026-12-26",
+   "qc_juncoes": "ouvido por whisper small.en em 26-12: junções compreensíveis; falta o QC do render"
+  },
+  {
+   "ordem": 3,
+   "vaga": "08-01 Elvis",
+   "estado": "por fazer (validado R45c, transcrito)",
+   "pessoa": "Alice Cooper (on Elvis Presley)",
+   "programa": "George Stroumboulopoulos Tonight (CBC), série Best Story Ever",
+   "novo_programa": true,
+   "titulo_video": "BEST STORY EVER: Alice Cooper",
+   "youtube_id": "pwRLvPj82jw",
+   "link": "https://www.youtube.com/watch?v=pwRLvPj82jw",
+   "canal": "Strombo",
+   "duracao_s": 93.9,
+   "resolucao": "1920x1080 (ffprobe)",
+   "hd_provavel": true,
+   "historia": "Las Vegas, 1971: o Elvis chama o Alice Cooper à suite, mete-lhe um .38 na mão e quer mostrar-lhe como se desarma alguém. O Alice fica com a arma apontada ao Rei.",
+   "remate": "Acaba no chão com a bota do Elvis na garganta: \"That's good, Elvis. Can I get up now?\"",
+   "inicio_exato": "I get an invitation to meet Elvis Presley at the Hilton (nome aos 2,1 s)",
+   "segmentos": [
+    [
+     7.24,
+     15.8
+    ],
+    [
+     23.42,
+     66.6
+    ]
+   ],
+   "intervalo_aprox": "7.24-66.60",
+   "duracao_alvo_s": 51.7,
+   "porque_vai_resultar": "Lenda × lenda, perigo físico, imagem absurda e remate cómico. O Elvis foi o tema dos nossos maiores clips (Springsteen 71,8 k).",
+   "appeal": "40+/Broad",
+   "serie": "LEGENDS ON LEGENDS",
+   "caption_en": "Alice Cooper stood in Elvis Presley's kitchen, holding a loaded gun on the King",
+   "porteiro": {
+    "p5": 0.16,
+    "p500": 0.35,
+    "decisao": "melhorar",
+    "nota": "a lista de famosos do porteiro não conhece o Alice Cooper (n_pessoas=1); valor subestimado [HIPÓTESE]"
+   },
+   "faixa": "cacador_r45c_25-12",
+   "confianca": "alta",
+   "ficheiro_local": "tools/pipeline/engine/src/r45c_pwRLvPj82jw.mp4",
+   "words": "tools/pipeline/engine/src/r45c_pwRLvPj82jw.words.json",
+   "direitos": "DIREITOS POR VERIFICAR",
+   "obs": "Fala de uma arma (sem imagem). Alternativa mais longa: +[66.72,74.60] \"One of us is going to get shot\". Evitar 74,7–75,4 (som forte) e os 5 s iniciais (genérico com música). A mesma história existe em vertical na SPIN.",
+   "data": "2026-12-26",
+   "qc_juncoes": "ouvido por whisper small.en em 26-12: junções compreensíveis; falta o QC do render"
+  },
+  {
+   "ordem": 4,
+   "vaga": "08-01 Bowie",
+   "estado": "por fazer (validado R45c, transcrito)",
+   "pessoa": "Peter Frampton (on David Bowie)",
+   "programa": "The Howard Stern Show",
+   "novo_programa": false,
+   "titulo_video": "Peter Frampton on growing up with David Bowie [título aproximado]",
+   "youtube_id": "t0KP8rio1Lc",
+   "link": "https://www.youtube.com/watch?v=t0KP8rio1Lc",
+   "canal": "The Howard Stern Show",
+   "duracao_s": 183.8,
+   "resolucao": "1920x1080 (ffprobe)",
+   "hd_provavel": true,
+   "historia": "O Frampton andou na escola com o Bowie e o pai dele era o professor de Arte. Uma segunda-feira o pai chega a casa confuso com o aluno Jones.",
+   "remate": "\"I could have sworn he had eyebrows on Friday.\" Tinha-as rapado no fim de semana.",
+   "inicio_exato": "How old were you when you met Bowie? 11 or 12. (nome aos 1,3 s)",
+   "segmentos": [
+    [
+     34.94,
+     38.1
+    ],
+    [
+     48.68,
+     54.8
+    ],
+    [
+     129.06,
+     133.7
+    ],
+    [
+     138.9,
+     146.45
+    ],
+    [
+     152.32,
+     180.92
+    ]
+   ],
+   "intervalo_aprox": "34.94-180.92",
+   "duracao_alvo_s": 50.1,
+   "porque_vai_resultar": "Origem de uma lenda contada por outra lenda que estava lá; ternura e humor, próprio para um aniversário. Pergunta do anfitrião com o nome logo no início.",
+   "appeal": "40+/Broad",
+   "serie": "LEGENDS ON LEGENDS",
+   "caption_en": "David Bowie walked into Peter Frampton's dad's class one Monday, and his eyebrows were gone",
+   "porteiro": {
+    "p5": 0.62,
+    "p500": 0.04,
+    "decisao": "publicar"
+   },
+   "faixa": "cacador_r45c_25-12",
+   "confianca": "alta",
+   "ficheiro_local": "tools/pipeline/engine/src/r45c_t0KP8rio1Lc.mp4",
+   "words": "tools/pipeline/engine/src/r45c_t0KP8rio1Lc.words.json",
+   "direitos": "DIREITOS POR VERIFICAR",
+   "obs": "NÃO abrir em 0,0 (\"You grew up with Bowie\"): tem faixa com a data da fonte. \"Jones, David\" é o nome verdadeiro do Bowie: explicar na caption ou no hook. \"Give a shit\" aos 177 s: mascarar. Os segmentos cortam em palavras coladas; ouvir as junções.",
+   "data": "2026-12-26",
+   "qc_juncoes": "ouvido por whisper small.en em 26-12: junções compreensíveis; falta o QC do render"
+  },
+  {
+   "ordem": 5,
+   "vaga": "08-01 Elvis (alternativa)",
+   "estado": "por fazer (validado R45c, transcrito)",
+   "pessoa": "Joan Rivers (on Elvis Presley)",
+   "programa": "The Howard Stern Show",
+   "novo_programa": false,
+   "titulo_video": "Joan Rivers on PTA meetings with Elvis [título aproximado]",
+   "youtube_id": "PRfir14p3EU",
+   "link": "https://www.youtube.com/watch?v=PRfir14p3EU",
+   "canal": "The Howard Stern Show",
+   "duracao_s": 134.0,
+   "resolucao": "1920x1080 (ffprobe), captação de 2003 com aspeto ampliado",
+   "hd_provavel": true,
+   "historia": "O Elvis ia às reuniões de pais da escola da filha da Joan Rivers, de capa, sentado numa cadeirinha, e perguntava porque é que todos olhavam para ele.",
+   "remate": "\"The funny thing is, Lisa Marie didn't go to that school.\"",
+   "inicio_exato": "Elvis would show up to the PTA meeting? In a cape! (nome aos 0,2 s)",
+   "segmentos": [
+    [
+     6.06,
+     8.95
+    ],
+    [
+     10.72,
+     22.5
+    ],
+    [
+     23.1,
+     27.0
+    ],
+    [
+     30.32,
+     34.3
+    ],
+    [
+     98.4,
+     104.72
+    ]
+   ],
+   "intervalo_aprox": "6.06-104.72",
+   "duracao_alvo_s": 28.9,
+   "porque_vai_resultar": "Imagem absurda dita na 1.ª frase e remate que vira a história.",
+   "appeal": "40+/Broad",
+   "serie": "LEGENDS ON LEGENDS",
+   "caption_en": "Joan Rivers sat next to Elvis Presley at PTA meetings. He wore the cape.",
+   "porteiro": {
+    "p5": 0.62,
+    "p500": 0.04,
+    "decisao": "publicar",
+    "nota": "calculado com 45 s; o corte tem ~29 s"
+   },
+   "faixa": "cacador_r45c_25-12",
+   "confianca": "média",
+   "ficheiro_local": "tools/pipeline/engine/src/r45c_PRfir14p3EU.mp4",
+   "words": "tools/pipeline/engine/src/r45c_PRfir14p3EU.words.json",
+   "direitos": "DIREITOS POR VERIFICAR",
+   "obs": "O remate indica exagero de comediante: não apresentar como facto. Data \"NOVEMBER 7, 2003\" no ecrã nos primeiros segundos: começar aos 6,06. Tempos de palavra imprecisos entre 27 e 45 s: voltar a transcrever antes de cortar.",
+   "data": "2026-12-26",
+   "qc_juncoes": "ouvido por whisper small.en em 26-12: junções compreensíveis; falta o QC do render"
+  }
+ ],
+ "reservas_por_afinar": [
+  {
+   "youtube_id": "OWzA1Jxjm58",
+   "link": "https://www.youtube.com/watch?v=OWzA1Jxjm58",
+   "pessoa": "Bono × McCartney × Lennon",
+   "programa": "The Joe Rogan Experience",
+   "intervalo_aprox": "14.4–106.9",
+   "nota": "McCartney mostra ao Bono o sítio onde o Lennon partiu um chocolate ao meio: \"greatest collaboration in the history of culture started with half\". P5k 0,63, mas o JRE é fonte fraca. 1080p."
+  },
+  {
+   "youtube_id": "7hlA_aD-Njs",
+   "link": "https://www.youtube.com/watch?v=7hlA_aD-Njs",
+   "pessoa": "McEnroe × Bowie (08-01)",
+   "programa": "Letterman",
+   "intervalo_aprox": "551.9–574.0",
+   "nota": "O Bowie bate à porta: \"come up for a beer, but promise not to bring your guitar\". P5k 0,67, 23 s. 4:3 em 1440x1080 (captação SD)."
+  },
+  {
+   "youtube_id": "D9ottHunvs4",
+   "link": "https://www.youtube.com/watch?v=D9ottHunvs4",
+   "pessoa": "Henry Rollins × Bowie (08-01)",
+   "programa": "Comedy Dynamics (fonte nova)",
+   "intervalo_aprox": "8.8–10.3; 78.0–91.8; 147.6–186.8",
+   "nota": "Tem medo de falar com o Bowie; o Bowie grita-lhe o nome e cita-lhe as entrevistas. P5k 0,34. 1080p."
+  },
+  {
+   "youtube_id": "Kl8WddfHcR0",
+   "link": "https://www.youtube.com/watch?v=Kl8WddfHcR0",
+   "pessoa": "Donna Jean Godchaux × Elvis (08-01)",
+   "programa": "Rock Hall (fonte nova)",
+   "intervalo_aprox": "19.3–107; 143–217",
+   "nota": "Manda um \"olá\" ao Elvis pelo baterista; dias depois ele morre e a resposta chega. Emotivo, ritmo lento. 1080p."
+  },
+  {
+   "youtube_id": "jwnAQwLaLRg",
+   "link": "https://www.youtube.com/watch?v=jwnAQwLaLRg",
+   "pessoa": "Daltrey × Elvis (08-01)",
+   "programa": "AXS TV Big Interview",
+   "intervalo_aprox": "68.9–149",
+   "nota": "Fez a guitarra à mão a copiar a do Elvis e decorou-a com o estojo. 1080p."
+  },
+  {
+   "youtube_id": "HB_zZXqbVxI",
+   "link": "https://www.youtube.com/watch?v=HB_zZXqbVxI",
+   "pessoa": "Paul Rodgers × Jimmy Page (09-01)",
+   "programa": "The Howard Stern Show",
+   "intervalo_aprox": "84.4–160.9",
+   "nota": "\"Whatever you do, don't ask him to play guitar\": o Page parado depois da morte do Bonham. 1080p."
+  },
+  {
+   "youtube_id": "nlPNv0JLeeY",
+   "link": "https://www.youtube.com/watch?v=nlPNv0JLeeY",
+   "pessoa": "Rod Stewart × Fleetwood Mac (10-01)",
+   "programa": "AXS TV Big Interview",
+   "intervalo_aprox": "25.0–77.0",
+   "nota": "Banidos dos Holiday Inn, os Faces faziam check-in como Fleetwood Mac. 1080p."
+  },
+  {
+   "youtube_id": "llADylmCilk",
+   "link": "https://www.youtube.com/watch?v=llADylmCilk",
+   "pessoa": "Owen Wilson × Rolling Stones",
+   "programa": "The Late Late Show with James Corden",
+   "intervalo_aprox": "102.5–231",
+   "nota": "Passe vitalício dos Stones revogado na manhã seguinte. P5k 0,39. 1080p."
+  },
+  {
+   "youtube_id": "Lc0ixeDxkh0",
+   "link": "https://www.youtube.com/watch?v=Lc0ixeDxkh0",
+   "pessoa": "Merle Haggard × Johnny Cash",
+   "programa": "AXS TV Big Interview",
+   "intervalo_aprox": "98.0–185",
+   "nota": "Era preso em San Quentin quando o Cash foi tocar e gozou com o guarda. 1080p."
+  },
+  {
+   "youtube_id": "240aYcw2Ed0",
+   "link": "https://www.youtube.com/watch?v=240aYcw2Ed0",
+   "pessoa": "Kim Cattrall × Lou Reed",
+   "programa": "Strombo (fonte nova)",
+   "intervalo_aprox": "29.0–79.0",
+   "nota": "Substituiu a corista em palco: \"I've never seen him so angry\". 1080p."
+  }
+ ],
+ "nota": "HD por ffprobe; intervalos no tempo da fonte; porteiro é estimativa. Reservas: transcritas, sem segmentos finais nem QC."
+}

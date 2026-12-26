@@ -1,0 +1,82 @@
+nome,canal_oficial,tipo,convidados,video_horizontal_HD,ja_usado,como_procurar_nota,prioridade,verificacao
+The Howard Stern Show,The Howard Stern Show (@howardstern),rádio filmada EUA,"lendas do rock, SNL, cinema",sim 1080p,sim,4 476 vídeos; ~45 histórias de rock por usar em cacador_r45c; clips de 1–4 min já cortados,alta,canal confirmado na API 25-12
+The Big Interview with Dan Rather,AXS TV (@AXSTV),entrevista longa EUA,"Rod Stewart, Alice Cooper, Willie Nelson, Tanya Tucker, Sharon Osbourne, Daltrey",sim 1080p,"sim (1 clip, r21 Plant)",excertos de 3–10 min; inserem fotos de arquivo,alta,canal confirmado na API 25-12
+Strombo / George Stroumboulopoulos Tonight,Strombo (@strombo),talk show CBC,"Alice Cooper, Ian Tyson, Robbie Robertson, Kim Cattrall, Jackie Chan","misto: parte 1080p, parte 720p, muitos SD na API",não (só r45),"série 'Best Story Ever': 1 história por vídeo, 50–110 s, sem anfitrião; confirmar sempre com ffprobe",alta,canal confirmado na API 25-12
+Rock & Roll Hall of Fame,Rock & Roll Hall of Fame (@rockhall),"museu, painéis e discursos","induzidos do Hall: Donna Jean Godchaux, Bono, Matt Sorum",sim 1080p nos painéis; curtos de 2026 são verticais,não,evitar discursos com música; preferir 'Hall of Fame Series' e entrevistas,alta,canal confirmado na API 25-12
+Comedy Dynamics,Comedy Dynamics (@ComedyDynamics),stand-up / spoken word,"Henry Rollins (Bowie), Craig Ferguson (Bowie, Ringo)",sim 1080p,não,só relatos reais de encontros; não piadas,média,canal confirmado na API 25-12
+Harry (Harry Connick Jr.),"Harry Connick, Jr. (canal oficial; handle [PENDENTE])",talk show EUA 2016–18,Rick Springfield (Elvis),sim 1080p,não,achado por pesquisa; listar o canal quando a quota renovar,média,não verificado
+Letterman (Late Show),Letterman (@Letterman),talk show EUA,todas as lendas 1982–2015,4:3 em 1440x1080 até ~2005; HD depois,sim,"por usar: Zeppelin/Elvis, McEnroe/Bowie, Jamie Foxx/Prince, Cash e Waylon",alta,canal confirmado na API 25-12
+The Late Late Show with James Corden,The Late Late Show with James Corden,talk show EUA,"Owen Wilson (Stones), sofás com 2–3 estrelas",sim 1080p,sim,melhor mediana a seguir ao Tonight Show,alta,não verificado
+Late Night with Conan O'Brien (arquivo NBC),Conan O'Brien (@ConanOBrien),talk show EUA 1993–2009,"Tom Petty, Dolly, Tony Bennett (Sinatra), Chris Tucker (Prince/MJ)",SD 4:3 ampliado na maioria [HIPÓTESE],sim,1 050 vídeos; confirmar resolução,média,canal confirmado na API 25-12
+Rick Beato (entrevistas),Rick Beato (@RickBeato),entrevista longa EUA,"Sting, Page, produtores",sim 1080p+,não,episódios de 1–2 h; precisa de minuto indicado nas notas; toca música,média,canal confirmado na API 25-12
+Q with Tom Power,Q with Tom Power (CBC),entrevista Canadá,músicos e actores,sim 1080p,não,352 mil subs; excertos de 5–30 min,alta,não verificado
+Rockonteurs (Gary Kemp e Guy Pratt),Rockonteurs,podcast UK,músicos dos anos 60–90 com histórias de tour,misto (videochamada em ecrã dividido),não,óptimo para descobrir histórias; imagem fraca,média,não verificado
+"Broken Record (Rick Rubin, Malcolm Gladwell)",Broken Record Podcast (@BrokenRecordPodcast),podcast EUA,lendas e produtores,misto; muitos só áudio com capa,não,168 mil subs,média,canal confirmado na API 25-12
+"Rolling Stone (Music Now, Interview, On Songwriting)",Rolling Stone (@RollingStone),revista,lendas do rock,sim,não,"edição muito cortada, com música e grafismos",média,canal confirmado na API 25-12
+Gibson TV: Icons,Gibson TV (handle [PENDENTE]); @gibson tem só 603 vídeos,documentário,"Iommi, Cantrell, Gibbons",sim,não,música tocada em grande parte,média,canal confirmado na API 25-12
+Produce Like a Pro,Produce Like A Pro (@producelikeapro),produtores e engenheiros,"quem gravou Zeppelin, Queen, Bowie",sim,não,846 mil subs; convidados pouco famosos,baixa,canal confirmado na API 25-12
+Professor of Rock,Professor of Rock (@ProfessorofRock),entrevista + ensaio EUA,autores de êxitos 70–90,"sim, com muita edição sobreposta",não,"1,62 M subs",média,canal confirmado na API 25-12
+Rock History Music (John Beaudin),Rock History Music (@RockHistoryMusic),entrevista por videochamada,"Davey Johnstone, músicos de banda",não serve: ecrã dividido com molduras,não,verificado em fZXDjkrXZ6k; usar só para descobrir histórias,baixa,canal confirmado na API 25-12
+Absolute Radio,Absolute Radio (@absoluteradio),rádio UK,"Jimmy Page, Noel Gallagher, Grohl",sim 1080p nos antigos; curtos recentes verticais,não,logótipo no canto inferior direito,média,canal confirmado na API 25-12
+Planet Rock,Planet Rock (@planetrockradio),rádio UK,"Wood, Iommi, Bon Jovi",curtos recentes verticais,não,procurar versões longas horizontais,média,canal confirmado na API 25-12
+BBC Radio 2,BBC Radio 2,rádio UK,"Kiefer Sutherland (Bowie), McCartney",misto; curtos verticais,sim,procurar os originais em BBC Sounds,média,não verificado
+BBC Radio 6 Music (The First Time…),BBC Radio 6 Music,rádio UK,lendas do rock e punk,sim nos longos,sim,legendas gravadas nalguns,média,não verificado
+HARDtalk,BBC HARDtalk (@BBCHARDtalk),entrevista BBC,políticos e artistas,sim,sim,"arquivo fechado, 178 vídeos",baixa,canal confirmado na API 25-12
+Later… with Jools Holland,[PENDENTE] (sem canal próprio encontrado; BBC Music),música ao vivo UK,todos,sim,não,quase só actuações: direitos musicais,baixa,canal confirmado na API 25-12
+The Joe Rogan Experience,PowerfulJRE (@joerogan),podcast EUA,"Bono, Alice Cooper, Ozzy, Rob Zombie",sim 1080p,sim,clips de 4–15 min em JRE Clips,alta,canal confirmado na API 25-12
+WTF with Marc Maron,Marc Maron (@marcmaronofficial),podcast EUA,"Keith Richards, McCartney, Iggy",não (sobretudo áudio),não,só 223 vídeos,baixa,canal confirmado na API 25-12
+The Late Show with Stephen Colbert,The Late Show with Stephen Colbert,talk show EUA,"Springsteen, McCartney, Billy Joel",sim,sim,"mediana 5,3 mil",alta,não verificado
+60 Minutes Australia,60 Minutes Australia (@60minutesau),reportagem,"Jagger, Bowie, Elton, Michael Hutchence",misto; arquivo SD,não,música e narração por cima,média,canal confirmado na API 25-12
+60 Minutes (CBS),60 Minutes (@60minutes),reportagem EUA,"Dylan, Beyoncé, Ringo",sim; arquivo SD,não,muita narração,média,canal confirmado na API 25-12
+CBS Sunday Morning,CBS Sunday Morning,reportagem EUA,"Billy Joel, Ann Wilson, Mellencamp",sim,sim,entrevistas alargadas são as melhores,alta,canal confirmado na API 25-12
+BBC Archive,BBC Archive (@BBCArchive),arquivo UK,"Bowie, Lennon, Jagger",4:3 SD,não,pillarbox; direitos BBC,média,canal confirmado na API 25-12
+The Dick Cavett Show,The Dick Cavett Show,talk show EUA 1968–75,"Bowie, Hendrix, Joplin, Lennon",4:3 SD ampliado,sim,"relato na 1.ª pessoa, contemporâneo",média,canal confirmado na API 25-12
+The Tonight Show Starring Johnny Carson,Johnny Carson (@johnnycarson),talk show EUA,"Sinatra, Rickles, Dean Martin",4:3 SD ampliado,sim,mediana do Tonight Show é a mais alta,alta,canal confirmado na API 25-12
+The Ed Sullivan Show,The Ed Sullivan Show,variedades EUA,"Elvis, Beatles, Stones",4:3,não,só actuações: evitar,baixa,canal confirmado na API 25-12
+The Merv Griffin Show,The Official Merv Griffin Show,talk show EUA,"Orson Welles, lendas 70–80",4:3 SD,não,só 34 vídeos,baixa,canal confirmado na API 25-12
+Larry King Now / Larry King Live,Larry King (@LarryKing); Ora TV; CNN,entrevista EUA,"McCartney, Ringo, Priscilla Presley",sim (Ora TV),sim,6 812 vídeos,alta,canal confirmado na API 25-12
+In Depth with Graham Bensinger,In Depth with Graham Bensinger,entrevista EUA,"Steve-O, Gene Simmons, atletas",sim,sim,12 no backlog,média,não verificado
+Sammy Hagar's Rock & Roll Road Trip,AXS TV e Sammy Hagar (@sammyhagar),série EUA,"Lars Ulrich, Bob Weir, John Mellencamp",sim,não,muita música tocada,média,canal confirmado na API 25-12
+Paul Shaffer Plus One,AXS TV,entrevista EUA,"Joe Walsh, Sammy Hagar, Buddy Guy, Billy Gibbons",sim [HIPÓTESE],não,"2019, 9 episódios; Shaffer foi do SNL e do Letterman",média,canal confirmado na API 25-12
+That Metal Show,That Metal Show; VH1,painel EUA,"Slash, Geddy Lee, Bruce Dickinson",misto,não,canal não oficial; confirmar dono,baixa,canal confirmado na API 25-12
+Eddie Trunk / Trunk Nation,Eddie Trunk (@EddieTrunk); SiriusXM,rádio EUA,hard rock e metal,sim nos SiriusXM,não,174 vídeos,média,canal confirmado na API 25-12
+SiriusXM,SiriusXM (@siriusxm),rádio filmada EUA,"Town Halls: Springsteen, Ringo, Metallica",sim,não,10 649 vídeos; muito vertical desde 2023,alta,canal confirmado na API 25-12
+Q104.3 New York,Q1043 New York (@Q1043NewYork),rádio EUA,"Bernie Taupin, Rick Springfield, Geezer Butler",curtos recentes verticais,não,os títulos dão histórias; procurar o original horizontal,média,canal confirmado na API 25-12
+Jonesy's Jukebox (Steve Jones),955KLOS (@955klos),rádio EUA,"Iggy Pop, Alice Cooper, Billy Idol",sim (45–60 min),não,dono da história é ex-Sex Pistols; precisa de minuto,alta,canal confirmado na API 25-12
+dopeYEAH talk,dopeYEAH talk (@dopeYEAHtalk),podcast EUA,músicos de rock e metal,sim,sim,Ferguson no backlog,média,canal confirmado na API 25-12
+Let There Be Talk (Dean Delray),Dean Delray (@DeanDelray),podcast EUA,rock e comediantes,misto,não,1 277 vídeos,média,canal confirmado na API 25-12
+Drinks With Johnny (Johnny Christ),Drinks With Johnny,podcast EUA,"Zakk Wylde (Ozzy), Fred Armisen (SNL)",sim nos longos,não,há curtos verticais misturados,média,canal confirmado na API 25-12
+Kyle Meredith With…,Kyle Meredith With…,entrevista EUA,"Sting, Gene Simmons, Danny Elfman",ecrã dividido,não,descoberta,baixa,não verificado
+The Metal Voice,The Metal Voice (@TheMetalVoice),entrevista Canadá,ex-membros de bandas de hard rock,ecrã dividido,não,descoberta,baixa,canal confirmado na API 25-12
+VRP Rocks,VRP Rocks ([PENDENTE] handle),podcast UK/EUA,músicos clássicos do rock,[PENDENTE],não,"257 episódios, activo (iTunes, 23-11-2026)",média,não verificado
+A Breath of Fresh Air (Sandy Kaye),[PENDENTE] (podcast),podcast Austrália,estrelas dos anos 60–80,áudio [HIPÓTESE],não,"270 episódios, activo (iTunes, 21-12-2026)",baixa,não verificado
+The Vinyl Guide,The Vinyl Guide Podcast (@TheVinylGuide),podcast Austrália,coleccionadores e músicos,ecrã dividido,não,736 vídeos,baixa,canal confirmado na API 25-12
+GRAMMY Museum,GRAMMY Museum (@grammymuseumla),palco/entrevista EUA,"Ringo, Nile Rodgers, Jeff Lynne",sim,não,657 vídeos; entrevistas longas em palco,média,canal confirmado na API 25-12
+GRAMMYS (Recording Academy),GRAMMYS (@GRAMMYs),bastidores EUA,todos,sim,sim,respostas curtas,média,canal confirmado na API 25-12
+Country Music Hall of Fame,Country Music Hall of Fame and Museum,museu EUA,"Dolly, Willie, Emmylou Harris",sim; curtos verticais,não,público 40+ EUA,média,canal confirmado na API 25-12
+Grand Ole Opry,Grand Ole Opry (@opry),palco EUA,country clássico,sim,não,sobretudo actuações,baixa,canal confirmado na API 25-12
+Foundation Interviews (Television Academy),FoundationINTERVIEWS,história oral EUA,"quem fez os programas: Elvis 1968, Beatles no Sullivan",SD/HD misto,não,"13 615 vídeos; excelente 2.ª mão (realizadores, produtores)",alta,canal confirmado na API 25-12
+Web of Stories,Web of Stories,história oral UK,"produtores, cineastas, cientistas",SD,não,sem convidados de rock fortes,baixa,não verificado
+92nd Street Y,"The 92nd Street Y, New York",palco EUA,"Graham Nash, Elvis Costello, Patti Smith",sim,não,episódios de 60–90 min,média,canal confirmado na API 25-12
+Oxford Union,OxfordUnion,palco UK,"Nile Rodgers, Morgan, músicos",sim,não,plano fixo,média,canal confirmado na API 25-12
+Talks at Google,Talks at Google,palco EUA,autores de memórias de rock,sim,não,600 mais recentes sem nada de rock clássico; ver anteriores a 2020,baixa,canal confirmado na API 25-12
+BUILD Series,BUILD Series (@BUILDSeriesNYC),palco EUA 2015–20,actores e músicos em promoção,sim,não,os 600 mais recentes não têm rock clássico,baixa,canal confirmado na API 25-12
+NPR Music / World Cafe,NPR Music; World Cafe,rádio EUA,músicos,sim,não,quase só actuações,baixa,canal confirmado na API 25-12
+CBC Music,CBC Music,rádio Canadá,"Neil Young, Rush, Joni Mitchell",sim,não,6 086 vídeos,média,canal confirmado na API 25-12
+MTV News,MTV News (@mtvnews),arquivo EUA,anos 80–00,SD,não,1 447 vídeos,média,canal confirmado na API 25-12
+"VH1 (Behind the Music, Storytellers)",VH1 (@VH1),documentário EUA,rock anos 70–90,misto,não,Behind the Music está no Paramount+; pouco no canal,baixa,canal confirmado na API 25-12
+Classic Albums,[PENDENTE] (Eagle Rock / Mercury Studios),documentário UK,"Queen, Pink Floyd, The Who",HD,não,música em quase tudo,baixa,não verificado
+The Magnificent Others (Billy Corgan),[PENDENTE] handle não encontrado,podcast EUA,"Gene Simmons, Sharon Osbourne, Wolfgang Van Halen",sim [HIPÓTESE],não,resolver o handle quando a quota renovar,alta,não verificado
+Virgin Radio UK (Chris Evans),Virgin Radio UK (@VirginRadioUK),rádio UK,"Zilli (Freddie), Sharleen Spiteri (Bowie), Phil Daniels",curtos verticais; longos horizontais,não,procurar o programa longo,média,canal confirmado na API 25-12
+Smooth Radio / Gold,Smooth Radio (@smoothradio),rádio UK,"Barry Gibb, Rod Stewart, Nile Rodgers",sim nos anteriores a 2023,não,876 vídeos,média,canal confirmado na API 25-12
+The Project,The Project (@TheProjectTV),talk show Austrália,"Alice Cooper, Jimmy Barnes, Suzi Quatro",sim,não,12 687 vídeos,média,canal confirmado na API 25-12
+The Late Late Show (RTÉ),RTÉ,talk show Irlanda,"Bono, Bob Geldof, MacGowan",sim,sim,7 no backlog,alta,não verificado
+Today FM (Ian Dempsey),Today FM (@todayfm),rádio Irlanda,"Bono, Noel Gallagher",misto,não,2 876 vídeos,baixa,canal confirmado na API 25-12
+Biography / A&E,Biography,documentário EUA,"Alice Cooper, Ozzy, KISS",sim,não,narração e música por cima,baixa,canal confirmado na API 25-12
+BangerTV,BANGERTV - All Metal,documentário Canadá,metal clássico,sim,não,385 mil subs,baixa,canal confirmado na API 25-12
+SPIN,SPIN (@spin),revista EUA,Alice Cooper (Elvis),curtos verticais,não,a mesma história existe em horizontal no Strombo,baixa,canal confirmado na API 25-12
+Drumeo,Drumeo (@drumeoofficial),entrevista/aula,"Phil Collins, Stewart Copeland, bateristas",sim,não,bateria tocada,média,canal confirmado na API 25-12
+"Premier Guitar (Rig Rundown, Wong Notes)",Premier Guitar (@premierguitar),bastidores EUA,guitarristas,sim,não,técnico; pouca história,baixa,canal confirmado na API 25-12
+Reverb,Reverb (@Reverb),entrevista EUA,"Nile Rodgers, engenheiros do Bowie",sim,não,3 175 vídeos,média,canal confirmado na API 25-12
+Mix with the Masters,Mix with the Masters,produtores,"Tony Visconti, Ken Scott, Eddie Kramer",sim,não,"quem gravou Bowie, Zeppelin e Hendrix; excertos curtos",média,canal confirmado na API 25-12
+Amoeba: What's In My Bag?,Amoeba (nome do canal confirmado na 1.ª listagem; handle [PENDENTE]),loja EUA,"Johnny Marr, Slash, Dave Grohl",sim,não,legendas/grafismos dos discos,baixa,não verificado
