@@ -1,0 +1,295 @@
+[
+ {
+  "pessoa": "Stephen Graham (on Leonardo DiCaprio, Gangs of New York)",
+  "programa": "The Jonathan Ross Show",
+  "titulo_video": "How Stephen Graham Nearly Killed Leonardo DiCaprio | The Jonathan Ross Show | ITV",
+  "youtube_id": "zLpeAcwRshM",
+  "canal": "ITV (oficial)",
+  "duracao_s": 371,
+  "historia": "Dois dias antes de começar Gangs of New York, o Graham pede ao DiCaprio para conduzir o carrinho de golfe, desce uma colina a abrir, bate num tijolo e o carrinho tomba quase em cima do pé do DiCaprio.",
+  "remate": "'You could have broke my leg... this is a hundred and fifty million dollar film.' ... 'I f***ing love you, man.' E deu-lhe a alcunha 'Animal'.",
+  "segmentos": [
+   [
+    248.3,
+    250.35
+   ],
+   [
+    250.55,
+    252.72
+   ],
+   [
+    253.5,
+    254.85
+   ],
+   [
+    262.0,
+    269.75
+   ],
+   [
+    315.02,
+    354.94
+   ]
+  ],
+  "inicio_exato": "0,0-5,6 s: 'Let me ask you about Leonardo DiCaprio, because you were great on screen with him in Gangs of New York. But you almost killed him, didn't you?' (Ross; fonte 248,24-254,62)",
+  "porque_vai_resultar": "Molde completo do teto: perigo físico + ícone + $150 M + filme do Scorsese; o anfitrião diz a premissa (\"you almost killed him\") antes dos 6 s.",
+  "appeal": "Broad/Younger",
+  "novo_programa": false,
+  "confianca": "alta",
+  "caption": "Stephen Graham crashed a golf cart with Leonardo DiCaprio in it two days before Gangs of New York… and a $150 million movie nearly stopped. Which legend should we do next? 👇 Mic dropped. 🎤 #leonardodicaprio #stephengraham #martinscorsese #gangsofnewyork #behindthescenes #fyp",
+  "obs": "Bip em 'fucking' (348,24-348,82 da fonte). O fim (347-355 s) foi transcrito à parte com o turbo: palavras em r45a_zLpeAcwRshM.345-362.words.json (acaba em 'from that moment on', 354,64). O orçamento é o que ele diz, não verificado. Proposta nº 1 para SUBSTITUIR Garrett × Sinatra a 30-12 17:00. O item Pacino é da mesma fonte: ≥5 dias de intervalo.",
+  "resolucao": "1920x1080 (ffprobe), 1.9 Mbps, 16:9, sem legendas gravadas; logo itv pequeno; aos ~254 s foto de Gangs of New York",
+  "duracao_alvo_s": 53.2,
+  "intervalo_aprox": "248.3-354.94 s da fonte (5 segmentos)",
+  "link": "https://www.youtube.com/watch?v=zLpeAcwRshM",
+  "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_zLpeAcwRshM.mp4",
+  "words": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_zLpeAcwRshM.146-360.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "hd_provavel": true,
+  "faixa": "cacador_r45a_25-12",
+  "data": "2026-12-26",
+  "agente": "Caçador A",
+  "serie": "LEGENDS ON LEGENDS",
+  "estado": "por fazer (validado R45a, transcrito)",
+  "views_fonte": 1108232
+ },
+ {
+  "pessoa": "Stephen Graham (on Al Pacino, The Irishman)",
+  "programa": "The Jonathan Ross Show",
+  "titulo_video": "How Stephen Graham Nearly Killed Leonardo DiCaprio | The Jonathan Ross Show | ITV",
+  "youtube_id": "zLpeAcwRshM",
+  "canal": "ITV (oficial)",
+  "duracao_s": 371,
+  "historia": "Rodagem de The Irishman, do Scorsese: Pacino (Jimmy Hoffa) come gelado muito devagar numa cena em que deve 2 milhões à personagem do Graham. À 3.ª take, sem o avisar (só avisou o operador de câmara e o aderecista), o Graham atira-lhe a taça pela sala.",
+  "remate": "Pacino para o Scorsese: 'Did you see that, Martin? The kid frightened me!' ... 'and then from then on he called me The Kid.'",
+  "segmentos": [
+   [
+    164.65,
+    168.95
+   ],
+   [
+    179.85,
+    190.25
+   ],
+   [
+    200.0,
+    221.35
+   ],
+   [
+    222.8,
+    225.35
+   ]
+  ],
+  "inicio_exato": "0,0-4,1 s: 'This is The Irishman, yeah?' 'Yes, and Al Pacino.' 'Working with Pacino...' (Ross e Graham; fonte 164,72-168,70)",
+  "porque_vai_resultar": "Bastidores de rodagem + confronto com um ícone + improviso + 2 M; Pacino e Scorsese no centro; filme e nome nos primeiros 2 s; 38 s. Cobre o pedido do Crítico (programa UK com lenda mundial, ≤60 s).",
+  "appeal": "Broad",
+  "novo_programa": false,
+  "confianca": "alta",
+  "caption": "Stephen Graham threw a bowl across the room at Al Pacino while filming The Irishman… and only the cameraman knew it was coming. Which legend should we do next? 👇 Mic dropped. 🎤 #alpacino #stephengraham #martinscorsese #theirishman #behindthescenes #fyp",
+  "obs": "Alternativa (nº 2) ao DiCaprio para 30-12 17:00, mais curta e sem palavrões. Se for preciso contexto, juntar 174,0-179,85 ('I'd kind of had an idea in our house'). Sotaque de Kirby: rever legendas à mão (turbo erra 'easy nice cream' = 'he's eating ice cream', 'Jimmy Hoffman' = 'Hoffa'). 'only the cameraman': também o aderecista; na caption pode ficar 'only the crew'. Mesma fonte do item DiCaprio: não pôr na mesma noite.",
+  "resolucao": "1920x1080 (ffprobe), 1.9 Mbps, 16:9, sem legendas gravadas; logo itv pequeno; aos ~167 s entra foto de Scorsese, Graham e De Niro",
+  "duracao_alvo_s": 38.6,
+  "intervalo_aprox": "164.65-225.35 s da fonte (4 segmentos)",
+  "link": "https://www.youtube.com/watch?v=zLpeAcwRshM",
+  "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_zLpeAcwRshM.mp4",
+  "words": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_zLpeAcwRshM.146-360.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "hd_provavel": true,
+  "faixa": "cacador_r45a_25-12",
+  "data": "2026-12-26",
+  "agente": "Caçador A",
+  "serie": "LEGENDS ON LEGENDS",
+  "estado": "por fazer (validado R45a, transcrito)",
+  "views_fonte": 1108232
+ },
+ {
+  "pessoa": "Whoopi Goldberg (on Patrick Swayze, Ghost)",
+  "programa": "Loose Women",
+  "titulo_video": "Whoopi Goldberg Reveals How Patrick Swayze Refused to Do Ghost Without Her | Loose Women",
+  "youtube_id": "FP1NetG_lmg",
+  "canal": "Loose Women (oficial, ITV)",
+  "duracao_s": 298,
+  "historia": "A produção de Ghost não queria a Whoopi (\"ia tirar as pessoas do filme\"). O Patrick Swayze, já contratado, recusa comprometer-se sem falar com ela, vai ter com ela a outra rodagem e pergunta porque não quer o papel.",
+  "remate": "'If you're not going to hire her, I will not be in this film.' 'Wow.' (o papel deu-lhe o Óscar)",
+  "segmentos": [
+   [
+    152.6,
+    159.1
+   ],
+   [
+    160.1,
+    160.75
+   ],
+   [
+    162.65,
+    185.45
+   ],
+   [
+    231.65,
+    244.62
+   ],
+   [
+    251.55,
+    275.95
+   ]
+  ],
+  "inicio_exato": "0,0-3,5 s: 'And we wanted to talk to you about the lovely Patrick Swayze, because you owe an awful lot to Patrick, don't you?' (anfitriã; fonte 152,66-158,98)",
+  "porque_vai_resultar": "Papel que quase não foi dela + confronto com o estúdio + lenda que arrisca o próprio papel; filme icónico; nome do Swayze aos ~3 s. A fonte tem 3,4 M views.",
+  "appeal": "40+/Broad",
+  "novo_programa": true,
+  "confianca": "alta",
+  "caption": "The producers of Ghost didn't want Whoopi Goldberg… so Patrick Swayze refused to do the movie without her. Which legend should we do next? 👇 Mic dropped. 🎤 #whoopigoldberg #patrickswayze #ghost #demimoore #behindthescenes #fyp",
+  "obs": "NÃO usar nada depois de ~276 s (cartão final da ITV). O Óscar só na caption/hook. Há Whoopi × Brando a 29-12 18:30: pôr este só a partir de 1-01. Fonte NOVA.",
+  "resolucao": "1920x1080 (ffprobe), 1.6 Mbps, 16:9, sem legendas gravadas; logo LW no canto; aos ~170 s foto Whoopi+Swayze; o cartão final da ITV encolhe a imagem depois dos ~281 s",
+  "duracao_alvo_s": 67.3,
+  "intervalo_aprox": "152.6-275.95 s da fonte (5 segmentos)",
+  "link": "https://www.youtube.com/watch?v=FP1NetG_lmg",
+  "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_FP1NetG_lmg.mp4",
+  "words": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_FP1NetG_lmg.144-288.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "hd_provavel": true,
+  "faixa": "cacador_r45a_25-12",
+  "data": "2026-12-26",
+  "agente": "Caçador A",
+  "serie": "LEGENDS ON LEGENDS",
+  "estado": "por fazer (validado R45a, transcrito)",
+  "views_fonte": 3398444
+ },
+ {
+  "pessoa": "Billy Crystal (on Princess Diana)",
+  "programa": "Lorraine",
+  "titulo_video": "Billy Crystal Reveals How Princess Diana Reacted To THAT Scene | Lorraine",
+  "youtube_id": "oWLW8iHQrOk",
+  "canal": "Lorraine (oficial, ITV)",
+  "duracao_s": 394,
+  "historia": "Estreia de When Harry Met Sally em Londres: o Billy Crystal fica sentado ao lado da Princesa Diana. Ela sussurra \"I am going to take my shoes off\", ele responde com uma piada de que se arrepende, e depois chega a cena do orgasmo fingido e a plateia inteira vira-se para ver a reação dela.",
+  "remate": "Ela ri às gargalhadas: 'Not the sort of laugh you expect a princess to have.' 'If it was a date, I don't think I'd see her again.'",
+  "segmentos": [
+   [
+    241.35,
+    248.35
+   ],
+   [
+    254.5,
+    258.3
+   ],
+   [
+    264.95,
+    272.6
+   ],
+   [
+    291.3,
+    308.1
+   ],
+   [
+    308.45,
+    342.0
+   ]
+  ],
+  "inicio_exato": "0,0-7,0 s: 'You talk about When Harry Met Sally. There's this great story of you when the premiere was with Princess Diana' (anfitriã; fonte 241,4-248,3). Mais rápido: abrir em 243,14 → Diana aos ~5 s",
+  "porque_vai_resultar": "Uma lenda ao lado da pessoa mais famosa do mundo, situação embaraçosa em crescendo, remate cómico; nostalgia 90s para EUA e UK.",
+  "appeal": "40+/Broad",
+  "novo_programa": true,
+  "confianca": "alta",
+  "caption": "Billy Crystal sat next to Princess Diana at the premiere of When Harry Met Sally… and then that scene started. Which legend should we do next? 👇 Mic dropped. 🎤 #billycrystal #princessdiana #megryan #whenharrymetsally #behindthescenes #fyp",
+  "obs": "Fonte NOVA. Pausas de ~1 s a apertar: ~294-296, ~298-299, ~327-331 s da fonte. ~69 s, ~64 s depois de apertar.",
+  "resolucao": "1920x1080 (ffprobe), 2.2 Mbps, 16:9, sem legendas gravadas; faixa 'HOLLYWOOD LEGEND BILLY CRYSTAL #Lorraine' no terço inferior quase sempre: tapar com o recorte ou a legenda; foto real com a Diana aos ~262 e ~300 s (capa/abertura)",
+  "duracao_alvo_s": 68.8,
+  "intervalo_aprox": "241.35-342.0 s da fonte (5 segmentos)",
+  "link": "https://www.youtube.com/watch?v=oWLW8iHQrOk",
+  "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_oWLW8iHQrOk.mp4",
+  "words": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_oWLW8iHQrOk.240-356.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "hd_provavel": true,
+  "faixa": "cacador_r45a_25-12",
+  "data": "2026-12-26",
+  "agente": "Caçador A",
+  "serie": "LEGENDS ON LEGENDS",
+  "estado": "por fazer (validado R45a, transcrito)",
+  "views_fonte": 1974
+ },
+ {
+  "pessoa": "Petula Clark (on Elvis Presley & Karen Carpenter)",
+  "programa": "Loose Women",
+  "titulo_video": "Petula Clark: How John Lennon Inspired Novel & Turning Down Elvis | Loose Women",
+  "youtube_id": "-UysP-UJuFQ",
+  "canal": "Loose Women (oficial, ITV)",
+  "duracao_s": 567,
+  "historia": "Em Las Vegas, a Petula Clark e a Karen Carpenter vão ver o Elvis e são chamadas ao camarim. A Petula percebe que ele está interessado nas duas, inventa uma desculpa e a Karen, ingénua, estraga-a.",
+  "remate": "Elvis à porta: 'You don't need beauty sleep.' ... 'I'll get you one day.'",
+  "segmentos": [
+   [
+    295.5,
+    297.9
+   ],
+   [
+    301.9,
+    307.0
+   ],
+   [
+    311.7,
+    314.1
+   ],
+   [
+    315.1,
+    321.2
+   ],
+   [
+    343.95,
+    353.4
+   ],
+   [
+    377.75,
+    379.6
+   ],
+   [
+    380.2,
+    382.5
+   ],
+   [
+    385.9,
+    389.0
+   ],
+   [
+    426.6,
+    429.4
+   ],
+   [
+    444.05,
+    449.4
+   ],
+   [
+    449.8,
+    457.7
+   ],
+   [
+    464.0,
+    472.3
+   ],
+   [
+    481.05,
+    491.5
+   ]
+  ],
+  "inicio_exato": "0,0-2,1 s: 'You did turn down Elvis Presley, I believe.' (anfitriã; fonte 295,52-297,64)",
+  "porque_vai_resultar": "3 lendas, recusa ao Elvis dita aos 1,5 s, diálogo curto e remate de uma linha.",
+  "appeal": "40+",
+  "novo_programa": true,
+  "confianca": "média",
+  "caption": "Elvis Presley invited Petula Clark and Karen Carpenter to his dressing room… and Petula knew exactly what he wanted. Which legend should we do next? 👇 Mic dropped. 🎤 #elvispresley #petulaclark #karencarpenter #lasvegas #behindthescenes #fyp",
+  "obs": "RESERVA: o Oráculo pede nada de Elvis até ~2-01 (4 em 5 dias). 13 segmentos: montagem mais trabalhosa. Fonte NOVA.",
+  "resolucao": "1920x1080 (ffprobe), 1.9 Mbps, 16:9, sem legendas gravadas; faixa 'Petula Clark: I turned down Elvis' no terço inferior: tapar com o recorte ou a legenda",
+  "duracao_alvo_s": 67.5,
+  "intervalo_aprox": "295.5-491.5 s da fonte (13 segmentos)",
+  "link": "https://www.youtube.com/watch?v=-UysP-UJuFQ",
+  "ficheiro_local": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_-UysP-UJuFQ.mp4",
+  "words": "/home/user/beetingapp/tools/pipeline/engine/src/r45a_-UysP-UJuFQ.292-496.words.json",
+  "direitos": "DIREITOS POR VERIFICAR",
+  "hd_provavel": true,
+  "faixa": "cacador_r45a_25-12",
+  "data": "2026-12-26",
+  "agente": "Caçador A",
+  "serie": "LEGENDS ON LEGENDS",
+  "estado": "por fazer (validado R45a, transcrito)",
+  "views_fonte": 78356
+ }
+]
