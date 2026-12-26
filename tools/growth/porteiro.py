@@ -13,6 +13,8 @@ Uso:
   python3 tools/growth/porteiro.py validar                 # validação temporal (só o passado prevê o futuro)
   python3 tools/growth/porteiro.py agendados [DESDE]        # clips agendados no publicacoes.csv (data >= DESDE, AAAA-MM-DD)
   python3 tools/growth/porteiro.py backlog FICHEIRO...      # candidatos (lista JSON ou {"candidatos": [...]})
+  python3 tools/growth/porteiro.py kpis [FIM AAAA-MM-DD]         # 3 números do relatório semanal
+  python3 tools/growth/porteiro.py teto [SELECAO.json]           # ordena por teto (>=50k) a seleção e os agendados 26–28-12
   python3 tools/growth/porteiro.py um '{"caption": "...", "t10": "...", "duracao_s": 60, "hora_utc": 19}'
 
 Só avisa. Não muda agendamentos nem regras.
@@ -40,6 +42,30 @@ PUB_P5 = 0.30
 WEAK_SRC = re.compile(r"club shay shay|clubshayshay|rogan|modern wisdom|modernwisdom|diary of a ceo|diaryofaceo|armchair", re.I)
 PREMISE = re.compile(r"\b(is it true|i heard|is the story|tell (me|us)|the story (about|of)|what happened|you (were|was|turned|ever)|"
                      r"did (he|she|you)|there's a story|one of your)\b", re.I)
+# 26-12: TETO (>=50k). Só 5–7 casos >=50k -> NÃO há probabilidade validável. Damos um ÍNDICE de teto (cauda da
+# previsão do modelo acima de 50k) só para ORDENAR, e as marcas do molde dos >=50k [HIPÓTESE, n=6 vs 15 clips de 5–12k].
+# Validação temporal (n=106 desde 10-12, 5 casos >=50k): os 20 primeiros do índice (19%) tinham 3 dos 5 (60%);
+# a soma do índice previa 2,7 casos e houve 5 -> mal calibrado, não ler como probabilidade.
+L50 = math.log10(50000)
+TETO = {
+    'papel trocado/recusado': re.compile(r"turned down|passed on|was supposed to play|lost the .{0,30}role|said no to|offered (him|her|me) the|role (he|she) was promised", re.I),
+    'custo concreto ($)': re.compile(r"\$\s?\d|million|💸|cheque|check arrived|fortune|10%|paycheck", re.I),
+    'rodagem/set': re.compile(r"\b(filming|on set|onto the set|the set|audition|screen test|shoot(ing)?)\b", re.I),
+    'choque/perigo físico': re.compile(r"came straight|truck|security|showed up|crash|baseball bat|gun|came to blows|punched|nearly died|grabbed the wheel", re.I),
+    'personagem/filme icónico': re.compile(r"batman|bane|lord of the rings|dirty harry|godfather|james bond|\bbond\b|star wars|indiana jones|jaws|rocky|terminator|home alone|untouchables|al capone|birdcage|avatar|titanic|harry potter|gandalf|dumbledore|grease|taxi driver|top gun|gladiator|e\.t\.|jurassic", re.I),
+}
+
+
+def teto(caption, duracao_s=60, hora_utc=19, dia=None, w=None, sigma=None):
+    """Índice de teto (0–1, NÃO é probabilidade) + marcas do molde >=50k presentes na caption."""
+    if w is None:
+        w, sigma = _model()
+    ts = _ts_for_hour(hora_utc, dia) if hora_utc is not None else None
+    lp = float(np.array(score.feats(caption, duracao_s, ts)) @ w)
+    marcas = [k for k, rx in TETO.items() if rx.search(caption or '')]
+    return dict(indice_teto=round(1 - _phi((L50 - lp) / sigma), 3), marcas_teto=marcas, previsao=int(10 ** lp))
+
+
 SETUP = re.compile(r"^\s*(i remember|my (father|dad|mother|mum|mom)|when i was|so i|i was thinking|i grew up)", re.I)
 
 
@@ -106,8 +132,9 @@ def avaliar(caption='', t10=None, pessoas='', fonte='', duracao_s=60, hora_utc=1
         dec = 'publicar'
     else:
         dec = 'melhorar'
+    tt = teto(texto, duracao_s, hora_utc, dia, w, sigma)
     return dict(p5=round(p5, 2), p500=round(p500, 2), previsao=int(10 ** lp), n_pessoas=n_p, n_lendas=n_l,
-                decisao=dec, razoes=razoes)
+                decisao=dec, razoes=razoes, indice_teto=tt['indice_teto'], marcas_teto=tt['marcas_teto'])
 
 
 # ---------------------------------------------------------------------------------------------
@@ -271,6 +298,113 @@ def backlog(paths):
     return out
 
 
+def ordenar_teto(selecao=None, desde='2026-12-26', ate='2026-12-28'):
+    """Ordena por teto (índice + nº de marcas) os clips de uma seleção do Crítico e os agendados [desde, ate]."""
+    itens = []
+    if selecao:
+        d = json.load(open(selecao))
+        for night in [k for k in d if k.startswith('noite_')]:
+            for c in d[night]:
+                if not isinstance(c, dict):
+                    continue
+                h = int(str(c.get('hora', '19'))[:2])
+                itens.append((f"{night[6:]} {c.get('hora', '')}", c.get('id', ''), c.get('pessoa', ''), c.get('caption', '') + ' ' + c.get('pessoa', ''),
+                              float(c.get('duracao_s') or 60), h))
+    caps = _captions()
+    for r in csv.DictReader(open(os.path.join(HERE, 'data', 'publicacoes.csv'))):
+        dd = r['data_hora_utc'][:10]
+        if not (desde <= dd <= ate):
+            continue
+        cid = r.get('clip_id', '')
+        cap = (caps.get(cid) or {}).get('caption') or f"{r.get('caption_inicio', '')}… {r.get('pessoa', '')}"
+        itens.append((r['data_hora_utc'][:16], cid, r.get('pessoa', ''), cap + ' ' + r.get('pessoa', ''),
+                      float(r.get('duracao_s') or 60), int(r['data_hora_utc'][11:13])))
+    w, sigma = _model()
+    out = []
+    for when, cid, pessoa, cap, dur, h in itens:
+        t = teto(cap, dur, h, None, w, sigma)
+        out.append(((t['indice_teto'], len(t['marcas_teto'])), when, cid, pessoa, t))  # ordem = índice; marcas só desempatam [HIPÓTESE]
+    out.sort(key=lambda x: (-x[0][0], -x[0][1]))
+    for k, (s, when, cid, pessoa, t) in enumerate(out, 1):
+        print(f"{k:2d}. {when:16s} {cid:7s} {pessoa[:34]:34s} índice {t['indice_teto']:.2f} · marcas {len(t['marcas_teto'])} "
+              f"({', '.join(t['marcas_teto']) or '—'}) · prev {t['previsao']}" + ('  ← molde >=50k' if len(t['marcas_teto']) >= 2 else ''))
+    return out
+
+
+def kpis(fim=None, dias=7, verbose=True):
+    """26-12: os 3 números do relatório semanal — seguidores/semana, nº de clips >=50k e % >=5k às 48 h.
+    Semana = os `dias` dias UTC que acabam em `fim` (AAAA-MM-DD, inclusive; por defeito ontem).
+    % >=5k às 48 h usa limites seguros: uma leitura ANTES das 48 h já >=5k conta como sim; uma leitura DEPOIS
+    das 48 h ainda <5k conta como não; o resto fica [PENDENTE] (nunca 0)."""
+    fim = dt.date.fromisoformat(fim) if fim else dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=1)
+    ini = fim - dt.timedelta(days=dias - 1)
+    # seguidores: followers_count no fim de cada dia (social_account_*.json, campo daily)
+    daily = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'data', 'social_account_*.json'))):
+        try:
+            for k, v in (json.load(open(f)).get('daily') or {}).items():
+                if isinstance(v, list) and v and v[0] is not None:
+                    daily[k] = v[0]
+        except Exception:
+            pass
+    a, b = daily.get((ini - dt.timedelta(days=1)).isoformat()), daily.get(fim.isoformat())
+    seg = (b - a) if (a is not None and b is not None) else '[PENDENTE]'
+    # leituras por vídeo (listas completas + horárias)
+    created, obs = {}, {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'data', 'social_video_list_*.json'))):
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        vs = d['videos'] if isinstance(d, dict) and 'videos' in d else d
+        ra = d.get('read_at') if isinstance(d, dict) else None
+        tr = dt.datetime.fromisoformat(ra.rstrip('Z')).replace(tzinfo=dt.timezone.utc).timestamp() if ra else None
+        for x in vs:
+            if not isinstance(x, dict) or not x.get('item_id') or x.get('video_views') is None or not x.get('create_time'):
+                continue
+            i = str(x['item_id'])
+            created[i] = int(x['create_time'])
+            obs.setdefault(i, []).append((tr, int(x['video_views'])))
+    for f in sorted(glob.glob(os.path.join(HERE, 'data', 'hourly', '*.json'))):
+        m = re.search(r'(\d{4}-\d{2}-\d{2})T(\d{2})Z', os.path.basename(f))
+        if not m:
+            continue
+        tr = dt.datetime.strptime(m.group(1) + m.group(2), '%Y-%m-%d%H').replace(tzinfo=dt.timezone.utc).timestamp()
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        if isinstance(d, dict) and d.get('compact'):
+            for i, v in d['views'].items():
+                obs.setdefault(str(i), []).append((tr, int(v)))
+    t0 = dt.datetime(ini.year, ini.month, ini.day, tzinfo=dt.timezone.utc).timestamp()
+    t1 = t0 + dias * 86400
+    sem = [i for i, c in created.items() if t0 <= c < t1]
+    n50 = sum(1 for i in sem if max(v for _, v in obs[i]) >= 50000)
+    sim = nao = pend = 0
+    for i in sem:
+        c = created[i] + 48 * 3600
+        if any(tr is not None and tr <= c and v >= 5000 for tr, v in obs[i]):
+            sim += 1
+        elif any(tr is not None and tr >= c and v < 5000 for tr, v in obs[i]):
+            nao += 1
+        else:
+            pend += 1
+    tot = sim + nao + pend
+    if not tot:
+        pct = '[PENDENTE]'
+    elif pend > 0.25 * tot:   # só os 'não' se veem tarde -> a taxa dos conhecidos sai enviesada para baixo
+        pct = f"[PENDENTE: leituras às 48 h em falta; entre {sim / tot:.0%} e {(sim + pend) / tot:.0%}]"
+    else:
+        pct = f"{sim / (sim + nao):.0%}"
+    res = dict(semana=f"{ini}–{fim}", seguidores_semana=seg, clips=len(sem), clips_50k=n50,
+               pct_5k_48h=pct, n_5k_48h=f"{sim}/{sim + nao}", pendentes_48h=pend)
+    if verbose:
+        print(f"Semana {ini} a {fim}: seguidores/semana {seg} · clips publicados {len(sem)} · clips >=50k {n50} · "
+              f"% >=5k às 48 h {pct} ({sim}/{sim + nao}; {pend} [PENDENTE])")
+    return res
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else 'validar'
     if cmd == 'validar':
@@ -279,6 +413,10 @@ if __name__ == '__main__':
         agendados(sys.argv[2] if len(sys.argv) > 2 else None)
     elif cmd == 'backlog':
         backlog(sys.argv[2:])
+    elif cmd == 'kpis':
+        kpis(sys.argv[2] if len(sys.argv) > 2 else None)
+    elif cmd == 'teto':
+        ordenar_teto(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'data', 'selecao_r44.json'))
     elif cmd == 'um':
         a = json.loads(sys.argv[2])
         print(json.dumps(avaliar(a.get('caption', ''), a.get('t10'), a.get('pessoas', ''), a.get('fonte', ''),

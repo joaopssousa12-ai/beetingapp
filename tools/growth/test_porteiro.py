@@ -24,4 +24,9 @@ assert not any('10 s' in r for r in c['razoes'])
 # 4) a validação temporal corre e devolve base rates
 v = P.validar(verbose=False)
 assert v['n'] >= 30 and 0 < v['base_5k'] < 1
+# 5) teto: índice entre 0 e 1 e marcas do molde >=50k
+tt = P.teto("Russell Crowe turned down Lord of the Rings… it cost him $100 million #russellcrowe #howardstern", 74, 17)
+assert 0 <= tt['indice_teto'] <= 1 and 'papel trocado/recusado' in tt['marcas_teto'] and 'custo concreto ($)' in tt['marcas_teto']
+k = P.kpis('2026-12-24', verbose=False)
+assert k['seguidores_semana'] == 1184 - 488 and k['clips_50k'] >= 3, k
 print('OK — porteiro: pessoas, ordenação, razões e validação temporal')

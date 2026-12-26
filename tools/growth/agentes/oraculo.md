@@ -1,6 +1,12 @@
 # Diário — oraculo
 Ler as últimas 10 entradas no início. No fim de cada execução, acrescentar no topo: data, o que fiz, o que encontrei (com números), o que funcionou/falhou, o que passo a fazer diferente.
 
+## 2026-12-26 (teto ≥50k e KPIs semanais)
+- Fiz: porteiro.py + `teto` (índice de cauda >50k e marcas do molde ≥50k) e `kpis` (seguidores/semana, clips ≥50k, % ≥5k às 48 h com limites seguros); testes; ordem por teto da seleção R44 e dos agendados 26–28-12; LEARNINGS e quadro. Cálculos leves (máquina carregada).
+- Encontrei: só 5–7 casos ≥50k → não há probabilidade validável; o índice põe 3 dos 5 no top 19% (validação temporal). Os ≥50k distinguem-se pelo tipo de história (papel recusado, set, perigo com um ícone, custo em $), não pelo nº de nomes. Semana 18–24-12: +696 seguidores, 3 ≥50k, 41% ≥5k às 48 h.
+- Limites: as marcas foram tiradas dos mesmos 6 casos (circular até haver dados novos); as captions dos agendados 26–28-12 só têm o início; o índice depende muito da palavra 'movie/film/set' (on_set ×7,6).
+- Fazer diferente: validar as marcas de teto com os clips de 27-12 em diante (ler às 48 h e ver se os que têm ≥2 marcas passam mais vezes os 50k); garantir uma leitura entre as 40 e as 56 h de cada clip.
+
 ## 2026-12-25 (noite, 2.ª vaga: flops e porteiro)
 - Fiz: juntei os vídeos TikTok aos clips (clips.json) e aos .tsv dos primeiros 10 s (72 de 77 desde 10-12; tempos da fonte convertidos com os segs); autópsia dos flops <500 vs ≥5k desde 15-12 com retenção 3 s/10 s; criei tools/growth/porteiro.py + test_porteiro.py (validação só temporal); corri-o nos agendados de 26–28-12 e em cacador_r44, pioneiro e radar; LEARNINGS (fim) e quadro.
 - Encontrei: base 45% ≥5k, 23% <500 (n=44). 8 em 10 flops eram previsíveis (≤1 famoso, originais, fontes fracas, fora do pico). Porteiro: travou 7 de 10 flops e 0 virais; bate a regra simples (que travava 4–9 virais). Os sinais dos 10 s (premissa +0,45 de resíduo) ficam como razões, porque não melhoraram as duas probabilidades num teste temporal.
